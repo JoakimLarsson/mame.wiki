@@ -3,6 +3,6 @@
 * '''Gals Panic 2''' - MCU handling communications?  No data rom?
 * '''Gals Panic 3''' - MCU supplies 68k code, uses data rom
 * '''Jackie Chan''' - Kaneko MCU supplies 68k code, uses data rom
-* '''Blood Warrirors''' - Kaneko Protection MCU, supplies 68k code, uses data rom, afaik SebV made some progress on it for the Kaneko 16-bit ones. No relationship has been found between the (encrypted?) data in the data rom, and the data obtained by trojans. See Bonk's Adventure protection simulation in the source for more info.
+* '''Blood Warriors''' - Kaneko Protection MCU, supplies 68k code, uses data rom, afaik SebV made some progress on it for the Kaneko 16-bit ones. No relationship has been found between the (encrypted?) data in the data rom, and the data obtained by trojans. See Bonk's Adventure protection simulation in the source for more info.
 * '''DJ Boy''' - 'Beast' MCU doing various bits and pieces, some devs looked at it but it seems hopeless, finding a way to dump MCU might be a better solution. Guru looking at sending off the MCU for decapping.
 * '''Heavy Unit''' - Very similar to DJ Boy, uses 8751 MCU is disguise. Guru also looking at sending this off to be decapped.
