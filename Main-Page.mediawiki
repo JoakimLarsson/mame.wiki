@@ -1,9 +1,9 @@
-<big>'''MediaWiki has been successfully installed.'''</big>
+<big>Welcome to the MAMEDev Wiki</big>
 
-Consult the [http://meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
+This wiki is being set up to provide information about:
 
-== Getting started ==
+* how MAME works
+* what work still needs to be done on various drivers
+* current developer activity/WIP
 
-* [http://www.mediawiki.org/wiki/Help:Configuration_settings Configuration settings list]
-* [http://www.mediawiki.org/wiki/Help:FAQ MediaWiki FAQ]
-* [http://mail.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
+Only the developers currently have access to modify these pages. If you feel like you can contribute, please use the [http://mamedev.org/contact.html MAMEDev Contacts Page] to send an email to the team expressing your interest and what you wish to contribute.
