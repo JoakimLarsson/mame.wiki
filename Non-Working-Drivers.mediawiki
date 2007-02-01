@@ -3,4 +3,5 @@ Many drivers in MAME are tagged as non-working. In many cases it is obvious why 
 Not sure the best way to organize this yet, but we'll try it by manufacturer first and see how that goes:
 
 * [[Atari]]
+* [[Jaleco]]
 * [[TCH]]
