@@ -2,8 +2,8 @@
 
 This wiki is being set up to provide information about:
 
-* how MAME works
-* what work still needs to be done on various drivers
-* current developer activity/WIP
+* [[how MAME works]]
+* [[why certain drivers don't work]]
+* [[current developer activity]]
 
 Only the developers currently have access to modify these pages. If you feel like you can contribute, please use the [http://mamedev.org/contact.html MAMEDev Contacts Page] to send an email to the team expressing your interest and what you wish to contribute.
