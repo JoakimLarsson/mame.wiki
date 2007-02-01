@@ -1,0 +1,4 @@
+* '''Bombs Away''' - Banking problems, Data roms won't test ROM check, probably needs some checks doing on the real hw (Guru has the PCB)
+
+* '''MegaSystem32 - all games, incomplete video emulation, shadows, priority etc. don't make sense
+* '''MegaSystem32 - F1 Super Blast - gameplay logic is broken, V70 bugs?
