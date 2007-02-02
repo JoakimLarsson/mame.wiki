@@ -61,3 +61,17 @@ Let's use this format:
 * 24 Oct 2004: Sega FD1094 decryption added (0.88)
 
 * 24 Nov 2004: New debugger added (0.89)
+
+* 27 Feb 2005: Major sound system reorganization around streams (0.93)
+
+* 07 Apr 2005: mamedev.org is born
+
+* 18 Apr 2005: Aaron Giles takes over from Haze as MAME coordinator
+
+* 03 May 2005: Changed the license to be based off of the BSD license, with commercial restrictions (0.96)
+
+* 14 Sep 2005: Added back support for some gambling games (0.100)
+
+* (when did SDLMAME first get released?)
+
+* 23 Jul 2006: New video system comes online, focused on letting the video hardware do compositing (0.107)
