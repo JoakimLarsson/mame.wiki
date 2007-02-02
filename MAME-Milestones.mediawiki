@@ -75,3 +75,5 @@ Let's use this format:
 * (when did SDLMAME first get released?)
 
 * 23 Jul 2006: New video system comes online, focused on letting the video hardware do compositing (0.107)
+
+* 05 Feb 2007: CPS2 decryption fully implemented (0.112)
