@@ -4,6 +4,8 @@ Let's use this format:
 
 * 05 Feb 1997: MAME 0.1 released (0.1)
 
+* 18 Feb 1997: First version of MacMAME released (0.4)
+
 * 23 Mar 1997: First support for multiple CPUs (0.12)
 
 * 26 Mar 1997: High score saving support added (0.13)
@@ -72,7 +74,7 @@ Let's use this format:
 
 * 14 Sep 2005: Added back support for some gambling games (0.100)
 
-* (when did SDLMAME first get released?)
+* 03 Jun 2006: First version of SDLMAME released (0.106u1)
 
 * 23 Jul 2006: New video system comes online, focused on letting the video hardware do compositing (0.107)
 
