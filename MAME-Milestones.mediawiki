@@ -2,6 +2,16 @@ The intention here is not really to focus on particular drivers, but more genera
 
 Let's use this format:
 
-* 08 Aug 1999: Konami CPU first emulated (0.36b2)
-* 25 Apr 1998: Atari slapstic first emulated (0.31)
 * 05 Feb 1997: MAME 0.1 released (0.1)
+
+* 07 Sep 1997: First 68000 game emulated (Rastan) (0.28)
+ 
+* 25 Apr 1998: YM2151 supported added (0.30)
+ 
+* 25 Apr 1998: Atari slapstic first emulated (0.31)
+
+* 03 May 1998: Public betas started; previously users would have to wait several months between releases (except those with leaked builds on IRC) (0.33b1)
+ 
+* 15 Feb 1999: Internal tilemap code added - previously many drivers done tilemaps their own way. (0.35b3)
+
+* 08 Aug 1999: Konami 052001/053248 CPU first emulated (0.36b2)
