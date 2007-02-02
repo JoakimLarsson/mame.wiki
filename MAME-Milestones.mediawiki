@@ -2,4 +2,5 @@ The intention here is not really to focus on particular drivers, but more genera
 
 Let's use this format:
 
-* 1997-02-05: MAME 0.1 released
+* 08 Aug 1999: Konami CPU first emulated (0.36b2)
+* 05 Feb 1997: MAME 0.1 released (0.1)
