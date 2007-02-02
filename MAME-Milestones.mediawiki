@@ -8,7 +8,7 @@ Let's use this format:
 
 * 26 Mar 1997: High score saving support added (0.13)
 
-* 26 Apr 1997: Mirko Buffoni takes over from Nicola as MAME maintainer (0.19)
+* 26 Apr 1997: Mirko Buffoni takes over from Nicola as MAME coordinator (0.19)
 
 * 02 Jun 1997: First FM synthesis-based sound chip supported -- but only through a hack to use the OPL on a SoundBlaster card under DOS (0.23)
 
@@ -40,4 +40,24 @@ Let's use this format:
 
 * 26 Feb 2000: Removed Pong and gambling game drivers (0.36rc1)
 
+* 06 Nov 2000: First proper 32-bit CPU added (68EC020) (0.37b9)
+
+* 17 Jan 2001: Initial support for discrete sound emulation (0.37b11)
+
 * 24 May 2001: Windows takes over from DOS as the primary development target (0.37b15)
+
+* 24 Aug 2001: First release to call out MAMETesters bugs (0.54)
+
+* 04 Jul 2002: Added initial support for artwork external to games (0.61)
+
+* 15 May 2003: Haze takes over from Mirko Buffoni as MAME coordinator (0.68)
+
+* 23 May 2003: First release to have intermediate 'u' updates (0.69)
+
+* 12 Oct 2003: Removed the concept of TESTDRIVERS, making all drivers available in all builds (0.75)
+
+* 11 Nov 2003: 3dfx Voodoo emulation added (0.77)
+
+* 24 Oct 2004: Sega FD1094 decryption added (0.88)
+
+* 24 Nov 2004: New debugger added (0.89)
