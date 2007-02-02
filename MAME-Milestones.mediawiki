@@ -4,6 +4,16 @@ Let's use this format:
 
 * 05 Feb 1997: MAME 0.1 released (0.1)
 
+* 26 Mar 1997: High score saving support added (0.13)
+
+* 26 Apr 1997: Mirko Buffoni takes over from Nicola as MAME maintainer (0.19)
+
+* 02 Jun 1997: First FM synthesis-based sound chip supported -- but only through a hack to use the OPL on a SoundBlaster card under DOS (0.23)
+
+* 14 Jul 1997: First vector games added to MAME (0.26)
+
+* 10 Aug 1997: MAME switched away from the GPL license (0.27)
+
 * 07 Sep 1997: First 68000 game emulated (Rastan) (0.28)
  
 * 25 Apr 1998: YM2151 supported added (0.30)
