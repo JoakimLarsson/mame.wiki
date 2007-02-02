@@ -1,0 +1,5 @@
+The intention here is not really to focus on particular drivers, but more general concepts. I'm less interested that <b>Gauntlet</b> was emulated and more interested that the slapstic was emulated. For example.
+
+Let's use this format:
+
+* 1997-02-05: MAME 0.1 released
