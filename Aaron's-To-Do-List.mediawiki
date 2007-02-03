@@ -1,3 +1,6 @@
+Bugs:
+* [http://www.mameworld.info/ubbthreads/showflat.php?Cat=&Number=100797&page=1&view=collapsed&sb=5&o=14&fpart=1&vc=1&new=1170211134 Konami sprite badness]
+
 Documentation:
 * Write description for how to compute crosshair parameters
 * Migrate/link to docs
