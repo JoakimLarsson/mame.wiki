@@ -8,3 +8,7 @@ Bugs:
 Documentation:
 * Write description for how to compute crosshair parameters
 * Migrate/link to docs
+
+Driver cleanups:
+* astrocde.c
+* vicdual.c
