@@ -1,5 +1,8 @@
 Bugs:
 * [http://www.mameworld.info/ubbthreads/showflat.php?Cat=&Number=100797&page=1&view=collapsed&sb=5&o=14&fpart=1&vc=1&new=1170211134 Konami sprite badness]
+* Add non-working status to metetrisc
+* Look at ddraweffect0111yel
+* Add warning/error about wacky performance counter results
 
 Documentation:
 * Write description for how to compute crosshair parameters
