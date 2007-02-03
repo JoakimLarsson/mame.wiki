@@ -3,6 +3,7 @@ Bugs:
 * Add non-working status to metetrisc
 * Look at ddraweffect0111yel
 * Add warning/error about wacky performance counter results
+* Remove interpolation from BSMT2000
 
 Documentation:
 * Write description for how to compute crosshair parameters
