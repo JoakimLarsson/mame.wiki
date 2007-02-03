@@ -11,6 +11,7 @@ Temporarily, there is also a page where we can build up a list of:
 Eventually, this may expand into other topics, such as:
 
 * [[How MAME Works]]
+* [[How Arcade Games Work]]
 * [[Developer WIPs]]
 * [[Frequently Asked Questions]]
 
