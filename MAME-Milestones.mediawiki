@@ -10,11 +10,15 @@ Let's use this format:
 
 * 26 Mar 1997: High score saving support added (0.13)
 
+* 20 Apr 1997: First version of X/MAME checked in (0.18)
+
 * 26 Apr 1997: Mirko Buffoni takes over from Nicola as MAME coordinator (0.19)
 
 * 02 Jun 1997: First FM synthesis-based sound chip supported -- but only through a hack to use the OPL on a SoundBlaster card under DOS (0.23)
 
 * 14 Jul 1997: First vector games added to MAME (0.26)
+
+* 18 Jul 1997: First release of MAME32 (0.26.1)
 
 * 10 Aug 1997: Nicola returns as MAME coordinator (0.27)
 
@@ -49,6 +53,8 @@ Let's use this format:
 * 17 Jan 2001: Initial support for discrete sound emulation (0.37b11)
 
 * 24 May 2001: Windows takes over from DOS as the primary development target (0.37b15)
+
+* 19 Aug 2001: First checkins for AdvanceMAME (0.37b16)
 
 * 24 Aug 2001: First release to call out MAMETesters bugs (0.54)
 
