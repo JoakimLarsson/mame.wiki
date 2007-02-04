@@ -9,6 +9,8 @@ The following is a list of documents describing the internal workings (core) of 
 
 [[MAME Interrupt Function Review]]
 
+[[Executing Code Out of an Area With a Read Handler]]
+
 [http://aarongiles.com/?p=149 Save State Fundamentals]
 
 [http://aarongiles.com/?p=182 How To Use the 'New' Renderer]
