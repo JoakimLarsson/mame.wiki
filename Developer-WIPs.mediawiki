@@ -1,9 +1,12 @@
 These pages are here to serve as WIPs, to-do lists, or whatever else the developer wants to talk about here (as long as it's MAME related!)
 
+* [[Aaron's To-Do List]]
+
+And here are links to individual developers' pages that are maintained elsewhere:
+
 * [http://mamelife.blogspot.com/ Nicola's MAME Ramblings]
 * [http://haze.mameworld.info/ David Haywood's Homepage]
 * [http://www.aarongiles.com/ Aaron Giles' Homepage]
-* [[Aaron's To-Do List]]
 * [http://rbelmont.mameworld.info/ Arbee's WIP Emporium] (R. Belmont)
 * [http://avoidspikes.blogspot.com/ Avoid Spikes] (Frank Palazzolo)
 * [http://cgfm2.emuviews.com/ Charles MacDonald's Home Page]
