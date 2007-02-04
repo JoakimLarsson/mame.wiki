@@ -1,0 +1,9 @@
+* '''GX . Racing Force''' - needs special ROZ layer emulating (seems to be a roz layer with some kind of extra height map?)
+* '''GX . Konami's Open Golf Championship''' - see above
+
+* '''GX - Versus Net Soccer''' - extra video hardware, protection.
+* '''GX - Run and Gun 2''' - see above
+* '''GX - Rushing Heroes''' - see above
+* '''GX - Soccer Superstars''' - this might be possible? uses extra video hw.  Not thought to be protected.
+
+* '''GX - Fantastic Journey''' - protection
