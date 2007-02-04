@@ -1,9 +1,9 @@
 These pages are here to serve as WIPs, to-do lists, or whatever else the developer wants to talk about here (as long as it's MAME related!)
 
-* [[Aaron's To-Do List]]
 * [http://mamelife.blogspot.com/ Nicola's MAME Ramblings]
 * [http://haze.mameworld.info/ David Haywood's Homepage]
 * [http://www.aarongiles.com/ Aaron Giles' Homepage]
+* [[Aaron's To-Do List]]
 * [http://rbelmont.mameworld.info/ Arbee's WIP Emporium] (R. Belmont)
 * [http://avoidspikes.blogspot.com/ Avoid Spikes] (Frank Palazzolo)
 * [http://cgfm2.emuviews.com/ Charles MacDonald's Home Page]
@@ -13,12 +13,10 @@ These pages are here to serve as WIPs, to-do lists, or whatever else the develop
 * [http://www.citylan.it/kale/ Angelo Salese Page]
 * [http://www.lucaelia.com/mame.php Luca's MAME Drivers] (Luca Elia)
 * [http://www.mameworld.net/vlinde/ Ville's Development Log] (Ville Linde)
-* [http://www.mameworld.net/ajg/" target="blank">Andrew Gardner</a></li>
-* [http://philwip.mameworld.info/" target="blank">Philip Bennett</a></li>
-* [http://derrick.mameworld.info/" target="blank">Derrick Renaud</a></li>
-* [http://smf.mameworld.info/" target="blank">smf</a></li>
-* [http://www.mameworld.net/tourniquet/" target="blank">Paul Priest</a></li>
-* [http://www.mameworld.net/robbie/" target="blank">Roberto Fresca</a></li>
-* [http://www.manuelabadia.com/blog/CategoryView,category,Games.aspx" target="blank">Manuel Abadia</a></li>
-* [http://research.mame.net" target="blank">Stiletto</a></li>
-* [http://web.utanet.at/nkehrer/index.html" target="blank">Norbert Kehrer</a></li>
+* [http://www.mameworld.net/ajg/ Drew's MAMEography] (Andrew Gardner)
+* [http://derrick.mameworld.info/ D's MAME Stuff] (Derrick Renaud)
+* [http://smf.mameworld.info/ smf's Blog]
+* [http://www.mameworld.net/tourniquet/ Tourniquet's MAME News] (Paul Priest)
+* [http://www.mameworld.net/robbie/ Risen From My Grave] (Roberto Fresca)
+* [http://www.manuelabadia.com/blog/CategoryView,category,Games.aspx Manuel Abadia]
+* [http://web.utanet.at/nkehrer/index.html Norbert's Emulators] (Norbert Kehrer)
