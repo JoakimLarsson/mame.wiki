@@ -7,6 +7,8 @@ The following is a list of documents describing the internal workings (core) of 
 
 [http://aarongiles.com/?p=74 Filters and streams in the MAME Sound System]
 
+[[MAME Interrupt Function Review]]
+
 [http://aarongiles.com/?p=149 Save State Fundamentals]
 
 [http://aarongiles.com/?p=182 How To Use the 'New' Renderer]
