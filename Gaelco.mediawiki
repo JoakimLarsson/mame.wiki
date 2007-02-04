@@ -1,0 +1,3 @@
+* '''World rally''' - needs Dallas MCU simulation
+* '''Thunder Hoop 2''' - Dallas MCu
+* '''Other Gaelco games''' - Dallas MCU.  we have an unprotected version of Alligator hunt to attempt to simulate the protection in the protected version, but it isn't easy, looks like MCU may provide ROM patches..
