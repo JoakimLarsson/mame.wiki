@@ -31,7 +31,6 @@
 
 * '''Suna8.c''' - Brick Zone, Spark Man, Star Fighter - Decryption / protection / banking errors...
 
-
 * '''Pettan Pyuu (Japan) / Bam Bam''' - protection MCU..  seems to be a data (or code?) ROM for it tho.
 
 * '''Search for the Magical Error''' - mostly 'playable' but CPU comms issues means it takes forever between some scenes.
