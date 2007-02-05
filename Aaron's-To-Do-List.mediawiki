@@ -1,7 +1,9 @@
 Note that nothing here is a promise. This all just represents ideas in my head. Who knows if I'll get to it all!
 
 ===Immediate Bugs===
-* Add warning/error about wacky performance counter results
+* add warning/error about wacky performance counter results
+* identify and fix up 64-bit specific errors
+* add proper latching to the Cliffhanger driver
 
 ===Video===
 * add support for separate visible versus blanking rects
@@ -27,10 +29,27 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ** each palette can have multiple clients
 ** each client can request a list of changes, and clear out flags
 
-===Documentation===
-* Write description for how to compute crosshair parameters
-* Migrate/link to docs
+===CPUs===
+* finish work on 64-bit DRC engine
+* write 64-bit MIPS3 DRC
+* investigate and fix TMS32031 calculation bug
+
+===Sources===
+* move fronthlp.c into common code
+* push more options into the code to reduce OSD burden
+* break core fileio.c into fileio.c and corefile.c
+* make util directory with corefile.c and all other utilities with light dependencies
+
+===Outputs===
+* add pause notifications
+* add ability to get XML description of current game
 
 ===Driver cleanups===
 * astrocde.c
 * vicdual.c
+
+===Documentation===
+* write description for how to compute crosshair parameters
+
+===mamedev.org===
+* source code browsing (a la MAWS but with proper spacing)
