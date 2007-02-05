@@ -1,0 +1,3 @@
+* '''Buggy Boy and TX-1''' feature an arithmetic chip with some nasty interface logic. The current emulation is very <s>crap</s> preliminary.
+
+* '''Lock-On's''' hardware is mostly understood but remains to be implemented in the driver. There's some synchronisation issues between the CPUs; coin inputs are unresponsive and the background is not correctly cleared during the HUD demo/high score table screens.
