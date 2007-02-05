@@ -1,14 +1,10 @@
 If you want to execute code out of a memory region which is mapped with a read handler, you need to set things up right. The following explains how:
 
-
-'''opbase_handler memory_set_opbase_handler(int cpunum, opbase_handler function)'''
-
+ opbase_handler memory_set_opbase_handler(int cpunum, opbase_handler function)
 
 This provides a callback for each CPU that is called whenever a branch is taken (assuming the use of change_pc(), which most CPUs do). The opbase_handle function looks like:
 
-
-'''offs_t opbase_handler(offs_t address)'''
-
+ offs_t opbase_handler(offs_t address)
 
 It can do one of two things. It can either use the address and fix up the ROM base pointers itself by changing the opcode_base and opcode_arg_base globals to point to (base of memory - offset of memory range start). In this case, the return value is ~0.
 
