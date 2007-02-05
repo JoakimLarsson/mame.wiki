@@ -4,10 +4,6 @@ This wiki is being set up to provide information primarily about:
 
 * [[Non-Working Drivers]]
 
-Temporarily, there is also a page where we can build up a list of:
-
-* [[MAME Milestones]]
-
 Eventually, this may expand into other topics, such as:
 
 * [[How MAME Works]]
