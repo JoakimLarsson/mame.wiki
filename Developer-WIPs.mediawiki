@@ -1,6 +1,7 @@
 These pages are here to serve as WIPs, to-do lists, or whatever else the developer wants to talk about here (as long as it's MAME related!)
 
 * [[Aaron's To-Do List]]
+* [[Phil B's To-Do List]]
 
 And here are links to individual developers' pages that are maintained elsewhere:
 
@@ -20,6 +21,7 @@ And here are links to individual developers' pages that are maintained elsewhere
 * [http://derrick.mameworld.info/ D's MAME Stuff] (Derrick Renaud)
 * [http://smf.mameworld.info/ smf's Blog]
 * [http://www.mameworld.net/tourniquet/ Tourniquet's MAME News] (Paul Priest)
+* [http://philwip.mameworld.info/ PhilWIP] (Philip Bennett)
 * [http://www.mameworld.net/robbie/ Risen From My Grave] (Roberto Fresca)
 * [http://www.manuelabadia.com/blog/CategoryView,category,Games.aspx Manuel Abadia]
 * [http://web.utanet.at/nkehrer/index.html Norbert's Emulators] (Norbert Kehrer)
