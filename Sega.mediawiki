@@ -1,4 +1,4 @@
-* '''SHooting Master''' - MCU protection, shares RAM, used in non-obvious ways, some gfx problems, system 1 driver could really do with big clean / rewrite anyway.
+* '''Shooting Master''' - MCU protection, shares RAM, used in non-obvious ways, some gfx problems, system 1 driver could really do with big clean / rewrite anyway.
 
 * '''Fantasy Zone 2''' - system E hardware, encrypted Z80 module, based on SMS game, but I don't think SMS game is useful for comparison / decryption
 * '''Opa Opa''' - system E hardware, encrypted z80 module, based on SMS game, see above
