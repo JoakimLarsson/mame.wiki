@@ -30,6 +30,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ** each client can request a list of changes, and clear out flags
 
 ===CPUs===
+* automatically respect CPUINFO_INT_CLOCK_DIVIDER
 * finish work on 64-bit DRC engine
 * write 64-bit MIPS3 DRC
 * investigate and fix TMS32031 calculation bug
