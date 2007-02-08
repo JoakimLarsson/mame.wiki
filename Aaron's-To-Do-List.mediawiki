@@ -45,6 +45,11 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * add pause notifications
 * add ability to get XML description of current game
 
+===Debugger===
+* clean up APIs
+* add timer window
+* add CHD viewer window
+
 ===Driver cleanups/To do===
 * astrocde.c
 * vicdual.c
