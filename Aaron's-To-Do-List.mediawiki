@@ -45,9 +45,11 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * add pause notifications
 * add ability to get XML description of current game
 
-===Driver cleanups===
+===Driver cleanups/To do===
 * astrocde.c
 * vicdual.c
+* Cubo CD32 (Amiga AGA-based)
+* 3DO-based systems
 
 ===Documentation===
 * write description for how to compute crosshair parameters
