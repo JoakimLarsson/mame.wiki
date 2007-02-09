@@ -48,7 +48,7 @@
 
 * '''Table Tennis Championship''' - V30 based, Banking issues, PIC for protection? or sound?
 
-* '''MPU4 . Crystal Maze etc''' - Skill based gambling games, crystal maze should be a nice game to support, also some quiz games..  Hardware is over-expanded fruit machine hardware.  8-bit CPU board, ton of timers, serial io etc. driving a 68k based board with a video chip which would fit better on a c64.  Code is compiled forth, unreadable, it's VERY VERY fussy about everything, serial checks, timer checks, interrupt checks, protection chips.  There is a standalone emu, but it's very unstable - possibly includes a lot of hacks to get the games running?
+* '''MPU4 . Crystal Maze etc''' - Skill based gambling games, crystal maze should be a nice game to support, also some quiz games..  Hardware is over-expanded fruit machine hardware.  8-bit CPU board, ton of timers, what looks like a discrete audio alarm, serial io etc. driving a 68k based expansion board with a video chip which would fit better on a c64.  Code is compiled FORTH, with some small pieces of hand-written assembler, near unreadable, it's VERY VERY fussy about everything, serial checks, timer checks, interrupt checks, protection chips (there's a flaw in the routines that means we can directly emulate most behaviour, but not any of the data scrambling).  There is a standalone emu, but it's very unstable, and loses CPU sync regularly - possibly includes a lot of hacks to get the games running?
 
 * '''Nintendo Super System''' - Menu system makes no sense at all.
 
