@@ -1,0 +1,7 @@
+Some random stuff I'd like to look at:
+
+- Better implement irqs in Hyperstone cpu core
+- Try to finish to decrypt m90.c games
+- Finish progolf.c driver
+- Check what's missing with Monster Zero
+- Finish comparing and building Alligator Hunt tables based on the unprotected version, if they can get the game working
