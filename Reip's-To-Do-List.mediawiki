@@ -7,3 +7,6 @@ Some random stuff I'd like to look at:
 * Check what's missing with Monster Zero
 * Simulate sound in Hard Times
 * Finish comparing and building Alligator Hunt tables based on the unprotected version, if they can get the game working
+
+Here there's a list of bugs I'd like to see fixed but that I can't see how to fix:
+* m92.c sprites priorities bug
