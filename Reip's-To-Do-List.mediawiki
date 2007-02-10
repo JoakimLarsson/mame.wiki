@@ -2,7 +2,7 @@ Some random stuff I'd like to look at:
 
 * Better implement irqs in Hyperstone cpu core
 * Understand and emulate touch-screen in Hidden Catch 3
-* Try to finish to decrypt m90.c games
+* Try to finish to "decrypt" m90.c games
 * Finish progolf.c driver
 * Check what's missing with Monster Zero
 * Simulate sound in Hard Times
