@@ -21,7 +21,7 @@ Register numbers are encoded in 6 bits.
 |-
 |22   || fifo_out
 |-
-||}
+|}
 
 == ALU operations ==
 
