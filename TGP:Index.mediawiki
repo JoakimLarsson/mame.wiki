@@ -40,3 +40,5 @@ ALU operations seem to be encoded in 6 bits.  There are some discrepancies compa
 |0f 001111|| f32 || d = d - a              ||1f 011111|| ?   || ?                      ||2f 101111|| int || a = a << d ||3f 111111|| ?   || ?
 |-
 |}
+
+Known missing: xor, not, neg, abs, comparisons (sub)
