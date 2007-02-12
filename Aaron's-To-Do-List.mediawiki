@@ -3,7 +3,6 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ===Immediate Bugs===
 * add warning/error about wacky performance counter results
 * identify and fix up 64-bit specific errors
-* add proper latching to the Cliffhanger driver
 
 ===Video===
 * add support for separate visible versus blanking rects
@@ -11,6 +10,8 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ** built-in font that is smaller, proportional
 ** good unicode font
 ** (done: 0.112u1) change UI logic to allow for minimum font sizes
+* change some page-flipping drivers to return UPDATE_HAS_NOT_CHANGED if no front buffer access and no page flip since last frame
+* add code to not throttle if the video doesn't change? (maybe only for 1 frame)
 
 ===Interrupts===
 * (done: 0.112u1) add asserts to ensure proper PULSE_LINE/HOLD_LINE usage
@@ -28,12 +29,25 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ** palettes should be independent objects
 ** each palette can have multiple clients
 ** each client can request a list of changes, and clear out flags
+* add laserdisc video viewer in F4 menu if A/V CHD is attached
+** support straight playback with frame info
+** single step forward/back
 
 ===CPUs===
 * automatically respect CPUINFO_INT_CLOCK_DIVIDER
 * finish work on 64-bit DRC engine
 * write 64-bit MIPS3 DRC
 * investigate and fix TMS32031 calculation bug
+* move video timing crap out of cpuexec.c and into video.c
+* replace cpuexec.c with more generic schedule.c:
+** clients register with a callback that receives a param and a mame_time for execution
+** timer is the first client
+** can specify maximum period (default is 1 second?)
+** execution is round-robin
+** anybody can call schedule_resync() to resynchronize execution with items below
+** suspend/resume functionality
+** time accounting
+** global timekeeping
 
 ===Sources===
 * move fronthlp.c into common code
@@ -51,6 +65,9 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * add CHD viewer window
 
 ===Driver cleanups/To do===
+* cliffhgr.c:
+** add proper latching/buffering to ensure no dropouts
+** fix 9928a emulation to match [https://giles.homeip.net/exchweb/bin/redir.asp?URL=http://www.sventech.com/~dereks/gallery2/main.php?g2_view=core:ShowItem%26g2_itemId=2499 screenshot]
 * astrocde.c
 * vicdual.c
 * Cubo CD32 (Amiga AGA-based)
