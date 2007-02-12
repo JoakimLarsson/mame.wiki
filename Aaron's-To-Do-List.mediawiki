@@ -72,7 +72,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ===Driver cleanups/To do===
 * cliffhgr.c:
 ** add proper latching/buffering to ensure no dropouts
-** fix 9928a emulation to match [https://giles.homeip.net/exchweb/bin/redir.asp?URL=http://www.sventech.com/~dereks/gallery2/main.php?g2_view=core:ShowItem%26g2_itemId=2499 screenshot]
+** fix 9928a emulation to match [http://www.sventech.com/~dereks/gallery2/main.php?g2_view=core:ShowItem%26g2_itemId=2499 screenshot]
 * astrocde.c
 * vicdual.c
 * Cubo CD32 (Amiga AGA-based)
