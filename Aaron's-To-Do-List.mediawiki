@@ -10,7 +10,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * font improvements:
 ** built-in font that is smaller, proportional
 ** good unicode font
-** change UI logic to allow for minimum font sizes
+** (done: 0.112u1) change UI logic to allow for minimum font sizes
 
 ===Interrupts===
 * add asserts to ensure proper PULSE_LINE/HOLD_LINE usage
