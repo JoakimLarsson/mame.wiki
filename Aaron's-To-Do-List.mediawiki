@@ -3,8 +3,10 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ===Immediate Bugs===
 * add warning/error about wacky performance counter results
 * identify and fix up 64-bit specific errors
+* add 64-bit debugging code to force allocations above 4GB
 
 ===Video===
+* game-specific crosshair bitmaps and sizes
 * add support for separate visible versus blanking rects
 * font improvements:
 ** built-in font that is smaller, proportional
@@ -50,6 +52,9 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ** global timekeeping
 
 ===Sources===
+* move cleanup tool into tools
+* add pngcrc tool to tools
+* add laserdisc VANC extraction and generation tool to tools
 * move fronthlp.c into common code
 * push more options into the code to reduce OSD burden
 * (done: 0.112u1) break core fileio.c into fileio.c and corefile.c
@@ -77,4 +82,4 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * write description for how to compute crosshair parameters
 
 ===mamedev.org===
-* source code browsing (a la MAWS but with proper spacing)
+* source code browsing (a la MAWS but with proper spacing) [http://www.newty.de/lsc/index.html option 1] [http://www.andre-simon.de/ option 2]
