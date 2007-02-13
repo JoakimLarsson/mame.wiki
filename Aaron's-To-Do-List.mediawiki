@@ -1,6 +1,7 @@
 Note that nothing here is a promise. This all just represents ideas in my head. Who knows if I'll get to it all!
 
 ===Immediate Bugs===
+* add back font size reduction
 * add warning/error about wacky performance counter results
 * identify and fix up 64-bit specific errors
 * add 64-bit debugging code to force allocations above 4GB
