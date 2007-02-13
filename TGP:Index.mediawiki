@@ -78,7 +78,7 @@ Known missing: xor, not, neg, abs, comparisons (sub).  Operations 36 and 37 (at 
 
 == ALU op-B operations ==
 
-Looks like they may be 3 bits, with 7 meaning 'nop'.
+Unknown, should be somewhere in the "single move" pattern.
 
 = Known instructions =
 
