@@ -19,7 +19,7 @@ This game would probably work if the video emulation were simply sorted out a bi
 * '''Rushing Heroes'''
 * '''Versus Net Soccer'''
 
-Each of these games has a Xilinx custom IC (different per game) which primarily acts as a DMA controller, copying things all around work RAM and into the palette and sprite RAM.  However, the
+Each of these games has a Xilinx FPGA (different per game) which primarily acts as a DMA controller, copying things all around work RAM and into the palette and sprite RAM.  However, the
 format of it's operation list is not understood (see the comments in src/mame/drivers/konamigx.c for more details).
 
 === System 573 Digital ===
