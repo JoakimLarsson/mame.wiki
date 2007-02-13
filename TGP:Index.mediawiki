@@ -33,11 +33,9 @@ Type 0 and 3 address the same registers.  3 adds a "hi, I'm the destination of t
 
 Type 6 looks like special registers.  Only value 21 is known as being some kind of indirect access register.
 
-== ALU operations ==
+== ALU op-A operations ==
 
-ALU operations are encoded in 6 bits.  There are some discrepencies compared to the datasheet:
-* the datasheet talks of op-a and op-b operations.  These look like op-a operations, and we have no clue what the op-b looks like.
-* the shift operations are not supposed to be there but should be opcodes by themselves
+ALU operations are encoded in 6 bits.  According to the datasheet the shift operations are not supposed to be there but should be opcodes by themselves.
 
 {| border="1" cellspacing="1" cellpadding="1" align="center"
 !Value!!Type!!Operation!!Value!!Type!!Operation!!Value!!Type!!Operation!!Value!!Type!!Operation
@@ -77,3 +75,7 @@ ALU operations are encoded in 6 bits.  There are some discrepencies compared to 
 |}
 
 Known missing: xor, not, neg, abs, comparisons (sub)
+
+== ALU op-B operations ==
+
+Looks like they may be 3 bits, with 7 meaning 'nop'.
