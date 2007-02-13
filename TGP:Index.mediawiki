@@ -87,5 +87,5 @@ Unknown, should be somewhere in the "single move" pattern.
 {| border="1" cellspacing="1" cellpadding="1" align="center"
 !1f!!1e!!1d!!1c!!1b!!1a!!19!!18!!17!!16!!15!!14!!13!!12!!11!!10!!0f!!0e!!0d!!0c!!0b!!0a!!09!!08!!07!!06!!05!!04!!03!!02!!01!!00
 |-
-|colspan="6"|000111 || colspan="6"|op-A || colspan="3"|op-B || colspan="9" | source || colspan="9" | destination
+|colspan="6"|000111 || colspan="6"|op-A || ? || ? || colspan="9" | source || colspan="9" | destination
 |}
