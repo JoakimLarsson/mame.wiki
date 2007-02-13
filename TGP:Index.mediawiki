@@ -6,7 +6,9 @@ The mb86232/86233/86234...
 = Subset encodings =
 == Registers ==
 
-Register numbers are encoded in 6 bits.
+Register numbers are encoded in 3+6 bits.  The first 3 bits are some kind of type.
+
+Type 0 and 3 address the same registers.  3 adds a "hi, I'm the destination of the move" twist to it though.  Here are the known registers:
 
 {| border="1" cellspacing="1" cellpadding="1" align="center"
 !Value!!Register
@@ -28,6 +30,8 @@ Register numbers are encoded in 6 bits.
 |22   || fifo_out
 |-
 |}
+
+Type 6 looks like special registers.  Only value 21 is known as being some kind of indirect access register.
 
 == ALU operations ==
 
