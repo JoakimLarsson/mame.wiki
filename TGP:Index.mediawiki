@@ -1,7 +1,7 @@
 = Generalities =
 == Usage of this CPU ==
 
-The mb86232/86233/86234...
+The mb86232/86233/86234, also known as the TGP, is used in Sega Model 1, 2 and 2a.  There are two, one is used as a T&L unit, the other as a coprocessor.  In model 1, both programs are internal to the cpus.  In model 2/2a, the T&L program is internal while the coprocessor program is uploaded.
 
 = Subset encodings =
 == Registers ==
