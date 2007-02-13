@@ -79,3 +79,11 @@ Known missing: xor, not, neg, abs, comparisons (sub).  Operations 36 and 37 (at 
 == ALU op-B operations ==
 
 Looks like they may be 3 bits, with 7 meaning 'nop'.
+
+= Known instructions =
+
+== Single move ==
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+!1f!!1e!!1d!!1c!!1b!!1a!!19!!18!!17!!16!!15!!14!!13!!12!!11!!10!!09!!08!!07!!06!!05!!04!!03!!02!!01!!00!
+|}
