@@ -12,12 +12,12 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * font improvements:
 ** built-in font that is smaller, proportional
 ** good unicode font
-** (done: 0.112u1) change UI logic to allow for minimum font sizes
+** (done: 0.112u1) <strike>change UI logic to allow for minimum font sizes</strike>
 * change some page-flipping drivers to return UPDATE_HAS_NOT_CHANGED if no front buffer access and no page flip since last frame
 * add code to not throttle if the video doesn't change? (maybe only for 1 frame)
 
 ===Interrupts===
-* (done: 0.112u1) add asserts to ensure proper PULSE_LINE/HOLD_LINE usage
+* (done: 0.112u1) <strike>add asserts to ensure proper PULSE_LINE/HOLD_LINE usage</strike>
 * add MDRV_SCANLINE interrupt generators
 * change MDRV_CPU_VBLANK_INT to specify a screen number
 * add timed interrupt generator: cpunum_toggle_input_line_timed(cpu, input, time). This will ASSERT_LINE immediately and then CLEAR_LINE after the specified time. 'time' can be zero, which is equivalent to PULSE_LINE, though perhaps we should discourage such usage since it's not realistic. If you've asserted the line via this function, and another cpunum_assert_input_line_timed() call is made, it will override the previous CLEAR_LINE time with the new time. Note that this is not a proper wire-OR, so we could alternatively reschedule the CLEAR_LINE to the maximum of the new time and the previously pending time.
@@ -58,8 +58,8 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * add laserdisc VANC extraction and generation tool to tools
 * move fronthlp.c into common code
 * push more options into the code to reduce OSD burden
-* (done: 0.112u1) break core fileio.c into fileio.c and corefile.c
-* (done: 0.112u1) make util directory with corefile.c and all other utilities with light dependencies
+* (done: 0.112u1) <strike>break core fileio.c into fileio.c and corefile.c</strike>
+* (done: 0.112u1) <strike>make util directory with corefile.c and all other utilities with light dependencies</strike>
 
 ===Outputs===
 * add pause notifications
