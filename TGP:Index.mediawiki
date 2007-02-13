@@ -74,7 +74,7 @@ ALU operations are encoded in 6 bits.  According to the datasheet the shift oper
 |-
 |}
 
-Known missing: xor, not, neg, abs, comparisons (sub)
+Known missing: xor, not, neg, abs, comparisons (sub).  Operations 36 and 37 (at least) are known to set flags though.
 
 == ALU op-B operations ==
 
