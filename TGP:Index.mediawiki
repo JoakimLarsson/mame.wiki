@@ -18,7 +18,7 @@ The CPU seems to do everything on 32-bits words, so endianness is irrelevant.  T
 One can use an emulator to get the uploaded tgp programs, but the simplest way is probably to get them from the roms themselves.  Use the Mame source to check which files to use and the interleave.  Sizes are in 32bits words.  As the md5 shows, some programs are identical.
 
 {| border="1" cellspacing="1" cellpadding="1" align="center"
-!Game!!Region!!Address!!Size!!MD5!
+!Game!!Region!!Address!!Size!!MD5
 |-
 | zeroguna || CPU1  || 008cc4 || b28 || 3164f056a727dbd84966dabafa542040
 |-
@@ -46,7 +46,6 @@ One can use an emulator to get the uploaded tgp programs, but the simplest way i
 |-
 | desert   || CPU1  || 0016a0 || 7e8 || 8b6f2d1decf8a6be6c4c9005d8361aa5
 |}
-
 
 = Subset encodings =
 == Registers ==
