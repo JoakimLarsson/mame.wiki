@@ -122,4 +122,13 @@ Possible types found in the datasheet are load A&B, load A&C, load A&D, load A s
 | branch absolute || branch indirect || bsr absolute || bsr indirect || ? || rts || ? || rti
 |}
 
-One or both of types 4/6 may be load conditional.  For absolute branches, the destination is the 16-bits address.  For the indirect one, encoding is unknown except for 40xx which designates a register.
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+|+ Conditionals (known incorrect)
+!Value
+| 00 || 01 || 02 || 06    || 10 || 11 || 12 || 16
+|-
+!Type
+| == || <= || => || never || != || >  || <  || always
+|}
+
+One or both of types 4/6 may be load conditional.  For absolute branches, the destination is the 16-bits address.  For the indirect one, encoding is unknown except for 40xx which designates a register.  The conditional values are known wrong except for 6/16, they'll be fixed later when the code around them is sorted a little better.  The top bit is the "if/unless" bit, inverting the condition.
