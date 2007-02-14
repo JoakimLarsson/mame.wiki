@@ -94,3 +94,18 @@ Unknown, should be somewhere in the "single move" pattern.
 '??' is usually, but not always, 11.  The source can actually be the destination when its type is '3', cf registers description.
 
 == Branches ==
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+|+ Branches encoding
+!1f!!1e!!1d!!1c!!1b!!1a!!19!!18!!17!!16!!15!!14!!13!!12!!11!!10!!0f!!0e!!0d!!0c!!0b!!0a!!09!!08!!07!!06!!05!!04!!03!!02!!01!!00
+|-
+|colspan="7"|1011111 || colspan="5" |condition || colspan="3" | type || 0 || colspan="16" | destination
+|}
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+|+ Branches types
+!Value || 0               || 1               || 2            || 3            || 4 || 5   || 6 || 7
+!Type  || branch absolute || branch indirect || bsr absolute || bsr indirect || ? || rts || ? || rti
+|}
+
+One or both of types 4/6 may be load conditional.  For absolute branches, the destination is the 16-bits address.  For the indirect one, encoding is unknown except for 40xx which designates a register.
