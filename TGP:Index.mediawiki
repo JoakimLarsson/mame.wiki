@@ -99,7 +99,7 @@ Unknown, should be somewhere in the "single move" pattern.
 |+ Dual move, r1=x, r2=y,op-A
 !1f!!1e!!1d!!1c!!1b!!1a!!19!!18!!17!!16!!15!!14!!13!!12!!11!!10!!0f!!0e!!0d!!0c!!0b!!0a!!09!!08!!07!!06!!05!!04!!03!!02!!01!!00
 |-
-|colspan="6"|000111 || colspan="6"|op-A || colspan="2" | type? || colspan="9" | register 1 || colspan="9" | register 2
+|colspan="6"|000000 || colspan="6"|op-A || colspan="2" | type? || colspan="9" | register 1 || colspan="9" | register 2
 |}
 
 Possible types found in the datasheet are load A&B, load A&C, load A&D, load A store C, load A store D, load C store C, load D store D.  2 bits are not enough.  Also, there should be an op-B somewhere.
