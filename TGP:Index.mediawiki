@@ -132,3 +132,61 @@ Possible types found in the datasheet are load A&B, load A&C, load A&D, load A s
 |}
 
 One or both of types 4/6 may be load conditional.  For absolute branches, the destination is the 16-bits address.  For the indirect one, encoding is unknown except for 40xx which designates a register.  The conditional values are known wrong except for 6/16, they'll be fixed later when the code around them is sorted a little better.  The top bit is the "if/unless" bit, inverting the condition.
+
+== Single move ==
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+|+ Single move, y=x,op-A
+!1f!!1e!!1d!!1c!!1b!!1a!!19!!18!!17!!16!!15!!14!!13!!12!!11!!10!!0f!!0e!!0d!!0c!!0b!!0a!!09!!08!!07!!06!!05!!04!!03!!02!!01!!00
+|-
+|colspan="6"|000111 || colspan="6"|op-A || colspan="2" | ?? || colspan="9" | source register || colspan="9" | destination register
+|}
+
+'??' is usually, but not always, 11.  The source can actually be the destination when its type is '3', cf registers description.  There is supposed to be an op-B somewhere in there.
+
+== Dual move ==
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+|+ Dual move, r1=x, r2=y,op-A
+!1f!!1e!!1d!!1c!!1b!!1a!!19!!18!!17!!16!!15!!14!!13!!12!!11!!10!!0f!!0e!!0d!!0c!!0b!!0a!!09!!08!!07!!06!!05!!04!!03!!02!!01!!00
+|-
+|colspan="6"|000000 || colspan="6"|op-A || colspan="2" | type? || colspan="9" | register 1 || colspan="9" | register 2
+|}
+
+Possible types found in the datasheet are load A&B, load A&C, load A&D, load A store C, load A store D, load C store C, load D store D.  2 bits are not enough.  Also, there should be an op-B somewhere.
+
+== Load 24-bits integer ==
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+|+ Load immediate 24bits
+!1f!!1e!!1d!!1c!!1b!!1a!!19!!18!!17!!16!!15!!14!!13!!12!!11!!10!!0f!!0e!!0d!!0c!!0b!!0a!!09!!08!!07!!06!!05!!04!!03!!02!!01!!00
+|-
+|colspan="6"|001110 || colspan="2" |dest || colspan="24" | value
+|}
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+|+ Destinations
+!Value
+| 0 || 1 || 2 || 3
+|-
+!Register
+| p || a || b || d
+|}
+
+== Load floating point ==
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+|+ Load immediate 24bits
+!1f!!1e!!1d!!1c!!1b!!1a!!19!!18!!17!!16!!15!!14!!13!!12!!11!!10!!0f!!0e!!0d!!0c!!0b!!0a!!09!!08!!07!!06!!05!!04!!03!!02!!01!!00
+|-
+|colspan="6"|010110 || colspan="2" |dest || colspan="24" | value (8 bits only for exponent)
+|}
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+|+ Destinations
+!Value
+| 0 || 1 || 2 || 3
+|-
+!Type
+| c.exponent || c.mantissa || d.exponent || d.mantissa
+|}
