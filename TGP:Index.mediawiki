@@ -78,7 +78,7 @@ Known missing: xor, not, neg, abs, comparisons (sub).  Operations 36 and 37 (at 
 
 == ALU op-B operations ==
 
-Unknown, should be somewhere in the "single move" pattern.
+Unknown, should be somewhere in the "single move" and "dual move" pattern.
 
 = Known instructions =
 
