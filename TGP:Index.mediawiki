@@ -7,7 +7,7 @@ Model 2b uses a pair of sharcs to replace the TGPs, 2c a pair of TGPx4 (mb86235,
 
 == Known information ==
 
-The [[http://http://mamedev.org/docs/mb86232.pdf datasheet]] is the best information we have at that point.  Grab it, read it, it won't be repeated in here.  The copy/paste eagerness of the original author that makes us miss the op-B operations is a pity though.  Other sources:
+The [http://http://mamedev.org/docs/mb86232.pdf datasheet] is the best information we have at that point.  Grab it, read it, it won't be repeated in here.  The copy/paste eagerness of the original author that makes us miss the op-B operations is a pity though.  Other sources:
 * an IEEE article: "Implementation Of A 4.8 Kbps Voice Codec Based On Pitch-Synchronous DFT Coding".  We've lost all copies of the PDF it seems, if someone has access to IEEE Xplore?  Id had IIRC an excerpt of a TGP program.
 * US patent 5,099,417 ''may'' be related to the chip. Type is correct (32 bits dsp), time is correct.  fdsp-3 was 16 bits, and fdsp-5 was 64bits.  Patents are quite hard on the reading though.
 
@@ -15,7 +15,38 @@ The CPU seems to do everything on 32-bits words, so endianness is irrelevant.  T
 
 == Known programs ==
 
-One can use an emulator to get the uploaded tgp programs, but the simplest way is probably to get them from the roms themselves.  Use the Mame source to check which files to use and the interleave.
+One can use an emulator to get the uploaded tgp programs, but the simplest way is probably to get them from the roms themselves.  Use the Mame source to check which files to use and the interleave.  Sizes are in 32bits words.  As the md5 shows, some programs are identical.
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+!Game!!Region!!Address!!Size!!MD5!
+|-
+| zeroguna || CPU1  || 008cc4 || b28 || 3164f056a727dbd84966dabafa542040
+|-
+| vf2      || CPU1  || 003e90 || eda || 514f0ebd82cc03a5c99ff0c20227aa46
+|-
+| srallyc  || CPU1  || 05ae94 || 682 || ca706c08f84f1c721d5401ea0e50988a
+|-
+| manxtt   || CPU1  || 0787e8 || 6b6 || 2a9f8b8e5cd4d71527d75b07eb5b45e0
+|-
+| skytargt || USER1 || e7114c || b2b || 12c49cd5e99ae89b7c1d7d8521ca3443
+|-
+| vcop2    || CPU1  || 05d480 || 6f2 || 59675510722a18b847eec08f75d55d05
+|-
+| dynamcop || CPU1  || 0b6084 || e80 || 2389379b14042147626cd83cfb98811f
+|-
+| dyndeka2 || CPU1  || 0b6074 || e80 || 2389379b14042147626cd83cfb98811f
+|-
+| pltkidsa || CPU1  || 01a378 || 94b || 5fbd0626f6cb73ced9026b420873a27b
+|-
+| doaa     || CPU1  || 009664 || b2b || 12c49cd5e99ae89b7c1d7d8521ca3443
+|-
+| daytona  || USER1 || 800020 || 7e8 || 8b6f2d1decf8a6be6c4c9005d8361aa5
+|-
+| vcop     || CPU1  || 0070c0 || 7e8 || dff894ca077cb02cb66e6d1dec8e9020
+|-
+| desert   || CPU1  || 0016a0 || 7e8 || 8b6f2d1decf8a6be6c4c9005d8361aa5
+|}
+
 
 = Subset encodings =
 == Registers ==
