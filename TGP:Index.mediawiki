@@ -104,9 +104,11 @@ Unknown, should be somewhere in the "single move" pattern.
 
 {| border="1" cellspacing="1" cellpadding="1" align="center"
 |+ Branches types
-!Value || 0               || 1               || 2            || 3            || 4 || 5   || 6 || 7
+!Value
+| 0               || 1               || 2            || 3            || 4 || 5   || 6 || 7
 |-
-!Type  || branch absolute || branch indirect || bsr absolute || bsr indirect || ? || rts || ? || rti
+!Type
+| branch absolute || branch indirect || bsr absolute || bsr indirect || ? || rts || ? || rti
 |}
 
 One or both of types 4/6 may be load conditional.  For absolute branches, the destination is the 16-bits address.  For the indirect one, encoding is unknown except for 40xx which designates a register.
