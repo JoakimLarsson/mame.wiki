@@ -88,10 +88,21 @@ Unknown, should be somewhere in the "single move" pattern.
 |+ Single move, y=x,op-A
 !1f!!1e!!1d!!1c!!1b!!1a!!19!!18!!17!!16!!15!!14!!13!!12!!11!!10!!0f!!0e!!0d!!0c!!0b!!0a!!09!!08!!07!!06!!05!!04!!03!!02!!01!!00
 |-
-|colspan="6"|000111 || colspan="6"|op-A || ? || ? || colspan="9" | source register || colspan="9" | destination register
+|colspan="6"|000111 || colspan="6"|op-A || colspan="2" | ?? || colspan="9" | source register || colspan="9" | destination register
 |}
 
-'??' is usually, but not always, 11.  The source can actually be the destination when its type is '3', cf registers description.
+'??' is usually, but not always, 11.  The source can actually be the destination when its type is '3', cf registers description.  There is supposed to be an op-B somewhere in there.
+
+== Dual move ==
+
+{| border="1" cellspacing="1" cellpadding="1" align="center"
+|+ Dual move, r1=x, r2=y,op-A
+!1f!!1e!!1d!!1c!!1b!!1a!!19!!18!!17!!16!!15!!14!!13!!12!!11!!10!!0f!!0e!!0d!!0c!!0b!!0a!!09!!08!!07!!06!!05!!04!!03!!02!!01!!00
+|-
+|colspan="6"|000111 || colspan="6"|op-A || colspan="2" | type? || colspan="9" | register 1 || colspan="9" | register 2
+|}
+
+Possible types found in the datasheet are load A&B, load A&C, load A&D, load A store C, load A store D, load C store C, load D store D.  2 bits are not enough.  Also, there should be an op-B somewhere.
 
 == Branches ==
 
