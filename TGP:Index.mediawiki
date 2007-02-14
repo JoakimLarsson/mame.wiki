@@ -1,7 +1,21 @@
 = Generalities =
 == Usage of this CPU ==
 
-The mb86232/86233/86234, also known as the TGP, is used in Sega Model 1, 2 and 2a.  There are two, one is used as a T&L unit, the other as a coprocessor.  In model 1, both programs are internal to the cpus.  In model 2/2a, the T&L program is internal while the coprocessor program is uploaded.
+The mb86232/86233/86234/fdsp-4, also known as the TGP, is used in Sega Model 1, 2 and 2a.  There are two, one is used as a T&L unit, the other as a coprocessor.  In model 1, both programs are internal to the cpus.  In model 2/2a, the T&L program is internal while the coprocessor program is uploaded.
+
+Model 2b uses a pair of sharcs to replace the TGPs, 2c a pair of TGPx4 (mb86235, fdsp-5), which only has the name in common with the original TGP.
+
+== Known information ==
+
+The [[http://http://mamedev.org/docs/mb86232.pdf datasheet]] is the best information we have at that point.  Grab it, read it, it won't be repeated in here.  The copy/paste eagerness of the original author that makes us miss the op-B operations is a pity though.  Other sources:
+* an IEEE article: "Implementation Of A 4.8 Kbps Voice Codec Based On Pitch-Synchronous DFT Coding".  We've lost all copies of the PDF it seems, if someone has access to IEEE Xplore?  Id had IIRC an excerpt of a TGP program.
+* US patent 5,099,417 ''may'' be related to the chip. Type is correct (32 bits dsp), time is correct.  fdsp-3 was 16 bits, and fdsp-5 was 64bits.  Patents are quite hard on the reading though.
+
+The CPU seems to do everything on 32-bits words, so endianness is irrelevant.  The main cpu of model2 (i960) is little-endian though, so the program are stored that way.
+
+== Known programs ==
+
+One can use an emulator to get the uploaded tgp programs, but the simplest way is probably to get them from the roms themselves.  Use the Mame source to check which files to use and the interleave.
 
 = Subset encodings =
 == Registers ==
