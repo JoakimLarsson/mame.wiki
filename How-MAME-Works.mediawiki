@@ -13,6 +13,8 @@ The following is a list of documents describing the internal workings (core) of 
 
 [http://aarongiles.com/?p=149 Save State Fundamentals]
 
+[Using the GFX/TileMap viewer (F4)]
+
 [http://aarongiles.com/?p=182 How To Use the 'New' Renderer]
 
 [http://aarongiles.com/?p=161 Layouts and Rendering for MAME Artwork System]
