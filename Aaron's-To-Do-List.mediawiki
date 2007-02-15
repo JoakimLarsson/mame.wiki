@@ -84,3 +84,6 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 
 ===mamedev.org===
 * source code browsing (a la MAWS but with proper spacing) [http://www.newty.de/lsc/index.html option 1] [http://www.andre-simon.de/ option 2]
+
+===Other Stuff===
+* look into inpout32.dll for hooking up ZVG to WinMAME
