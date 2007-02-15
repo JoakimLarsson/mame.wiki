@@ -4,7 +4,7 @@ After pressing F4 to bring up the viewer, navigating through the different optio
 
  enter - Switch from the palette display, to the GFX display, to the Tilemap display, and back.
  esc   - Exit the GFX/tilemap viewer.
- pause - You can always pause or un-pause the emulation while in the GFX/tilemap viewer.
+ p     - You can always pause or un-pause the emulation while in the GFX/tilemap viewer.
 
 In the palette view, the following options are available:
 
