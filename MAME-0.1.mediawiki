@@ -6,15 +6,15 @@ MAME 0.1 was released on 5 February 1997.
 
 The known contributors for this version (including library authors) are, in first-name alphabetical order:
 
-* [[Nicola Salmoria]]
 * [[Allard van der Bas]]
-* [[Marcel de Kogel]]
-* [[Shawn Hargreaves]]
 * [[Carlos Hasan]]
+* [[Gary Walton]]
+* [[Marcel de Kogel]]
+* [[Nicola Salmoria]]
+* [[Paul Swan]]
 * [[Robert Schmidt]]
 * [[Sergio Munoz]]
-* [[Paul Swan]]
-* [[Gary Walton]]
+* [[Shawn Hargreaves]]
 
 == Specific Contributions ==
 
