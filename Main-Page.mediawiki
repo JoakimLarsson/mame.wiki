@@ -10,5 +10,6 @@ Eventually, this may expand into other topics, such as:
 * [[How Arcade Games Work]]
 * [[Developer WIPs]]
 * [[Frequently Asked Questions]]
+* [[Previous MAME Versions]]
 
 Only the developers currently have access to modify these pages. If you feel like you can contribute, please use the [http://mamedev.org/contact.html MAMEDev Contacts Page] to send an email to the team expressing your interest and what you wish to contribute.
