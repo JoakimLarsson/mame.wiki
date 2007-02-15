@@ -1,0 +1,29 @@
+== Release Date ==
+
+MAME 0.7 was released on 27 February 1997.
+
+== Contributors ==
+
+The known contributors for this version are, in first-name alphabetical order:
+
+* [[Nicola Salmoria]]
+
+== Specific Contributions ==
+
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [http://www.mameworld.net/maws/set/scrambls Scramble (Stern)]'s colors were made 100% correct.
+* [http://www.mameworld.net/maws/set/gorf Gorf] and [http://www.mameworld.net/maws/set/robby Robby Roto] now boot, but remain unplayable.
+* Initial support for [http://www.mameworld.net/maws/set/moonqsr Moon Quasar] was added but non-working.  The theories given were that it was due to a bad ROM, a bad driver, or incorrect decryption.
+
+== Game Support ==
+
+* Working Games Added
+** [http://www.mameworld.net/maws/set/scobras Super Cobra (Stern)]
+** [http://www.mameworld.net/maws/set/amidaru Amidar (Stern)] (wrong colors, no sound)
+** [http://www.mameworld.net/maws/set/cclimbrj Crazy Climber (Japan)]
+** [http://www.mameworld.net/maws/set/pooyans Pooyan (Stern)] (wrong colors, no sound)
+** [http://www.mameworld.net/maws/set/phoenixt Phoenix (Taito)] (no sound)
+** [http://www.mameworld.net/maws/set/pleiadbl Pleiads (bootleg)] (no sound)
+* Non-Working Games Added
+** [http://www.mameworld.net/maws/set/gorf Gorf]
