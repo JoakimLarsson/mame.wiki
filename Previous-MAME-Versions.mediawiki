@@ -5,9 +5,11 @@ This page is being set up to provide information about prior versions of MAME.  
 The general information presented on each page will be:
 
 * Release date
-* Executable size
 * List of contributors for that version
-* Possibly a wiki-ized version of the version's whatsnew.txt, hyperlinked to the appropriate pages on [http://www.mameworld.net/maws/ MAWS].
+* List of modifications for that version
+* List of games added for that version
+
+The pages will essentially be wiki-ized versions of each version's whatsnew.txt, with hyperlinks to the appropriate pages on [http://www.mameworld.net/maws/ MAWS] and the wiki itself.  Additional information may also be added, just be kind and create a properly formatted new section on the given version's page, and ensure that you conform to the pre-existing page style.
 
 
 === 1997 ===
