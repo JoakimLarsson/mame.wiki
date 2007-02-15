@@ -1,0 +1,24 @@
+== Release Date ==
+
+MAME 0.3 was released on 13 February 1997.
+
+== Contributors ==
+
+The known contributors for this version are, in first-name alphabetical order:
+
+* [[Nicola Salmoria]]
+
+== Specific Contributions ==
+
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [http://www.mameworld.net/maws/set/dkong Donkey Kong] support was added, albeit with wrong colors and no sound.
+* The system for definition custom video modes was changed to be more compatible with more computers.
+* [http://www.mameworld.net/maws/set/ladybug Lady Bug] and [http://www.mameworld.net/maws/set/cclimber Crazy Climber] were optimized slightly for slower machines.
+* Input port definition access was abstracted via the addition of the readinputport() function.
+* The GfxLayout and GfxDecodeInfo structures were modified to support games with a color depth of more than 2 bitplanes.
+
+== Game Support ==
+
+* Working Games Added
+** [http://www.mameworld.net/maws/set/dkong Donkey Kong] (wrong colors, no sound)
