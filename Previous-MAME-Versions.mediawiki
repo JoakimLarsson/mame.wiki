@@ -9,6 +9,7 @@ The general information presented on each page will be:
 * List of contributors for that version
 * Possibly a wiki-ized version of the version's whatsnew.txt, hyperlinked to the appropriate pages on [http://www.mameworld.net/maws/ MAWS].
 
+
 === 1997 ===
 
 * [[MAME 0.1]]
