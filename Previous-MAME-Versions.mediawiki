@@ -21,6 +21,7 @@ The pages will essentially be wiki-ized versions of each version's whatsnew.txt,
 * [[MAME 0.5]]
 * [[MAME 0.6]]
 * [[MAME 0.7]]
+* [[MAME 0.8]]
 ** [[MAME 0.8_1|MAME 0.81]]
 * [[MAME 0.9]]
 ** [[MAME 0.9_1|MAME 0.01]]
