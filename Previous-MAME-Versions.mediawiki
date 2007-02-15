@@ -33,7 +33,7 @@ The general information presented on each page will be:
 * [[MAME 0.19]]
 * [[MAME 0.20]]
 * [[MAME 0.21]]
-** [[MAME 0.21_5]|MAME 0.215]
+** [[MAME 0.21_5|MAME 0.215]]
 * [[MAME 0.22]]
 * [[MAME 0.23]]
 ** [[MAME 0.23_1|MAME 0.231]]
