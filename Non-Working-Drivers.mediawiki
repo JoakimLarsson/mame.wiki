@@ -18,6 +18,7 @@ Not sure the best way to organize this yet, but we'll try it by manufacturer fir
 * [[SNK]]
 * [[Sega]]
 * [[Seibu]]
+* [[Stern]]
 * [[Tatsumi]]
 * [[Tecmo]]
 * [[TCH]]
