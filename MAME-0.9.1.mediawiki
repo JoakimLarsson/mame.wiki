@@ -1,0 +1,19 @@
+== Release Date ==
+
+MAME 0.9.1 was released on 9 March 1997.
+
+== Contributors ==
+
+The known contributors for this version are, in first-name alphabetical order:
+
+* [[Nicola Salmoria]]
+
+== Specific Contributions ==
+
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [http://www.mameworld.net/maws/set/phoenixt Phoenix (Taito)] was broken in the previous release due to a mistyped ROM_LOAD call, and was fixed in this version.
+
+== Game Support ==
+
+No games added.
