@@ -1,0 +1,61 @@
+
+== Release Date ==
+
+MAME 0.15 was released on 02 April 1997.
+
+
+== Contributors ==
+
+The known contributors for this version are, in first-name alphabetical order:
+
+* [[Bernd Wiebelt]]
+* [[Brad Oliver]]
+* [[Jarek Burczynski]]
+* [[Marc Lafontaine]]
+* [[Nicola Salmoria]]
+* [[Richard Davies]]
+* [[Steve Scavone]]
+
+
+== Specific Contributions ==
+
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Jarek Burczynski]] submitted sound support fro [http://www.mameworld.net/maws/set/bombjac2 Bomb Jack (set 2)].
+* Sound support was added to the following games:
+** [http://www.mameworld.net/maws/set/scrambls Scramble (Stern)]
+** [http://www.mameworld.net/maws/set/scobra Super Cobra]
+** [http://www.mameworld.net/maws/set/theends The End (Stern)]
+** [http://www.mameworld.net/maws/set/atlantis Battle of Atlantis (set 1)]
+** [http://www.mameworld.net/maws/set/losttomb Lost Tomb (easy)]
+** [http://www.mameworld.net/maws/set/amidar Amidar] and [http://www.mameworld.net/maws/set/amidaru Amidar (US)]
+** [http://www.mameworld.net/maws/set/bombjac2 Bomb Jack (set 2)]
+** [http://www.mameworld.net/maws/set/turtles Turtles]
+** [http://www.mameworld.net/maws/set/frogseg2 Frogger (Sega set 2)] and [http://www.mameworld.net/maws/set/frogseg1 Frogger (Sega set 1)]
+** [http://www.mameworld.net/maws/set/pooyans Pooyan (Stern)]
+** [http://www.mameworld.net/maws/set/timeplt Time Pilot]
+* [[Richard Davies]] made [http://www.mameworld.net/maws/set/carnival Carnival (upright)] playable.
+* [[Brad Oliver]] discovered a bug causing illegal memory accesses in games using 224x288 and 288x224 video modes.
+* [[Nicola Salmoria]] fixed a number of bugs in the [http://www.mameworld.net/maws/set/wow Wizard of Wor] driver, thanks to help from [[Steve Scavone]]
+* High-score support was added to the following games:
+** [http://www.mameworld.net/maws/set/pacman Pac-Man (Midway)] and some of its clones
+** [http://www.mameworld.net/maws/set/mspacmab Ms. Pac-Man (bootleg)] and some of its clones
+** [http://www.mameworld.net/maws/set/crush Crush Roller (Kural Samno)]
+** [http://www.mameworld.net/maws/set/btimem Burger Time (Midway)] and [http://www.mameworld.net/maws/set/btime2 Burger Time (Data East set 2)]
+** [http://www.mameworld.net/maws/set/zaxxon Zaxxon (set 1)]
+** [http://www.mameworld.net/maws/set/congo Congo Bongo]
+** [http://www.mameworld.net/maws/set/pooyans Pooyan (Stern)]
+** [http://www.mameworld.net/maws/set/mooncrst Moon Cresta (Nichibutsu)]
+** [http://www.mameworld.net/maws/set/moonqsr Moon Quasar]
+* Miscellaneous graphics fixes in [http://www.mameworld.net/maws/set/zaxxon Zaxxon (set 1)] and [http://www.mameworld.net/maws/set/congo Congo Bongo].
+* [[Marc Lafontaine]] improved the colors in [http://www.mameworld.net/maws/set/congo Congo Bongo].
+* [[Nicola Salmoria]] fixed most of the graphics problems in [http://www.mameworld.net/maws/set/mpatrolw Moon Patrol (Williams)].
+* The "-vsync" command-line parameter was added to allow people to synchronize the video refresh with their monitor's beam.
+* The "-vesaskip n" command-line parameter was added by [[Bernd Wiebelt]], creating a 640x480 faux-scanline with a visible area that can be scrolled with the PGUP and PGDOWN keys.
+* MAME's ROM loading functions were made to print out a full list of all of the ROMs needed for a given set if one of them is missing.  Also, an explanation of what ROMs are were added.
+
+
+== Game Support ==
+
+* Working Games Added
+** [http://www.mameworld.net/maws/set/frogseg1 Frogger (Sega set 1)]
