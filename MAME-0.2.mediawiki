@@ -27,6 +27,13 @@ The known contributions for this version are, in the order specified in the what
 == Game Support ==
 
 * Working Games Added
-** [http://www.mameworld.net/maws/set/mrdo Mr. Do!]
+** [http://www.mameworld.net/maws/set/ccboot Crazy Climber (bootleg set 1)]
 ** [http://www.mameworld.net/maws/set/cclimber Crazy Climber]
 ** [http://www.mameworld.net/maws/set/ckong Crazy Kong] (incorrect colors)
+** [http://www.mameworld.net/maws/set/hangly Hangly-Man (set 1)]
+** [http://www.mameworld.net/maws/set/mrdo Mr. Do!]
+** [http://www.mameworld.net/maws/set/mrlo Mr. Lo!]
+** [http://www.mameworld.net/maws/set/newpuckx New Puck-X]
+** [http://www.mameworld.net/maws/set/penta Penta]
+** [http://www.mameworld.net/maws/set/piranhah Piranha (hack)]
+** [http://www.mameworld.net/maws/set/puckman PuckMan (Japan set 1, Probably Bootleg)]
