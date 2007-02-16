@@ -1,0 +1,3 @@
+'''Mazer Blazer and Great Guns''': Use a custom video controller which isn't fully understood.
+
+Mazer Blazer appears to use an MM54104 'Digitalker' speech IC. However, the two speech ROMs are undumped.
