@@ -1,6 +1,6 @@
 == Release Date ==
 
-MAME 0.15 was released on 13 April 1997.
+MAME 0.16 was released on 13 April 1997.
 
 
 == Contributors ==
