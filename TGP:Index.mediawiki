@@ -9,7 +9,7 @@ Model 2b uses a pair of sharcs to replace the TGPs, 2c a pair of TGPx4 (mb86235,
 
 The [http://mamedev.org/docs/mb86232.pdf datasheet] is the best information we have at that point.  Grab it, read it, it won't be repeated in here.  The copy/paste eagerness of the original author that makes us miss the op-B operations is a pity though.  Other sources:
 * an IEEE article: "Implementation Of A 4.8 Kbps Voice Codec Based On Pitch-Synchronous DFT Coding".
-* US patent 5,099,417 ''may'' be related to the chip. Type is correct (32 bits dsp), time is correct.  fdsp-3 was 16 bits, and fdsp-5 was 64bits.  Patents are quite hard on the reading though.
+* US patent 5,099,417 ''may'' be related to the chip. Type is correct (32 bits dsp), time is correct.  fdsp-3 was 16 bits, and TGPx4 was 64bits.  Patents are quite hard on the reading though.
 
 The CPU seems to do everything on 32-bits words, so endianness is irrelevant.  The main cpu of model2 (i960) is little-endian though, so the program are stored that way.
 
