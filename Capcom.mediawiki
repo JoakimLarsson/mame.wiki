@@ -1,4 +1,2 @@
-* '''CPS2''' - Jyangoku - Incomplete Dump
-* '''CPS2''' - Choko - Incomplete Dump
-
+* '''CPS2''' - 960529 Super Puzzle Fighter 2 Turbo Asia, requires a key
 * '''CPS3''' - encryption!
