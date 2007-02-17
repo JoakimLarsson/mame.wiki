@@ -26,3 +26,5 @@ In the tilemap view, the following options are available:
  []  - Select which tilemap is displayed
   R  - Rotate the tilemap clockwise
  up/down, left/right - Navigate around the current tilemap
+ left shift - Modifier for the arrow keys.  Hold to set step to 1.
+ left control - Modifier for the arrow keys.  Hold to set step to 64.
