@@ -1,0 +1,36 @@
+== Release Date ==
+
+MAME 0.17 was released on 14 April 1997.
+
+
+== Contributors ==
+
+The known contributors for this version are, in first-name alphabetical order:
+
+* [[Fabrice Frances]]
+* [[Nicola Salmoria]]
+* [[Paul Swan]]
+
+
+== Specific Contributions ==
+
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* Several fixes to [http://www.mameworld.net/maws/set/gberet Green Beret]:
+** [[Paul Swan]] added 100% correct colors.
+** DIP switch support was fixed.
+** Gameplay speed was corrected to be slower, as it was too fast before.
+* [[Fabrice Frances]] supported a CPU core for the Intel 8086 CPU.
+
+
+== Game Support ==
+
+* Working Games Added
+** [http://www.mameworld.net/maws/set/mplanets Mad Planets]
+** [http://www.mameworld.net/maws/set/qbertjp Q*bert (Japan)]
+** [http://www.mameworld.net/maws/set/qbert Q*bert (US set 1)]
+** [http://www.mameworld.net/maws/set/rushatck Rush'n Attack (US)]
+
+== MAME Firsts ==
+
+* First use of the Intel 8086 CPU core.
