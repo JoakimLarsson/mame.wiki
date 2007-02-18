@@ -1,0 +1,55 @@
+== Release Date ==
+
+MAME 0.18 was released on 20 April 1997.
+
+
+== Contributors ==
+
+The known contributors for this version are, in first-name alphabetical order:
+
+* [[Fabrice Frances]]
+* [[Marc Lafontaine]]
+* [[Mike Coates]]
+* [[Nicola Salmoria]]
+* [[Richard Davies]]
+
+
+== Specific Contributions ==
+
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* Several fixes to [http://www.mameworld.net/maws/set/gberet Green Beret]:
+** The game speed was made even more accurate.
+** Sound pitch was corrected.
+** High-score support was added.
+** Sprite clipping issues were fixed.
+** Memory trashing in the handling of dirty buffers was fixed.
+* Noise, albeit very inaccurate noise, was added to the SN76496 audio chip core.
+* Noise, albeit very inaccurate noise, was added to the Namco audio chip core.
+* A bug in the AY-3-8910 audio chip core was fixed which caused noise to be played when jumping over a barrel in [http://www.mameworld.net/maws/set/ckong Crazy Kong (set 1)].
+* High-score support was added to [http://www.mameworld.net/maws/set/zaxxon Zaxxon (set 1)] and [http://www.mameworld.net/maws/set/congo Congo Bongo].
+* High-score support was added to [http://www.mameworld.net/maws/set/invaders Space Invaders].
+* [http://www.mameworld.net/maws/set/bombjac2 Bomb Jack (set 2)] was made much faster, running at an acceptable rate on 486-based machines which were common at the time.
+* Sprite placement in [http://www.mameworld.net/maws/set/pacman Pac-Man (Midway)], [http://www.mameworld.net/maws/set/mspacmab Ms. Pac-Man (bootleg)] and [http://www.mameworld.net/maws/set/crush Crush Roller (Kural Samno)] was fixed and verified by [[Richard Davies]].
+* The controls for [http://www.mameworld.net/maws/set/qbert Q*Bert (US set 1)] were rotated to accurately reflect the original game's orientation.
+* The music tempo in [http://www.mameworld.net/maws/set/amidar Amidar], [http://www.mameworld.net/maws/set/pooyans Pooyan (Stern)] and [http://www.mameworld.net/maws/set/timeplt Time Pilot] was adjusted.
+* The [http://www.mameworld.net/maws/set/jumpbug Jump Bug] and [http://www.mameworld.net/maws/set/bagmans Bagman (Stern set1 )] sound drivers were fixed to not cause page faults when run under DOS.
+* [[Fabrice Frances]] submitted a faster version of the Intel 8086 CPU core.
+* Sample loading was moved from individual drivers to the main engine.
+
+== Game Support ==
+
+* Working Games Added
+** [http://www.mameworld.net/maws/set/ckongs Crazy Kong (Scramble hardware)]
+** [http://www.mameworld.net/maws/set/junglkj2 Jungle King (Japan, earlier)]
+** [http://www.mameworld.net/maws/set/mtrap Mouse Trap (version 5)] (unplayable but working)
+** [http://www.mameworld.net/maws/set/mrdot Mr. Do! (Taito)]
+** [http://www.mameworld.net/maws/set/pepper2 Pepper II]
+** [http://www.mameworld.net/maws/set/panic2 Space Panic (set 2)]
+* Non-Working Games Added
+** [http://www.mameworld.net/maws/set/elevator Elevator Action]
+** [http://www.mameworld.net/maws/set/seicross Seicross]
+
+== MAME Firsts ==
+
+* Last version in the initial MAME series to be maintained by [[Nicola Salmoria]]
