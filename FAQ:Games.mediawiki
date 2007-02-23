@@ -1,0 +1,18 @@
+==The volume in the Mortal Kombat and other recent Williams games is very low.==
+==The newest Neo Geo games lock up when loading the ROMs.==
+==How do I turn on blood in the Metal Slug and King of Fighters games?==
+==Simpsons Bowling (or any other post-1986 Konami game) says a ROM is bad or BAD EEPROM etc.==
+==Die Hard Arcade says "operation of this cartridge is disallowed in this country".==
+==Hard Drivin' is uncontrollable! It brakes all the time!==
+==Hard Drivin', Metal Slug 2 and Double Dragon are choppy, but I have enough CPU power.==
+==How can I play Cruis'n USA when it frameskips so badly?==
+==How do I set up D&D - Shadow over Mystara or other games for 4 player use?==
+==How do I calibrate the guns in Terminator 2? Can I use a light gun?==
+==How do I calibrate the guns in Namco games? (Golly! Ghost, Lucky & Wild etc.)==
+==Why doesn't 720 Degrees work with my analog joystick?==
+==I am trying to play a Williams game (Joust, Defender, Bubbles, etc.) and I can't get into the game itself.==
+==When I run Zookeeper, I get stuck on a THIS LOCATION screen.==
+==What's wrong with the NVRAM in Food Fight?==
+==When I try to play MACH 3 or Us vs. Them, I just get a "Disc" message.==
+==How do I play Water Match?==
+==How do I start a PlayChoice-10 game?==
