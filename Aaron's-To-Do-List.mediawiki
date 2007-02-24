@@ -57,7 +57,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ===Sources===
 * move cleanup tool into tools
 * add pngcrc tool to tools
-* add laserdisc VANC extraction and generation tool to tools
+* (done: 0.112u3) <strike>add laserdisc VANC extraction and generation tool to tools</strike>
 * move fronthlp.c into common code
 * push more options into the code to reduce OSD burden
 * (done: 0.112u1) <strike>break core fileio.c into fileio.c and corefile.c</strike>
