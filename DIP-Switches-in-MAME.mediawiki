@@ -32,11 +32,12 @@ PORT_DIPLOCATION("switch:x")
 
 Where switch is the name of the DIP Switch on the PCB, and x are the numbers of the dip switches used separated by comma.
 
+PORT_DIPLOCATION was recently added to MAME and most drivers still need someone to add the dip locations 
+
 '''PORT_DIPUNUSED_DIPLOC''' is a shorthand way of adding dips when they are unused.  If a board has multiple unused DIPs they should each have there own PORT_DIPUNUSED_DIPLOC so they can still each be individually toggled.
 
 PORT_DIPUNUSED_DIPLOC( dip value, default position, "switch:x" )
 
-PORT_DIPUNUSED_DIPLOC was recently added to MAME and most drivers still need someone to add the dip locations 
 
 ===Example===
 
