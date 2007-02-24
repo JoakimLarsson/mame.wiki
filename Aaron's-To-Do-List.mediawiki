@@ -41,6 +41,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * finish work on 64-bit DRC engine
 * write 64-bit MIPS3 DRC
 * investigate and fix TMS32031 calculation bug
+* optimize hyperstone core
 * move video timing crap out of cpuexec.c and into video.c
 * replace cpuexec.c with more generic schedule.c:
 ** clients register with a callback that receives a param and a mame_time for execution
