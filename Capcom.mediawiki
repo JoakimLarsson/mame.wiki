@@ -1,2 +1,2 @@
-* '''CPS2''' - 960529 Super Puzzle Fighter 2 Turbo Asia, requires a key
-* '''CPS3''' - encryption!
+* '''CPS2''' - 'Rockman: The Power Battle (950922 Japan)' and 'Mega Man - The Power Battle (951006 USA)' requires keys.
+* '''CPS3''' - encryption! :-(
