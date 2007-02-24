@@ -1,1 +1,7 @@
-* [[FAQ:General|General Questions]]
+[[FAQ:General|General Questions]]<br/>
+[[FAQ:Starting Up|Starting Up]]<br/>
+[[FAQ:How-To|How-To]]<br/>
+[[FAQ:Troubleshooting|General Troubleshooting]]<br/>
+[[FAQ:Games|Game-Specific Troubleshooting]]<br/>
+[[FAQ:Misc|Miscellaneous Questions]]<br/>
+[[FAQ:ROMs|ROMs Questions]]<br/>
