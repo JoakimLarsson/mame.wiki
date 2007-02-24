@@ -26,3 +26,5 @@ The following is a list of documents describing the internal workings (core) of 
 [http://aarongiles.com/?p=195 Checklist for Cleaning Up Drivers]
 
 [http://aarongiles.com/?p=199 Building under Windows Vista]
+
+[[DIP Switches in MAME]]
