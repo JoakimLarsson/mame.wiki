@@ -1,1 +1,1 @@
-#REDIRECT [[FAQ:General]]
+* [[FAQ:General|General Questions]]
