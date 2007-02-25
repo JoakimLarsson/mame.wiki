@@ -44,18 +44,56 @@ PORT_DIPUNUSED_DIPLOC( dip value, default position, "switch:x" )
 Here is the code used to define DIP Switch 0 for the game Zero Hour from the driver redclash.c.  Zero Hour uses an addition DIP Switch DSW1 which is not shown here.  Look in the MAME source for many more examples.  First the dip settings as defined in the operator's manual, and then the actual code.
 
 Setting the number of lives uses SW1 and SW2
-<br>          SW1 SW2
-<br>2 lives = on  on
-<br>3 lives = off off
-<br>4 lives = off on
-<br>5 lives = on  off
+
+{| border="1" cellpadding="4" cellspacing="0"
+|-
+!align="right" |
+|SW1
+|SW2
+|-
+!align="right" |2 Lives
+|ON
+|ON
+|-
+!align="right" |3 Lives
+|OFF
+|OFF
+|-
+!align="right" |4 Lives
+|OFF
+|ON
+|-
+!align="right" |5 Lives
+|ON
+|OFF
+|-
+|}
 
 Setting the required score for additional spaceship uses SW3 and SW 4
-<br>             SW3 SW4
-<br>over 5000  = off off
-<br>over 8000  = off on
-<br>over 10000 = on  off
-<br>no extra   = on  on
+
+{| border="1" cellpadding="4" cellspacing="0"
+|-
+!align="right" |
+|SW3
+|SW4
+|-
+!align="right" |Over 5000
+|OFF
+|OFF
+|-
+!align="right" |Over 8000
+|OFF
+|ON
+|-
+!align="right" |Over 10000
+|ON
+|OFF
+|-
+!align="right" |No Extra
+|ON
+|ON
+|-
+|}
 
 Setting the mode of the game uses SW5
 <br>Table   = off
@@ -64,27 +102,24 @@ Setting the mode of the game uses SW5
 SW6 SW7 and SW8 are not used
 
 
-----
-
-<code>
-<br>PORT_START	/* DSW0 */
-<br>PORT_DIPUNUSED_DIPLOC( 0x01, 0x01, "SW1:8" ) 	/* Switches 6-8 are not used */
-<br>PORT_DIPUNUSED_DIPLOC( 0x02, 0x02, "SW1:7" )
-<br>PORT_DIPUNUSED_DIPLOC( 0x04, 0x04, "SW1:6" )
-<br>PORT_DIPNAME( 0x08, 0x00, DEF_STR( Cabinet ) ) PORT_DIPLOCATION("SW1:5")
-<br>PORT_DIPSETTING(    0x00, DEF_STR( Upright ) )
-<br>PORT_DIPSETTING(    0x08, DEF_STR( Cocktail ) )
-<br>PORT_DIPNAME( 0x30, 0x00, DEF_STR( Bonus_Life ) ) PORT_DIPLOCATION("SW1:4,3")
-<br>PORT_DIPSETTING(    0x00, "5000" )
-<br>PORT_DIPSETTING(    0x10, "8000" )
-<br>PORT_DIPSETTING(    0x20, "10000" )
-<br>PORT_DIPSETTING(    0x30, "No Bonus" )
-<br>PORT_DIPNAME( 0xc0, 0xc0, DEF_STR( Lives ) ) PORT_DIPLOCATION("SW1:2,1")
-<br>PORT_DIPSETTING(    0x00, "2" )
-<br>PORT_DIPSETTING(    0xc0, "3" )
-<br>PORT_DIPSETTING(    0x80, "4" )
-<br>PORT_DIPSETTING(    0x40, "5" )
-</code>
+The above looks like the following in code,
+ PORT_START	/* DSW0 */
+ PORT_DIPUNUSED_DIPLOC( 0x01, 0x01, "SW1:8" ) 	/* Switches 6-8 are not used */
+ PORT_DIPUNUSED_DIPLOC( 0x02, 0x02, "SW1:7" )
+ PORT_DIPUNUSED_DIPLOC( 0x04, 0x04, "SW1:6" )
+ PORT_DIPNAME( 0x08, 0x00, DEF_STR( Cabinet ) ) PORT_DIPLOCATION("SW1:5")
+ PORT_DIPSETTING(    0x00, DEF_STR( Upright ) )
+ PORT_DIPSETTING(    0x08, DEF_STR( Cocktail ) )
+ PORT_DIPNAME( 0x30, 0x00, DEF_STR( Bonus_Life ) ) PORT_DIPLOCATION("SW1:4,3")
+ PORT_DIPSETTING(    0x00, "5000" )
+ PORT_DIPSETTING(    0x10, "8000" )
+ PORT_DIPSETTING(    0x20, "10000" )
+ PORT_DIPSETTING(    0x30, "No Bonus" )
+ PORT_DIPNAME( 0xc0, 0xc0, DEF_STR( Lives ) ) PORT_DIPLOCATION("SW1:2,1")
+ PORT_DIPSETTING(    0x00, "2" )
+ PORT_DIPSETTING(    0xc0, "3" )
+ PORT_DIPSETTING(    0x80, "4" )
+ PORT_DIPSETTING(    0x40, "5" )
 
 ==More Information==
 
