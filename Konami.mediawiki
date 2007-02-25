@@ -21,8 +21,3 @@ This game would probably work if the video emulation were simply sorted out a bi
 
 Each of these games has a Xilinx FPGA (different per game) which primarily acts as a DMA controller, copying things all around work RAM and into the palette and sprite RAM.  However, the
 format of it's operation list is not understood (see the comments in src/mame/drivers/konamigx.c for more details).
-
-=== System 573 Digital ===
-* Many, many games including all '''DDR'''s from '''3rd Mix''' onwards (excluding '''Super Nova''', which runs on a PlayStation 2 in a cabinet.  Literally).
-
-There's a minor litany here: there's a newer BIOS we don't have dumped yet (it boots with a faux-GUI instead of the traditional Konami text-only POST), there's the digital audio board which decodes and plays the music (in a currently un-understood format), there's a newer protection cartridge using a microcontroller, and the input processing is also believed to be different.
