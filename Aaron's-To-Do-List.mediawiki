@@ -25,7 +25,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 
 ===Sound===
 * fix all sound cores to be independent of Machine->sample_rate
-* remove OSD hack that allows changing of sample rates on the fly
+* (done: 0.112u3) <strike>remove OSD hack that allows changing of sample rates on the fly</strike>
 
 ===Graphics===
 * fix drawgfx/palette global palette-ness
