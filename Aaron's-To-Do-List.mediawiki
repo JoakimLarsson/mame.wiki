@@ -64,7 +64,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * (done: 0.112u1) <strike>make util directory with corefile.c and all other utilities with light dependencies</strike>
 
 ===Outputs===
-* add pause notifications
+* (done: 0.112u2 by Bob Seidel) <strike>add pause notifications</strike>
 * add ability to get XML description of current game
 
 ===Debugger===
