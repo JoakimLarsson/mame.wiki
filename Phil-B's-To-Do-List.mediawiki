@@ -1,1 +1,3 @@
-* Get Bell Fruit Cobra driver running A Question of Sport.
+* Get Bell Fruit Cobra driver running A Question of Sport
+* Investigate JPM Impact SWP system
+* Write skeleton drivers for Cobra 3 and Maygay M1 SWP
