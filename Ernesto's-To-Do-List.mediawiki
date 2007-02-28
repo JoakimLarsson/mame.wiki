@@ -1,6 +1,6 @@
 == Current Projects ==
 
-* Toshiba T5182 ROM extraction
+* <s>Toshiba T5182 ROM extraction</s>
 * Cubo CD32 driver
 * Disassembly of Pioneer LDV1000 code for Konami BadLands
 * Konami Badlands driver
@@ -8,16 +8,6 @@
 
 
 == Project Status ==
-
-
-'''Toshiba T5182 ROM extraction:'''
-
-I believe this is almost done. Waiting confirmation from Nicola.
-Hopefully this will provide proper sound to Dark Mist, Panic Road and Moustache Boy.
-
-
-----
-
 
 '''Cubo CD32 driver:'''
 
