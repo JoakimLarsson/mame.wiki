@@ -25,7 +25,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 
 ===Sound===
 * (done: 0.112u4) <strike>fix all sound cores to be independent of Machine->sample_rate</strike>
-* fix all custom sound generators to be independent of Machine->sample_rate
+* (done: 0.112u4) <strike>fix all custom sound generators to be independent of Machine->sample_rate</strike>
 * (done: 0.112u3) <strike>remove OSD hack that allows changing of sample rates on the fly</strike>
 
 ===Graphics===
