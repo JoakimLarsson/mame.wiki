@@ -35,10 +35,10 @@ The only source of documentation for the Akiko seem to be the reverse engineerin
 Currently, I think I've fixed most of the 16 bit->32 bit issues, and basically crunched in the WinUAE code for the I2C in there. The CDROM controller code is only a skeleton of what it should be. This allows the driver to boot up to the logo screen (which doesn't really show up properly due to the lack of AGA emulation), and causes Mame to crash soon after.
 
 At this point, and now that I have a better overview of the system, this is what would need to be done:
-** Rewrite the I2C code as a stand alone module based on the Phillips specification.
-** Write a I2C->serial protocol bridge for the EEPROM, so we can use our existing serial EEPROM infrastructure.
-** Finish the CDROM controller emulation, adding the CHD support to it.
-** Add AGA emulation.
+* Rewrite the I2C code as a stand alone module based on the Phillips specification.
+* Write a I2C->serial protocol bridge for the EEPROM, so we can use our existing serial EEPROM infrastructure.
+* Finish the CDROM controller emulation, adding the CHD support to it.
+* Add AGA emulation.
 
 Work on some of these items might start soon.
 
