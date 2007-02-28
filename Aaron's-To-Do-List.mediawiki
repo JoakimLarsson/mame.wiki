@@ -24,7 +24,8 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * add timed interrupt generator: cpunum_toggle_input_line_timed(cpu, input, time). This will ASSERT_LINE immediately and then CLEAR_LINE after the specified time. 'time' can be zero, which is equivalent to PULSE_LINE, though perhaps we should discourage such usage since it's not realistic. If you've asserted the line via this function, and another cpunum_assert_input_line_timed() call is made, it will override the previous CLEAR_LINE time with the new time. Note that this is not a proper wire-OR, so we could alternatively reschedule the CLEAR_LINE to the maximum of the new time and the previously pending time.
 
 ===Sound===
-* fix all sound cores to be independent of Machine->sample_rate
+* (done: 0.112u4) <strike>fix all sound cores to be independent of Machine->sample_rate</strike>
+* fix all custom sound generators to be independent of Machine->sample_rate
 * (done: 0.112u3) <strike>remove OSD hack that allows changing of sample rates on the fly</strike>
 
 ===Graphics===
@@ -66,6 +67,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ===Outputs===
 * (done: 0.112u2 by Bob Seidel) <strike>add pause notifications</strike>
 * add ability to get XML description of current game
+* add lamp output to afterburner driver
 
 ===Debugger===
 * clean up APIs
