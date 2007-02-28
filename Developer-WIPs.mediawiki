@@ -1,6 +1,7 @@
 These pages are here to serve as WIPs, to-do lists, or whatever else the developer wants to talk about here (as long as it's MAME related!)
 
 * [[Aaron's To-Do List]]
+* [[Ernesto's To-Do List]]
 * [[Phil B's To-Do List]]
 * [[Reip's To-Do List]]
 
