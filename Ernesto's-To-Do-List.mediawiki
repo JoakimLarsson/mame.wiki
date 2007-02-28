@@ -25,8 +25,8 @@ There's many things that make writing a driver for this somewhat complicated:
 * The driver requires [http://en.wikipedia.org/wiki/Advanced_Graphics_Architecture AGA] emulation. 
 * The current Amiga emulation we have in Mame is basically written for a M68000, which uses a 16 bit data bus, where the CD32 uses a 68EC020 which has a 32 bit data bus. So some 'bridge' read/write handlers had to be written to communicate with the 16 bit chips on the bus (this is mostly written, would need a more testing). To further complicate things, we keep the native endiannes on data arrays, so moving from 16 bits to 32 bits is not as trivial as it sounds.
 * The CD32 introduces a new custom chip (Akiko) that contains:
-     ** A standard [http://en.wikipedia.org/wiki/I2C I2C] bus.
-     ** A custom CDROM controller.
+** A standard [http://en.wikipedia.org/wiki/I2C I2C] bus.
+** A custom CDROM controller.
 
 There's a 1KB EEPROM connected to the I2C bus.
 The chips used to drive the CDROM optics and decoding are Sony chips. Unfortunately, Akiko probably has it's own built in microcode to talk to the chips, so it implements it's own custom protocol.
@@ -35,10 +35,10 @@ The only source of documentation for the Akiko seem to be the reverse engineerin
 Currently, I think I've fixed most of the 16 bit->32 bit issues, and basically crunched in the WinUAE code for the I2C in there. The CDROM controller code is only a skeleton of what it should be. This allows the driver to boot up to the logo screen (which doesn't really show up properly due to the lack of AGA emulation), and causes Mame to crash soon after.
 
 At this point, and now that I have a better overview of the system, this is what would need to be done:
-     ** Rewrite the I2C code as a stand alone module based on the Phillips specification.
-     ** Write a I2C->serial protocol bridge for the EEPROM, so we can use our existing serial EEPROM infrastructure.
-     ** Finish the CDROM controller emulation, adding the CHD support to it.
-     ** Add AGA emulation.
+** Rewrite the I2C code as a stand alone module based on the Phillips specification.
+** Write a I2C->serial protocol bridge for the EEPROM, so we can use our existing serial EEPROM infrastructure.
+** Finish the CDROM controller emulation, adding the CHD support to it.
+** Add AGA emulation.
 
 Work on some of these items might start soon.
 
