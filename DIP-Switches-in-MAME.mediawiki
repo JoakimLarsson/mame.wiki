@@ -1,5 +1,3 @@
-=DIP Switches in MAME=
-
 DIP switches were used by arcade games to allow certain settings like difficulty, cost per play, number of lives, etc.  For more info and pictures of DIP switches see the [http://en.wikipedia.org/wiki/Dip_switch Wikipedia article].  DIP Switches can be viewed and set in game by pressing TAB and going to the menu marked DIP Switches.
 
 A large number of DIP switch settings are not documented, and thus marked as Unknown.  Some games will not run or will display wrong colors if DIP switches are not set correctly, so figuring out what these unknown switches do can be helpful.  What these switches do can be determined by looking at the games code, reading the game's operator manual, or by just adjusting the DIP switches and observing how the game runs differently (this method is usually not enough to figure out what most switches do).  Also, some games manuals do not cover different regions or versions or the same game, so what the settings should be checked in game to verify the manual is correct.  
@@ -14,29 +12,27 @@ Dip switches usually come in packages of 8, and from left to right are numbered 
 
 '''PORT_DIPNAME''' is used as the name of what the setting does and follows the format
 
-PORT_DIPNAME( dip value, default position, name)
+ PORT_DIPNAME( ''dip_value'', ''default_position'', ''name'' )
 
-Where dip value and default position are in hex, and name is a string.
-
-Some settings need more than one switch, so dip value and position could be the sum of a few switches.
+Where ''dip_value'' and ''default_position'' are in hex, and ''name'' is a string. Some settings need more than one switch, so ''dip_value'' and ''default_position'' could be the sum of a few switches.
 
 '''PORT_DIPSETTING''' is used to define each setting and follows the format
 
-PORT_DIPSETTING( position, name )
+ PORT_DIPSETTING( ''position'', ''name'' )
 
-Where position is in hex, and name is a string.
+Where ''position'' is in hex, and ''name'' is a string.
 
 '''PORT_DIPLOCATION''' defines which switches are used and are shown in the DIP Switch menu
 
-PORT_DIPLOCATION("switch:x")
+ PORT_DIPLOCATION( "''switch'':''x''" )
 
-Where switch is the name of the DIP Switch on the PCB, and x are the numbers of the dip switches used separated by comma.
+Where ''switch'' is the name of the DIP Switch on the PCB, and ''x'' are the numbers of the dip switches used separated by comma. When covering more than one bit, the dip switch numbers are listed from LSB to MSB order.
 
 PORT_DIPLOCATION was recently added to MAME and most drivers still need someone to add the dip locations 
 
 '''PORT_DIPUNUSED_DIPLOC''' is a shorthand way of adding dips when they are unused.  If a board has multiple unused DIPs they should each have there own PORT_DIPUNUSED_DIPLOC so they can still each be individually toggled.
 
-PORT_DIPUNUSED_DIPLOC( dip value, default position, "switch:x" )
+ PORT_DIPUNUSED_DIPLOC( ''dip_value'', ''default_position'', "''switch'':''x''" )
 
 
 ===Example===
@@ -125,8 +121,10 @@ The above looks like the following in code,
 
 To generate a list of games which have dips marked as unknown do the following GREP,
 
-grep PORT_DIPNAME src/mame/drivers/*.c | grep Unknown
+ grep PORT_DIPNAME src/mame/drivers/*.c | grep Unknown
 
-or a list of games with unknown dips, but is a few releases out of date can be found here
+or on Windows
 
-http://www.mameworld.net/gurudumps/DumpingProject/diplist.html
+ findstr PORT_DIPNAME src\mame\drivers\*.c | findstr Unknown
+
+A list of games with unknown dips, but is a few releases out of date can be found at [http://www.mameworld.net/gurudumps/DumpingProject/diplist.html Guru's Unknown DIPs page].
