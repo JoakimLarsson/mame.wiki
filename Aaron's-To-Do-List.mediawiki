@@ -1,12 +1,12 @@
 Note that nothing here is a promise. This all just represents ideas in my head. Who knows if I'll get to it all!
 
-===Immediate Bugs===
+==Immediate Bugs==
 * (done: 0.112u2) <strike>add back font size reduction</strike>
 * add warning/error about wacky performance counter results
 * identify and fix up 64-bit specific errors
 * add 64-bit debugging code to force allocations above 4GB
 
-===Video===
+==Video==
 * game-specific crosshair bitmaps and sizes
 * add support for separate visible versus blanking rects
 * font improvements:
@@ -17,18 +17,18 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * add code to not throttle if the video doesn't change? (maybe only for 1 frame)
 * move throttling and frameskipping code into the core
 
-===Interrupts===
+==Interrupts==
 * (done: 0.112u1) <strike>add asserts to ensure proper PULSE_LINE/HOLD_LINE usage</strike>
 * add MDRV_SCANLINE interrupt generators
 * change MDRV_CPU_VBLANK_INT to specify a screen number
 * add timed interrupt generator: cpunum_toggle_input_line_timed(cpu, input, time). This will ASSERT_LINE immediately and then CLEAR_LINE after the specified time. 'time' can be zero, which is equivalent to PULSE_LINE, though perhaps we should discourage such usage since it's not realistic. If you've asserted the line via this function, and another cpunum_assert_input_line_timed() call is made, it will override the previous CLEAR_LINE time with the new time. Note that this is not a proper wire-OR, so we could alternatively reschedule the CLEAR_LINE to the maximum of the new time and the previously pending time.
 
-===Sound===
+==Sound==
 * (done: 0.112u4) <strike>fix all sound cores to be independent of Machine->sample_rate</strike>
 * (done: 0.112u4) <strike>fix all custom sound generators to be independent of Machine->sample_rate</strike>
 * (done: 0.112u3) <strike>remove OSD hack that allows changing of sample rates on the fly</strike>
 
-===Graphics===
+==Graphics==
 * fix drawgfx/palette global palette-ness
 ** certain formats should imply a palette
 ** palettes should be independent objects
@@ -38,7 +38,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ** support straight playback with frame info
 ** single step forward/back
 
-===CPUs===
+==CPUs==
 * automatically respect CPUINFO_INT_CLOCK_DIVIDER
 * finish work on 64-bit DRC engine
 * write 64-bit MIPS3 DRC
@@ -55,7 +55,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ** time accounting
 ** global timekeeping
 
-===Sources===
+==Sources==
 * move cleanup tool into tools
 * add pngcrc tool to tools
 * (done: 0.112u3) <strike>add laserdisc VANC extraction and generation tool to tools</strike>
@@ -64,17 +64,17 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * (done: 0.112u1) <strike>break core fileio.c into fileio.c and corefile.c</strike>
 * (done: 0.112u1) <strike>make util directory with corefile.c and all other utilities with light dependencies</strike>
 
-===Outputs===
+==Outputs==
 * (done: 0.112u2 by Bob Seidel) <strike>add pause notifications</strike>
 * add ability to get XML description of current game
 * add lamp output to afterburner driver
 
-===Debugger===
+==Debugger==
 * clean up APIs
 * add timer window
 * add CHD viewer window
 
-===Driver cleanups/To do===
+==Driver cleanups/To do==
 * cliffhgr.c:
 ** add proper latching/buffering to ensure no dropouts
 ** fix 9928a emulation to match [http://www.sventech.com/~dereks/gallery2/main.php?g2_view=core:ShowItem&g2_itemId=2499 screenshot]
@@ -83,13 +83,13 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * Cubo CD32 (Amiga AGA-based)
 * 3DO-based systems
 
-===Documentation===
+==Documentation==
 * write description for how to compute crosshair parameters
 
-===mamedev.org===
+==mamedev.org==
 * source code browsing (a la MAWS but with proper spacing) [http://www.newty.de/lsc/index.html option 1] [http://www.andre-simon.de/ option 2]
 
-===Other Stuff===
+==Other Stuff==
 * add regression testing tools to the tools directory
 ** add png diffing tool
 * look into inpout32.dll for hooking up ZVG to WinMAME
