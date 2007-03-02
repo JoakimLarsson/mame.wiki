@@ -21,3 +21,16 @@ This game would probably work if the video emulation were simply sorted out a bi
 
 Each of these games has a Xilinx FPGA (different per game) which primarily acts as a DMA controller, copying things all around work RAM and into the palette and sprite RAM.  However, the
 format of it's operation list is not understood (see the comments in src/mame/drivers/konamigx.c for more details).
+
+=== Polygonet Commanders ===
+
+The 56056 math DSP is not fully emulated, and neither is the network hardware so the game's getting cranky at the moment.
+
+=== GV System ===
+
+All games on this system suffer from a corner case involving audio track playback in the SCSI CD-ROM emulation.
+
+=== Bemani Twinkle ===
+* '''Beatmania IIDX series''' (prior to 10th Mix)
+
+This PSX-based hardware would certainly be possible to emulate - we just need dumps (including the CD-ROM and harddisk media).
