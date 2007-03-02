@@ -45,15 +45,34 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * investigate and fix TMS32031 calculation bug
 * optimize hyperstone core
 * move video timing crap out of cpuexec.c and into video.c
-* replace cpuexec.c with more generic schedule.c:
-** clients register with a callback that receives a param and a mame_time for execution
-** timer is the first client
-** can specify maximum period (default is 1 second?)
-** execution is round-robin
-** anybody can call schedule_resync() to resynchronize execution with items below
-** suspend/resume functionality
-** time accounting
-** global timekeeping
+* replace cpuexec.c with more generic schedule.c
+
+==Scheduler==
+* Clients register with two callbacks (CPUs and sound cores are clients; video as well)
+ typedef mame_time (*scheduler_execute_callback)(void *parameter, mame_time curtime, mame_time target);
+ typedef void (*scheduler_abort_callback)(void *parameter, mame_time abort_time);
+ 
+ scheduler_client *scheduler_client_register(scheduler_execute_callback execute, scheduler_abort_callback abort, void *parameter);
+
+* Events can be requested, and can cause synchronization between limited groups of clients
+ typedef void (*scheduler_event_fire_callback)(mame_time curtime, void *parameter);
+ 
+ scheduler_event *scheduler_event_register(mame_time event_time, scheduler_event_fire_callback callback, void *parameter, const scheduler_client **sync_list);
+
+* The current execution can be aborted (this is implicitly done if an event is registered that times out in the middle of the current execution):
+ void scheduler_abort_execution(void);
+
+* Clients can be suspended/resumed:
+ void scheduler_client_suspend(scheduler_client *client, UINT32 reason_mask);
+ void scheduler_client_resume(scheduler_client *client, UINT32 reason_mask);
+
+* Scheduler owns global time and local time for each client:
+ mame_time scheduler_get_global_time(void);
+ mame_time scheduler_client_get_current_time(scheduler_client *client);
+ mame_time scheduler_event_get_fire_time(scheduler_event *event);
+
+* Scheduler keeps track of real time spent executing (debug only?)
+ osd_ticks_t scheduler_client_get_real_time(scheduler_client *client);
 
 ==Misc==
 * Allow setting of realtime clock to fixed value for regression testing
