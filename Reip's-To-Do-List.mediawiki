@@ -1,5 +1,6 @@
 Some random stuff I'd like to look at:
 
+* Continue to try to get Balloon & Balloon (Eolith 2003) to boot and then finish its driver
 * Better implement irqs in Hyperstone cpu core
 * Understand and emulate touch-screen in Hidden Catch 3
 * Try to finish to "decrypt" m90.c games
