@@ -55,19 +55,22 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ** time accounting
 ** global timekeeping
 
+==Misc==
+* Allow setting of realtime clock to fixed value for regression testing
+
 ==Sources==
 * move cleanup tool into tools
 * add pngcrc tool to tools
-* (done: 0.112u3) <strike>add laserdisc VANC extraction and generation tool to tools</strike>
 * move fronthlp.c into common code
 * push more options into the code to reduce OSD burden
+* (done: 0.112u3) <strike>add laserdisc VANC extraction and generation tool to tools</strike>
 * (done: 0.112u1) <strike>break core fileio.c into fileio.c and corefile.c</strike>
 * (done: 0.112u1) <strike>make util directory with corefile.c and all other utilities with light dependencies</strike>
 
 ==Outputs==
-* (done: 0.112u2 by Bob Seidel) <strike>add pause notifications</strike>
 * add ability to get XML description of current game
 * add lamp output to afterburner driver
+* (done: 0.112u2 by Bob Seidel) <strike>add pause notifications</strike>
 
 ==Debugger==
 * clean up APIs
