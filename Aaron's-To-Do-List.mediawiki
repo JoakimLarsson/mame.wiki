@@ -18,6 +18,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ** (done: 0.112u1) <strike>change UI logic to allow for minimum font sizes</strike>
 * change some page-flipping drivers to return UPDATE_HAS_NOT_CHANGED if no front buffer access and no page flip since last frame
 * add code to not throttle if the video doesn't change? (maybe only for 1 frame)
+* add OSD-specified max frame rate and do intelligent frameskipping to not go above it
 * move throttling and frameskipping code into the core
 
 ==Interrupts==
