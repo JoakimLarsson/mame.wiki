@@ -135,4 +135,4 @@ or on Windows
 A list of games with unknown dips, but is not always up to date can be found at [http://www.mameworld.net/gurudumps/DumpingProject/diplist.html Guru's Unknown DIPs page].
 
 The inptport.h file where the DIP related macros are declared can be viewed at
-[http://www.mameworld.net/maws/mamesrc/src/emu/inptport.h]
+[http://www.mameworld.net/maws/mamesrc/src/emu/inptport.h MAWS - MAME souce]
