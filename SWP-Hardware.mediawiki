@@ -19,6 +19,8 @@ Sound: YMZ280B<br>
 Medium: ROM<br>
 A graphics expansion board for Scorpion IV<br>
 
+* Skill Dice
+
 ===Cobra===
 CPU: Z80, 6809<br>
 Video: Slipstream<br>
