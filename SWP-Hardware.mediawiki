@@ -54,12 +54,14 @@ Medium: CD/HDD (SCSI)<br>
 * Top of the Pops
 
 = JPM =
-===Unknown===
-CPU: ?<br>
-Video: ?<br>
-Sound: ?<br>
-Medium: 3.5" disk<br>
+==="Give us a Break" hardware===
+CPU: 68000-8<br>
+Video: TMS34061/EF9369<br>
+Sound: SN76489<br>
+Medium: 3.5" disk (WD1770 Controller)<br>
 * Give us a Break
+* Pac Quiz
+* Suit Pursuit
 
 ===Unknown 2===
 CPU: ?<br>
