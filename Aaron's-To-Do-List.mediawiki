@@ -33,11 +33,15 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * (done: 0.112u3) <strike>remove OSD hack that allows changing of sample rates on the fly</strike>
 
 ==Graphics==
+* add generic palette object
+** shared, so it must be refcounted
+** can be attached to a bitmap
+** can have clients register to get notified of changes (clients have to request changelists)
+** can be any size
+** support global brightness
+** support automatic shadows?
+** always have white/black pens
 * fix drawgfx/palette global palette-ness
-** certain formats should imply a palette
-** palettes should be independent objects
-** each palette can have multiple clients
-** each client can request a list of changes, and clear out flags
 * add laserdisc video viewer in F4 menu if A/V CHD is attached
 ** support straight playback with frame info
 ** single step forward/back
