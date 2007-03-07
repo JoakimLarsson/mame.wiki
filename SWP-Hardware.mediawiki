@@ -69,6 +69,7 @@ Medium: ROM<br>
 * Cluedo
 * Coronation Street
 * Hangman
+* Scrabble
 * Snakes and Ladders
 * Trivial Pursuit
 
