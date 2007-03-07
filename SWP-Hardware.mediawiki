@@ -61,6 +61,13 @@ Sound: ?<br>
 Medium: 3.5" disk<br>
 * Give us a Break
 
+===Unknown 2===
+CPU: ?<br>
+Video: ?<br>
+Sound: ?<br>
+Medium: ROM<br>
+* Monopoly
+
 ===Impact + Video===
 CPU: 68000-8<br>
 Video: TMS34010<br>
