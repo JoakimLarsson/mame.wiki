@@ -15,8 +15,8 @@ Preliminary support in MAME.
 ===Adder 2===
 CPU: MC68340PV25E<br>
 Video: SED1354<br>
-Sound: YMZ280B
-Medium: ROM
+Sound: YMZ280B<br>
+Medium: ROM<br>
 A graphics expansion board for Scorpion IV<br>
 
 ===Cobra===
