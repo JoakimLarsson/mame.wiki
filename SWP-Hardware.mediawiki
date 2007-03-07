@@ -64,9 +64,9 @@ Medium: 3.5" disk (WD1770 Controller)<br>
 * Suit Pursuit
 
 ===System 5 + Video===
-CPU: ?<br>
-Video: ?<br>
-Sound: ?<br>
+CPU: 68000?<br>
+Video: TMS34061<br>
+Sound: uPD7759<br>
 Medium: ROM<br>
 * Monopoly
 
