@@ -26,6 +26,7 @@ CPU: Z80, 6809<br>
 Video: Slipstream<br>
 Sound: AY-8910 + uPD7759 sound card<br>
 Medium: ROM or 3.5" disk<br>
+* A Question of Sport
 * Brain Box
 * Brain Box 2
 * Inquizitor
