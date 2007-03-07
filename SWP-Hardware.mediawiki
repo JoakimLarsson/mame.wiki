@@ -63,7 +63,7 @@ Medium: 3.5" disk (WD1770 Controller)<br>
 * Pac Quiz
 * Suit Pursuit
 
-===Unknown 2===
+===System 5 + Video===
 CPU: ?<br>
 Video: ?<br>
 Sound: ?<br>
