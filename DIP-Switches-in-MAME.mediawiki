@@ -97,8 +97,20 @@ Setting the required score for additional spaceship uses SW3 and SW 4
 |}
 
 Setting the mode of the game uses SW5
-<br>Table   = off
-<br>Upright = on
+
+{| border="1" cellpadding="4" cellspacing="0"
+|-
+!align="right" |
+|SW5
+|-
+!align="right" |Table
+|OFF
+|-
+!align="right" |Upright
+|ON
+|-
+|}
+
 
 SW6 SW7 and SW8 are not used
 
