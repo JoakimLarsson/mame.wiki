@@ -1,0 +1,88 @@
+= Barcrest =
+===MPU4 + Video===
+CPU: 6809, 68000-10<br>
+Video: SCN2674<br>
+Sound: SAA1099<br>
+Medium: ROM<br>
+* Skill Trek
+* The Crystal Maze
+* The Mating Game
+* Turnover
+
+Preliminary support in MAME.
+
+= Bell-Fruit =
+===Adder 2===
+CPU: MC68340PV25E<br>
+Video: SED1354<br>
+Sound: YMZ280B
+Medium: ROM
+A graphics expansion board for Scorpion IV<br>
+
+===Cobra===
+CPU: Z80, 6809<br>
+Video: Slipstream<br>
+Sound: AY-8910 + uPD7759 sound card<br>
+Medium: ROM or 3.5" disk<br>
+* Brain Box
+* Brain Box 2
+* Inquizitor
+* Every Second Counts
+* Quizvaders
+* Treble Top
+
+Preliminary support in MAME.
+
+===Cobra 2/Cyclone===
+CPU: Z180<br>
+Video: Slipstream<br>
+Medium: ROM<br>
+A graphics expansion board for Scorpion II<br>
+* Quintoon
+
+===Cobra 3===
+CPU: MC68340FE16E<br>
+Video: STi3400DCV (MPEG-1), SCC66470CAB<br>
+Sound: TMS320AV110 (MPEG), YMZ280B-F<br>
+Medium: CD/HDD (SCSI)<br>
+* Radio Times
+* Telly Addicts
+* The Phraze that Pays
+* Top of the Pops
+
+= JPM =
+===Unknown===
+CPU: ?<br>
+Video: ?<br>
+Sound: ?<br>
+Medium: 3.5" disk<br>
+* Give us a Break
+
+===Impact + Video===
+CPU: 68000-8<br>
+Video: TMS34010<br>
+Sound: uPD7759<br>
+Medium: ROM<br>
+* Cluedo
+* Coronation Street
+* Hangman
+* Snakes and Ladders
+* Trivial Pursuit
+
+= Maygay =
+=== M1 ===
+CPU: ? <br>
+Video: ? <br>
+Sound: ? <br>
+Medium: CD?<br>
+* Aladdin's Cave
+* Big Break
+* The Krypton Factor
+
+=== M2 ===
+CPU: MC68306FC16 <br>
+Video: CL-GD5429 <br>
+Sound: M6650 <br>
+Medium: ROM<br>
+* London Underground
+* The Guinness Book of Records
