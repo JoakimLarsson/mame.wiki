@@ -55,8 +55,8 @@ Medium: CD/HDD (SCSI)<br>
 
 = JPM =
 ==="Give us a Break" hardware===
-CPU: 68000-8<br>
-Video: TMS34061/EF9369<br>
+CPU: 68000-8 (Clocked at 5MhZ)<br>
+Video: TMS34061<br>
 Sound: SN76489<br>
 Medium: 3.5" disk (WD1770 Controller)<br>
 * Give us a Break
@@ -64,7 +64,7 @@ Medium: 3.5" disk (WD1770 Controller)<br>
 * Suit Pursuit
 
 ===System 5 + Video===
-CPU: 68000?<br>
+CPU: 68000-8?<br>
 Video: TMS34061<br>
 Sound: uPD7759<br>
 Medium: ROM<br>
