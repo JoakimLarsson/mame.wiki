@@ -89,6 +89,8 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * move cleanup tool into tools
 * move fronthlp.c into common code
 * push more options into the code to reduce OSD burden
+* change auto_bitmap to not use allocator
+** add generic resource tracker to restrack and use it for bitmaps and other things
 * (done: 0.112u3) <strike>add laserdisc VANC extraction and generation tool to tools</strike>
 * (done: 0.112u1) <strike>break core fileio.c into fileio.c and corefile.c</strike>
 * (done: 0.112u1) <strike>make util directory with corefile.c and all other utilities with light dependencies</strike>
