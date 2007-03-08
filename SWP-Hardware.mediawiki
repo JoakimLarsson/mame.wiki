@@ -62,6 +62,7 @@ Medium: 3.5" disk (WD1770 Controller)<br>
 * Give us a Break
 * Pac Quiz
 * Suit Pursuit
+* Ten Up
 
 ===System 5 + Video===
 CPU: 68000-8?<br>
