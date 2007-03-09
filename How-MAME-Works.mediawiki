@@ -2,6 +2,8 @@ The following is a list of documents describing the internal workings (core) of 
 
 [[Building MAME using Microsoft Visual Studio compilers]]
 
+[[Resource Management in MAME]]
+
 [http://aarongiles.com/?p=146 Resource Management in MAME]
 
 [http://aarongiles.com/?p=137 CPU Scheduling in MAME]
