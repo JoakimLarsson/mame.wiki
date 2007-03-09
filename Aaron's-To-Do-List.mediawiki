@@ -87,19 +87,20 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * Allow setting of realtime clock to fixed value for regression testing
 
 ==Sources==
+* (done: 0.112u3) <strike>add laserdisc VANC extraction and generation tool to tools</strike>
+* (done: 0.112u1) <strike>break core fileio.c into fileio.c and corefile.c</strike>
+* (done: 0.112u1) <strike>make util directory with corefile.c and all other utilities with light dependencies</strike>
 * move cleanup tool into tools
 * move fronthlp.c into common code
 * push more options into the code to reduce OSD burden
 * change auto_bitmap to not use allocator
 ** add generic resource tracker to restrack and use it for bitmaps and other things
-* (done: 0.112u3) <strike>add laserdisc VANC extraction and generation tool to tools</strike>
-* (done: 0.112u1) <strike>break core fileio.c into fileio.c and corefile.c</strike>
-* (done: 0.112u1) <strike>make util directory with corefile.c and all other utilities with light dependencies</strike>
+
 
 ==Outputs==
+* (done: 0.112u2 by Bob Seidel) <strike>add pause notifications</strike>
 * add ability to get XML description of current game
 * add lamp output to afterburner driver
-* (done: 0.112u2 by Bob Seidel) <strike>add pause notifications</strike>
 
 ==Debugger==
 * clean up APIs
@@ -122,5 +123,5 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * source code browsing (a la MAWS but with proper spacing) [http://www.newty.de/lsc/index.html option 1] [http://www.andre-simon.de/ option 2]
 
 ==Other Stuff==
-* look into inpout32.dll for hooking up ZVG to WinMAME
 * (done 0.113) <strike>add regression testing tools to the tools directory</strike>
+* look into inpout32.dll for hooking up ZVG to WinMAME
