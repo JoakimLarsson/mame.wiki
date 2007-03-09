@@ -1,5 +1,6 @@
 The following is a list of documents describing the internal workings (core) of the MAME emulator.  Most are penned by Aaron Giles.
 
+[[Building MAME using Microsoft Visual Studio compilers]]
 
 [http://aarongiles.com/?p=146 Resource Management in MAME]
 
