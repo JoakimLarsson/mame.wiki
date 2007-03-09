@@ -15,11 +15,12 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * game-specific crosshair bitmaps and sizes
 ** user selectable?
 * font improvements:
-** start with built-in font, then load others
-** built-in font that is smaller, proportional
-** good unicode font
-** user-selectable?
 ** (done: 0.112u1) <strike>change UI logic to allow for minimum font sizes</strike>
+** (done: 0.113u1) <strike>built-in font that is smaller, proportional</strike>
+** start with built-in font, then load others
+** standardize on BDC as the font format, provide BDF2BDC converter
+** find a good unicode font
+** user-selectable at runtime via menu?
 
 ==Interrupts==
 * (done: 0.112u1) <strike>add asserts to ensure proper PULSE_LINE/HOLD_LINE usage</strike>
