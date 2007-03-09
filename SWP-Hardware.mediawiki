@@ -55,10 +55,11 @@ Medium: CD/HDD (SCSI)<br>
 
 = JPM =
 ==="Give us a Break" hardware===
-CPU: 68000-8 (Clocked at 5MhZ)<br>
+CPU: 68000-8 (Clocked at 5MHz)<br>
 Video: TMS34061<br>
 Sound: SN76489<br>
 Medium: 3.5" disk (WD1770 Controller)<br>
+Has a generic ROMset for loading<br>
 * Give us a Break
 * Pac Quiz
 * Suit Pursuit
