@@ -122,6 +122,5 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * source code browsing (a la MAWS but with proper spacing) [http://www.newty.de/lsc/index.html option 1] [http://www.andre-simon.de/ option 2]
 
 ==Other Stuff==
-* add regression testing tools to the tools directory
-** add png diffing tool
 * look into inpout32.dll for hooking up ZVG to WinMAME
+* (done 0.113) <strike>add regression testing tools to the tools directory</strike>
