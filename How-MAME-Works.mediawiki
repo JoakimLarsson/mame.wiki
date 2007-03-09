@@ -4,8 +4,6 @@ The following is a list of documents describing the internal workings (core) of 
 
 [[Resource Management in MAME]]
 
-[http://aarongiles.com/?p=146 Resource Management in MAME]
-
 [http://aarongiles.com/?p=137 CPU Scheduling in MAME]
 
 [http://aarongiles.com/?p=74 Filters and streams in the MAME Sound System]
