@@ -5,10 +5,12 @@ In the old days, resources in MAME weren't tracked at all: if you did a <code>ma
 Enforcing good resource management in the core is pretty straightforward: it is a relatively small amount of code, and doesn't change very quickly. However, enforcing good resource management across the hundreds of drivers is pretty much a nightmare. Drivers are hooked into the main system by providing callbacks. Below is a list of the common ones:
 
  DRIVER_INIT
- VIDEO_START
- VIDEO_STOP
  MACHINE_INIT
  MACHINE_STOP
+ SOUND_START
+ SOUND_STOP
+ VIDEO_START
+ VIDEO_STOP
 
 Most drivers allocate resources in either MACHINE_INIT or VIDEO_START, and in theory are supposed to provide a MACHINE_STOP or VIDEO_STOP callback to free those resources. In practice, this was used inconsistently, and it's also kind of a pain. Furthermore, some systems would allocate memory in DRIVER_INIT, but there was nowhere to properly free the memory. I suppose we could have added a DRIVER_STOP callback, but ultimately a different approach was taken.
 
@@ -41,4 +43,6 @@ Another common resource that needs to be manually tracked is bitmaps. There are 
 
 The last major "resource" that is tracked in this fashion is a recent addition: saved state registrations. Prior to recent changes in the system, you could only register data to be saved in the outer scope (DRIVER_INIT/VIDEO_START) and no later. This was because MACHINE_INIT may be called multiple times if you hit F3 and reset the game, and the saved state system cannot handle duplicate reigstrations (I know, it doesn't seem that hard, but there were some major complications). In order to manage this, when you exit a scope, all saved state data that you registered within the scope will be forgotten, meaning you will need to re-register it again. Since the most likely case is that you registered it in your MACHINE_INIT callback, and since after a reset you will get another call to MACHINE_INIT, this doesn't really mean you need to do anything special. Simply perform your registrations there like nothing happened and it will all work out fine.
 
-In future articles, I'll be talking about the saved state system in more detail, so if this sounds confusing, maybe it will make more sense soon.
+If this sounds confusing, please continue by reading the articles on adding save state support to drivers, which should help clarify some things.
+
+Back to [[How MAME Works]]
