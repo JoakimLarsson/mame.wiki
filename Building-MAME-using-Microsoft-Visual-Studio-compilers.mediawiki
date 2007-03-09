@@ -21,3 +21,5 @@ At this point, you should now have a mamed.exe that was built using Visual Studi
 # To configure command line parameters, right click on the mamed.exe item in the Solution Explorer window and choose "Properties". In that window you can specify the "Command Arguments" which would be the command line parameters you want.
 # Set some breakpoints if you want, and hit "Go" (F5), or else single step into main by hitting "Step Into" (F11).
 # When you're done, Visual Studio will ask if you want to save a solution file (.sln); I usually say "yes", because then it will remember your last session parameters for the next time you want to debug MAME, and the solution will show up in the recent projects list.
+
+Back to [[How MAME Works]]
