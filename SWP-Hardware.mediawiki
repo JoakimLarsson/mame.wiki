@@ -42,6 +42,7 @@ Video: Slipstream<br>
 Medium: ROM<br>
 A graphics expansion board for Scorpion II<br>
 * Quintoon
+* Fruit Pursuit?
 
 ===Cobra 3===
 CPU: MC68340FE16E<br>
