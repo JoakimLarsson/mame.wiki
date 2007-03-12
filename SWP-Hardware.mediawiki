@@ -86,7 +86,7 @@ Medium: ROM<br>
 
 = Maygay =
 === M1 ===
-CPU: ? <br>
+CPU: 6809? <br>
 Video: ? <br>
 Sound: ? <br>
 Medium: CD?<br>
