@@ -1,0 +1,7 @@
+==Can I play MAME on an arcade monitor or on a TV screen?==
+==Can I play vector games on a vector monitor?==
+==How do I get the best look with MAME on an LCD display?==
+==Can I take a picture of my screen while I am playing?==
+==All the games appear sideways on the screen (ie. rotated by 90 degrees).==
+==Why do I get lots of screen tearing when I play certain games?==
+==When will MAME use Direct3D/OpenGL to emulate 3D games?==
