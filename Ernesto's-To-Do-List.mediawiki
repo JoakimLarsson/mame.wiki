@@ -1,11 +1,11 @@
 == Current Projects ==
 
 * <s>Toshiba T5182 ROM extraction</s>
+* Help ElSemi reverse engineer the Fujitsu MB8623x TGP used in Sega Model 1/2
 * Cubo CD32 driver
 * Disassembly of Pioneer LDV1000 code for Konami BadLands
 * Konami Badlands driver
 * Fix little annoying things on the Amiga driver
-
 
 == Project Status ==
 
