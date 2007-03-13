@@ -1,0 +1,12 @@
+==What control devices does MAME support?==
+==How do I configure the keys?==
+==Why doesn't the Tab key work anymore?==
+==How can I change what axes the mouse and joystick control?==
+==Mouse control is too sensitive / not sensitive enough.==
+==Why doesn't my joystick work?==
+==The arrow keys work, but I can't fire, jump, etc.==
+==TRON's arm doesn't move; I can't aim in Heavy Barrel, etc.==
+==When playing Star Wars (or other games) with a mouse, the crosshair moves in the wrong direction.==
+==My joystick/controller still doesn't work.==
+==I don't remember how to control this game.==
+==What if I only want authentic arcade controls?==
