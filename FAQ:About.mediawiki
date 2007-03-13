@@ -60,7 +60,7 @@ In addition, people have ported MAME to various cameras, PDAs, game consoles, an
 
 ==Are there versions of MAME in other languages?==
 
-Yes. See the [[http://mame.emusilent.net/ MAME32 Plus!] web site. It also has various other changes. (Note that it is not an official project, so direct your feedback properly.) 
+Yes. See the [http://mame.emusilent.net/ MAME32 Plus!] web site. It also has various other changes. (Note that it is not an official project, so direct your feedback properly.)
 
 ==How is MESS related to MAME? How about PinMAME?==
 [http://www.mess.org/ MESS] ('''M'''ultiple '''E'''mulator '''S'''uper '''S'''ystem) is a sister project to MAME that shares the core MAME emulation engine, but provides drivers and additional tools that are focused on the emulation of console and computer systems. The MESS project keeps up-to-date with changes to the core MAME system, and generally releases shortly after each major MAME release.
