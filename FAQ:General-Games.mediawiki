@@ -1,0 +1,8 @@
+==Why are there so many versions of Galaxian, Donkey Kong, Pac-Man, etc.?==
+==How are video arcade games copy-protected, and why?==
+==What are "custom chips"?==
+==What is a bootleg version?==
+==What are flyers?==
+==What are the Mahjong games doing in MAME?==
+==How do I play Truco / Hanafuda / Shougi?==
+==Can I build my own arcade cabinet?==
