@@ -1,3 +1,4 @@
+Return to the main [[Frequently Asked Questions]] page.
 ==What is MAME?==
 MAME stands for '''M'''ultiple '''A'''rcade '''M'''achine '''E'''mulator. When used in conjunction with an arcade game's data files (ROMs, CHDs, samples, etc.), MAME attempts to reproduce that game as faithfully as possible on a more modern general-purpose system. MAME can currently emulate many thousands of classic arcade video games from the the very earliest CPU-based systems to much more modern 3D platforms.
 
