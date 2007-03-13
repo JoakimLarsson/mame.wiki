@@ -1,3 +1,4 @@
+Return to the main [[Frequently Asked Questions]] page.
 ==What control devices does MAME support?==
 ==How do I configure the keys?==
 ==Why doesn't the Tab key work anymore?==
