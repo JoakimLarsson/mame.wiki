@@ -7,6 +7,20 @@ MAME's purpose is to preserve these decades of video-game history. As gaming tec
 
 Also see: [http://mamedev.org/about.html About MAME]
 
+==Is MAME a simulator or an emulator?==
+
+That depends entirely on the definition of those words. In electrical engineering, the word "emulation" has traditionally been used to mean a very low-level reproduction of real life electrical signals. For example, professional microprocessor emulator software comes with a processor-shaped connection, which you can actually plug into a motherboard and run instructions with it.
+
+MAME runs simulated CPU instructions on top of simulated memory maps and I/O spaces. If simulation had to be defined, there could be three levels: 
+
+* Signal level. At this level, all the inputs and outputs of each chip on the board would be simulated. Believe it or not, given current processing power available, this would likely not run at anything close to full speed even for the simplest games. Simulation at the signal level would be required to produce a truly accurate emulation of microprocessor-less games such as '''Pong''' and '''Monaco GP'''.
+* Logical level. At this level, there is an assumption that one or more CPUs is running the show, and those CPUs are emulated as a single unit, as accurately as possible based usually on the specs for the CPU, and sometimes based on actual probing of the CPU itself. Furthermore, mapping of memory and behaviors of other chips (audio/video) are replicated to varying degrees of accuracy. All games in MAME currently run simulations at this level.
+* HLE level. At this level, a '''H'''igh '''L'''evel '''Emulation''' of large portions of the game are used to simulate the behavior of multiple chips and often even entire CPUs. Simulation at this level is usually very game-specific and often behaves in noticeably different ways than the original. For the most part, MAME tries to avoid using HLE unless necessary, and it definitely does not support its use as a means of accelerating the emulation (as it is commonly used). 
+
+Most people make the simulation/emulation cut based on a couple of factors. One such factor is determining whether you can support all the same games the original hardware did without any game-specific hacks. MAME's CPU and sound cores pass that test literally every day as new games are added. Some other emulators that rely on a HLE approach fail it badly. A descriptive comment about the detail level of MAME's drivers is "if someone can make an FPGA version of the game, the driver documents it well enough", and that's actually happened for Pacman using MAME as a reference.
+
+In other words, MAME is against simulating games, but it's not against simulating components. The only way you can emulate a game is to simulate all the components. All those chips weren't really created in C. 
+
 ==What do I need to run MAME?==
 MAME is written in fairly generic C, and has been ported to numerous platforms. Over time, as computer hardware has evolved, the MAME code has evolved as well to take advantage of the greater processing power and hardware capabilities offered.
 
@@ -43,6 +57,10 @@ A number of additional MAME ports are available, but not updated as frequently. 
 * [http://advancemame.sourceforge.net/ AdvanceMAME], a DOS/Linux port of MAME optimized for arcade monitors that was maintained by Andrea Mazzoleni. Note the 'was'. This port is no longer maintained. The last official release was on 25-06-2006, AdvanceMAME v0.106.0 (R.I.P).
 
 In addition, people have ported MAME to various cameras, PDAs, game consoles, and other platforms. Search the web to find more details on these more obscure ports.
+
+==Are there versions of MAME in other languages?==
+
+Yes. See the [[http://mame.emusilent.net/ MAME32 Plus!] web site. It also has various other changes. (Note that it is not an official project, so direct your feedback properly.) 
 
 ==How is MESS related to MAME? How about PinMAME?==
 [http://www.mess.org/ MESS] ('''M'''ultiple '''E'''mulator '''S'''uper '''S'''ystem) is a sister project to MAME that shares the core MAME emulation engine, but provides drivers and additional tools that are focused on the emulation of console and computer systems. The MESS project keeps up-to-date with changes to the core MAME system, and generally releases shortly after each major MAME release.
