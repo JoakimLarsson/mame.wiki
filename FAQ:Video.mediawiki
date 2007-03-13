@@ -1,3 +1,4 @@
+Return to the main [[Frequently Asked Questions]] page.
 ==Can I play MAME on an arcade monitor or on a TV screen?==
 ==Can I play vector games on a vector monitor?==
 ==How do I get the best look with MAME on an LCD display?==
