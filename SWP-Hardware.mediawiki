@@ -14,13 +14,26 @@ Medium: ROM<br>
 Preliminary support in MAME.
 
 = Bell-Fruit =
-===Adder 2===
+===Adder===
+CPU: 6809<br>
+Video: Custom, as far as we can tell<br>
+Medium: ROM<br>
+A graphics expansion board for Scorpion I and II<br>
+
+* Golden Crown
+* Paradice
+* Pokio
+* Pyramid
+* Quintoon
+* Slots
+
+===Adder 2?===
 CPU: MC68340PV25E<br>
 Video: SED1354<br>
 Sound: YMZ280B<br>
 Medium: ROM<br>
 A graphics expansion board for Scorpion IV<br>
-
+Currently, MAME lists the 6809 card above as Adder 2 (according to info from Bellfruit contacts), so this needs checking.<br>
 * Skill Dice
 
 ===Cobra===
