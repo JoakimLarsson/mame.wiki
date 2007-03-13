@@ -9,6 +9,7 @@
 
 == Project Status ==
 
+
 '''Help ElSemi reverse engineer the Fujitsu MB8623x TGP used in Sega Model 1/2:'''
 
 This is actually coming along very well. There are some screenshots at Haze's WIP
