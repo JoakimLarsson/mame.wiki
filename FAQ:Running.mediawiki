@@ -1,3 +1,4 @@
+Return to the main [[Frequently Asked Questions]] page.
 ==How do I launch MAME?==
 ==I click on the program and a window flashes for a second==
 ==How do I "press OK"?==
