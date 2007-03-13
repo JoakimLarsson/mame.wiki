@@ -9,6 +9,13 @@
 
 == Project Status ==
 
+'''Help ElSemi reverse engineer the Fujitsu MB8623x TGP used in Sega Model 1/2:'''
+
+This is actually coming along very well. There are some screenshots at Haze's WIP
+showing the progress ElSemi has done so far. I want to mention that the bulk of the
+work has been done by ElSemi, and I've only been contributing small tidbits here and
+there.
+
 '''Cubo CD32 driver:'''
 
 There's many things that make writing a driver for this somewhat complicated:
