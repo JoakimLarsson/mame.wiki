@@ -1,5 +1,7 @@
 Disclaimer: The following information is not legal advice and was not written by a lawyer. 
 
+Return to the main [[Frequently Asked Questions]] page.
+
 ==How do I legally obtain ROMs or disk images to run on MAME?==
 You have several options: 
 
