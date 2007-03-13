@@ -1,0 +1,6 @@
+Return to the main [[Frequently Asked Questions]] page.
+==Can I contribute anything to the MAME project?==
+==What was MAME programmed in? May I have the source code?==
+==Hey, emulate this game!==
+==I found a bug, what do I do?==
+==Why don't the devs fix old games instead of adding new ones?==
