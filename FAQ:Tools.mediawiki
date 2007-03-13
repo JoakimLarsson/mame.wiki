@@ -1,3 +1,4 @@
+Return to the main [[Frequently Asked Questions]] page.
 ==What is romcmp?==
 ==What is jedutil?==
 ==What is chdman?==
