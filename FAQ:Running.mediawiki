@@ -1,0 +1,9 @@
+==How do I launch MAME?==
+==I click on the program and a window flashes for a second==
+==How do I "press OK"?==
+==I get through the copyright and info screens, but the game won't start or work at all.==
+==Why does it take so long for the game to start?==
+==When I start the game, I see a bunch of scrambled colors, or odd references to coins, ROMs, RAM, etc==
+==Can I skip past the startup tests?==
+==How do I start the game?==
+==Startup error: Dxxxxxxx.DLL (other than DINPUT.DLL)==
