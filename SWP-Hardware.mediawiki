@@ -1,3 +1,5 @@
+'Skill With Prizes'. Quiz and video poker games, for example. Feel free to update this list with new hardware and games.
+
 = Barcrest =
 ===MPU4 + Video===
 CPU: 6809, 68000-10<br>
@@ -25,7 +27,7 @@ A graphics expansion board for Scorpion IV<br>
 CPU: Z80, 6809<br>
 Video: Slipstream<br>
 Sound: AY-8910 + uPD7759 sound card<br>
-Medium: ROM or 3.5" disk<br>
+Medium: ROM or 3.5" disk (WD37C65 controller)<br>
 * A Question of Sport
 * Brain Box
 * Brain Box 2
