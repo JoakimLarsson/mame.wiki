@@ -90,12 +90,11 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * (done: 0.112u3) <strike>add laserdisc VANC extraction and generation tool to tools</strike>
 * (done: 0.112u1) <strike>break core fileio.c into fileio.c and corefile.c</strike>
 * (done: 0.112u1) <strike>make util directory with corefile.c and all other utilities with light dependencies</strike>
+* (done: 0.113u2) <strike>push more options into the code to reduce OSD burden</strike>
 * move cleanup tool into tools
 * move fronthlp.c into common code
-* push more options into the code to reduce OSD burden
 * change auto_bitmap to not use allocator
 ** add generic resource tracker to restrack and use it for bitmaps and other things
-
 
 ==Outputs==
 * (done: 0.112u2 by Bob Seidel) <strike>add pause notifications</strike>
