@@ -6,7 +6,7 @@ A large number of DIP switch settings are not documented, and thus marked as Unk
 
 (a picture a of dipswitch would help here) http://en.wikipedia.org/wiki/Image:Dipswitch.JPG
 
-Dip switches usually come in packages of 8, and from left to right are numbered 1 to 8.  DIP Switch 8 would be the least significant bit (LSB0 and DIP Switch 1 would be the most significant bit (MSB).  DIP Switches are binary (they can be ON or OFF, 1 or 0).  So using binary, from MSB to LSB the switches have the values 128 64 32 16 8 4 2 1 equaling 256 different possible combinations!  
+Dip switches usually come in packages of 8, and from left to right are numbered 1 to 8.  DIP Switch 8 would be the least significant bit (LSB) and DIP Switch 1 would be the most significant bit (MSB).  DIP Switches are binary (they can be ON or OFF, 1 or 0).  So using binary, from MSB to LSB the switches have the values 128 64 32 16 8 4 2 1 equaling 256 different possible combinations!
 
 ==How DIP Switches are Coded in MAME==
 
