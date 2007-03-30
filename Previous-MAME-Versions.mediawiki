@@ -412,3 +412,4 @@ The pages will essentially be wiki-ized versions of each version's whatsnew.txt,
 ** [[MAME 0.113u1]]
 ** [[MAME 0.113u2]]
 ** [[MAME 0.113u3]]
+** [[MAME 0.113u4]]
