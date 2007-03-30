@@ -1,5 +1,9 @@
 Return to the main [[Frequently Asked Questions]] page.
 ==Why do some games run so slowly on my system?==
+You are comparing apples and oranges.
+
+MAME emulates every function of the emulated CPU(s), video hardware, audio hardware, and anything else on the board (including potentially IDE or SCSI harddisks and CD-ROMs).  This is simply not something that can be done quickly in a high-quality fashion.
+
 ==How can I get games to run faster?==
 ==There are occasional speed problems.==
 ==Does MAME benefit from SMP (symmetric multiprocessing) / HT (Hyper-Threading) / dual cores?==
