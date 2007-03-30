@@ -4,6 +4,10 @@ Return to the main [[Frequently Asked Questions]] page.
 ==How can I get games to run faster?==
 ==There are occasional speed problems.==
 ==Does MAME benefit from SMP (symmetric multiprocessing) / HT (Hyper-Threading) / dual cores?==
-==Why is MAME so slow? These games ran at less than 10 MHz, and my CPU is 500 MHz!==
+==Why is MAME so slow? These games ran at less than 200 MHz, and my CPU is 2 GHz!==
+You are comparing apples and oranges.
+
+MAME emulates every function of the emulated CPU(s), video hardware, audio hardware, and anything else on the board (including potentially IDE or SCSI harddisks and CD-ROMs).  This is simply not something that can be done quickly in a high-quality fashion.
+
 ==Why don't the developers put more hacks in MAME?==
 ==Why does MAME become slower all the time?==
