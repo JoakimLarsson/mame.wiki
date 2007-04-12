@@ -1,7 +1,7 @@
-* '''Shooting Master''' - MCU protection, shares RAM, used in non-obvious ways, some gfx problems, system 1 driver could really do with big clean / rewrite anyway.
-
   General reminder, we're still looking for several System 16 games...  BULLET, Excite League, Charon??, 
   Super League, Last Survivor.  We REALLY need to find these before they die.
+
+* '''Shooting Master''' - MCU protection, shares RAM, used in non-obvious ways, some gfx problems, system 1 driver could really do with big clean / rewrite anyway.
 
 * '''STV . Decathlete''' - protection (reads gfx data via protection chip, descramble / decompress? scrambled registers..)
 * '''STV . Elandoree''' - protection, similar to above
