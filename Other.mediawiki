@@ -44,7 +44,7 @@
 
 * '''Super Real Mahjong pt 6.''' - Video hardware makes no sense at all, evolution of ST-0016??  No obvious tiles, or gfx data..
 
-* '''Tatakae! Big Fighter''' - usual Nichibutsu junk PLUS an extra 67805 MCU, probably needs trojans.
+* '''Tatakae! Big Fighter''' - usual weird Nichibutsu hardware plus an extra 8751 MCU.
 
 * '''Table Tennis Championship''' - V30 based, Banking issues, PIC for protection? or sound?
 
