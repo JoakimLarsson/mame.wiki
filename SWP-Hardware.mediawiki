@@ -44,7 +44,6 @@ Medium: ROM or 3.5" disk (WD37C65 controller)<br>
 * A Question of Sport
 * Brain Box
 * Brain Box 2
-* Inquizitor
 * Every Second Counts
 * Quizvaders
 * Treble Top
@@ -68,6 +67,14 @@ Medium: CD/HDD (SCSI)<br>
 * Telly Addicts
 * The Phraze that Pays
 * Top of the Pops
+
+===Viper===
+CPU: Z80<br>
+Video: Slipstream<br>
+Medium: 3.5" disk (WD1772 controller)<br>
+* Inquizitor
+
+This PCB is partnered with something else; Scorpion I perhaps?
 
 = JPM =
 ==="Give us a Break" hardware===
