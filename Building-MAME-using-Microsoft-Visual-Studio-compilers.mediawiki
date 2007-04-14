@@ -12,6 +12,7 @@ Here's how to make it work:
 # Switch to the directory where the root MAME makefile lives.
 # Delete any object files from previous builds using gcc: <code>rd /s obj</code>
 # Once you've done that, simply run: <code>mingw32-make MSVC_BUILD=1 DEBUG=1 SYMBOLS=1</code> and wait for it to complete (I suggest building with DEBUG=1 as that also disables optimizations and makes debugging much easier).
+#* (To build a 64-bit version, add <code>PTR64=1</code> to the end of your command line.)
 
 At this point, you should now have a mamed.exe that was built using Visual Studio tools. To debug it is very easy.
 
