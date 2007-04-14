@@ -92,8 +92,8 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * (done: 0.112u1) <strike>make util directory with corefile.c and all other utilities with light dependencies</strike>
 * (done: 0.113u2) <strike>push more options into the code to reduce OSD burden</strike>
 * (done: 0.113u2) <strike>change auto_bitmap to not use allocator</strike>
-* move cleanup tool into tools
-* move fronthlp.c into common code
+* (done: 0.114) <strike>move cleanup tool into tools</strike>
+* (done: 0.114u2) <strike>move fronthlp.c into common code</strike>
 
 ==Outputs==
 * (done: 0.112u2 by Bob Seidel) <strike>add pause notifications</strike>
