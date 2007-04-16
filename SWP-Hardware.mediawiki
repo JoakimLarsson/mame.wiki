@@ -71,10 +71,13 @@ Medium: CD/HDD (SCSI)<br>
 ===Viper===
 CPU: Z80<br>
 Video: Slipstream<br>
+Audio: Slipstream DSP/DAC<br>
 Medium: 3.5" disk (WD1772 controller)<br>
 * Inquizitor
 
 This PCB is partnered with something else; Scorpion I perhaps?
+
+Audio components and 4x2KB RAMs are not installed in later PCB revisions. It's highly likely the Slipstream DSP was never used as an audio generator.
 
 = JPM =
 ==="Give us a Break" hardware===
