@@ -50,7 +50,7 @@ He removed all the timing kludges from machine/konppc.c. GTI Club is kind of pla
 
 [[Aaron Giles]] added save state support to the Midway Y, T, X and Wolf Unit games. Added preliminary 64-bit disassembly support to i386dasm.c. Cleaned up internal interrupt handling in the TMS34010 core.  
 
-[[[Aaron Giles]] and [[couriersud]] added more accurate video timing to most of the Atari 68000-era games. 
+[[Aaron Giles]] and [[couriersud]] added more accurate video timing to most of the Atari 68000-era games.
 
 == Game Support ==
 '''Games added or promoted from GAME_NOT_WORKING status'''
