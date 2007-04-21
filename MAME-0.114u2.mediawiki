@@ -1,5 +1,5 @@
 == Release Date ==
-MAME 0.114u2 was released on 20 April 2007.
+MAME 0.114u2 was released on 19 April 2007.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
