@@ -1,0 +1,17 @@
+== Release Date ==
+MAME 0.106 was released on 13 May 2006.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] fixed vconv.exe so it doesn't use options that have been deprecated in MSVC 2005.
+
+* [[Ville Linde]] fixed a crash in the model3 games introduced by cleaning up empty ROM regions.
