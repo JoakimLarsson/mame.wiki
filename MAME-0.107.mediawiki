@@ -1,0 +1,69 @@
+== Release Date ==
+MAME 0.107 was released on 24 July 2006.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[David Haywood]]
+* [[f205v]]
+* [[gregf]]
+* [[Guru]]
+* [[Machone]]
+* [[Pierpaolo Prazzoli]]
+* [[quzz]]
+* [[Roberto Fresca]]
+* [[ShimaPong]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Ville Linde]] fixed keyboard inputs in the Taito Wolf driver.
+
+* [[Pierpaolo Prazzoli]] added tile flipx to tilemaps in yunsung16.c (bomb kick needs it) and changed the DIP switches used for protection to real DIP switches.
+
+* [[David Haywood]] fixed crash in the PGM driver.
+
+* [[Pierpaolo Prazzoli]] properly emulated the sprite overdraw effect in ninjakd2. Now you can see the "opening" effect and the previously 2 bugged levels are fixed. Converted the driver to use tilemaps as well.
+
+* [[Roberto Fresca]] sent in additional updates to the magicfly driver. Improved documentation and input port mapping. 
+
+* [[Aaron Giles]] fixed gamma and brightness ranges in the UI to match the limits from the command line.
+
+* [[Aaron Giles]] fixed the default flicker value to 0.
+
+* [[Aaron Giles]] fixed scrolling in the palette view.
+
+* [[Aaron Giles]] fixed assertion when the MAME window was minimized.
+
+* [[Aaron Giles]] fixed bug that prevented resizing of secondary windows.
+
+* [[Aaron Giles]] rewrote the Missile Command driver from schematics: 
+** CPU speed now correct (slows down for lower 32 scanlines)
+** proper frame rate and IRQ signal timing
+** service mode works on some sets, fails on others due to 6502 bug
+** accurate bitmap mapping and cycle counts for 3-bit accesses
+** using bitmap access PROM for bit mode writes
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/headons Head On (Sidam bootleg)]
+* [http://www.mameworld.net/maws/romset/supcrash Super Crash (bootleg of Head On)]
+* [http://www.mameworld.net/maws/romset/brdrlins Borderline (Sidam bootleg)]
+* [http://www.mameworld.net/maws/romset/lrescuem Lunar Rescue (Model Racing bootleg)]
+* [http://www.mameworld.net/maws/romset/agentx1 Agent X (prototype)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/ripribit Ripper Ribbit]
+* [http://www.mameworld.net/maws/romset/cfarm Chicken Farm]
+* [http://www.mameworld.net/maws/romset/cclown Crazzy Clownz]
+* [http://www.mameworld.net/maws/romset/sb2003 Super Bubble 2003]
+* [http://www.mameworld.net/maws/romset/legendoh Legend of Heroes]
+* [http://www.mameworld.net/maws/romset/hidctch3 Hidden Catch 3]
+* [http://www.mameworld.net/maws/romset/progolf Pro Golf]
+* [http://www.mameworld.net/maws/romset/mlanding Midnight Landing]
