@@ -395,9 +395,9 @@ The pages will essentially be wiki-ized versions of each version's whatsnew.txt,
 ** [[MAME 0.110u4]]
 ** [[MAME 0.110u5]]
 * [[MAME 0.111]]
+** [[MAME 0.111u1]]
 
 === 2007 ===
-** [[MAME 0.111u1]]
 ** [[MAME 0.111u2]]
 ** [[MAME 0.111u3]]
 ** [[MAME 0.111u4]]
