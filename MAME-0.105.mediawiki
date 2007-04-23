@@ -1,0 +1,26 @@
+== Release Date ==
+MAME 0.105 was released on 4 April 2006.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[David Haywood]]
+* [[f205v]]
+* [[zozo]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[zozo]] added the Dev 1.061 and early Japan bioses for ST-V.
+
+* [[f205v]] added sound to Jump Kids.
+
+* [[Brian Troha]] corrected DIP switches for Honey Doll and Cookie & Bipi 3. 
+
+* [[David Haywood]] made some progress on Little Robin.
+
+* [[Aaron Giles]] fixed a crash in System 16 games introduced in the last update.
