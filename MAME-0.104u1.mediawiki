@@ -1,0 +1,60 @@
+== Release Date ==
+MAME 0.104u1 was released on 9 February 2006.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Buddabing]]
+* [[El Condor]]
+* [[Juergen Buchmueller]]
+* [[Lawrence Gold]]
+* [[Mathis Rosenhauer]]
+* [[Nathan Woods]]
+* [[Pierpaolo Prazzoli]]
+* [[SilverFox]]
+* [[Stefan Lindberg]]
+* [[Tomasz Slanina]]
+* [[Tormod Tjaberg]]
+* [[Ville Linde]]
+* [[Zozo]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Juergen Buchmueller]] updated the old debugger recognize ~ prepended registers.
+
+* [[Lawrence Gold]] fixed the new makefiles to be more friendly to non-x86 builds.
+
+* [[Mathis Rosenhauer]] improved sound synchronization in Star Wars.
+
+* [[El Condor]] hooked up 16-segment writes to the bfm_adr2 driver.
+
+* [[Tomasz Slanina]] made more improvements to the darkmist driver. 
+
+* [[SilverFox]] fixed the default gun location for a number of lightgun games.
+
+* [[Nathan Woods]] altered the way MESS interacts with the core config system.
+
+* [[Buddabing]] added save state support to the T-11, Hu6280, and ADSP-21xx CPU cores.
+
+* [[Ville Linde]] updated the GTI Club driver:
+** Improved K001604 tilemap emulation
+** Very preliminary K001005 & K001006 3D graphics emulation
+** Added some more SHARC opcodes
+
+* [[Aaron Giles]] separated various Z80 peripherals (CTC, PIO) into separate modules. Added SIO module, hooked it up to NFL Football. Still no visible progress.
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/ikari3nr Ikari 3 (Normal Joystick)]
+* [http://www.mameworld.net/maws/romset/thnderxb Thunder Cross (Set 3)]
+* [http://www.mameworld.net/maws/romset/sharrir1 Space Harrier (8751 317-0063?)]
+* [http://www.mameworld.net/maws/romset/fort2b Fortress 2 Blue Arcade (ver 1.01)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/hangplt Hang Pilot]
