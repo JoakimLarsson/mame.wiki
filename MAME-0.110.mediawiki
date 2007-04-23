@@ -1,0 +1,33 @@
+== Release Date ==
+MAME 0.110 was released on 6 November 2006.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[Luigi30]]
+* [[Pierpaolo Prazzoli]]
+* [[smf]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[smf]] fixed auditting sets where all the roms in the clone are also in the parent.
+
+* [[Aaron Giles]] fixed assertions in 6809 and 6502 diassemblers caused by stricter checking introduced in u5. 
+
+* [[smf]] and [[Aaron Giles]] fixed a crash when resetting PSX games.
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/gt101c1 Trivia (Version 1.01C Alt questions 1)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/m075 M075 Poker (Version 16.03B)]
+* [http://www.mameworld.net/maws/romset/superbwl Super Bowl (Version 16.03B)]
+* [http://www.mameworld.net/maws/romset/smstrv Trivia (sms)]
