@@ -110,8 +110,7 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/outzonec Out Zone (set 4)]
 
 
-New games marked as GAME_NOT_WORKING
-------------------------------------
+'''New games marked as GAME_NOT_WORKING'''
 * [http://www.mameworld.net/maws/romset/gamshara Gamshara]
 * [http://www.mameworld.net/maws/romset/hotgm4ev Taisen Hot Gimmick 4 Ever (Japan)]
 * [http://www.mameworld.net/maws/romset/hotgmcki Taisen Hot Gimmick Integral (Japan)]
