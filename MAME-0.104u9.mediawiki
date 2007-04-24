@@ -1,0 +1,64 @@
+== Release Date ==
+MAME 0.104u9 was released on 2 April 2006.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Anonymous]]
+* [[Corrado Tomaselli]]
+* [[David Haywood]]
+* [[iq_132]]
+* [[Murray Melvin]]
+* [[Nathan Woods]]
+* [[smf]]
+* [[Stefan Lindberg]]
+* [[Tatsuyuki Satoh]]
+* [[Uncle Tom]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[iq_132]] added decryption of the kof2003 p3 ROM.
+
+* [[Nathan Woods]] changed the comment prefix in debugger command scripts from '#' to '//'.
+
+* [[smf]] and [[Aaron Giles]] fixed the makefile to allow command-line override of MAMEOS and TARGET variables.
+
+* [[Tatsuyuki Satoh]] fixed gsword, which was broken in an earlier update.
+
+* [[Nathan Woods]] cleaned up error logging so that it is callback driven, allowing more than one potential output source. Fixed the -oslog option in the Windows build.
+
+* [[Aaron Giles]] fixed the "do" command in the debugger.
+
+* [[Aaron Giles]] had to undo the use of timers to trigger save/restore of states. This leads to one less timer in the system, and hence will break the save states from previous versions. The current save state system is extremely sensitive to such changes, unfortunately. This will be addressed in a future version.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/josvolly Joshi Volleyball]
+* [http://www.mameworld.net/maws/romset/toppyrap Toppy & Rappy]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/torid2gg Toride II Adauchi Gaiden (German)]
+* [http://www.mameworld.net/maws/romset/rpatrolo River Patrol (Orca)]
+* [http://www.mameworld.net/maws/romset/gtstarba Get Star (bootleg, set 2)]
+* [http://www.mameworld.net/maws/romset/slapfiga Slap Fight (set 2)]
+* [http://www.mameworld.net/maws/romset/uopoko Puzzle Uo Poko (International)]
+* [http://www.mameworld.net/maws/romset/ffightua Final Fight (US 900613)]
+* [http://www.mameworld.net/maws/romset/kazan Ninja Kazan (World)]
+* [http://www.mameworld.net/maws/romset/eyeszac Eyes (Zaccaria)]
+* [http://www.mameworld.net/maws/romset/pdrifte Power Drift (World Set 2)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/stepstag Stepping Stage]
+* [http://www.mameworld.net/maws/romset/polystar Tobe! Polystars]
+* [http://www.mameworld.net/maws/romset/btltryst Battle Tryst]
+* [http://www.mameworld.net/maws/romset/heatof11 Heat of Eleven '98]
+* [http://www.mameworld.net/maws/romset/evilngt Evil Night]
+* [http://www.mameworld.net/maws/romset/sraly2dx Sega Rally 2 DX]
