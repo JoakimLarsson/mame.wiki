@@ -1,0 +1,69 @@
+== Release Date ==
+MAME 0.104u8 was released on 30 March 2006.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andre Hufschmidt]]
+* [[Arzeno Fabrice]]
+* [[Chris Law]]
+* [[Corrado Tomaselli]]
+* [[David Haywood]]
+* [[HIGHWAYMAN]]
+* [[Nathan Woods]]
+* [[Nicola Salmoria]]
+* [[Pierpaolo Prazzoli]]
+* [[Ryan Ahn]]
+* [[Takahiro Nogi]]
+* [[Tatsuyuki Satoh]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Takahiro Nogi]] fixed hyhoo which was broken in the last round of changes.
+
+* [[Tatsuyuki Satoh]] added emulation of the Alpha 8201/8301 MCU, and connected it to champbbj, champbb2, talbot, shougi, shougi2, and exctsccr.
+
+* [[Nathan Woods]] added cpunum_set_clock_period(), a variation of cpunum_set_clock() that takes subseconds_t, providing better granularity.
+
+* [[HIGHWAYMAN]], [[Nicola Salmoria]] and [[Pierpaolo Prazzoli]] fixed most of the remaining issues in Wink, though there is still some unemulated protection.
+
+* [[Andre Hufschmidt]] added save state support to the galaga.c and segaybd.c based games. Improved the "out of context" error message to indicate the source of the problem.
+
+* [[Aaron Giles]] moved logerror handling into the core. OSD ports should set options.logfile to a mame_file handle for the output file.
+
+* [[Aaron Giles]] and [[Chris Law]] fixed the second SN76496 on Congo Bongo to have the correct frequency.
+
+* [[Aaron Giles]] hooked up Sega Universal Sound Board to Pig Newton.
+
+* [[Aaron Giles]] added the -validate command to perform system-wide validation and exit with a proper errorcode.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/champbbj Champion Baseball (Japan set 1/2)]
+* [http://www.mameworld.net/maws/romset/champbb2 Champion Baseball II]
+* [http://www.mameworld.net/maws/romset/exctscc2 Exciting Soccer II]
+* [http://www.mameworld.net/maws/romset/shougi Shougi]
+* [http://www.mameworld.net/maws/romset/shougi2 Shougi 2]
+* [http://www.mameworld.net/maws/romset/talbot Talbot]
+* [http://www.mameworld.net/maws/romset/paradlx Paradise Deluxe]
+* [http://www.mameworld.net/maws/romset/shpeng Sea Hunter Penguin]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/starfght Star Fighter]
+* [http://www.mameworld.net/maws/romset/newsa News (set 2)]
+* [http://www.mameworld.net/maws/romset/raveraja Rave Racer (Rev. RV1, Japan)]
+* [http://www.mameworld.net/maws/romset/finlapjb Final Lap R (Rev B)]
+* [http://www.mameworld.net/maws/romset/orunners OutRunners (World)]
+* [http://www.mameworld.net/maws/romset/moobl Wild West C.O.W.-Boys of Moo Mesa (ver AA)]
+* [http://www.mameworld.net/maws/romset/slapfgtr Slap Fight (bootleg)]
+* [http://www.mameworld.net/maws/romset/dorunrca Do! Run Run (Do's Castle hardware, set 2)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/toppyrap Toppy & Rappy]
