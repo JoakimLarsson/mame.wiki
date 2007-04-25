@@ -54,14 +54,14 @@ He removed all the timing kludges from machine/konppc.c. GTI Club is kind of pla
 
 == Game Support ==
 '''Games added or promoted from GAME_NOT_WORKING status'''
-:* Quiz Olympic 
+:* [http://www.mameworld.net/maws/romset/quizo Quiz Olympic]
 
 '''Clones added'''
-:* Cameltry (World, YM2203 + M6295)
-:* Lightning Fighters (Asia)
-:* Street Fighter EX (EURO 961219)
-:* Tekken 3 (TET3/VER.A)
-:* Soul Calibur (SOC13/VER.B)
+:* [http://www.mameworld.net/maws/romset/camltrya Cameltry (World, YM2203 + M6295)]
+:* [http://www.mameworld.net/maws/romset/lgtnfgha Lightning Fighters (Asia)]
+:* [http://www.mameworld.net/maws/romset/sfex Street Fighter EX (EURO 961219)]
+:* [http://www.mameworld.net/maws/romset/tekken3b Tekken 3 (TET3/VER.A)]
+:* [http://www.mameworld.net/maws/romset/soulclbb Soul Calibur (SOC13/VER.B)]
 
 '''New games marked as GAME_NOT_WORKING'''
-:* Filetto (v1.05 901009)
+:* [http://www.mameworld.net/maws/romset/filetto Filetto (v1.05 901009)]
