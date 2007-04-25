@@ -1,0 +1,72 @@
+== Release Date ==
+MAME 0.109u1 was released on 6 October 2006.
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Corrado Tomaselli]]
+* [[David Haywood]]
+* [[El Condor]]
+* [[ElSemi]]
+* [[Guru]]
+* [[krick]]
+* [[Mamesick]]
+* [[Patrik Styrnell]]
+* [[Pierpaolo Prazzoli]]
+* [[Robert]]
+* [[robzia]]
+* [[stephh]]
+* [[Tomasz Slanina]]
+* [[Ville Linde]]
+* [[wolf676]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[wolf676]] made more findout.c/getrivia.c improvements:
+** added ticket dispenser to Trivia/Sexual Trivia
+** found last unknown dipswitch in Selection/Poker
+** added missing "Payout" button; payout hardware unknown 
+** added missing "Play / Raise" button and its lamp 9
+** added "Button 12 ?" to selection, function unknown
+** re-added PORT_IMPULSE(2) to poker games buttons because they do not like it if two or more buttons are held; trivia games still respond better without this
+** changed coin_lockout_global to coin_lockout_w(0) and coin_lockout_w(1) for 2 coin slots in selection; 
+** added missing lamps 11 (coin slot 2), 12 and 13 (unknown) to selection
+
+* [[El Condor]] fixed a crash in the MPU4 driver.
+
+* [[ElSemi]] hooked up the ARM ROM for kovsh, though it doesn't work yet.
+
+* [[Robert]] made some fixes for the 8080bw driver:
+** The correct samples are being used for lrescue, lrescuem, grescue, desterth 
+** Dipswitch corrections for superinv, invadrmr, sinvemag, spceking, spacewr3 
+** Remove extraneous beeping noise from indianbt
+
+* [[Corrado Tomaselli]] converted all the toaplan2.c games to mono since the PCBs are JAMMA without external stereo connectors.
+
+* [[David Haywood]] added bounds checking to the qsound driver.
+
+* [[Aaron Giles]] redesigned the OSD file I/O interfaces to be simpler and more straightforward. Also simplified the core's file I/O routines and included some functionality that was previously left to the OSD layer.
+
+* [[Aaron Giles]] rewrote unzip.c to return richer errors and generally behave better.
+
+* [[Aaron Giles]] rewrote audit.c to simplify the code and not rely on extraneous functions that were in the old file I/O system.
+
+* [[Aaron Giles]] simplified the 68000 core generation logic to just produce one file. Hopefully this will cure some of the build issues with the core.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/fiveside Five a Side Soccer]
+* [http://www.mameworld.net/maws/romset/ssf2ghw Super Street Fighter II - The New Challengers]
+* [http://www.mameworld.net/maws/romset/dynashot Dynamic Shooting]
+* [http://www.mameworld.net/maws/romset/dokidoki Doki Doki Penguin Land]
+* [http://www.mameworld.net/maws/romset/shootgal Shooting Gallery]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/edrandy0 The Cliffhanger - Edward Randy (World)]
+* [http://www.mameworld.net/maws/romset/ddrago3j Double Dragon 3 (Japan)]
+* [http://www.mameworld.net/maws/romset/twinbrta Twin Brats (set 2)]
