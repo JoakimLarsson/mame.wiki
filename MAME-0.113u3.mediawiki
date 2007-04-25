@@ -60,17 +60,40 @@ state support to tms32031.c and dmadac.c.
 [[Aaron Giles]] fixed glitches in neogeo driver introduced in last update.  He also added extensive (but still WIP) FD1094 debugging tools for help in brute force searching for keys.
 
 == Game Support ==
-'''Games added'''
-:* 7 Ordi
-:* Bestri
-:* Guitar Freaks 2nd Mix Ver 1.01
-:* Heuk Sua Bae Sa
-:* Koi Koi Part 2
-:* SD Fighter (Korea)
-
-'''Games promoted to working status'''
-:* [http://www.mameworld.net/maws/romset/blockgal Block Gal]
-:* [http://www.mameworld.net/maws/romset/fantzn2 Fantasy Zone 2]
-:* [http://www.mameworld.net/maws/romset/chinsan Ganbare Chinsan Ooshoubu (MC-8123A, 317-5012)]
-:* [http://www.mameworld.net/maws/romset/mastboy Master Boy]
+'''New games added or promoted from NOT_WORKING status'''
 :* [http://www.mameworld.net/maws/romset/opaopa Opa Opa]
+:* [http://www.mameworld.net/maws/romset/fantzn2 Fantasy Zone II]
+:* [http://www.mameworld.net/maws/romset/chinsan Ganbare Chinsan Ooshoubu]
+:* [http://www.mameworld.net/maws/romset/blockgal Block Gal]
+:* [http://www.mameworld.net/maws/romset/mastboy Master Boy]
+:* [http://www.mameworld.net/maws/romset/7ordi 7 Ordi]
+:* [http://www.mameworld.net/maws/romset/koikoi Koi Koi Part 2]
+:* [http://www.mameworld.net/maws/romset/lhba Heuk Sua Baek Sa]
+:* [http://www.mameworld.net/maws/romset/bestri Bestri]
+:* [http://www.mameworld.net/maws/romset/gtrfrk2m Guitar Freaks 2nd Mix Ver 1.01]
+:* [http://www.mameworld.net/maws/romset/sdfight SD Fighters (Korea)]
+
+'''New clones added'''
+:* [http://www.mameworld.net/maws/romset/funybubc Funny Bubble (In Chang Electronic Co)]
+:* [http://www.mameworld.net/maws/romset/twinadvk Twin Adventure (Korea)]
+:* [http://www.mameworld.net/maws/romset/onetwoe One + Two (earlier)]
+
+'''New games marked as GAME_NOT_WORKING'''
+:* [http://www.mameworld.net/maws/romset/sdwx Sheng Dan Wu Xian]
+:* [http://www.mameworld.net/maws/romset/sddz Super Dou Di Zhu]
+:* [http://www.mameworld.net/maws/romset/dbc Da Ban Cheng]
+:* [http://www.mameworld.net/maws/romset/ddz Dou Di Zhu]
+:* [http://www.mameworld.net/maws/romset/lhzb2 Mahjong Long Hu Zheng Ba 2]
+:* [http://www.mameworld.net/maws/romset/mgcs Mahjong Man Guan Cai Shen]
+:* [http://www.mameworld.net/maws/romset/slqz2 Mahjong Shuang Long Qiang Zhu 2]
+:* [http://www.mameworld.net/maws/romset/sdmg2 Mahjong Super Da Man Guan 2]
+:* [http://www.mameworld.net/maws/romset/tjsb Mahjong Tian Jiang Shen Bing]
+:* [http://www.mameworld.net/maws/romset/bigd2 Big D2]
+:* [http://www.mameworld.net/maws/romset/good Good (Korea)]
+:* [http://www.mameworld.net/maws/romset/lhzb3 Long Hu Zheng Ba 3]
+:* [http://www.mameworld.net/maws/romset/lhzb4 Long Hu Zheng Ba 4]
+:* [http://www.mameworld.net/maws/romset/klxyj Kuai Le Xi You Ji]
+:* [http://www.mameworld.net/maws/romset/mgfx Man Guan Fu Xing]
+:* [http://www.mameworld.net/maws/romset/wlstar Wonder League Star]
+:* [http://www.mameworld.net/maws/romset/dmx Dance Maniax]
+:* [http://www.mameworld.net/maws/romset/gtrfrk3m Guitar Freaks 3rd Mix]
