@@ -43,12 +43,12 @@ Someone added a skeleton driver for Dreamcast-based systems.
 
 == Game Support ==
 '''Games added or promoted from GAME_NOT_WORKING status'''
-:* Combat Hawk
-:* Koi Koi Shimasho 
-:* Hanafuda Hana Ginga 
-:* Mahjong The Mysterious Orient
-:* Mahjong The Mysterious Universe
-:* Mahjong Dunhuang
+:* [http://www.mameworld.net/maws/romset/combh Combat Hawk]
+:* [http://www.mameworld.net/maws/romset/koikois Koi Koi Shimasho]
+:* [http://www.mameworld.net/maws/romset/hginga Hanafuda Hana Ginga]
+:* [http://www.mameworld.net/maws/romset/mjmyornt Mahjong The Mysterious Orient]
+:* [http://www.mameworld.net/maws/romset/mjmyuniv Mahjong The Mysterious Universe]
+:* [http://www.mameworld.net/maws/romset/dunhuang Mahjong Dunhuang]
 
 '''Clones added'''
-:* Mahjong The Mysterious World (set 2)
+:* [http://www.mameworld.net/maws/romset/mjmywrld Mahjong The Mysterious World (set 2)]
