@@ -59,12 +59,12 @@ He also fixed crashes in some games using the SCSP. Additionally, he submitted s
 
 == Game Support ==
 '''Games added'''
-:* Wonder League Star (Korea)
-:* Spotty
+:* [http://www.mameworld.net/maws/romset/wlstar Wonder League Star (Korea)]
+:* [http://www.mameworld.net/maws/romset/spotty Spotty]
 
 '''Clones added'''
-:* Crazy Kong (galaxian)
-:* Super High Impact (prototype, rev 4.0)
+:* [http://www.mameworld.net/maws/romset/ckongg Crazy Kong (galaxian)]
+:* [http://www.mameworld.net/maws/romset/shimpap4 Super High Impact (prototype, rev 4.0)]
 
 '''Games promoted to working status'''
 :* [http://www.mameworld.net/maws/romset/astrass Astra SuperStars]
