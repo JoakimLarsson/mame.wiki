@@ -9,12 +9,12 @@ The known contributors for this version are, in alphabetical order:
 * [[Arzeno Fabrice]]
 * [[Brian Troha]]
 * [[Canim]]
+* [[Guru]]
 * [[Mariusz Wojcieszek]]
 * [[Mathis Rosenhauer]]
 * [[Nathan Woods]]
 * [[Roberto Fresca]]
 * [[ShimaPong]]
-* [[smf, Guru]]
 * [[smf]]
 * [[Stefan Lindberg]]
 * [[Tomasz Slanina]]
@@ -22,7 +22,6 @@ The known contributors for this version are, in alphabetical order:
 * [[Ville Linde]]
 * [[Wilbert Pol]]
 * [[wolf676]]
-
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
