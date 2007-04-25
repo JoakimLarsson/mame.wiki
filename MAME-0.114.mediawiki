@@ -46,10 +46,10 @@ The known contributors for this version are, in alphabetical order:
 
 == Game Support ==
 '''Games promoted from GAME_NOT_WORKING status'''
-:* Virtua Racing
+:* [http://www.mameworld.net/maws/romset/vr Virtua Racing]
 
 '''Clones added'''
-:* Air Attack (set 2)
+:* [http://www.mameworld.net/maws/romset/airattca Air Attack (set 2)]
 
 '''New games marked as GAME_NOT_WORKING'''
-:* Wonder League '96 (Korea)
+:* [http://www.mameworld.net/maws/romset/wondl96 Wonder League '96 (Korea)]
