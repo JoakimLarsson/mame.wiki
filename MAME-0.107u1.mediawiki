@@ -15,6 +15,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Mathis Rosenhauer]]
 * [[Minuous]]
 * [[Pierpaolo Prazzoli]]
+* [[Roberto Fresca]]
 * [[ShimaPong]]
 * [[Ville Linde]]
 
@@ -26,7 +27,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Pierpaolo Prazzoli]] added what seems to be a proper fix for the background transparency flag that was needed by champbwl to show the green background.
 
-* [[Robert Fresca]] updated the MagicFly driver:
+* [[Roberto Fresca]] updated the MagicFly driver:
 ** Figured out the MC6845 (mapped at $0800-$0801)
 ** Fixed the screen size based on MC6845 registers.
 ** Fixed the visible area based on MC6845 registers.
