@@ -1,16 +1,29 @@
-* Rewrite the vp906iii driver. 
+* <s>Rewrite the vp906iii driver.</s> 
 * <s>Emulate protection in Magic Fly ([[P&A Games]])</s>.
 * <s>Emulate protection in 7 e Mezzo ([[Unknown]])</s>.
 * Hook the inputs properly in pmpoker.c games.
 * Rewrite the ltcasino driver.
 
 
-== Details ==
+== Details / Status ==
 
 '''Rewrite the vp906iii driver:'''
 
-Analyze the vp906iii program ROMs to fix all wrong aspects of emulation.
-  
+* Almost Done (in progress).
+** Rearranged GFX in two different banks.
+** Decoded GFX properly.
+** Rewrote the memory map based on program ROMs analysis.
+** Hooked two SY6520/6280 (M6821) PIAs for I/O.
+** Hooked the SY6545 (6845) CRT controller.
+** Fixed size for screen total and visible area based on SY6545 CRTC registers.
+** Added partial inputs through PIAs.
+** Added proper sound through AY8910 (mapped at $0840-$0841).
+** Fixed AY8910 volume.
+** Proper colors through color PROM decode.
+** Demuxed inputs (thanks to Dox that pointed me in the right direction!)
+** Added some game-protection workaround.
+** Added technical notes. 
+
 
 '''Emulate protection in Magic Fly ([[P&A Games]]):'''
 
