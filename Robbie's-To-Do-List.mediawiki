@@ -7,7 +7,7 @@
 
 == Details / Status ==
 
-'''Rewrite the vp906iii driver:'''
+'''<s>Rewrite the vp906iii driver:</s>'''
 
 * Almost Done (in progress).
 ** Rearranged GFX in two different banks.
@@ -25,14 +25,14 @@
 ** Added technical notes. 
 
 
-'''Emulate protection in Magic Fly ([[P&A Games]]):'''
+'''<s>Emulate protection in Magic Fly ([[P&A Games]]):</s>'''
 
-Added proper emulation to the game protection that allow boot the game without patchs/hacks.
+* Added proper emulation to the game protection that allow boot the game without patchs/hacks.
 
 
-'''Emulate protection in 7 e Mezzo ([[Unknown]]):'''
+'''<s>Emulate protection in 7 e Mezzo ([[Unknown]]):</s>'''
 
-Added proper emulation to the game protection that allow boot the game without patchs/hacks.
+* Added proper emulation to the game protection that allow boot the game without patchs/hacks.
 
 
 '''Hook the inputs properly in pmpoker.c games:'''
