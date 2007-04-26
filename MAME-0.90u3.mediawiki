@@ -1,5 +1,5 @@
 == Release Date ==
-MAME 0.90u2 was released on 12 January 2005.
+MAME 0.90u3 was released on 18 January 2005.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
