@@ -1,0 +1,53 @@
+== Release Date ==
+MAME 0.93u2 was released on 3 March 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andreas Thorsén]]
+* [[Bladerunner]]
+* [[Derrick Renaud]]
+* [[Flatliner]]
+* [[Lawrence Gold]]
+* [[MAN]]
+* [[Nathan Woods]]
+* [[Nicola Salmoria]]
+* [[Pierpaolo Prazzoli]]
+* [[Razoola]]
+* [[smf]]
+* [[The Sheep]]
+* [[Tormod]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[smf]] added m48t58 / m48t58y emulation, used by hornet and others. hooked up in slapshot / operation wolf 3 / itech32.
+
+* [[Nathan Woods]] added a MESS specific usrintrf patch
+
+* [[Derrick Renaud]] fixed -wavwrite
+
+* [[Lawrence Gold]] fixed linker warnings in 0.93
+
+* [[Nicola Salmoria]] fixed DIP switches in Exzisus
+
+* [[Nicola Salmoria]] fixed Return of Invaders Life display
+
+* [[Nicola Salmoria]] added DIP switches + Description fixes in Great Swordsman
+
+* [[Nicola Salmoria]] fixed sound in Opeartion Wolf
+
+* [[Nicola Salmoria]] fixed the 2 player game in Super Qix
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/puzzloop PuzzLoop 2]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/rdft2a2 Additional SPI sets]
+* [http://www.mameworld.net/maws/romset/ringkinw Ring King (Woodplace version)]
+* [http://www.mameworld.net/maws/romset/pitfight Pit Fighter (version 5)]
