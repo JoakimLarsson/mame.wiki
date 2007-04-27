@@ -1,0 +1,45 @@
+== Release Date ==
+MAME 0.94 was released on 6 March 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Alex Eddy]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Ville Linde]] updated the SPI driver:
+** preliminary sprite Alpha (no tilemap alpha)
+** added sprite / tilemap DMA
+** proper RTC emulation
+
+* [[Aaron Giles]] removed SAMPLES support from sndhrdw/galaxian.c
+
+* [[Aaron Giles]] removed extraneous clipping when passing streams from one output to the next input
+
+* [[Aaron Giles]] added macros for ROM_REGION64_LE and ROM_REGION64_BE
+
+* [[Aaron Giles]] updated SegaPCM so it now does stream_update on reads/writes for slightly better accuracy
+
+* [[Aaron Giles]] fixed a System24 crash due to sound update
+
+* [[Alex Eddy]] fixed ADSP2100 for big endian systems
+
+* [[Aaron Giles]] fixed a Star Force crash
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/gforce2 Galaxy Force 2]
+* [http://www.mameworld.net/maws/romset/pdrift Power Drift]
+* [http://www.mameworld.net/maws/romset/strkfgtr Strike Fighter]
+* [http://www.mameworld.net/maws/romset/rchase Rail Chase]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/mkyawdim Mortal Kombat (Yawdim bootleg)]
