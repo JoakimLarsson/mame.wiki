@@ -14,7 +14,7 @@ The known contributors for this version are, in alphabetical order:
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
-* [Nicola Salmoria] updated the Taito L driver:
+* [[Nicola Salmoria]] updated the Taito L driver:
 ** Changed interrupt handling, this fixes test mode in Plotting
 ** Fixed champwr msm5205 playback, including volume.
 
