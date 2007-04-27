@@ -1,0 +1,56 @@
+== Release Date ==
+MAME 0.94u4 was released on 18 March 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[BUT]]
+* [[Chack'n]]
+* [[David Haywood]]
+* [[Manuel Assoni]]
+* [[Nicola Salmoria]]
+* [[Pierpaolo Prazzoli]]
+* [[ShimaPong]]
+* [[smf]]
+* [[Tomasz Slanina]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[BUT]] fixed a crash with games using FM sound chips when you load state
+
+* [[Nicola Salmoria]] changed the FD1094 state change behavior slightly to keep Gain Ground happy
+
+* [[Nicola Salmoria]] improved the NMK004 simulation and prevented hang in Black Heart
+
+* [[Pierpaolo Prazzoli]] fixed some sprite colours in playmark.c
+
+* [[smf]] hooked up guns in Deadeye for when it works
+
+* [[Ville Linde]] fixed a memory dumping problem in the debugger at very high addresses
+
+* [[smf]] fixed bugs in PSX texture window (pitch in libero grande & playfield in aquarush)
+
+* [[ShimaPong]] fixed Pengo ROM loading
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/buccanra Buccaneers]
+* [http://www.mameworld.net/maws/romset/calorie Calorie Kun vs Moguranian]
+* [http://www.mameworld.net/maws/romset/gground Gain Ground]
+* [http://www.mameworld.net/maws/romset/lbgrande Libero Grande]
+* [http://www.mameworld.net/maws/romset/pipeline Pipeline]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/crzrallg Crazy Rally (Gecas license)]
+* [http://www.mameworld.net/maws/romset/passshtj Passing Shot (Japan, FD1094 317-0070)]
+* [http://www.mameworld.net/maws/romset/wb34 Wonder Boy III (Japan, FD1094 317-0087)]
+* [http://www.mameworld.net/maws/romset/tekkena Tekken (TE2/VERC)]
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/snapper Snapper]
