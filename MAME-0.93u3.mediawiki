@@ -1,0 +1,26 @@
+== Release Date ==
+MAME 0.93u3 was released on 4 March 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Corrado Tomaselli]]
+* [[David Haywood]]
+* [[Mame Italia Forum]]
+* [[Nicola Salmoria]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [Nicola Salmoria] updated the Taito L driver:
+** Changed interrupt handling, this fixes test mode in Plotting
+** Fixed champwr msm5205 playback, including volume.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/twinkle Twinkle]
+* [http://www.mameworld.net/maws/romset/moremore More More]
+* [http://www.mameworld.net/maws/romset/3in1semi XESS - The New Revolution (SemiCom 3-in-1)]
