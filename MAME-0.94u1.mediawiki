@@ -1,0 +1,64 @@
+== Release Date ==
+MAME 0.94u1 was released on 7 March 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Atari Ace]]
+* [[David Haywood]]
+* [[David Rolfe]]
+* [[Derrick Renaud]]
+* [[Logiqx]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[smf]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] fixed the itech32 driver, the previous 64-bit fix caused graphical problems both should be fixed now.
+
+* [[Aaron Giles]] fixed the '3 speaker problem' with Qsound.
+
+* [[Aaron Giles]] fixed 'deadang' crashing
+
+* [[Aaron Giles]] fixed games using the 5110 which refused to start (bagman, cvs driver etc.)
+
+* [[Aaron Giles]] fixed misc sound issues:
+** fixed initialization order problem in niyanpai
+** removed unused filters in othunder
+** fixed initialization order problem in rungun
+** prevented setting negative timers to fix stkclmns crash
+** fixed triplfun by making sure the X1-010 chip is present before trying to reset it
+** sound in outrun
+
+* [[Atari Ace]] fixed cheat.c typo + other
+
+* [[Aaron Giles]] attempted to fix batrider crash
+
+* [[smf]] made some Intel Flash improvements
+
+* [[Aaron Giles]] fixed the Laser Ghost title screen
+
+* [[Derrick Renaud]] added some discrete sound updates
+
+* [[R. Belmont]] started cleaning up konamigx driver
+
+* [[smf]] fixed the auto_malloc compiler warning with DOS tools
+
+* [[Logiqx]] updated the XML output
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/excelsr Excelsior]
+* [http://www.mameworld.net/maws/romset/starfir2 Star Fire 2]
+* [http://www.mameworld.net/maws/romset/tecmowcm Tecmo World Cup Millenium]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/calorie Calorie Kun]
+* [http://www.mameworld.net/maws/romset/pipeline Pipeline]
