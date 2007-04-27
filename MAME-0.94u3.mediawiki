@@ -1,0 +1,24 @@
+== Release Date ==
+MAME 0.94u3 was released on 15 March 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Atari Ace]]
+* [[Fabrice Arzeno]]
+* [[Nathan Woods]]
+* [[Tormod Tjaberg]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Atari Ace]] made some compiler fixes
+* [[Nathan Woods]] fixed some misc issues
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/bublbobl Bubble Bobble (newer set)]
+* [http://www.mameworld.net/maws/romset/puyo Puyo Puyo (World)]
