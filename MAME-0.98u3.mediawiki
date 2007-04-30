@@ -19,8 +19,8 @@ The known contributors for this version are, in alphabetical order:
 * [[R. Belmont]]
 * [[Roman Scherzer]]
 * [[smf]]
+* [[Ville Linde]]
 * [[Weisse Eins]]
-
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
