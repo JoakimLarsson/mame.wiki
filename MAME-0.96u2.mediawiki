@@ -1,0 +1,100 @@
+== Release Date ==
+MAME 0.96u2 was released on 16 May 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[Bryan McPhail]]
+* [[Corrado Tomaselli]]
+* [[Curt Coder]]
+* [[David Haywood]]
+* [[David Widel]]
+* [[Nathan Woods]]
+* [[Nicola Salmoria]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[Sonikos]]
+* [[Ville Linde]]
+* [[Yasuhiro Ogawa]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] added the ability to specify internal read/write handlers for CPUs so that the new debugger can view internal RAM. Hooked this up for the TMS32025 core.
+
+* [[Aaron Giles]] fixed window mode 1 in the TMS34010 core, as well as bugs that prevented misaligned stack accesses from working and a bug that didn't force the PC to be 16-bit aligned.
+
+* [[Aaron Giles]] fixed a bug in MAC instructions in the TMS32025 core. Also fixed cycle counting problems that led to inaccurate internal timers.
+
+* [[Pierpaolo Prazzoli]] fixed end-of-sprite list and flip screen in Hollywood Action.
+
+* [[Pierpaolo Prazzoli]] fixed colors in New Sinbad 7.
+
+* [[Nicola Salmoria]] made several Taito SJ sprite fixes:
+** Fixed sprite priorites. This fixes several priority issues in Tin Star, Elevator Action, High Way Race, and the car wrapping around in Elevator Action at the end of a level.
+** Added sprite clipping at the sides of the screen. This was verified to happen on the real board, and it affects bullets wrapping around in Elevator Action. I'm only 99% sure that the clipping is correct this way :)
+** Fixed sprite hardware collision detection. This fixes the last round in Pirate Pete, bonuses in Alpine Ski, end of level 1 in Water Ski.
+
+* [[Yasuhiro Ogawa]] fixed DIP switches in Rohga.
+
+* [[Bryan McPhail]] made several Volfied fixes:
+** Fixed visible area.
+** Fixed rom names.
+** Improved c-chip simulation - accurate timing and correct colour data for all levels.
+
+* [[Curt Coder]] added the ability to clear an input configure via the delete key.
+
+* [[Nicola Salmoria]] added cocktail flip support to the Qix driver.
+
+* [[Pierpaolo Prazzoli, David Haywood]] fixed graphics in Hyper Crash.
+
+* [[Nathan Woods]] rewrote the 8255 PPI mode 2 support, and hooked 8255 to buckrog properly.
+
+* [[R. Belmont]] and [[Ville Linde]] fixed a number of bugs and added support for more SCSI commands and modes.
+
+* [[Pierpaolo Prazzoli]] hooked up the MSM5205 to Goal! '92 and to Euro League (bootleg), but it doesn't sound too good yet.
+
+* [[Nicola Salmoria]] cleaned up the decryption in the Epos games.
+
+* [[Sonikos]] changed xday2 to use default namcona1 joystick inputs. With those, if you wait the initial test to finish, you can play it.
+
+* [[Pierpaolo Prazzoli]] fixed the L button in mj4simai which was missing.
+
+* [[Pierpaolo Prazzoli]] added support for Single monitor Playchoice 10 BIOS. Since the core doesn't allow you to change aspect ratio or remove dual monitor flag at run-time, the game always runs in the upper part of the screen. 
+
+* [[Nathan Woods]] added a -debugscript command line parameter that invokes a debugger script on startup
+
+* [[Nathan Woods]] modified the MIPS DRC core to disable optimizations when mame_debug is on. This makes it easier to run comparative traces when running both with and without MIPS DRC enabled.
+
+* [[Nicola Salmoria]] simplified the decryption code in the sun8 driver, and made some improvements to the Brick Zone main set.
+
+* [[Nathan Woods]] patched the non-DRC PPC core to compile properly when not all PPC cores (403, 602, 603) are enabled. Implemented fcmpo instruction.
+
+* [[Aaron Giles]] swapped the On Screen Display and Config Menu items so that accidental key configuration changes don't kill your ability to get to the menu by default.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/coolpool Cool Pool]
+* [http://www.mameworld.net/maws/romset/9ballsht 9 Ball Shootout]
+* [http://www.mameworld.net/maws/romset/hotmind Hot Mind]
+* [http://www.mameworld.net/maws/romset/hcrash Hyper Crash]
+* [http://www.mameworld.net/maws/romset/mchampda Multi Champ Deluxe]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/yellowcb Yellow Cab (bootleg)]
+* [http://www.mameworld.net/maws/romset/atompunk Atomic Punk (US)]
+* [http://www.mameworld.net/maws/romset/gaiapols Gaiapolis (US)]
+* [http://www.mameworld.net/maws/romset/rockraga Rock 'n Rage (Prototype?)]
+* [http://www.mameworld.net/maws/romset/cosmicm2 Cosmic Monsters 2]
+* [http://www.mameworld.net/maws/romset/vmetaln Varia Metal (New Ways Trading Co.)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/revenger Revenger]
+* [http://www.mameworld.net/maws/romset/gdfs Mobile Suit Gundam Final Shooting]
