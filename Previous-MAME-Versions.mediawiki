@@ -299,6 +299,7 @@ The pages will essentially be wiki-ized versions of each version's whatsnew.txt,
 ** [[MAME 0.97u2]]
 ** [[MAME 0.97u3]]
 ** [[MAME 0.97u4]]
+** [[MAME 0.97u5]]
 * [[MAME 0.98]]
 ** [[MAME 0.98u1]]
 ** [[MAME 0.98u2]]
