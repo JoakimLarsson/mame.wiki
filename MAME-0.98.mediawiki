@@ -1,0 +1,6 @@
+== Release Date ==
+MAME 0.98 was released on 10 July 2005.
+
+
+== Specific Contributions ==
+According to the whatsnew, this release contained nothing significant to report.
