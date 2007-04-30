@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.102 was released on 14 November 2005.
-
+MAME 0.103 was released on 29 December 2005.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
