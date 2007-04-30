@@ -1,0 +1,79 @@
+== Release Date ==
+MAME 0.95u1 was released on 1 April March 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Angelo Salese]]
+* [[Barry Rodewald]]
+* [[Brian Troha]]
+* [[Bryan McPhail]]
+* [[Charles MacDonald]]
+* [[David Haywood]]
+* [[ElSemi]]
+* [[Lawrence Gold]]
+* [[Nathan Woods]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Pierpaolo Prazzoli]]
+* [[Sebastien Chevalier]]
+* [[smf]]
+* [[Sonikos]]
+* [[tirino73]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Brian Troha]] made Irem M92 dip corrections
+
+* [[Bryan McPhail]] committed patches to fix compile errors with VC
+
+* [[Lawrence Gold]] fixed some linker warnings
+
+* [[Nathan Woods]] updated misc drivers:
+** Fixed 6309 SEXW instruction
+** Adding a MESS specific option to FILETYPE_SCREENSHOT
+
+* [[Pierpaolo Prazzoli]] updated the Best League driver:
+** Fixed tilemaps and sprites offsets
+** Fixed visible area
+** Fixed dip-switches
+** Added oki banking
+** Added sprites wraparound
+** Added sprites color masking 
+
+* [[Sonikos]] fixed SemiCom dipswitches
+
+* [[Pierpaolo Prazzoli]] updated the Excelsior driver:
+** Fixed sprites priorities
+** Added bitmap size switch (100% or 50%)
+
+* [[Barry Rodewald]] fixed some Megaplay DIPs.
+
+* [[Sebastien Chevalier]] fixed v60 DIVFS opcodes
+
+* [[smf]] updated the Flash support:
+** Implemented state saving for flash chips.
+** Fixed block erase on 16bit flash chips.
+** Increased maximum number of flash chips.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/crkdown Crackdown]
+* [http://www.mameworld.net/maws/romset/mp_soni2 Sonic the Hedgehog 2 (Megaplay)]
+* [http://www.mameworld.net/maws/romset/photoy2k Photo Y2k]
+* [http://www.mameworld.net/maws/romset/mjzoomin Mahjong Channel Zoom In]
+* [http://www.mameworld.net/maws/romset/kakumei Mahjong Kakumei]
+* [http://www.mameworld.net/maws/romset/kakumei2 Mahjong Kakumei 2 - Princess League]
+* [http://www.mameworld.net/maws/romset/suchipi Idol Janshi Su-Chi-Pie Special]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/pbactio3 Pinball Action (set 3, encrypted)]
+* [http://www.mameworld.net/maws/romset/tekken3c Tekken 3 (TET2/VER.A)]
+* [http://www.mameworld.net/maws/romset/ehrgeiza Ehrgeiz (EG2/VER.A)]
+* [http://www.mameworld.net/maws/romset/souledga Soul Edge Ver. II (SO3/VER.C)]
+* [http://www.mameworld.net/maws/romset/redhawkb Red Hawk (bootleg)]
