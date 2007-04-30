@@ -1,0 +1,114 @@
+== Release Date ==
+MAME 0.102 was released on 14 November 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brad Oliver]]
+* [[Brian Troha]]
+* [[Bryan McPhail]]
+* [[David Haywood]]
+* [[Guru]]
+* [[Hans Andersson]]
+* [[hoot development team]]
+* [[Lawrence Gold]]
+* [[Mame Italia]]
+* [[Mariusz Wojcieszek]]
+* [[Nathan Woods]]
+* [[Nicola Salmoria]]
+* [[Oliver Stoneberg]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[Stefan Jokisch]]
+* [[Stefan Lindberg]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[R. Belmont]] completely rewrote machine/stvcd.c and .h. There's a lot less there now, but what's there is more understandable and works much better.
+
+* [[hoot development team]] made some RF5C400 improvements.
+
+* [[David Haywood]] cleaned up/reorganized some of the messy Neo Geo code. Separated out bootleg-specific hacks into additional files.
+
+* [[Oliver Stoneberg]] replaced a few stray exit() calls with osd_die().
+
+* [[Pierpaolo Prazzoli]] fixed layer 1 colors in Blandia.
+
+* [[David Haywood]] corrected interrupt timing in wwfstar driver.
+
+* [[Lawrence Gold]] fixed chdman to support 64-bit file sizes on some *nix platforms.
+
+* [[Mariusz Wojcieszek]] committed more ST-V updates:
+** added idle loop skipping for rsgun
+** added RBG caching
+** added RBG "two screens" mode
+** added Critter Crusher (not working due to missing inputs)
+** fixed several bugs introduced recently with all the other changes
+
+* [[Nathan Woods]] changed the i286 core to use the same INPUT_LINE_A20 that the i386 core uses.
+
+* [[David Haywood]] added partial updates and boosted the interleave in the ddragon driver.
+
+* [[R. Belmont]] added cdrom_get_track_length() to cdrom.c.
+
+* [[Nathan Woods]] added an atexit handler to ensure trace files are closed in the debugger in the event of an early exit.
+
+* [[Stefan Jokisch]] merged the Sprint 4/Ultra Tank drivers and made the following fixes:
+** Ultra Tank:
+*** hardware collision detection (computer is now able to manoeuvre around barriers)
+*** sprite fixes (invisble tank option works, tank explosion sequence)
+*** playfield fixes (text colors are different)
+*** watchdog and coin lockout added
+*** sync and color proms added
+*** motor sound fix (previously this was hooked up to the wrong address)
+*** misc internal fixes like cpu speed, RAM size etc
+** Sprint 4:
+*** sound support (inherited from Ultra Tank)
+*** watchdog added
+
+* [[Hans Andersson]] fixed a bug in the Grand Champion fog effect.
+
+* [[Stefan Jokisch]] fixed Triple Hunt and several older Atari games to use RAM mirroring for zero page memory.
+
+* [[Brad Oliver]] fixed several endian issues with the SE3208 core and the Crystal System driver.
+
+* [[Aaron Giles]] got the DCS-3 sound system working for Road Burners.
+
+* [[Aaron Giles]] did some cleanup in the ADSP-21xx core to support program memory more correctly and support execution from multiple banks.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/madball Mad Ball]
+* [http://www.mameworld.net/maws/romset/supmodel Super Model]
+* [http://www.mameworld.net/maws/romset/garogun Garogun Seroyang (Korea)]
+* [http://www.mameworld.net/maws/romset/semibase MuHanSeungBu (SemiCom Baseball)]
+* [http://www.mameworld.net/maws/romset/usg182 Games V18.2]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/puzlbang Puzzle Bang Bang]
+* [http://www.mameworld.net/maws/romset/swcourt Super World Court (World)]
+* [http://www.mameworld.net/maws/romset/outzoneb Out Zone (set 3)]
+* [http://www.mameworld.net/maws/romset/mv4in1 Mini Vegas 4in1]
+* [http://www.mameworld.net/maws/romset/crzrally Crazy Rally (set 2)]
+* [http://www.mameworld.net/maws/romset/powerins Gouketsuji Ichizoku (Japan)]
+* [http://www.mameworld.net/maws/romset/dynduke Dynamite Duke (Japan)]
+* [http://www.mameworld.net/maws/romset/dbldyn The Double Dynamites (Japan)]
+* [http://www.mameworld.net/maws/romset/passshta Passing Shot (World, 4 Players, FD1094 317-0074)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/martmast Martial Masters]
+* [http://www.mameworld.net/maws/romset/dmnfrnt Demon Front]
+* [http://www.mameworld.net/maws/romset/canvas Canvas Croquis]
+* [http://www.mameworld.net/maws/romset/go2000 Go 2000]
+* [http://www.mameworld.net/maws/romset/gekisou Gekisou (Japan)]
+* [http://www.mameworld.net/maws/romset/critcrsh Critter Crusher]
+* [http://www.mameworld.net/maws/romset/cardline Card Line]
+* [http://www.mameworld.net/maws/romset/shuttlei Shuttle Invader]
