@@ -1,0 +1,95 @@
+== Release Date ==
+MAME 0.95 was released on 28 March 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Angelo Salese]]
+* [[Brian Troha]]
+* [[Chris Hardy]]
+* [[Corrado Tomaselli]]
+* [[Frank Palazzolo]]
+* [[Guru]]
+* [[Joe Magiera]]
+* [[Nathan Woods]]
+* [[Nicola Salmoria]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[Razoola]]
+* [[Thorwak]]
+* [[Tom Girardot]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* Changes from [[Aaron Giles]]
+** Sound rewrite crash fixes:
+*** fixed crash in garyoret
+*** fixed crash in system18.c bootlegs
+*** fixed crash in konamigt
+*** fixed crash in scion
+*** fixed crash in double dribble
+*** fixed crash in iron horse
+** CPUs tagged as audio CPUs are no longer disabled when sound is turned off.
+
+* Changes from [[Nicola Salmoria]]
+** Sega Updates
+*** decrypted and added aurailj. the program roms are bad however so it doesn't work
+*** the Altered Beast sets were a mess. Some of them were using the wrong  version of the gfx ROMs (that's why they had to be loaded in a strange way) Should be correct now.
+*** bayrout1 is the us version not world
+*** wally1 is revision B
+*** added a few keys with NO_DUMP
+*** more fixes to descriptions and ROM names
+
+* Changes from [[Pierpaolo Prazzoli]]
+** added sound to Excelsior
+** fixed title screen glitch in Super Slam
+** fixed sprite bug in Buccaneers
+** fixed crash in new Bull Fighter set
+** added proper PROM decoding for Ring King (Woodplace license)
+** fixed cocktail mode in Calorie Kun
+** fixed ufosensi093u3gra and ufosensi093gre
+
+* Changes from [[R. Belmont]]
+** Moved actual CD-ROM and harddisk device emulation out of am53cf96.c to new scsicd.c and scsihd.c files.
+** AM53cf96.c is now fully configurable: you can have any combination of up to 7 CD-ROMs and/or harddisks attached to the emulated SCSI bus and specify what each one's SCSI ID is.
+** CD-ROM emulation expanded to support more SCSI commands and bugfix some existing ones.
+** Changed konamigv and konamigq drivers to support the new 53cf96 configuration system.
+** Added -extractcd to convert CHD-CDs back into CDRDAO .bin/.toc images.
+
+* [[Angelo Salese]] improvements to Best League
+
+* [[Brian Troha]] corrected XX mission dips
+
+* [[Chris Hardy]] verified the Simpsons sound chip frequency against real board
+
+* [[Thorwak]] added 24-bit cheat finding support.
+
+* [[Nathan Woods]] did a MESS specific sndintrf update
+
+* [[Corrado Tomaselli]] fixed Buccaneers sound frequency
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/demndrgn Demons & Dragons (prototype)]
+* [http://www.mameworld.net/maws/romset/ghoshunt Ghost Hunter]
+* [http://www.mameworld.net/maws/romset/tutstomb Tut's Tomb]
+* [http://www.mameworld.net/maws/romset/mp_sor2 MegaPlay: Streets of Rage 2]
+* [http://www.mameworld.net/maws/romset/mp_sor2 MegaPlay: Biohazard Battle]
+* [http://www.mameworld.net/maws/romset/nagano98 Nagano Winter Olympics '98 (GX720 EAA)]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/hexpool Hex Pool]
+* [http://www.mameworld.net/maws/romset/hookj Hook (Japan)]
+* [http://www.mameworld.net/maws/romset/puzlclub Puzzle Club (set 2)]
+* [http://www.mameworld.net/maws/romset/bigkong Big Kong]
+* [http://www.mameworld.net/maws/romset/ssrdradd Sunset Riders (Ver ADD)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/pbactio3 Pinball Action (set 3, encrypted?)]
