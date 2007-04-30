@@ -1,0 +1,60 @@
+== Release Date ==
+MAME 0.95u6 was released on 25 April 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[B.S.Ruggeri]]
+* [[Brad Oliver]]
+* [[Bryan McPhail]]
+* [[Corrado Tomaselli]]
+* [[David Haywood]]
+* [[Nathan Woods]]
+* [[Pierpaolo Prazzoli]]
+* [[Quench]]
+* [[Sonikos]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Brad Oliver]] improved an auditing error reporting internally.
+
+* [[B.S.Ruggeri]] fixed inputs in several System 18/24 games and added some new standard strings.
+
+* [[Aaron Giles]] updated the Exterminator driver, implementing full memory map, removing speed hacks, and fixing sound issues.
+
+* [[Quench]] added the new ES8712 sound core, and hooked up sound in Varia Metal.
+
+* [[Sonikos]] fixed DIP switches in hachamf and tdragon.
+
+* [[Nathan Woods]] fixed the debugger to close all trace files when quitting.
+
+* [[Sonikos]] fixed the OKI frequency in DJ Boy.
+
+* [[Sonikos]] fixed DIP switches in flytiger.
+
+* [[Pierpaolo Prazzoli]] fixed background after 3rd stage in Shocking.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/chokchok Choky! Choky!]
+* [http://www.mameworld.net/maws/romset/actionhw Hollywood Action]
+* [http://www.mameworld.net/maws/romset/dietgo Diet Go Go]
+* [http://www.mameworld.net/maws/romset/sxyreac2 Pachinko Sexy Reaction 2]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/spaceftr Space Fortress (Zaccaria)]
+* [http://www.mameworld.net/maws/romset/ambushv Ambush (Volt Elec co-ltd)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/hoops96 Hoops '96]
+* [http://www.mameworld.net/maws/romset/ddream95 Dunk Dream '95]
+* [http://www.mameworld.net/maws/romset/nsub N-Sub]
+* [http://www.mameworld.net/maws/romset/roughrac Rough Racer]
