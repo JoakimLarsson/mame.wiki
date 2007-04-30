@@ -1,0 +1,97 @@
+== Release Date ==
+MAME 0.95u2 was released on 6 April 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[WING]]
+* [[Aaron Giles]]
+* [[Angelo Salese]]
+* [[Atari Ace]]
+* [[Barry Rodewald]]
+* [[Buddabing]]
+* [[Chack'n]]
+* [[Chris Hardy]]
+* [[Corrado Tomaselli]]
+* [[David Haywood]]
+* [[Nathan Woods]]
+* [[Pierpaolo Prazzoli]]
+* [[Quench]]
+* [[Roberto Gandola]]
+* [[Runik]]
+* [[Sebastien Chevalier]]
+* [[Simon White]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] updated the Incredible Tech. 8-bit driver:
+** added extensive documentation on all the various PCB layouts
+** reorganized drivers to match PCB information
+** fixed paging/flicker problems in Poker Dice/Dyno Bop
+** fixed lack of announcer voices in Rim Rockin' Basketball (rimrockn057gre)
+** fixed P3/P4 controls in Rim Rockin' Basketball
+** added "behind the beam" updating for Super Strike Bowling
+** redid Slick Shot input to use a crosshair for starting point and trackball movement for velocity
+** hooked up inputs for Dyno Bop/Super Strike Bowling, which are now somewhat playable
+** rewrote blitter implementation to be much simpler (no more macros)
+** measured and implemented accurate blitter timing (fixes some speed problems)
+** cleaned up TMS34061 implementation to remove dirty pixel tracking
+** fixed scanline computations in TMS34061 code
+** updated Capcom Bowling driver as well to handle TMS34061 changes
+
+* [[Angelo Salese]] updated the Sega ST-V driver:
+** Fixed Batman Forever rom loading,now the game works,thanks to Runik to point this out.
+** Fixed some interrupt issues because the old implementation was giving several hangs on the above game.To be more specific added the sprite draw end irq to the INTERRUPT_GEN structure & fixed a bug which prevented the vblank bit to not be cleared if the irq mask has the VBLANK-IN disactivated.
+** Fixed the NMI_disable/enable cmds on the SMPC device,his function is to active/disactive a bit in the SMPC ram.This fixes the "2 credits bug at start-up" in Shanghai Triple Threat.
+** Fixed a bug in the bitmap type 4 in VDP2 handling,which was causing the Sunsoft logo in Shanghai Triple Threat to not show correctly.
+
+* [[Corrado Tomaselli]] removed a hack from the Ghox controls so it acts like real PCB
+
+* [[David Haywood]] attempted to fix a crash in Crackdown
+
+* [[Nathan Woods]] committed misc patches:
+** Added a hook that allows drivers to override the indexed addressing mode (there is a certain system on the MESS side that does some very ugly tricks to change the behavior of this mode)
+** PIA fix
+
+* [[Pierpaolo Prazzoli]] fixed an error introduced in Splash when Funny Strip gfx were fixed
+
+* [[Quench]] improved the SSlam audio MCU sim
+
+* [[Sebastien Chevalier]] made SN76496 improvements
+
+* [[Barry Rodewald]] fixed DIP switches in Megaplay
+
+* [[Buddabing]] and [[Atari Ace]] improved gamelist.txt generation code
+
+* [[Sebastien Chevalier]] changed the way in which MCU kludge/hack works in the armedf driver
+
+* [[WING]] fixed inputs in mayjisn2
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/upyoural Up Your Alley]
+* [http://www.mameworld.net/maws/romset/drtomy Dr. Tomy]
+* [http://www.mameworld.net/maws/romset/snapper Snapper]
+* [http://www.mameworld.net/maws/romset/pktgaldb Pocket Gal Deluxe (bootleg)]
+* [http://www.mameworld.net/maws/romset/batmanfr Batman Forever]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/wwallyj Wally wo Sagase! (Rev. B)]
+* [http://www.mameworld.net/maws/romset/ddcrewj DD. Crew (Japan, 2 Player)]
+* [http://www.mameworld.net/maws/romset/aurailj Aurail (Japan)]
+* [http://www.mameworld.net/maws/romset/triothep Trio the Punch (World)]
+* [http://www.mameworld.net/maws/romset/simps4pa Simpsons (4 Player alt)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/wbbc97 Comad World Beach Ball Championship 1997]
+* [http://www.mameworld.net/maws/romset/mstworld Monster World]
+* Peno Cup
+* [http://www.mameworld.net/maws/romset/panicr Panic Road]
+* [http://www.mameworld.net/maws/romset/ddcrewu D.D Crew (3 Player, World)]
