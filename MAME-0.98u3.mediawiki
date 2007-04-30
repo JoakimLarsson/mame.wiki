@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.98u2 was released on 21 July 2005.
-
+MAME 0.98u3 was released on 31 July 2005.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
