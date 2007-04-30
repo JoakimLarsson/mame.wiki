@@ -1,0 +1,68 @@
+== Release Date ==
+MAME 0.96u1 was released on 5 May 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Avedis Boyajian]]
+* [[Brad Oliver]]
+* [[Brian Troha]]
+* [[Bryan McPhail]]
+* [[David Haywood]]
+* [[Gerald Coy]]
+* [[Nicola Salmoria]]
+* [[smf]]
+* [[Sonikos]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] added ADPCM utilities to OKIM6295.c and used those to hook up sound once again in the Seibu games.
+
+* [[Brad Oliver]] fixed PPC assembly code in the TMS99xx core.
+
+* [[smf]] fixed a ADC overflow condition in ADC083x code.
+
+* [[Brad Oliver]] fixed big endian issues in Namco System 22 driver.
+
+* [[Brian Troha]] fixed DIP switches for Schmeiser Robo.
+
+* [[Brian Troha]] fixed DIP switches for Sky Kid.
+
+* [[Brad Oliver]] fixed big endian issues in the Arcadia driver.
+
+* [[Brad Oliver]] fixed big endian issues in the Model 3 driver, the old debugger, and the PPC core.
+
+* [[Nicola Salmoria]] added decryption for Gardia and Space Position.
+
+* [[Brad Oliver]] fixed big endian issues in Return of Lady Frog.
+
+* [[Brad Oliver]] fixed big endian issues in Seibu SPI flash code.
+
+* [[Brad Oliver]] fixed big endian issues in Namco System FL driver.
+
+* [[Brad Oliver]] fixed big endian issues in SemiCom games.
+
+* [[Ville Linde]] added a dynamic recompiler for PowerPC cores.
+
+* [[Bryan McPhail]] fixed graphic banking in dietgo.
+
+* [[Sonikos]] fixed dipswitches in popbingo and cleaned up dooyong.c driver.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/jongbou Mahjong Block Jongbou (Japan)]
+* [http://www.mameworld.net/maws/romset/spcpostn Space Position]
+* [http://www.mameworld.net/maws/romset/gardia Gardia]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/rdft2 Raiden Fighters 2 (Tuning License)]
+* [http://www.mameworld.net/maws/romset/brival Burning Rival (World)]
+* [http://www.mameworld.net/maws/romset/mtlchmpa Martial Champion (Asia ver AAA)]
+* [http://www.mameworld.net/maws/romset/kikcubib Kickle Cubele]
