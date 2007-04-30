@@ -1,6 +1,6 @@
 * <s>Rewrite the vp906iii driver.</s> 
-* <s>Emulate protection in Magic Fly ([[P&A Games]])</s>.
-* <s>Emulate protection in 7 e Mezzo ([[Unknown]])</s>.
+* <s>Emulate protection in [http://www.mameworld.net/maws/romset/magicfly Magic Fly]</s>.
+* <s>Emulate protection in [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo]</s>.
 * Hook the inputs properly in pmpoker.c games.
 * Rewrite the ltcasino driver.
 
@@ -27,12 +27,12 @@
 ** Added technical notes. 
 
 
-'''<s>Emulate protection in Magic Fly ([[P&A Games]]):</s>'''
+'''<s>Emulate protection in [http://www.mameworld.net/maws/romset/magicfly Magic Fly]:</s>'''
 
 * Added proper emulation to the game protection that allow boot the game without patchs/hacks.
 
 
-'''<s>Emulate protection in 7 e Mezzo ([[Unknown]]):</s>'''
+'''<s>Emulate protection in [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo]:</s>'''
 
 * Added proper emulation to the game protection that allow boot the game without patchs/hacks.
 
