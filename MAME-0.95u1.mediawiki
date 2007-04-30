@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.95u1 was released on 1 April March 2005.
-
+MAME 0.95u1 was released on 1 April 2005.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
