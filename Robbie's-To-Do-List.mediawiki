@@ -9,7 +9,7 @@
 
 '''<s>Rewrite the vp906iii driver:</s>'''
 
-* Almost Done (in progress).
+* Almost done (in progress).
 ** Rearranged GFX in two different banks.
 ** Decoded GFX properly.
 ** Rewrote the memory map based on program ROMs analysis.
@@ -18,10 +18,12 @@
 ** Fixed size for screen total and visible area based on SY6545 CRTC registers.
 ** Added partial inputs through PIAs.
 ** Added proper sound through AY8910 (mapped at $0840-$0841).
-** Fixed AY8910 volume.
+** Fixed AY8910 volume to avoid clips.
 ** Proper colors through color PROM decode.
 ** Demuxed inputs (thanks to Dox that pointed me in the right direction!)
 ** Added some game-protection workaround.
+** Added NVRAM support.
+** Renamed driver, set and description to match the real game.
 ** Added technical notes. 
 
 
