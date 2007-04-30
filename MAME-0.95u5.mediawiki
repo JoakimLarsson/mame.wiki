@@ -1,0 +1,20 @@
+== Release Date ==
+MAME 0.95u5 was released on 21 April 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Nicola Salmoria]]
+* [[Sonikos]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] fixed Windows-specific input bug introduced in u4.
+
+* [[Sonikos]] fixed OKI frequency in Gal's Hustler.
+
+* [[Nicola Salmoria]] figured out the decryption of remaining DECO102 games.
