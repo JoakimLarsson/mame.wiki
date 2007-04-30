@@ -334,14 +334,14 @@ The pages will essentially be wiki-ized versions of each version's whatsnew.txt,
 ** [[MAME 0.102u4]]
 ** [[MAME 0.102u5]]
 * [[MAME 0.103]]
+
+=== 2006 ===
+
 ** [[MAME 0.103u1]]
 ** [[MAME 0.103u2]]
 ** [[MAME 0.103u3]]
 ** [[MAME 0.103u4]]
 ** [[MAME 0.103u5]]
-
-=== 2006 ===
-
 * [[MAME 0.104]]
 ** [[MAME 0.104u1]]
 ** [[MAME 0.104u2]]
