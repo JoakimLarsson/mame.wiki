@@ -1,0 +1,17 @@
+== Release Date ==
+MAME 0.97 was released on 2 June 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Nicola Salmoria]]
+* [[Sonikos]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+[[Nicola Salmoria]] fixed a memory leak in the hiscore system.
+
+[[Sonikos]] fixed OKI banking in Pocket Gal Deluxe.
