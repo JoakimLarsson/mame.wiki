@@ -1,0 +1,68 @@
+== Release Date ==
+MAME 0.99u7 was released on 5 September 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Angelo Salese]]
+* [[Corrado Tomaselli]]
+* [[Curt Coder]]
+* [[Cync]]
+* [[Luca Elia]]
+* [[Mathias Rosenhauer]]
+* [[Pierpaolo Prazzoli]]
+* [[Roberto Fresca]]
+* [[Steve Rice]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] removed the gross cur_chip hack from the OPN emulator.
+
+* [[Aaron Giles]] fixed a crash when running games whose CPU core did not support save states.
+
+* [[Nicola Salmoria]] fixed interrupt timing in the F3 games.
+
+* [[Mathias Rosenhauer]] fixed MNG recording size.
+
+* [[Steve Rice]] fixed colors in 8-Ball (Pac-Man hardware)
+
+* [[Angelo Salese]] improved the emulation of the IC13 ROM loading in ST-V driver. Find Love, Decathlete, Sokyugurentai / Terra Diver can boot without hacks or debug tricks. Also Suikoenbu has improved gameplay.
+
+* [[Pierpaolo Prazzoli]] added missing opcode 0 in leagueman_decryption_table (used in nbbatman).
+
+* [[Pierpaolo Prazzoli]] fixed Space Cruiser from resetting on the asteroids level when you die.
+
+* [[Roberto Fresca]] fixed DIP switches in Space Position (Japan).
+
+* [[Pierpaolo Prazzoli]] fixed tilemap-tilemap drawing order in m92 driver.
+
+* [[Pierpaolo Prazzoli]] fixed colors in Scooter Shooter.
+
+* [[Cync]] fixed several bugs in the Namco System 22 sound system.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/jollyjgr Jolly Jogger]
+* [http://www.mameworld.net/maws/romset/indianbt Indian Battle]
+* [http://www.mameworld.net/maws/romset/lhb Long Hu Bang]
+* [http://www.mameworld.net/maws/romset/drgw2j Chuugokuryuu]
+* [http://www.mameworld.net/maws/romset/shufshot Champion List II]
+
+* [http://www.mameworld.net/maws/romset/xymg Xing Yen Man Guan (V638C)]
+* [http://www.mameworld.net/maws/romset/maruchan Maru-Chan de Goo!]
+* [http://www.mameworld.net/maws/romset/smleague Super Major League]
+* [http://www.mameworld.net/maws/romset/sandor Sando-R]
+* [http://www.mameworld.net/maws/romset/sokyugrt Soukyugurentai / Terra Driver]
+* [http://www.mameworld.net/maws/romset/suikoenb Suikoenbu]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/elim2c Eliminator (2 Players, cocktail)]
+* [http://www.mameworld.net/maws/romset/elim4p Eliminator (4 Players, prototype)]
+* [http://www.mameworld.net/maws/romset/wbeachv2 World Beach Volley (set 2)]
