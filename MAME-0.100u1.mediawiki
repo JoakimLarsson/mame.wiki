@@ -1,0 +1,61 @@
+== Release Date ==
+MAME 0.100u1 was released on 15 September 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Anonymous]]
+* [[Brian Troha]]
+* [[Corrado Tomaselli]]
+* [[David Haywood]]
+* [[ElSemi]]
+* [[Guru]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[Team Japump]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[R. Belmont]] fixed incorrect voices in the NB-1 games.
+
+* [[R. Belmont]] and [[ElSemi]] updated the Namco FL system:
+** complete MCU simulation including controls and coinage (see important note about calibrating the steering at the top of the driver)
+** hooked up sprite banking
+** added sound/music
+** fixed palette bank selection
+** fixed road in both games
+** fixed rotation sign
+
+* [[R. Belmont]] improved the Namco System 22 driver:
+** added real MCU-managed controls and coinage for Time Crisis
+** fixed reversed stereo channels for Super System 22
+** Fixed RAM test failure in Ridge Racer 2, but it still won't start up
+** Fixed analog controls for Cyber Cycles and Ace Driver
+** MCU now reads the controls for Air Combat 22
+** Added coinage for all (non-Super) System 22 games - don't use '9' to coin up Ridge Racer anymore :)
+
+* [[David Haywood]] and [[Pierpaolo Prazzoli]] fixed the Truco Clemente colors.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/qsww Quiz Syukudai wo Wasuremashita]
+* [http://www.mameworld.net/maws/romset/cookbib3 Cookie & Bibi 3]
+* [http://www.mameworld.net/maws/romset/roughrac Rough Racer]
+* [http://www.mameworld.net/maws/romset/finalapo Final Lap R]
+* [http://www.mameworld.net/maws/romset/speedrcr Speed Racer]
+* [http://www.mameworld.net/maws/romset/dbzvrvs Dragonball Z V.R.V.S.]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/crkdownj Crack Down (Japan)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/thunderh Thunder Hurricane (ver UAA)]
+* [http://www.mameworld.net/maws/romset/quizmstr Quizmaster]
+* [http://www.mameworld.net/maws/romset/trailblz Trail Blazer]
+* [http://www.mameworld.net/maws/romset/supnudg2 Super Nudger II]
