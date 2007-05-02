@@ -1,0 +1,41 @@
+== Release Date ==
+MAME 0.99u6 was released on 29 August 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[David Haywood]]
+* [[Don Maeby]]
+* [[Hans Andersson]]
+* [[Pierpaolo Prazzoli]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] fixed a crash that was introduced with the state saving updates last time.
+
+* [[Aaron Giles]] finished renaming. Major changes this time:
+** struct mame_bitmap -> mame_bitmap
+** struct rectangle   -> rectangle
+** data8_t            -> UINT8
+** data16_t           -> UINT16
+** data32_t           -> UINT32
+** data64_t           -> UINT64
+
+* [[David Haywood]] renamed the pbchmp95.c driver to witch.c.
+
+* [[Pierpaolo Prazzoli]] fixed some bad colors in spelunkr background.
+
+* [[Pierpaolo Prazzoli]] fixed the background position in hharry.
+
+* [[Hans Andersson]] and * [[Don Maeby]] added discrete sound effects to Spiders.
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/sshoot11 Sharpshooter v1.1]
+* [http://www.mameworld.net/maws/romset/shufshot Shuffleshot (v1.40)]
