@@ -1,0 +1,124 @@
+== Release Date ==
+MAME 0.102u5 was released on 22 December 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Alex Jackson]]
+* [[Anonymous]]
+* [[BUT]]
+* [[David Haywood]]
+* [[David Widel]]
+* [[Frank Palazzolo]]
+* [[Guru]]
+* [[Hans Andersson]]
+* [[Mamesick]]
+* [[Mariusz Wojcieszek]]
+* [[Mike Coates]]
+* [[Nathan Woods]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[Reznor007]]
+* [[Rob Bohms]]
+* [[Roberto Fresca]]
+* [[smf]]
+* [[Tomasz Slanina]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Frank Palazzolo]] fixed a bug in the discrete filtering code.
+
+* [[Mariusz Wojcieszek]] fixed the speedup for znpwfv so that it boots once again.
+
+* [[Roberto Fresca]] made improvements to cuoreuno and elephfam:
+** Corrected videoram and colorram (now can see the nvram initialization).
+** Corrected the CPU frequency to 2 MHz.
+
+* [[Rob Bohms]] fixed the Playchoice/VSNES drivers.
+
+* [[R. Belmont]] hooked up the same NES APU implementation in both MAME and MESS. Also correctd the memory mapping of the APU in the Playchoice 10 driver. 
+
+* [[Anonymous]] hooked up Psikyo 4 PCM banking.
+
+* [[Hans Andersson]] made significant improvements to the Grand Champion driver:
+** Tunnel headlights
+** Corrected rain effect
+** Corrected colors
+** Added speech
+** Improved collision detection (removed false collision when lightning)
+** Improved fog effect
+** Added skeleton code for motor noise
+** Fixed graphic glitch in bottom row
+** Corrected CPU speed for Cpu board / Game board
+
+* [[Ville Linde]] added a simulated version of the N64 PIF boot rom to the Aleck64 driver, so the cartridges now boot properly, though the cartridge CRC check fails on both games.
+
+* [[Alex Jackson]] fixed the instruction alignment in the old debugger. Also added support for displaying 64-bit qwords.
+
+* [[BUT]] fixed timing between CPU and MCU in chaknpop. In previous driver, you will notice problems in stages with water and coffee break (not always). New driver fixes it but it is not perfect about timing.
+
+* [[David Haywood]] added sound to Honey Doll.
+
+* [[Nathan Woods]] changed activecpu_dasm() and activecpu_dasm_new() so that they "function" even if the getinfo handler does not specify CPUINFO_PTR_DISASSEMBLE nor CPUINFO_PTR_DISASSEMBLE_NEW.
+
+* [[Roberto Fresca]] completed the X-Multiply DIP switches.
+
+* [[Nathan Woods]] moved m6809, hd6309 and z80 disassemblers to the new interface, and did some cleanups.
+
+* [[Rob Bohms]] fixed the SUBW H flag in the SPC700 core.
+
+* [[Olivier Galibert]] added missing functionality needed to get rsgun working.
+
+* [[Nicola Salmoria]] updated the SP0250:
+** Added SP0250 speech chip to 3 Stooges.
+** Streamlined the SP0250 emulation to avoid timing issues which were preventing 3 stooges from working.
+** Fixed glitches in the speech that were caused by not resetting the filter stages when a speech frame is loaded.
+** Made the SP0250 support the external clock rate
+** Changed the playback rate to match the real board by making the clock divider a reasonable number.
+
+* [[Aaron Giles]] added a new debugger command 'map', which tells logical -> physical mappings as well as what read/write handlers are connected to an address. Also added 'mapd' and 'mapi' for performing the same operation on data and I/O space.
+
+* [[Aaron Giles]] committed more Voodoo updates:
+** fixed overflow in 1/W calculation that messed up some textures
+** added missing color combine mode used by Gauntlet Dark Legacy
+
+* [[Aaron Giles]] fixed a subtle bug in the MIPS3 recompiler that prevented Tenth Degree from working.
+
+* [[Aaron Giles]] implemented some more functionality of the ADSP-2181 needed for Road Burners.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/mosaicf2 Mosaic (F2 System)]
+* [http://www.mameworld.net/maws/romset/hotsmash Vs. Hot Smash]
+* [http://www.mameworld.net/maws/romset/noahsark Noah's Ark]
+* [http://www.mameworld.net/maws/romset/toprollr Top Roller]
+* [http://www.mameworld.net/maws/romset/squash Squash (Ver. 1.0)]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/calspeed California Speed (Version 2.1a)]
+* [http://www.mameworld.net/maws/romset/gauntdl Gauntlet Dark Legacy (version DL 2.52)]
+* [http://www.mameworld.net/maws/romset/tenkomoj Tenkomori Shooting (Japan)]
+* [http://www.mameworld.net/maws/romset/soulclbc Soul Calibur (SOC11/VER.B)]
+* [http://www.mameworld.net/maws/romset/tektagta Tekken Tag Tournament (TEG3/VER.C1)]
+* [http://www.mameworld.net/maws/romset/quiz Quiz]
+* [http://www.mameworld.net/maws/romset/kog King of Gladiator (The King of Fighters '97 bootleg)]
+* [http://www.mameworld.net/maws/romset/cthd2003 Crouching Tiger Hidden Dragon 2003 (The King of Fighters 2001 bootleg)]
+* [http://www.mameworld.net/maws/romset/kof10th King Of Fighters 10th Anniversary (The King of Fighters 2002 bootleg)]
+* [http://www.mameworld.net/maws/romset/kof2k4se The King of Fighters Special Edition 2004 (The King of Fighters 2002 bootleg)]
+* [http://www.mameworld.net/maws/romset/lans2004 Lansquenet 2004 (Shock Troopers - 2nd Squad bootleg)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/rbmk Real Battle Mahjong King]
+* [http://www.mameworld.net/maws/romset/littlerb Little Robin]
+* [http://www.mameworld.net/maws/romset/ghlpanic Ghoul Panic (OB2/VER.A)]
+* [http://www.mameworld.net/maws/romset/kov2 Knights of Valour 2]
