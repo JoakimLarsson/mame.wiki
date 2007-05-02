@@ -1,0 +1,59 @@
+== Release Date ==
+MAME 0.100u3 was released on 29 September 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Chack'n]]
+* [[David Haywood]]
+* [[Mathias Rosenhauer]]
+* [[Paul Priest]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] clean up more Sega C2/Genesis-based games:
+** fixed crashes introduced in last version
+** centralized interrupt generation for all Genesis-based games
+** implemented protection correctly for Puyo Puyo 2
+
+* [[Paul Priest]] changed validity checks to use hashes for speed. Also changed them to only run on the drivers in the source file of the current game, rather than on all games, in non-debug builds. And fixed the coinage sorting check so that it doesn't depend on the linker to order the strings in a particular way.
+
+* [[Aaron Giles]] removed -skip_validitychecks option now that the time to execute the checks is not as bad.
+
+* [[Mathias Rosenhauer]] improved the speed in Top Gunner by pre-decoding the vector processor microcode. Also added a shift register to produce the LCD-like look of the score and other numbers.
+
+* [[R. Belmont]] updated the Nintendo Super System sound:
+** Fixed bugs in SPC700 ADC, SBC, ADDW, SUBW, MUL, DIV, & CLRV opcodes
+** Fixed several APU hardware/timer issues
+** Added accurate sound DSP emulation from the latest OpenSPC
+** Fixed some timing issues that prevented ActRaiser from syncing up
+Result: generally accurate sound in the working NSS games, and in many SNES games over in MESS as well.
+
+* [[Pierpaolo Prazzoli]] added missing vertical movement to Gatsbee.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/laserbat Laser Battle]
+* [http://www.mameworld.net/maws/romset/watrball Water Balls]
+* [http://www.mameworld.net/maws/romset/popspops Pop's Pop's]
+* [http://www.mameworld.net/maws/romset/egghunt Egg Hunt]
+* [http://www.mameworld.net/maws/romset/zipzap Zip & Zap]
+* [http://www.mameworld.net/maws/romset/powerbal Power Balls]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/esckids Escape Kids (Asia, 4 Players)]
+* [http://www.mameworld.net/maws/romset/gigandsj Gigandes (Japan)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/nflfoot NFL Football]
+* [http://www.mameworld.net/maws/romset/catnmous Cat'N Mouse]
+* [http://www.mameworld.net/maws/romset/metlsavr Metal Saver]
