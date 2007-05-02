@@ -1,0 +1,68 @@
+== Release Date ==
+MAME 0.99u8 was released on 9 September 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Anonymous]]
+* [[Corrado Tomaselli]]
+* [[David Haywood]]
+* [[Mamesick]]
+* [[Mariusz Wojcieszek]]
+* [[Mathias Rosenhauer]]
+* [[Phil Stroffolino]]
+* [[Pierpaolo Prazzoli]]
+* [[Roberto Fresca]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] added save/restore of tilemap parameters.
+
+* [[Mariusz Wojcieszek]] made improvements to the ST-V driver:
+** dma:  added another checking for dma parameters
+** stv:  changed v-blank timing
+** vdp1: implemented two framebuffers and flipping
+** vdp1: added manual changing and erasing of framebuffers
+** vdp1: added manual trigger for drawing
+** vdp1: mapped framebuffer into memory (for 16bpp only)
+** vdp1: added shadow and half luminance for RGB sprites
+** vdp2: fixed bitmaps scrolling (fixes bad gfx in batmanfr and bakubaku intro)
+** vdp2: added preliminary window effect for tilemaps and sprite layer (for batmanfr)
+** vdp2: added scaling for 8bpp and 15bpp bitmaps (fixes vmahjong and myfairld backgrounds)
+
+* [[Pierpaolo Prazzoli]] fixed sprite-sprite priorities in toaplan1 games.
+
+* [[Pierpaolo Prazzoli]] fixed the background color in Jolly Jogger.
+
+* [[Aaron Giles]] made input port conditionals work more generically. This necessitated a bit of a minor reorg in the input port code. Please verify that controls work as before. This change has also required a modification to how analog ports are recorded, so existing INPs may not work.
+
+* [[Phil Stroffolino]] fixed a crash in Time Crisis.
+
+* [[Mathias Rosenhauer]] fixed spurious vectors in Top Gunner.
+
+* [[Aaron Giles]] added new functions memory_configure_bank() and memory_set_bank() which abstract bankswitching better. This allows current memory banking states to automatically be saved for drivers that use this feature. m62.c games have been updated to use this new feature as an example.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/ar_socc World Trophy Soccer (Arcadia)]
+* [http://www.mameworld.net/maws/romset/fhboxers Funky Head Boxers]
+* [http://www.mameworld.net/maws/romset/pblbeach Pebble Beach - The Great Shot]
+* [http://www.mameworld.net/maws/romset/arescue Air Rescue]
+* [http://www.mameworld.net/maws/romset/cuoreuno Cuore Uno (Italia)]
+* [http://www.mameworld.net/maws/romset/elephfam Elephant Family (Italia)]
+* [http://www.mameworld.net/maws/romset/royalcrd Royal Card (Austria)]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/gtmra 1000 Miglia: Great 1000 Miles Rally (94/06/13)]
+* [http://www.mameworld.net/maws/romset/frogf Frogger (Falcon bootleg)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/cookbib3 Cookie and Bibi 3]
+* [http://www.mameworld.net/maws/romset/soccerss Soccer Superstar ver EAA]
