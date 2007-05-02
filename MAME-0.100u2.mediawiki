@@ -1,0 +1,81 @@
+== Release Date ==
+MAME 0.100u2 was released on 22 September 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[David Haywood]]
+* [[ElSemi]]
+* [[Mamesick]]
+* [[Mariusz Wojcieszek]]
+* [[MASH]]
+* [[Olivier Galibert]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[Roberto Fresca]]
+* [[smf]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] fixed a bug that caused VIDEO_EOF routines to be called while paused. This led to weird graphics and out of timers messages in some games.
+
+* [[Roberto Fresca]] improved redhawkb DIP switches.
+
+* [[David Haywood]] separated the Sega C2 driver into several other pieces.
+
+* [[Aaron Giles]] changed the m72 video updating to use partial updates.
+
+* [[R. Belmont]] replaced the old Prop Cycle input hacks with proper analog control.  For best results, delete your propcycl.nv file and calibrate (same procedure as Cyber Cycles and Final Lap R) before playing.
+
+* [[smf]] fixed an error message when auditing optional files.
+
+* [[MASH]] bumped interleave in the elecyoyo driver to avoid attract mode hang.
+
+* [[MASH]] flipped the solarq overlay.
+
+* [[Aaron Giles]] updated the Sega C2 driver:
+** got Twin Squash working
+** fixed column scroll with a line scroll of 8
+** cleaned up input ports
+** cleaned up Ribbit protection implementation
+** fixed protection for Print Club games
+** filled out memory map according to cgfm's documentation
+** hooked up protection for Print Club v.2, 4, 5
+
+* [[ElSemi]] implemented the raster split interrupt in System FL games, making Final Lap R work fully.
+
+* [[Roberto Fresca]] cleaned up driver flags and parent/child relationships in the funworld driver.
+
+* [[R. Belmont]] made a small NSS update:
+** Fixed disassembly of 2 SPC700 instructions
+** Fixed behavior of the APU port clear flag to not clobber the output ports - games now can boot and run without the "APU skipper"
+** Fixed SPC700 CMP instruction flags
+
+* [[Olivier Galibert]] made some under-the-hood debugger changes:
+** Added an osd-private void * to debug_views
+** Made view sizing more dynamic
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/luplup Lup Lup Puzzle]
+* [http://www.mameworld.net/maws/romset/twinsqua Twin Squash]
+* [http://www.mameworld.net/maws/romset/coolmini Cool Minigame Collection]
+* [http://www.mameworld.net/maws/romset/gaxeduel Golden Axe - The Duel]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/moonlght Moon Light]
+* [http://www.mameworld.net/maws/romset/fcrash Final Crash (World, bootleg)]
+* [http://www.mameworld.net/maws/romset/gtsuprem Golden Tee Supreme Edition Tournament (v5.10)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/nbapbp NBA Play By Play]
+* [http://www.mameworld.net/maws/romset/topshoot Top Shooter]
