@@ -1,0 +1,71 @@
+== Release Date ==
+MAME 0.102u1 was released on 20 November 2005.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Arzeno Fabrice]]
+* [[Brian Troha]]
+* [[chaneman]]
+* [[Corrado Tomaselli]]
+* [[David Haywood]]
+* [[Guru]]
+* [[Luca Elia]]
+* [[Nathan Woods]]
+* [[Nicola Salmoria]]
+* [[Pierpaolo Prazzoli]]
+* [[Tomasz Slanina]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Pierpaolo Prazzoli]] made several fixes for the kaneko16 drivers:
+** fixed tilemap priorities
+** fixed some sprites priorities
+** added some missing coin counters
+** added right palette filling for games using sprite type 1
+** swapped berlwall and berlwalt sets as per SebV notes in the source code
+
+* [[Nathan Woods]] fixed a compilation issue for MSVC when using the winalloc code.
+
+* [[Nicola Salmoria]] replaced the 68705 MCU from the bootleg Knight Boy with simulation. Added Knight Boy to keep using the MCU code.
+
+* [[Guru]] added a redump of bad ROMs for Cruis'n World (rev L1.3).
+
+* [[Nathan Woods]] changed some i386 disassembly parameters to be unsigned.
+
+* [[Nathan Woods]] fixed the output of mame.ini options that have spaces in them.
+
+* [[David Haywood]] and [[Tomasz Slanina]] made improvements to Wheels and Fire, partial understanding of the blitter.
+
+* [[Ville Linde]] added very, very preliminary emulation of the Ricoh RF5C400.
+
+* [[Aaron Giles]] added new inline math functions to mamecore.h, along with mechanisms for the OSD layer to override them with platform-specific variants: count_leading_zeros, count_leading_ones, and fixed_mul_shift. Updated the TMS32031 core to make use of the first two.
+
+* [[Aaron Giles]] changed the Windows blitters to use an array allocated by osd_alloc_executable() to prevent potential access violations on systems with no-execute support.
+
+* [[Aaron Giles]] fixed some minor problems with the LOD calculations in the Voodoo driver.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/darkhors Dark Horse]
+* [http://www.mameworld.net/maws/romset/vbowlj Virtua Bowling (Japan)]
+* [http://www.mameworld.net/maws/romset/honeydol Honey Dolls]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/redclsha Red Clash (set 2)]
+* [http://www.mameworld.net/maws/romset/stkclmns Stack Columns (World)]
+* [http://www.mameworld.net/maws/romset/ichirk Puzzle & Action: Ichidant-R (Korea)]
+* [http://www.mameworld.net/maws/romset/knightb Knight Boy]
+* [http://www.mameworld.net/maws/romset/drgnwrld Dragon World]
+* [http://www.mameworld.net/maws/romset/realbrk Billiard Academy Real Break (Europe)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/fredmem Fred Flintstones' Memory Match]
