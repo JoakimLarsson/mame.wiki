@@ -32,8 +32,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Pierpaolo Prazzoli]] fixed the background position in hharry.
 
-* [[Hans Andersson]] and * [[Don Maeby]] added discrete sound effects to Spiders.
-
+* [[Hans Andersson]] and [[Don Maeby]] added discrete sound effects to Spiders.
 
 == Game Support ==
 '''New clones added'''
