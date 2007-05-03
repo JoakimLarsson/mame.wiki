@@ -22,3 +22,5 @@ The known contributions for this version are, in the order specified in the what
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/bublbobl Bubble Bobble (newer set)]
 * [http://www.mameworld.net/maws/romset/puyo Puyo Puyo (World)]
+
+[[Category:Releases 2005]]
