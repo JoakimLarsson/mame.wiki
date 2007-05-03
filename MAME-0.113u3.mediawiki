@@ -22,7 +22,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Zsolt Vasvari]]
 
 
-== Significant Contributions ==
+== Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 * [[Nicola Salmoria]] added proper MC8123 decryption code. Hooked up a number of games that were using the chip, making many of them playable.
 
