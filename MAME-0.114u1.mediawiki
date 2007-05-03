@@ -1,8 +1,10 @@
 == Release Date ==
 MAME 0.114u1 was released on 12 April 2007.
 
+
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
+
 * [[R. Belmont]]
 * [[Curt Coder]]
 * [[Couriersud]]
@@ -52,3 +54,5 @@ Someone added a skeleton driver for Dreamcast-based systems.
 
 '''Clones added'''
 :* [http://www.mameworld.net/maws/romset/mjmywrld Mahjong The Mysterious World (set 2)]
+
+[[Category:Releases 2007]]
