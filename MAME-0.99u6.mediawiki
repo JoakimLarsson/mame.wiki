@@ -34,7 +34,10 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Hans Andersson]] and [[Don Maeby]] added discrete sound effects to Spiders.
 
+
 == Game Support ==
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/sshoot11 Sharpshooter v1.1]
 * [http://www.mameworld.net/maws/romset/shufshot Shuffleshot (v1.40)]
+
+[[Category:Releases 2005]]
