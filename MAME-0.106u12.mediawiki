@@ -68,3 +68,5 @@ The known contributions for this version are, in the order specified in the what
 * [[Aaron Giles]] moved all options to a single central location in windows/config.c. Cleaned up and reordered the options more logically.
 
 * [[Aaron Giles]] rewrote windows.txt to reflect all of the new options and to update the behavior of existing options to match the current implementation.
+
+[[Category:Releases 2006]]
