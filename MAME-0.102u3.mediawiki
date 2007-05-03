@@ -103,3 +103,5 @@ The known contributions for this version are, in the order specified in the what
 
 '''New games marked as GAME_NOT_WORKING'''
 * [http://www.mameworld.net/maws/romset/fort2ba Fortress 2 Blue Arcade]
+
+[[Category:Releases 2005]]
