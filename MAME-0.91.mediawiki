@@ -92,3 +92,5 @@ The known contributions for this version are, in the order specified in the what
 '''New games added or promoted from NOT_WORKING status'''
 * [http://www.mameworld.net/maws/romset/dacholer Dacholer]
 * [http://www.mameworld.net/maws/romset/kickboy Kick Boy]
+
+[[Category:Releases 2005]]
