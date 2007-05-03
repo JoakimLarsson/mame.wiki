@@ -1,29 +1,33 @@
 == Release Date ==
-
 MAME 0.6 was released on 23 February 1997.
 
-== Contributors ==
 
+== Contributors ==
 The known contributors for this version are, in first-name alphabetical order:
 
 * [[Nicola Salmoria]]
 
-== Specific Contributions ==
 
+== Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
 * [http://www.mameworld.net/maws/set/wow Wizard of Wor]'s video hardware emulation was updated, but remained unplayable.
+
 * The first pass at the star background in [http://www.mameworld.net/maws/set/galaxian Galaxian] and related sets was implemented.
+
 * Sound in [http://www.mameworld.net/maws/set/pacman Pac-Man] and related sets was improved.
+
 * The source tree layout was reorganized, now resembling the form it held up to the most recent reorganization in [[MAME 0.112u1]].
 
-== Game Support ==
 
-* Working Games Added
-** [http://www.mameworld.net/maws/set/scrambls Scramble (Stern)] (wrong colors, no sound)
-** [http://www.mameworld.net/maws/set/uniwars UniWar S]
-** [http://www.mameworld.net/maws/set/frogseg2 Frogger (Sega set 2)] (wrong colors, no sound)
-** [http://www.mameworld.net/maws/set/froggers Frog] (wrong colors, no sound)
-** [http://www.mameworld.net/maws/set/amidar Amidar] (wrong colors, no sound)
-** [http://www.mameworld.net/maws/set/turtles Turtles] (wrong colors, no sound)
-** [http://www.mameworld.net/maws/set/rallyxm Rally X (Midway)] (wrong colors, no sound, slowdowns)
+== Game Support ==
+'''Working Games Added'''
+* [http://www.mameworld.net/maws/set/scrambls Scramble (Stern)] (wrong colors, no sound)
+* [http://www.mameworld.net/maws/set/uniwars UniWar S]
+* [http://www.mameworld.net/maws/set/frogseg2 Frogger (Sega set 2)] (wrong colors, no sound)
+* [http://www.mameworld.net/maws/set/froggers Frog] (wrong colors, no sound)
+* [http://www.mameworld.net/maws/set/amidar Amidar] (wrong colors, no sound)
+* [http://www.mameworld.net/maws/set/turtles Turtles] (wrong colors, no sound)
+* [http://www.mameworld.net/maws/set/rallyxm Rally X (Midway)] (wrong colors, no sound, slowdowns)
+
+[[Category:Releases 1997]]
