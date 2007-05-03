@@ -1,11 +1,8 @@
-
 == Release Date ==
-
 MAME 0.15 was released on 02 April 1997.
 
 
 == Contributors ==
-
 The known contributors for this version are, in first-name alphabetical order:
 
 * [[Bernd Wiebelt]]
@@ -18,10 +15,10 @@ The known contributors for this version are, in first-name alphabetical order:
 
 
 == Specific Contributions ==
-
 The known contributions for this version are, in the order specified in the whatsnew:
 
-* [[Jarek Burczynski]] submitted sound support fro [http://www.mameworld.net/maws/set/bombjac2 Bomb Jack (set 2)].
+* [[Jarek Burczynski]] submitted sound support for [http://www.mameworld.net/maws/set/bombjac2 Bomb Jack (set 2)].
+
 * Sound support was added to the following games:
 ** [http://www.mameworld.net/maws/set/scrambls Scramble (Stern)]
 ** [http://www.mameworld.net/maws/set/scobra Super Cobra]
@@ -47,15 +44,22 @@ The known contributions for this version are, in the order specified in the what
 ** [http://www.mameworld.net/maws/set/pooyans Pooyan (Stern)]
 ** [http://www.mameworld.net/maws/set/mooncrst Moon Cresta (Nichibutsu)]
 ** [http://www.mameworld.net/maws/set/moonqsr Moon Quasar]
+
 * Miscellaneous graphics fixes in [http://www.mameworld.net/maws/set/zaxxon Zaxxon (set 1)] and [http://www.mameworld.net/maws/set/congo Congo Bongo].
+
 * [[Marc Lafontaine]] improved the colors in [http://www.mameworld.net/maws/set/congo Congo Bongo].
+
 * [[Nicola Salmoria]] fixed most of the graphics problems in [http://www.mameworld.net/maws/set/mpatrolw Moon Patrol (Williams)].
+
 * The "-vsync" command-line parameter was added to allow people to synchronize the video refresh with their monitor's beam.
+
 * The "-vesaskip n" command-line parameter was added by [[Bernd Wiebelt]], creating a 640x480 faux-scanline with a visible area that can be scrolled with the PGUP and PGDOWN keys.
+
 * MAME's ROM loading functions were made to print out a full list of all of the ROMs needed for a given set if one of them is missing.  Also, an explanation of what ROMs are were added.
 
 
 == Game Support ==
+'''Working Games Added'''
+* [http://www.mameworld.net/maws/set/frogseg1 Frogger (Sega set 1)]
 
-* Working Games Added
-** [http://www.mameworld.net/maws/set/frogseg1 Frogger (Sega set 1)]
+[[Category:Releases 1997]]
