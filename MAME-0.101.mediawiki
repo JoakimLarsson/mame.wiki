@@ -20,3 +20,5 @@ The known contributions for this version are, in the order specified in the what
 * [[Aaron Giles]] changed the timing of save state bank registration so that dynamically installed banks will work properly.
 
 * [[Aaron Giles]] added validity check to ensure driver names are 8 characters or less.
+
+[[Category:Releases 2005]]
