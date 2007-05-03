@@ -66,3 +66,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/viprp1 Viper Phase 1 (World, New Version)]
 * [http://www.mameworld.net/maws/romset/wbmlbg Wonder Boy in Monster Land (Galaxy Electronics English bootleg)]
 * [http://www.mameworld.net/maws/romset/galpani2 Gals Panic II (Asia)]
+
+[[Category:Releases 2006]]
