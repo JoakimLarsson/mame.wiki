@@ -60,3 +60,5 @@ The known contributions for this version are, in the order specified in the what
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/sercharj SAR - Search And Rescue (Japan)]
 * [http://www.mameworld.net/maws/romset/ampokr2c American Poker II (set 4)]
+
+[[Category:Releases 2005]]
