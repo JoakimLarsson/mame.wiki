@@ -66,3 +66,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/fpoint Flash Point (set 2)]
 * [http://www.mameworld.net/maws/romset/loffireu Line of Fire (US)]
 * [http://www.mameworld.net/maws/romset/sfza Street Fighter Zero (Asia 950627)]
+
+[[Category:Releases 2005]]
