@@ -2,6 +2,11 @@
 MAME 0.93 was released on 27 February 2005.
 
 
+== Major Announcement ==
+
+This release featured a huge update of the MAME sound system.
+
+
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
 
@@ -159,3 +164,6 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/mquake MoonQuake]
 * [http://www.mameworld.net/maws/romset/tutstomb Tuts Tomb]
 * [http://www.mameworld.net/maws/romset/ghoshunt Ghost Hunter]
+
+[[Category:Releases 2005]]
+[[Category:Major Changes]]
