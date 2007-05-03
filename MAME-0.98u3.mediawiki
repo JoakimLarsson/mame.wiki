@@ -1,6 +1,7 @@
 == Release Date ==
 MAME 0.98u3 was released on 31 July 2005.
 
+
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
 
@@ -20,6 +21,7 @@ The known contributors for this version are, in alphabetical order:
 * [[smf]]
 * [[Ville Linde]]
 * [[Weisse Eins]]
+
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
@@ -75,3 +77,5 @@ The known contributions for this version are, in the order specified in the what
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/enduror1 Enduro Racer (YM2203, FD1089B 317-0013A)]
 * [http://www.mameworld.net/maws/romset/edfu E.D.F. : Earth Defense Force (North America)]
+
+[[Category:Releases 2005]]
