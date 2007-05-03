@@ -1,8 +1,10 @@
 == Release Date ==
 MAME 0.112u4 was released on 1 March 2007.
 
+
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
+
 * [[R. Belmont]]
 * [[Jarek Burczynski]]
 * [[Ernesto Corvi]]
@@ -76,3 +78,5 @@ Aaron removed a big pile of goofiness from the DMA-driven DAC driver now that it
 '''New games marked as GAME_NOT_WORKING'''
 :* [http://www.mameworld.net/maws/romset/tokimosh Tokimeki Memorial Oshiete Your Heart]
 :* [http://www.mameworld.net/maws/romset/tokimosp Tokimeki Memorial Oshiete Your Heart Seal version PLUS]
+
+[[Category:Releases 2007]]
