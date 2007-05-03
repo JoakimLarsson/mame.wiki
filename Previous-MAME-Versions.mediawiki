@@ -188,15 +188,15 @@ The pages will essentially be wiki-ized versions of each version's whatsnew.txt,
 ** [[MAME 0.77u2]]
 ** [[MAME 0.77u3]]
 * [[MAME 0.78]]
+
+=== 2004 ===
+
 ** [[MAME 0.78u1]]
 ** [[MAME 0.78u2]]
 ** [[MAME 0.78u3]]
 ** [[MAME 0.78u4]]
 ** [[MAME 0.78u5]]
 ** [[MAME 0.78u6]]
-
-=== 2004 ===
-
 * [[MAME 0.79]]
 ** [[MAME 0.79u1]]
 ** [[MAME 0.79u2]]
