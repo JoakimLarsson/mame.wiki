@@ -100,3 +100,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/agressb Agress (English bootleg)]
 * [http://www.mameworld.net/maws/romset/tokio Tokio / Scramble Formation]
 * [http://www.mameworld.net/maws/romset/bombkick Bomb Kick]
+
+[[Category:Releases 2006]]
