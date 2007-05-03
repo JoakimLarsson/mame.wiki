@@ -14,7 +14,7 @@ The known contributors for this version are, in alphabetical order:
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
-* [[Nicola Salmoria]] and [Chris Hardy]] fixed 1-bit errors in decryption keys for Crackdown and one of the D.D. Crew sets.
+* [[Nicola Salmoria]] and [[Chris Hardy]] fixed 1-bit errors in decryption keys for Crackdown and one of the D.D. Crew sets.
 
 * [[Brian Troha]] hooked up NVRAM for World Class Bowling 1.40.
 
@@ -29,3 +29,5 @@ The known contributions for this version are, in the order specified in the what
 ** removed bogus contcirc ROM containing 1989 copyright year
 ** added PROMs
 ** other minor changes
+
+[[Category:Releases 2005]]
