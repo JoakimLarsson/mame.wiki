@@ -134,3 +134,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/spaceg Space Guerilla]
 * [http://www.mameworld.net/maws/romset/laserbas Laser Base / Future Flash]
 * [http://www.mameworld.net/maws/romset/kothello Kyuukyoku no Othello]
+
+[[Category:Releases 2005]]
