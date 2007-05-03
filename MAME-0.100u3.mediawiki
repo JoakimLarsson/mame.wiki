@@ -57,3 +57,5 @@ Result: generally accurate sound in the working NSS games, and in many SNES game
 * [http://www.mameworld.net/maws/romset/nflfoot NFL Football]
 * [http://www.mameworld.net/maws/romset/catnmous Cat'N Mouse]
 * [http://www.mameworld.net/maws/romset/metlsavr Metal Saver]
+
+[[Category:Releases 2005]]
