@@ -89,3 +89,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/svcpcba SVC Chaos - SNK vs CAPCOM (JAMMA PCB, set 2)]
 * [http://www.mameworld.net/maws/romset/nslashes Night Slashers (Over Sea Rev 1.2)]
 * [http://www.mameworld.net/maws/romset/ddragnw1 Double Dragon (World Set 2)]
+
+[[Category:Releases 2006]]
