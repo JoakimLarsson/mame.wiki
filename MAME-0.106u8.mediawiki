@@ -85,3 +85,5 @@ Note that both graphics and tilemap modes only display data at an integral scale
 * [[Aaron Giles]] changed logic so that trying to run more screens than you physically have in full screen mode will just display as many as will fit rather than fighting to put multiple full screen displays on a single monitor.
 
 * [[Aaron Giles]] added optimizations to figure out the minimal set of screen areas to clear, even with complicated views and multiple screens.
+
+[[Category:Releases 2006]]
