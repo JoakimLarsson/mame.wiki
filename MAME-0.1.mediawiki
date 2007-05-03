@@ -1,9 +1,8 @@
 == Release Date ==
-
 MAME 0.1 was released on 5 February 1997.
 
-== Contributors ==
 
+== Contributors ==
 The known contributors for this version (including library authors) are, in first-name alphabetical order:
 
 * [[Allard van der Bas]]
@@ -16,21 +15,27 @@ The known contributors for this version (including library authors) are, in firs
 * [[Sergio Munoz]]
 * [[Shawn Hargreaves]]
 
-== Specific Contributions ==
 
+== Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
 * [[Allard van der Bas]] founded the Arcade Emulation Programming Repository, providing the emulation for [[Nicola Salmoria]] to write emulators.
+
 * [[Marcel de Kogel]] provided the initial Zilog Z80 core.
+
 * [[Sergio Munoz]] provided information on the Pengo sound hardware and colors.
+
 * [[Paul Swan]] provided information on the Lady Bug sound hardware.
+
 * [[Gary Walton]] provided best-guess colors for Crush Roller.
 
-== Game Support ==
 
-* Working Games
-** [http://www.mameworld.net/maws/set/pacman Pac Man]
-** [http://www.mameworld.net/maws/set/mspacmab Ms. Pac Man (bootleg)]
-** [http://www.mameworld.net/maws/set/crush Crush Roller]
-** [http://www.mameworld.net/maws/set/pengo Pengo]
-** [http://www.mameworld.net/maws/set/ladybug Lady Bug]
+== Game Support ==
+'''Working Games'''
+* [http://www.mameworld.net/maws/set/pacman Pac Man]
+* [http://www.mameworld.net/maws/set/mspacmab Ms. Pac Man (bootleg)]
+* [http://www.mameworld.net/maws/set/crush Crush Roller]
+* [http://www.mameworld.net/maws/set/pengo Pengo]
+* [http://www.mameworld.net/maws/set/ladybug Lady Bug]
+
+[[Category:Releases 1997]]
