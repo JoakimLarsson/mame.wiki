@@ -52,3 +52,5 @@ If the OSD layer is not using multiple threads, these can just be stubbed out (r
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
 * [http://www.mameworld.net/maws/romset/hrdtimes Hard Times]
+
+[[Category:Releases 2006]]
