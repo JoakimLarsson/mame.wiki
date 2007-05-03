@@ -56,3 +56,5 @@ The known contributions for this version are, in the order specified in the what
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/letheae Lethal Enforcers (4 sets)]
 * [http://www.mameworld.net/maws/romset/murogema Muroge Monaco (set 2)]
+
+[[Category:Releases 2006]]
