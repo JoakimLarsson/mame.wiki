@@ -67,3 +67,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/hidctch3 Hidden Catch 3]
 * [http://www.mameworld.net/maws/romset/progolf Pro Golf]
 * [http://www.mameworld.net/maws/romset/mlanding Midnight Landing]
+
+[[Category:Releases 2006]]
