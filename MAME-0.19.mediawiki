@@ -1,10 +1,8 @@
 == Release Date ==
-
 MAME 0.19 was released on 26 April 1997.
 
 
 == Contributors ==
-
 The known contributors for this version are, in first-name alphabetical order:
 
 * [[Fabrice Frances]]
@@ -19,30 +17,42 @@ The known contributors for this version are, in first-name alphabetical order:
 
 
 == Specific Contributions ==
-
 The known contributions for this version are, in the order specified in the whatsnew:
 
 * [[Mike Coates]] fixed the colors in [http://www.mameworld.net/maws/set/panic2 Space Panic (set 2)] and added high-score support.
+
 * [[Nicola Salmoria]] determined the functionality of the backgrounds in [http://www.mameworld.net/maws/set/elevator Elevator Action].
+
 * Some minor changes to the music tempo in [http://www.mameworld.net/maws/set/frogseg2 Frogger (Sega set 2)] et al.
+
 * Partial sound support was added to [http://www.mameworld.net/maws/set/rallyxm Rally-X (Midway)].
+
 * Noise in [http://www.mameworld.net/maws/set/mooncrst Moon Cresta (Nichibutsu)] was tweaked slightly.
+
 * Sample support was added to [http://www.mameworld.net/maws/set/phoenixt Phoenix (Taito)].
+
 * The CPUINTRF macro was expanded to input ports 5 and 6.
+
 * setdipswitches() and the frame rate counter were modified to work correctly with non-8x8 fonts.
+
 * strcmp() was replaced with stricmp() in ROM name matching so that ROM loading is case-insensitive.
+
 * The generic function copyscrollbitmap() was added to simplify games that use scrolling playfields.
 
-== Game Support ==
 
-* Working Games Added
-** [http://www.mameworld.net/maws/set/1942 1942 (set 1)]
-** [http://www.mameworld.net/maws/set/arabiana Arabian (Atari)]
-** [http://www.mameworld.net/maws/set/elevatob Elevator Action (bootleg)]
-* Non-Working Games Added
-** [http://www.mameworld.net/maws/set/popeyebl Popeye (bootleg)]
-** [http://www.mameworld.net/maws/set/warpwarr Warp Warp (Rock-ola set 1)]
+== Game Support ==
+'''Working Games Added'''
+* [http://www.mameworld.net/maws/set/1942 1942 (set 1)]
+* [http://www.mameworld.net/maws/set/arabiana Arabian (Atari)]
+* [http://www.mameworld.net/maws/set/elevatob Elevator Action (bootleg)]
+
+
+'''Non-Working Games Added'''
+* [http://www.mameworld.net/maws/set/popeyebl Popeye (bootleg)]
+* [http://www.mameworld.net/maws/set/warpwarr Warp Warp (Rock-ola set 1)]
+
 
 == MAME Firsts ==
-
 * First version to be maintained and released by [[Mirko Buffoni]].
+
+[[Category:Releases 1997]]
