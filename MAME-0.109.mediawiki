@@ -53,3 +53,5 @@ The known contributions for this version are, in the order specified in the what
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/acombato Astro Combat (older, PZ)]
 * [http://www.mameworld.net/maws/romset/funkbeeb Funky Bee (bootleg, harder)]
+
+[[Category:Releases 2006]]
