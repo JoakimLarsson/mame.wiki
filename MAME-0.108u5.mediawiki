@@ -95,3 +95,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/s1945k Strikers 1945 (Korea)]
 * [http://www.mameworld.net/maws/romset/10yard 10-Yard Fight (World)]
 * [http://www.mameworld.net/maws/romset/finalapr Final Lap R (Japan Rev. C)]
+
+[[Category:Releases 2006]]
