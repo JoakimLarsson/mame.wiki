@@ -58,3 +58,5 @@ This update will fix most (but not all) of the clipping problems in Gradius 4 an
 '''New games added or promoted from NOT_WORKING status'''
 * [http://www.mameworld.net/maws/romset/cuoreuno Cuore Uno (Italia)]
 * [http://www.mameworld.net/maws/romset/elephfmb Elephant Family (Italia)]
+
+[[Category:Releases 2006]]
