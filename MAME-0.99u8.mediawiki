@@ -66,3 +66,5 @@ The known contributions for this version are, in the order specified in the what
 '''New games marked as GAME_NOT_WORKING'''
 * [http://www.mameworld.net/maws/romset/cookbib3 Cookie and Bibi 3]
 * [http://www.mameworld.net/maws/romset/soccerss Soccer Superstar ver EAA]
+
+[[Category:Releases 2005]]
