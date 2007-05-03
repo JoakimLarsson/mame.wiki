@@ -74,3 +74,5 @@ Note that in the process, he broke the title screen animation for Laser Ghost, a
 * [http://www.mameworld.net/maws/romset/shangon2 Super Hang-On]
 * [http://www.mameworld.net/maws/romset/alexkidd Alex Kidd: The Lost Stars]
 * [http://www.mameworld.net/maws/romset/tazmania Tazmania (bootleg on Galaxian Hardware)]
+
+[[Category:Releases 2005]]
