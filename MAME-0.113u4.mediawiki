@@ -20,7 +20,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Zsolt Vasvari]]
 
 
-== Significant Contributions ==
+== Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
 * [[Ville Linde]] improved the K001604 ROZ layer emulation. Also added analog controls for GTI Club.
