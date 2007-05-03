@@ -1,6 +1,7 @@
 == Release Date ==
 MAME 0.110u3 was released on 25 November 2006.
 
+
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
 
@@ -67,3 +68,5 @@ The known contributions for this version are, in the order specified in the what
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/wrallyb World Rally (set 3 - 930217)]
 * [http://www.mameworld.net/maws/romset/bionicc Bionic Commando (Euro)]
+
+[[Category:Releases 2006]]
