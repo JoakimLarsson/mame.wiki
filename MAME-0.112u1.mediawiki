@@ -124,3 +124,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/ecofghta Eco Fighters (Asia 931203)]
 * [http://www.mameworld.net/maws/romset/nwarrh Night Warriors: Darkstalkers' Revenge (Hispanic 950403)]
 * [http://www.mameworld.net/maws/romset/nwarrb Night Warriors: Darkstalkers' Revenge (Brazil 950403)]
+
+[[Category:Releases 2007]]
