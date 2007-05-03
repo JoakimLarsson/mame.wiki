@@ -121,3 +121,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/salarymc Salary Man Champ (G*A18 VER. JAA)]
 * [http://www.mameworld.net/maws/romset/ddrmax DDR Max - Dance Dance Revolution 6th Mix (G*B19 VER. JAA)]
 * [http://www.mameworld.net/maws/romset/ddrmax2 DDR Max 2 - Dance Dance Revolution 7th Mix (G*B20 VER. JAA)]
+
+[[Category:Releases 2007]]
