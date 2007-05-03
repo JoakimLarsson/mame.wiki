@@ -1,9 +1,8 @@
 == Release Date ==
-
 MAME 0.11 was released on 16 March 1997.
 
-== Contributors ==
 
+== Contributors ==
 The known contributors for this version are, in first-name alphabetical order:
 
 * [[Lionel Theunisssen]]
@@ -11,19 +10,25 @@ The known contributors for this version are, in first-name alphabetical order:
 * [[Mirko Buffoni]]
 * [[Nicola Salmoria]]
 
-== Specific Contributions ==
 
+== Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
 * [[Mirko Buffoni]] submitted drivers for [http://www.mameworld.net/maws/set/btimem Burger Time (Midway)] and [http://www.mameworld.net/maws/set/dkong3 Donkey Kong 3 (US)].
+
 * Joystick controls were fixed for [http://www.mameworld.net/maws/set/congo Congo Bongo].
+
 * [[Lionel Theunissen]] dumped the color PROM from his UniWar S board, replacing the unknown color PROM used prior.
+
 * [[Marc Vergoossen]] provided a much better palette for Zaxxon.
+
 * The maximum size of graphic elements that can be handled by decodegfx() was increased from 32x32 to 64x64.
 
-== Game Support ==
 
-* Working Games Added
-** [http://www.mameworld.net/maws/set/btimem Burger Time (Midway)]
-** [http://www.mameworld.net/maws/set/dkong3 Donkey Kong 3 (US)]
-** [http://www.mameworld.net/maws/set/mpatrolw Moon Patrol (Williams)]
+== Game Support ==
+'''Working Games Added'''
+* [http://www.mameworld.net/maws/set/btimem Burger Time (Midway)]
+* [http://www.mameworld.net/maws/set/dkong3 Donkey Kong 3 (US)]
+* [http://www.mameworld.net/maws/set/mpatrolw Moon Patrol (Williams)]
+
+[[Category:Releases 1997]]
