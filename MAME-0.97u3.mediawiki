@@ -85,3 +85,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/tantrkor Tant-R (Puzzle & Action) (Korea)]
 * [http://www.mameworld.net/maws/romset/rdftdi Raiden Fighters (Dream Island co. license)]
 * [http://www.mameworld.net/maws/romset/rdftu Raiden Fighters (US, Fabtek License)]
+
+[[Category:Releases 2005]]
