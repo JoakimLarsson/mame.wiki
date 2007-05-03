@@ -76,3 +76,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/ehrgeiza Ehrgeiz (EG2/VER.A)]
 * [http://www.mameworld.net/maws/romset/souledga Soul Edge Ver. II (SO3/VER.C)]
 * [http://www.mameworld.net/maws/romset/redhawkb Red Hawk (bootleg)]
+
+[[Category:Releases 2005]]
