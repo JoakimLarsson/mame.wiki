@@ -62,3 +62,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/heatof11 Heat of Eleven '98]
 * [http://www.mameworld.net/maws/romset/evilngt Evil Night]
 * [http://www.mameworld.net/maws/romset/sraly2dx Sega Rally 2 DX]
+
+[[Category:Releases 2006]]
