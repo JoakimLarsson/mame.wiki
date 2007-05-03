@@ -66,3 +66,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/brival Burning Rival (World)]
 * [http://www.mameworld.net/maws/romset/mtlchmpa Martial Champion (Asia ver AAA)]
 * [http://www.mameworld.net/maws/romset/kikcubib Kickle Cubele]
+
+[[Category:Releases 2005]]
