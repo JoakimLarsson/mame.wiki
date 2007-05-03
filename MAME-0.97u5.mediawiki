@@ -68,3 +68,5 @@ The known contributions for this version are, in the order specified in the what
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/xmen6p X-Men (Euro 6 Players)]
 * [http://www.mameworld.net/maws/romset/pbchmp95 Pinball Champ '95 (new parent)]
+
+[[Category:Releases 2005]]
