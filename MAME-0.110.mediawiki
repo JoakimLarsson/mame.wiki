@@ -31,3 +31,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/m075 M075 Poker (Version 16.03B)]
 * [http://www.mameworld.net/maws/romset/superbwl Super Bowl (Version 16.03B)]
 * [http://www.mameworld.net/maws/romset/smstrv Trivia (sms)]
+
+[[Category:Releases 2006]]
