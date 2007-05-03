@@ -18,3 +18,5 @@ The known contributions for this version are, in the order specified in the what
 * [[Sonikos]] fixed OKI frequency in Gal's Hustler.
 
 * [[Nicola Salmoria]] figured out the decryption of remaining DECO102 games.
+
+[[Category:Releases 2005]]
