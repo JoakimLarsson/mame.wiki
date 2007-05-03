@@ -121,3 +121,5 @@ The known contributions for this version are, in the order specified in the what
 
 '''Games / Sets Removed'''
 * New Rally-X (vertical hack)
+
+[[Category:Releases 2004]]
