@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.78u5 was released on 11 January 2004.
-
+MAME 0.78u5 was released on 18 January 2004.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
