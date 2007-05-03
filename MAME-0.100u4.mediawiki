@@ -112,3 +112,5 @@ Also updated the SPI driver to work with these changes.
 
 '''New games marked as GAME_NOT_WORKING'''
 * [http://www.mameworld.net/maws/romset/magic102 Magic's 10 2]
+
+[[Category:Releases 2005]]
