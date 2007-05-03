@@ -80,3 +80,5 @@ The known contributions for this version are, in the order specified in the what
 == Game Support ==
 '''New games marked as GAME_NOT_WORKING'''
 * [http://www.mameworld.net/maws/romset/timecrs2 Time Crisis 2]
+
+[[Category:Releases 2005]]
