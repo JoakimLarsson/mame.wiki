@@ -72,3 +72,5 @@ The known contributions for this version are, in the order specified in the what
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/circusc2 Circus Charlie (Selectable level set 2)]
 * [http://www.mameworld.net/maws/romset/hanamomb Mahjong Hana no Momoko gumi (Japan 881125)]
+
+[[Category:Releases 2006]]
