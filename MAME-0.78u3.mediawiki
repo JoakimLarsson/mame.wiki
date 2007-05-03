@@ -1,0 +1,53 @@
+== Release Date ==
+MAME 0.78u3 was released on 11 January 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[Bryan McPhail]]
+* [[David Haywood]]
+* [[Luca Elia]]
+* [[Pierpaolo Prazzoli]]
+* [[smf]]
+* [[Stefan Jokisch]]
+* [[Taucher]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[smf]] fixed a cpuintrf compile bug with DJGPP
+
+* [[Aaron Giles]] fixed a CPU_M6809E typo in cpuintf.c
+
+* [[Aaron Giles]] fixed the HD63705 address bus width (namcos2 crash)
+
+* [[Aaron Giles]] fixed a namcos1 crash
+
+* [[Aaron Giles]] fixed a namcos21 crash
+
+* [[Aaron Giles]] fixed a mpatrol crash
+
+* [[Aaron Giles]] fixed the inability to compile with asm 68k
+
+* [[David Haywood]] fixed boblbobl not working
+
+* [[David Haywood]] fixed the circusc 'Ram Bad' error
+
+* [[Pierpaolo Prazzoli]] fixed the crospang sound handler
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/jantouki Jong Tou Ki]
+* [http://www.mameworld.net/maws/romset/compgolf Competition Golf]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/gtgt Golden Tee Golf (Trackball, v1.0)]
+* [http://www.mameworld.net/maws/romset/yosakdoa Yosaku To Donbei (set 2)]
+* [http://www.mameworld.net/maws/romset/missmw96 Miss Mister World '96 Nude]
+* [http://www.mameworld.net/maws/romset/spctbird Space Thunderbird (clone of Moon Cresta)]
