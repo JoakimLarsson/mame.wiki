@@ -43,3 +43,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/suratka Surprise Attack (World Ver. K)]
 * [http://www.mameworld.net/maws/romset/pwrinst2 Power Instinct 2 (Japan)]
 * [http://www.mameworld.net/maws/romset/drgw2j Chuugokuryuu II (ver. 100J, Japan)]
+
+[[Category:Releases 2005]]
