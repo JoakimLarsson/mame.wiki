@@ -112,3 +112,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/mrdrilrg Mr. Driller G]
 * [http://www.mameworld.net/maws/romset/knpuzzle Kotoba no Puzzle Mojipittan]
 * [http://www.mameworld.net/maws/romset/startrgn Star Trigon]
+
+[[Category:Releases 2006]]
