@@ -66,3 +66,5 @@ The known contributions for this version are, in the order specified in the what
 These are all stored per-screen in a new screen_config structure. 
 
 * [[Aaron Giles]] reorganized the user interface code to better support the new render system.
+
+[[Category:Releases 2006]]
