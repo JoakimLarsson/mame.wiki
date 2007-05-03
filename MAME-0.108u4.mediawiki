@@ -74,3 +74,5 @@ For the most part, this didn't affect the code thanks to the macros, apart from 
 * [http://www.mameworld.net/maws/romset/arktayt2 Arkanoid (Tayto bootleg, harder)]
 * [http://www.mameworld.net/maws/romset/arkangc2 Arkanoid (Game Corporation bootleg, set 2)]
 * [http://www.mameworld.net/maws/romset/ark1ball Arkanoid (bootleg with MCU, harder)]
+
+[[Category:Releases 2006]]
