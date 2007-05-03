@@ -86,3 +86,5 @@ There's still minor problem with fg text layer colors.
 * [http://www.mameworld.net/maws/romset/overrev Over Rev]
 * [http://www.mameworld.net/maws/romset/sliver Sliver]
 * [http://www.mameworld.net/maws/romset/puckpepl Puck People]
+
+[[Category:Releases 2006]]
