@@ -53,7 +53,6 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/lhb Long Hu Bang]
 * [http://www.mameworld.net/maws/romset/drgw2j Chuugokuryuu]
 * [http://www.mameworld.net/maws/romset/shufshot Champion List II]
-
 * [http://www.mameworld.net/maws/romset/xymg Xing Yen Man Guan (V638C)]
 * [http://www.mameworld.net/maws/romset/maruchan Maru-Chan de Goo!]
 * [http://www.mameworld.net/maws/romset/smleague Super Major League]
@@ -66,3 +65,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/elim2c Eliminator (2 Players, cocktail)]
 * [http://www.mameworld.net/maws/romset/elim4p Eliminator (4 Players, prototype)]
 * [http://www.mameworld.net/maws/romset/wbeachv2 World Beach Volley (set 2)]
+
+[[Category:Releases 2005]]
