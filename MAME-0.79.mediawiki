@@ -1,0 +1,76 @@
+== Release Date ==
+MAME 0.79 was released on 28 January 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[BUT]]
+* [[chaneman]]
+* [[Chris Hardy]]
+* [[David Haywood]]
+* [[Nathan Woods]]
+* [[Olivier Galibert]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[smf]]
+* [[Stefan Jokisch]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] and various others fixed most of the bugs caused by changes made in the .78 u cycle, please check any you reported to make sure.
+
+* [[Aaron Giles]] updated many Atari / Midway drivers to use new style Memory Maps and cleaned them up
+	
+* [[R. Belmont]] updated the YMF278b, improving sound in Asura Blade
+
+* [[Olivier Galibert]] fixed a problem with the SH2 speedup previously added
+
+* [[Olivier Galibert]] updated the ST-V driver to use the new memory system, cleaning up the map
+
+* [[BUT]] fixed the ASM 68k core to compile again
+
+* [[Aaron Giles]] changed warning screens so they are now skipped if running with -ftr for less than 5 minutes
+
+* [[chaneman]] fixed Black Dragon & Money Money filenames
+
+* [[Stefan Jokisch]] fixed poolshrk078u6yel
+
+* [[Stefan Jokish]] fixed a crash when taking screenshots of rotated vector games
+
+* [[Nathan Woods]] made multiple Session fixes (for Mame32 etc.)
+
+* [[R. Belmont]] made a unaligned SCU direct mode DMA fix
+
+* [[Aaron Giles]] fixed a problem with Star Wars
+
+* [[Olivier Galibert]] and [[smf]] made various compiler specific fixes
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/sspirits Scramble Spirits]
+* [http://www.mameworld.net/maws/romset/statriv4 Triv Four (1985 Status)]
+* [http://www.mameworld.net/maws/romset/supertr3 Super Triv III (1986 Status)]
+* [http://www.mameworld.net/maws/romset/winspike Winning Spike]
+* [http://www.mameworld.net/maws/romset/whizz Whizz]
+* [http://www.mameworld.net/maws/romset/moremorp More More Plus]
+* [http://www.mameworld.net/maws/romset/pairlove Pairs Love]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/perestro Perestroika Girls (without Fuuki license)]
+* [http://www.mameworld.net/maws/romset/changes Changes (EME license)]
+* [http://www.mameworld.net/maws/romset/vstennis VS. Tennis (Japan)]
+* [http://www.mameworld.net/maws/romset/dualaslt Dual Assault]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/vmetal Varia Metal]
+* [http://www.mameworld.net/maws/romset/denjinmk Denjin Makai (protected)]
+* [http://www.mameworld.net/maws/romset/shangon Super Hang On Limited Edition]
+* [http://www.mameworld.net/maws/romset/plsmaswd Plasma Sword (parent to Star Gladiator 2)]
