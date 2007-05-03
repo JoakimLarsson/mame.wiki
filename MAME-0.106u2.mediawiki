@@ -2,6 +2,10 @@
 MAME 0.106u2 was released on 25 May 2006.
 
 
+== Major Announcement ==
+This release was the first to include the new video rendering system.
+
+
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
 
@@ -40,3 +44,6 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/wwfmanib WWF: Wrestlemania (rev 1.20 08/02/95)]
 * [http://www.mameworld.net/maws/romset/hvysmsha Heavy Smash (Asia version -4)]
 * [http://www.mameworld.net/maws/romset/madalina Mad Alien (Highway Chase)]
+
+[[Category:Releases 2006]]
+[[Category:Major Changes]]
