@@ -56,3 +56,5 @@ Plus many others along the same lines (follow the pattern). Note that this work 
 == Game Support ==
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/plottinu Plotting (US)]
+
+[[Category:Releases 2005]]
