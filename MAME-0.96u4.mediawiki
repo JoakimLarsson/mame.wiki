@@ -40,3 +40,5 @@ The known contributions for this version are, in the order specified in the what
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
 * [http://www.mameworld.net/maws/romset/amerdart Super Bishi Bashi Championship]
+
+[[Category:Releases 2005]]
