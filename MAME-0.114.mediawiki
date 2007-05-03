@@ -1,8 +1,10 @@
 == Release Date ==
 MAME 0.114 was released on 2 April 2007.
 
+
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
+
 * [[R. Belmont]]
 * [[couriersud]]
 * [[Curt Coder]]
@@ -53,3 +55,5 @@ The known contributors for this version are, in alphabetical order:
 
 '''New games marked as GAME_NOT_WORKING'''
 :* [http://www.mameworld.net/maws/romset/wondl96 Wonder League '96 (Korea)]
+
+[[Category:Releases 2007]]
