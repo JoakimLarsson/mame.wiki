@@ -101,3 +101,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/connect4 Connect 4]
 * [http://www.mameworld.net/maws/romset/pmpoker PlayMan Poker (Germany)]
 * [http://www.mameworld.net/maws/romset/goldnpkr Big Boy]
+
+[[Category:Releases 2006]]
