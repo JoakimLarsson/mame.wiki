@@ -119,3 +119,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/wyvernwg Wyvern Wings]
 * [http://www.mameworld.net/maws/romset/alpha1v Alpha One (Vision Electronics / Kyle Hodgetts)]
 * [http://www.mameworld.net/maws/romset/cashquiz Cash Quiz (Type B, Version 5)]
+
+[[Category:Releases 2007]]
