@@ -1,8 +1,10 @@
 == Release Date ==
 MAME 0.113u3 was released on 22 March 2007.
 
+
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
+
 * [[R. Belmont]]
 * [[Philip Bennet]]
 * [[Curt Coder]]
@@ -18,6 +20,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Brian Troha]]
 * [[Zsolt Vasvari]]
 * [[Nathan Woods]]
+
 
 == Significant Contributions ==
 [[Nicola Salmoria]] added proper MC8123 decryption code and hooked up a number of games that were using that chip, making many of them playable. 
@@ -97,3 +100,5 @@ state support to tms32031.c and dmadac.c.
 :* [http://www.mameworld.net/maws/romset/wlstar Wonder League Star]
 :* [http://www.mameworld.net/maws/romset/dmx Dance Maniax]
 :* [http://www.mameworld.net/maws/romset/gtrfrk3m Guitar Freaks 3rd Mix]
+
+[[Category:Releases 2007]]
