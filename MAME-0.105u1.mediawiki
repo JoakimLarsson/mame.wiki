@@ -108,3 +108,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/bonzeado Bonze Adventure (World, Older)]
 * [http://www.mameworld.net/maws/romset/fntsia2a Fantasia II (set 2, less explicit)]
 * [http://www.mameworld.net/maws/romset/killbld The Killing Blade (Taiwan?)]
+
+[[Category:Releases 2006]]
