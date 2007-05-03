@@ -58,3 +58,5 @@ The known contributions for this version are, in the order specified in the what
 == Game Support ==
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/crusnwld Cruis'n World (version 2.4)]
+
+[[Category:Releases 2006]]
