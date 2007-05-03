@@ -63,3 +63,5 @@ The known contributions for this version are, in the order specified in the what
 * [[Aaron Giles]] fixed a edge case where the extra pixel on non-wrapping textures would sometimes lead to exceeding the maximum texture size.
 
 * [[Aaron Giles]] added the concept of maximum texture size to the core renderer to prevent giant textures from being requested if the OSD layer can't handle them.
+
+[[Category:Releases 2006]]
