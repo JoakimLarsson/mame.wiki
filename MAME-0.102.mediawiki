@@ -98,3 +98,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/downtow2 DownTown (Set 2)]
 * [http://www.mameworld.net/maws/romset/blitz11 NFL Blitz (boot ROM 1.1)]
 * [http://www.mameworld.net/maws/romset/mtlchamp Martial Champion (ver EAB)]
+
+[[Category:Releases 2005]]
