@@ -149,3 +149,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/chinsan Ganbare Chinsan Ooshoubu (MC-8123A, 317-5012)]
 * [http://www.mameworld.net/maws/romset/stellecu Stelle e Cubi (Italy)]
 * [http://www.mameworld.net/maws/romset/spaceace Space Ace]
+
+[[Category:Releases 2007]]
