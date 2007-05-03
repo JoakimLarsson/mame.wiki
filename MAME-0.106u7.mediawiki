@@ -28,3 +28,5 @@ The known contributions for this version are, in the order specified in the what
 * [[Aaron Giles]] improved font logic so that small fonts are scaled more appropriately at low resolutions. It's not perfect, but works well for most games when running with the new DirectDraw option, which always renders games at minimum resolution.
 
 * [[Aaron Giles]] fixed a bug that messed up partial updating. Hopefully it all should be back to normal again.
+
+[[Category:Releases 2006]]
