@@ -51,3 +51,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/rdft2a2 Additional SPI sets]
 * [http://www.mameworld.net/maws/romset/ringkinw Ring King (Woodplace version)]
 * [http://www.mameworld.net/maws/romset/pitfight Pit Fighter (version 5)]
+
+[[Category:Releases 2005]]
