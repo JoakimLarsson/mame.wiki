@@ -52,3 +52,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/tmht2pa Teenage Mutant Hero Turtles (UK 2 Players, set 2)]
 * [http://www.mameworld.net/maws/romset/tmht22pe Teenage Mutant Hero Turtles - Turtles in Time (2 Players ver EBA)]
 * [http://www.mameworld.net/maws/romset/wb31 Wonder Boy (set 4)]
+
+[[Category:Releases 2006]]
