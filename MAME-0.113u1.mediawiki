@@ -5,24 +5,26 @@ MAME 0.113u1 was released on 8 March 2007.
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
 
+* [[Aaron Giles]]
 * [[BUT]]
 * [[chaneman]]
 * [[couriersud]]
-* [[Mike Ellery]]
-* [[Aaron Giles]]
 * [[David Haywood]]
-* [[Highwayman]]
-* [[Ville Linde]]
 * [[Don Maeby]]
+* [[Highwayman]]
 * [[Ian Patterson]]
 * [[Justin Szczap]]
-* [[Zsolt Vasvari]]
-* [[Sebastien Volpe]]
+* [[Mike Ellery]]
 * [[Nathan Woods]]
+* [[Sebastien Volpe]]
+* [[Ville Linde]]
+* [[Zsolt Vasvari]]
 
 
-== Significant Contributions ==
-[[Zsolt Vasvari]] began converting drivers over to the new more accurate video timing functions (video_screen_* functions instead of cpu_*). This first batch includes all the games using the TMS34010 chip, all of the Atari games, the Cinematronics CCPU games, and drivers from C-E. Also fixed a reset problem in Destroyer. 
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+[[Zsolt Vasvari]] began converting drivers over to the new more accurate video timing functions (video_screen_* functions instead of cpu_*). This first batch includes all the games using the TMS34010 chip and the Atari games that use atarigen.c.
 
 [[couriersud]] and [[Aaron Giles]] fixed Windows-isms in regrep.c. 
 
@@ -42,18 +44,21 @@ The known contributors for this version are, in alphabetical order:
 
 [[Mike Ellery]] marked unknown dips for 005 according to manual. 
 
+[Zsolt Vasvari] updated the drivers from C-E to use the newer video timing system.
+
 [[Don Maeby]] fixed timer dipswitch in Alien Syndrome set 1. 
 
 [[Aaron Giles]] moved throttling, frameskipping, fast forwarding, and timing into the core. Removed the equivalent code from the Windows OSD layer. This now relies on options being set for controlling these features by the OSD layer via options.c. Deprecated the old osd_get_fps_text() function. Changed osd_update() to take a parameter indicating whether or not the frame was skipped. Added new function osd_sleep() to the OSD core timing library. 
 
-He also added a new mechanism for building in fonts. A new tool, png2bdc can convert a specially formatted PNG file into a binary cached MAME font. This cached font can be embedded into MAME. A new default small UI font is now included, and built via this process to replace the old hard-coded one. The new font is proportional, so there is better use of limited screen real estate in small video modes. Some balancing/ tweaking of the actual font still needs to be done, and some basic functionality still needs to be added to png2bdc. Consider this a work-in-progress.
+[[Aaron Giles]] added a new mechanism for building in fonts. A new tool, png2bdc can convert a specially formatted PNG file into a binary cached MAME font. This cached font can be embedded into MAME. A new default small UI font is now included, and built via this process to replace the old hard-coded one. The new font is proportional, so there is better use of limited screen real estate in small video modes. Some balancing/ tweaking of the actual font still needs to be done, and some basic functionality still needs to be added to png2bdc. Consider this a work-in-progress.
 
 
 == Game Support ==
 '''Clones added'''
-:* [http://www.mameworld.net/maws/romset/qosa A Question of Sport (39-960-089)]
+* [http://www.mameworld.net/maws/romset/qosa A Question of Sport (39-960-089)]
+
 
 '''New games marked as GAME_NOT_WORKING'''
-:* [http://www.mameworld.net/maws/romset/megat6 Megatouch 6]
+* [http://www.mameworld.net/maws/romset/megat6 Megatouch 6]
 
 [[Category:Releases 2007]]
