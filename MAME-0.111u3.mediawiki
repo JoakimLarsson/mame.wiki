@@ -100,3 +100,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/gp2se Gals Panic II' - Special Edition (Japan)]
 * [http://www.mameworld.net/maws/romset/monsterz Monster Zero]
 * [http://www.mameworld.net/maws/romset/dquizgo Unknown SemiCom Quiz]
+
+[[Category:Releases 2007]]
