@@ -70,3 +70,5 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/batsugna Batsugun (set 2)]
 * [http://www.mameworld.net/maws/romset/glass10a Glass (Ver 1.0 set 2)]
 * [http://www.mameworld.net/maws/romset/gtroyal Golden Tee Royal Edition Tournament (v4.02)]
+
+[[Category:Releases 2005]]
