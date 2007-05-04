@@ -12,7 +12,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Charles MacDonald]]
 * [[David Haywood]]
 * [[Luigi30]]
-* [[Mathis Rosenhauer]]
+* [[Mathias Rosenhauer]]
 * [[Minuous]]
 * [[Pierpaolo Prazzoli]]
 * [[Roberto Fresca]]
