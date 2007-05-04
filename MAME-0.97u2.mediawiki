@@ -14,7 +14,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Guru]]
 * [[Krick]]
 * [[Mamesick]]
-* [[Mathis Rosenhauer]]
+* [[Mathias Rosenhauer]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
 * [[Pierpaolo Prazzoli]]
@@ -62,7 +62,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Mamesick]] reapplied the fix for bad shadows in Dyna Gears.
 
-* [[Mathis Rosenhauer]] fixed the way the VIA 6522 shift register was implemented to get rid of the previous hacky way.
+* [[Mathias Rosenhauer]] fixed the way the VIA 6522 shift register was implemented to get rid of the previous hacky way.
 
 * [[Pierpaolo Prazzoli]] fixed the remaining gfx problems in Championship Bowling.
 
