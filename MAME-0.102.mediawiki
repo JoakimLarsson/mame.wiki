@@ -16,7 +16,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Hau]]
 * [[Kold666]]
 * [[Mamesick]]
-* [[Mathis Rosenhauer]]
+* [[Mathias Rosenhauer]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
 * [[Olivier Galibert]]
@@ -51,7 +51,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Pierpaolo Prazzoli]] added Tilemap0 color banking to esd16.
 
-* [[Mathis Rosenhauer]] fixed save/restore of 8253 PIT. Also several updates to Top Gunner:
+* [[Mathias Rosenhauer]] fixed save/restore of 8253 PIT. Also several updates to Top Gunner:
 ** Removed shift register since it just seems to be needed to compensate for different DAC speeds
 ** Added 8254 PIT from PC emulation
 ** Added state saving
