@@ -11,7 +11,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Canim]]
 * [[Guru]]
 * [[Mariusz Wojcieszek]]
-* [[Mathis Rosenhauer]]
+* [[Mathias Rosenhauer]]
 * [[Nathan Woods]]
 * [[Roberto Fresca]]
 * [[ShimaPong]]
@@ -30,7 +30,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[smf]] fixed a bug in the software renderer that prevented lower-resolution targets from being properly supported.
 
-* [[Mathis Rosenhauer]] rewrote the Atari vector generators, using the schematics and actual state machine PROMs. The state machine is now emulated so timing should be much more realistic. Clipping hardware in bzone and others is emulated instead of hardcoded. Improved accuracy of clocks and various other bits of cleanup.
+* [[Mathias Rosenhauer]] rewrote the Atari vector generators, using the schematics and actual state machine PROMs. The state machine is now emulated so timing should be much more realistic. Clipping hardware in bzone and others is emulated instead of hardcoded. Improved accuracy of clocks and various other bits of cleanup.
 
 * [[wolf676]] did some more cleanups to the getrivia, findout, and merit drivers:
 ** corrected order of buttons and lamps in the games
