@@ -6,7 +6,7 @@ MAME 0.99u4 was released on 24 August 2005.
 The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
-* [[Alex W. Jackson]]
+* [[Alex Jackson]]
 * [[David Haywood]]
 * [[David Widel]]
 * [[Nathan Woods]]
@@ -40,11 +40,11 @@ The known contributions for this version are, in the order specified in the what
 ** struct GfxLayout             -> gfx_layout
 ** struct GfxElement            -> gfx_element
 ** struct GfxDecodeInfo         -> gfx_decode
-Plus many others along the same lines (follow the pattern). Note that this work is not yet complete. In addition, a few of the more pervasive structs (mame_bitmap, rectangle) will be left until a non-diff release (0.100).
+** Plus many others along the same lines (follow the pattern). Note that this work is not yet complete. In addition, a few of the more pervasive structs (mame_bitmap, rectangle) will be left until a non-diff release (0.100).
 
 * [[Aaron Giles]] removed -skip_disclaimer since it automatically goes away after the first time execution.
 
-* [[Alex W. Jackson]] created a new NMK112 ROM banking module and connected it up to a number of drivers that made use of it. Affected games are in cave.c, nmk16.c, powerins.c, quizpani.c, toaplan2.c.
+* [[Alex Jackson]] created a new NMK112 ROM banking module and connected it up to a number of drivers that made use of it. Affected games are in cave.c, nmk16.c, powerins.c, quizpani.c, toaplan2.c.
 
 * [[David Widel]] added missing buttons to Showdown.
 
