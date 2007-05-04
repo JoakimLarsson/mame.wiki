@@ -10,7 +10,7 @@ The known contributors for this version are, in alphabetical order:
 * [[El Condor]]
 * [[f205v]]
 * [[HobbesAtPlay]]
-* [[Mathis Rosenhauer]]
+* [[Mathias Rosenhauer]]
 * [[Nathan Woods]]
 * [[R. Belmont]]
 * [[robiza]]
@@ -38,7 +38,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[robiza]] fixed priorities in the m62 driver, mainly affecting Lode Runner sequels. 
 
-* [[Mathis Rosenhauer]] fixed PNG code so that it doesn't NULL terminate tEXt chunks.
+* [[Mathias Rosenhauer]] fixed PNG code so that it doesn't NULL terminate tEXt chunks.
 
 * [[Nathan Woods]] changed disassembler override callbacks to match new disassembler syntax.
 
