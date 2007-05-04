@@ -1,0 +1,22 @@
+== Release Date ==
+MAME 0.79u4 was released on 28 February 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Oliver Achten]]
+* [[Pierpaolo Prazzoli]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Oliver Achten]] fixed the sound pitch / balance in Asterix
+
+* [[Aaron Giles]] fixed a problem when resetting various games caused by the timer updates
+
+* [[Pierpaolo Prazzoli]] fixed some Quasar DIP switches
+
+[[Category:Releases 2004]]
