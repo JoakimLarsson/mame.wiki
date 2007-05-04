@@ -13,7 +13,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Derrick Renaud]]
 * [[Mamesick]]
 * [[Mariusz Wojcieszek]]
-* [[Mathis Rosenhauer]]
+* [[Mathias Rosenhauer]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
 * [[robiza]]
@@ -55,7 +55,7 @@ The known contributions for this version are, in the order specified in the what
 ** galaxian_base is made static and uses outside of the main driver were rewritten
 ** cclimber_decode code from drivers/cclimber.c was separated into its own machine/cclimber.c file to allow mshuttle to share it without taking on other dependencies
 
-* [[Mathis Rosenhauer]] added missing x-flipping support in Major Havoc.
+* [[Mathias Rosenhauer]] added missing x-flipping support in Major Havoc.
 
 * [[Pierpaolo Prazzoli]] made some improvements to trivia madness driver. There still is something wrong in the question roms banking.
 
