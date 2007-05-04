@@ -6,7 +6,7 @@ MAME 0.92u1 was released on 15 February 2005.
 The known contributors for this version are, in alphabetical order:
 
 * [[Charles MacDonald]]
-* [[Dave Widel]]
+* [[David Widel]]
 * [[Hans Andersson]]
 * [[James Wallace]]
 * [[Mowerman]]
