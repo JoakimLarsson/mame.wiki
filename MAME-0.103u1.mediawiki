@@ -14,7 +14,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Guru]]
 * [[Luca Elia]]
 * [[Mamesick]]
-* [[Mathis Rosenhauer]]
+* [[Mathias Rosenhauer]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
 * [[Rob Bohms]]
@@ -75,7 +75,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Tomasz Slanina]] and [[Guru]] fixed graphics layer priority in Grand Tour.
 
-* [[Mathis Rosenhauer]] rewrote the Star Wars mathbox multiplier from the schematics.
+* [[Mathias Rosenhauer]] rewrote the Star Wars mathbox multiplier from the schematics.
 
 
 == Game Support ==
