@@ -11,7 +11,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Derrick Renaud]]
 * [[El Condor]]
 * [[Luca Elia]]
-* [[Mathis Rosenhauer]]
+* [[Mathias Rosenhauer]]
 * [[Nicola Salmoria]]
 * [[Phil Stroffolino]]
 * [[Pierpaolo Prazzoli]]
@@ -22,7 +22,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Derrick Renaud]] fixed tiny.mak for the changes from 0.103u5.
 
-* [[Mathis Rosenhauer]] fixed NVRAM handling in Star Wars/ESB (only affects test mode).
+* [[Mathias Rosenhauer]] fixed NVRAM handling in Star Wars/ESB (only affects test mode).
 
 * [[Nicola Salmoria]] decrypted the question ROMs in the coinmstr.c games.
 
