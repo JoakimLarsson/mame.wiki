@@ -17,11 +17,11 @@
 ** Hooked two SY6520/6280 (M6821) PIAs for I/O.
 ** Hooked the SY6545 (6845) CRT controller.
 ** Fixed size for screen total and visible area based on SY6545 CRTC registers.
-** Added partial inputs through PIAs.
+** Added all inputs through PIAs.
 ** Added proper sound through AY8910 (mapped at $0840-$0841).
 ** Fixed AY8910 volume to avoid clips.
 ** Proper colors through color PROM decode.
-** Demuxed inputs (thanks to Dox that pointed me in the right direction!)
+** Demuxed inputs (thanks to Dox that pointed me in the right direction)
 ** Added some game-protection workaround.
 ** Added NVRAM support.
 ** Renamed driver, set and description to match the real game.
