@@ -1,15 +1,16 @@
 * <s>Rewrite the vp906iii driver.</s> 
-* <s>Emulate protection in [http://www.mameworld.net/maws/romset/magicfly Magic Fly]</s>.
-* <s>Emulate protection in [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo]</s>.
-* Hook the inputs properly in pmpoker.c games.
+* <s>Emulate protection in [http://www.mameworld.net/maws/romset/magicfly Magic Fly].</s>
+* <s>Emulate protection in [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo].</s>
+* <s>Hook the inputs properly in pmpoker.c games.</s>
 * Rewrite the ltcasino driver.
+* Demux and rework inputs in [http://www.mameworld.net/maws/romset/magicfly Magic Fly] and [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo].
 
 
 == Details / Status ==
 
 '''<s>Rewrite the vp906iii driver:</s>'''
 
-* Almost done (in progress).
+* Done.
 ** Rearranged GFX in two different banks.
 ** Decoded GFX properly.
 ** Rewrote the memory map based on program ROMs analysis.
@@ -29,19 +30,37 @@
 
 '''<s>Emulate protection in [http://www.mameworld.net/maws/romset/magicfly Magic Fly]:</s>'''
 
-* Added proper emulation to the game protection that allow boot the game without patchs/hacks.
+* Done. Added proper emulation to the game protection that allow boot the game without patchs/hacks.
 
 
 '''<s>Emulate protection in [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo]:</s>'''
 
-* Added proper emulation to the game protection that allow boot the game without patchs/hacks.
+* Done. Added proper emulation to the game protection that allow boot the game without patchs/hacks.
 
 
-'''Hook the inputs properly in pmpoker.c games:'''
+'''<s>Hook the inputs properly in pmpoker.c games:</s>'''
 
-Connect all inputs through PIAs and remove the direct hack to input registers for all sets.
+* Done.
+** Removed all inputs hacks.
+** Connected both PIAs properly.
+** Demuxed all inputs for each game.
+** Documented all outputs.
+** Added lamps support.
+** Created different layout files to cover each game.
+** Add NVRAM support to all games.
+** Corrected the color PROM status for each set.
+** Figured out most of the DIP switches.
+** Added diplocations to goldnpkb.
+** Replaced the remaining IPT_SERVICE with IPT_BUTTON for regular buttons.
+** Updated technical notes.
+** Cleaned up the driver. Now is better organized and documented.
 
 
 '''Rewrite the ltcasino driver:'''
 
 Analyze the ltcasino & ltcasin2 program ROMs to fix all wrong aspects of emulation.
+
+
+'''Demux and rework inputs in [http://www.mameworld.net/maws/romset/magicfly Magic Fly] and [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo]'''
+
+Analyze how inputs are multiplexed and handled through different buffers.
