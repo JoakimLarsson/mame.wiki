@@ -14,7 +14,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Mike Coates]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
-* [[Phil B]]
+* [[Philip Bennett]]
 * [[Pierpaolo Prazzoli]]
 * [[Raphael Nabet]]
 
@@ -35,7 +35,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Mike Coates]] added proper sprite ROMs to G-Loc.
 
-* [[Phil B]], [[Dox]], and [[David Haywood]] fixed game logic bug in mslider.
+* [[Philip Bennett]], [[Dox]], and [[David Haywood]] fixed game logic bug in mslider.
 
 * [[David Haywood]] added hack to v60 for srmp7, though this needs a real fix eventually.
 
