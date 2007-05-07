@@ -26,7 +26,6 @@ The known contributions for this version are, in the order specified in the what
 ** ay8910 no longer attempts to free memory allocated with auto_malloc
 ** streams engine oversamples by averaging now
 ** removed some obsolete code from the streams code
-** konamigx crash (R.Belmont)
 ** fixed swapped left/right samples in Cyberball
 ** fixed crash in Darius
 ** made bbakraid mono again
@@ -37,6 +36,8 @@ The known contributions for this version are, in the order specified in the what
 ** adding missing memset when initializing the tms5110 and tms5220 structures; should prevent the crashes
 ** fixed signed/unsigned error in 5110 core
 ** as an experiment, removed oversampling from namco.c now that the sound core will do it for you
+
+* [[R. Belmont]] fixed a konamigx crash
 
 * [[Curt Coder]] updated the 10 Yard Fight driver:
 ** converted to use tilemaps
