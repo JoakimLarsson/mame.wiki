@@ -1,0 +1,25 @@
+== Release Date ==
+MAME 0.81u2 was a dev-sync update, and was never released to the public.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[R. Belmont]]
+* [[smf]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[smf]] and [[R. Belmont]] made various ZN updates
+
+* Improvements to the Raiden 2 decryption
+
+
+== Game Support ==
+'''New games supported or promoted from GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/rvschola Rival Schools]
+* [http://www.mameworld.net/maws/romset/shngmtkb Shanghai Matekibuyuu]
+
+[[Category:Releases 2004]]
