@@ -19,7 +19,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Lawrence Gold]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
-* [[Philip J Bennett]]
+* [[Philip Bennett]]
 * [[Pierpaolo Prazzoli]]
 * [[R. Belmont]]
 * [[siftware]]
@@ -35,7 +35,7 @@ The known contributions for this version are, in the order specified in the what
 ** Quiz Theater has a bad sound rom
 ** Bust-A-Move Again (US) sound roms need checking again real (non-conversion) cart.
 	
-* [[Philip J Bennett]] made improvements in the Microprose 3D driver; games not playable, but still a big improvement over the skeleton driver
+* [[Philip Bennett]] made improvements in the Microprose 3D driver; games not playable, but still a big improvement over the skeleton driver
 	
 * [[Tomasz Slanina]] improved the MACs driver: now using ST0016 Video, however emulation is still incomplete so it doesn't do much more yet
 	
