@@ -10,7 +10,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Brian Troha]]
 * [[chaneman]]
 * [[Chris Hardy]]
-* [[CUrt Coder]]
+* [[Curt Coder]]
 * [[David Haywood]]
 * [[Kevin Eshbach]]
 * [[Luca Elia]]
@@ -80,7 +80,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Aaron Giles]] updated the Hard Drivin' driver and fixed Steel Talons / HD Airborne again
 
-* [[CUrt Coder]] contributed various fixes:
+* [[Curt Coder]] contributed various fixes:
 ** problems created when pacland was converted to tilemaps
 ** converted Jackal to tilemaps
 ** fixed guardians of the hood p3 controls
