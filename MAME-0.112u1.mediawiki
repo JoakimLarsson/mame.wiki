@@ -126,3 +126,4 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/nwarrb Night Warriors: Darkstalkers' Revenge (Brazil 950403)]
 
 [[Category:Releases 2007]]
+[[Category:Major Changes]]
