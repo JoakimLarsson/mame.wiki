@@ -13,7 +13,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
 * [[Pierpaolo Prazzoli]]
-* [[R.Belmont]]
+* [[R. Belmont]]
 * [[Roberto Gandola]]
 * [[Sebastien Volpe]]
 * [[smf]]
@@ -73,7 +73,7 @@ The known contributions for this version are, in the order specified in the what
 	
 * [[Ville Linde]] added the MC68HC11 CPU core
 
-* [[R.Belmont]] updated the Lethal Enforcers driver:
+* [[R. Belmont]] updated the Lethal Enforcers driver:
 ** Fixes/resolves:
 *** Both versions now boot and run
 *** Tilemaps and sprites display
