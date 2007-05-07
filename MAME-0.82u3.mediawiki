@@ -1,0 +1,51 @@
+== Release Date ==
+MAME 0.82u3 was released on 27 May 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Curt Coder]]
+* [[Eisuke Watanabe]]
+* [[Nathan Woods]]
+* [[smf]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[smf]] fixed a rendering issue with Magical Date
+
+* [[smf]] fixed the Sonic Wings Limited lockup 
+
+* [[Nathan Woods]] made various changes
+** Revamped interrupt handling; a bonafide line is now implemented and also implemented IRQ callback
+** Fixed CALL absolute instruction under 16 bit mode
+** Fixed i386 interrupt call to use PULSE_LINE instead of always ASSERT_LINE
+** Added more MESS specific stuff within #ifdef MESS
+** Added memory_install_*_handler_mirror() calls that I thought that I submitted earlier
+** Minor fix from the MESS side
+** Changed use_mouse to win_use_mouse and made it non-static
+
+* [[Eisuke Watanabe]] made 7810 improvements and sound in games on the Metro driver:
+** 7810: gta, gti, dgt fixed: working reg opcodes fixed sio input fixed
+** metro.c: added sound support
+
+* [[Curt Coder]] fixed dariusg (broken by 68008 changes)
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/argusg Argus (Gottlieb, Prototype)]
+* [http://www.mameworld.net/maws/romset/vidvince Video Vince and the Game Factory (Mylstar, Prototype)]
+* [http://www.mameworld.net/maws/romset/wizwarz Wiz Warz (Mylstar, Prototype)]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/sfex2p Street Fighter EX 2 Plus]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/pbchmp95 Pinball Champ '95]
+
+[[Category:Releases 2004]]
