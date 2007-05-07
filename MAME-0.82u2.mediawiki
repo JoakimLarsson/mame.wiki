@@ -9,7 +9,6 @@ The known contributors for this version are, in alphabetical order:
 * [[Brian Troha]]
 * [[BUT]]
 * [[Curt Coder]]
-* [[Dox]]
 * [[Eisuke Watanabe]]
 * [[Judge]]
 * [[Malice]]
