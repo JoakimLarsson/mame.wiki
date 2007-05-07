@@ -21,7 +21,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Lawrence Gold]]
 * [[Luca Elia]]
 * [[Nathan Woods]]
-* [[Phil Bennett]]
+* [[Philip Bennett]]
 * [[Pierpaolo Prazzoli]]
 * [[R. Belmont]]
 * [[ReAnimator]]
@@ -83,7 +83,7 @@ The known contributions for this version are, in the order specified in the what
 * [[Nathan Woods]] improved the debugger:
 ** Added a 'gtime' command; like the "go" command, but breaks after a specified delay 
 
-* [[Phil Bennett]] corrected Frequencies in WWF Superstars
+* [[Philip Bennett]] corrected Frequencies in WWF Superstars
 
 * [[Pierpaolo Prazzoli]] added sample banking to spec2k
 
