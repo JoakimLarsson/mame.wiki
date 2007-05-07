@@ -7,8 +7,8 @@ The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
 * [[Adam Bousley]]
+* [[Alex Jackson]]
 * [[Antoine Mine]]
-* [[AWJ]]
 * [[Canim]]
 * [[Corrado Tomaselli]]
 * [[Nathan Woods]]
@@ -18,7 +18,7 @@ The known contributors for this version are, in alphabetical order:
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew: 
 
-* [[AWJ]] did a massive cleanup/fixing of 16-bit Sega drivers:
+* [[Alex Jackson]] did a massive cleanup/fixing of 16-bit Sega drivers:
 ** many corrections to descriptive set names, adding revision letters, cabinet types, etc.
 ** fixed many DIP switches and added PORT_DIPLOCATION support
 ** adjusted min/max values for analog controls to improve response
