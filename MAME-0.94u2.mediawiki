@@ -16,7 +16,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
 * [[Peter Sealy]]
-* [[Phil Bennett]]
+* [[Philip Bennett]]
 * [[Pierpaolo Prazzoli]]
 * [[Robin Merrill]]
 * [[Sonikos]]
@@ -104,7 +104,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Brian Troha]] fixed DIP switches in NMK16
 
-* [[Phil Bennett]] made progress on the TX1 / Speed Buggy driver
+* [[Philip Bennett]] made progress on the TX1 / Speed Buggy driver
 ** Still To Do:
 *** Buggy Boy/Speed Buggy
 **** Arithmetic chip support.
