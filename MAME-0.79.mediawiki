@@ -40,7 +40,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Stefan Jokisch]] fixed poolshrk078u6yel
 
-* [[Stefan Jokish]] fixed a crash when taking screenshots of rotated vector games
+* [[Stefan Jokisch]] fixed a crash when taking screenshots of rotated vector games
 
 * [[Nathan Woods]] made multiple Session fixes (for Mame32 etc.)
 
