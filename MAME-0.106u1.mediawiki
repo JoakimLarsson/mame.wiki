@@ -6,8 +6,8 @@ MAME 0.106u1 was released on 18 May 2006.
 The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
+* [[Alex Jackson]]
 * [[Andrew Gardner]]
-* [[AWJ]]
 * [[Don Maeby]]
 * [[El Condor]]
 * [[MamePlus!]]
@@ -19,7 +19,7 @@ The known contributors for this version are, in alphabetical order:
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
-* [[AWJ]] updated the taito_x driver:
+* [[Alex Jackson]] updated the taito_x driver:
 ** fixed sound problems in twinhawk
 ** fixed a couple of dipswitch mistakes introduced recently
 ** added PORT_DIPLOCATIONs for superman and twinhawk
@@ -33,7 +33,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Nathan Woods]] fixed a bug that caused a crash when the -debugscript command line option was used with an invalid filename.
 
-* [[AWJ]] and * [[Aaron Giles]] corrected the ordering of the DIP_PORTLOCATION() macros to be consistent. Multi-bit DIP switches should be specified in LSB-first order. Added a comment to this effect in inptport.h.
+* [[Alex Jackson]] and [[Aaron Giles]] corrected the ordering of the DIP_PORTLOCATION() macros to be consistent. Multi-bit DIP switches should be specified in LSB-first order. Added a comment to this effect in inptport.h.
 
 * [[Nicola Salmoria]] fixed the background color in the Deco cassette games.
 
