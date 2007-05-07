@@ -1,0 +1,51 @@
+== Release Date ==
+MAME 0.85u3 was released on 21 August 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[B.S.Ruggeri]]
+* [[Carlos Santillan]]
+* [[David Haywood]]
+* [[El Condor]]
+* [[Guru]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[smf]]
+* [[Stefan Jokisch]]
+* [[Tomasz Slanina]]
+* [[unzu]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Carlos Santillan]] improved the video performance in suprnova games.
+
+* Improved sound balance for nyanpani, citybomb, topspeed.
+
+* [[Pierpaolo Prazzoli]] fixed the visible area and controls in hanaawas.
+
+* [[El Condor]] made an additional input port cleanup.
+
+* [[B.S.Ruggeri]] fixed a sound board error in Tapper.
+
+* [[Pierpaolo Prazzoli]] fFixed numerous problems in Return of Lady Frog.
+
+* [[R. Belmont]] added preliminary sound to Return of Lady Frog.
+
+* [[David Haywood]] fixed colors in usclssic.
+
+* [[unzu]] fixed the music tempo in athena.
+
+* [[smf]] incorporated a bugfix to the zlib code that was missing from the official distribution.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/fgoal Field Goal]
+* [http://www.mameworld.net/maws/romset/robowres Robo Wres 2001]
+* [http://www.mameworld.net/maws/romset/jumppop Jumping Pop]
+
+[[Category:Releases 2004]]
