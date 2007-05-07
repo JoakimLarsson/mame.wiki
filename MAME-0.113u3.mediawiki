@@ -15,7 +15,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Johnboy]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
-* [[Philip Bennet]]
+* [[Philip Bennett]]
 * [[PS]]
 * [[R. Belmont]]
 * [[Ville Linde]]
