@@ -1,0 +1,44 @@
+== Release Date ==
+MAME 0.81u9 was released on 28 April 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andrea Mazzoleni]]
+* [[Chack'n]]
+* [[David Haywood]]
+* [[ElSemi]]
+* [[MASH]]
+* [[Olivier Galibert]]
+* [[smf]]
+* [[Stefan Jokisch]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Olivier Galibert]] cleaned up the i960 core so the disassembler compiles
+
+* [[Chack'n]] corrected some vsnes filenames
+
+* [[ElSemi]] updated the SCSP
+** Fixed envelope rates to be correct
+** Added key rate scaling support
+** Added ringbuffer support
+
+* [[Stefan Jokisch]] added colour proms to Moon Base
+
+* [[Andrea Mazzoleni]] changed file handling behavior, adding a one character buffer
+
+
+== Game Support ==
+'''New games supported or promoted from GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/stridr2a Strider 2]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/monster2 Monster Bash (2 board version)]
+* [http://www.mameworld.net/maws/romset/onetwo One + Two]
+
+[[Category:Releases 2004]]
