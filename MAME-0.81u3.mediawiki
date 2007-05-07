@@ -1,0 +1,44 @@
+== Release Date ==
+MAME 0.81u3 was released on 4 April 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Olivier Galibert]]
+* [[R. Belmont]]
+* [[smf]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[smf]] and [[R. Belmont]] made various ZN updates; several games are improved (Brave Blade, Judge Dredd etc.) but still need work.
+
+* Made Raiden DX display something (but not much)
+
+* [[Ville Linde]] made some i386 core fixes + SPI improvements; senkyu / ejanhs now do something
+
+* [[Olivier Galibert]] added preliminary PGM sound emulation, has bad sounds + causes crashes for now
+
+* [[Aaron Giles]] cleaned up the Centipede driver
+
+* [[Aaron Giles]] contributed a Reset Fix / Timer Bug Fix
+
+
+== Game Support ==
+'''New games supported or promoted from GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/cbaj Cool Boarders Arcade Jam]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/jojoba JoJo's Bizarre Adventure: Heritage for the Future / JoJo no Kimyouna Bouken: Miraie no Isan Capcom]
+* [http://www.mameworld.net/maws/romset/jojo JoJo's Venture / JoJo no Kimyouna Bouken]
+* [http://www.mameworld.net/maws/romset/sfiii2 Street Fighter III 2nd Impact: Giant Attack]
+* [http://www.mameworld.net/maws/romset/sfiii3 Street Fighter III 3rd Strike: Fight for the Future]
+* [http://www.mameworld.net/maws/romset/sfiii Street Fighter III: New Generation]
+* [http://www.mameworld.net/maws/romset/warzard Warzard / Red Earth]
+
+[[Category:Releases 2004]]
