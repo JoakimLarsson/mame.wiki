@@ -65,7 +65,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Atari Ace]] fixed out-of-bounds array writes in the v810 core.
 
-* [[Nathan woods]] moved several BCD and date-related functions into mamecore.h.
+* [[Nathan Woods]] moved several BCD and date-related functions into mamecore.h.
 
 * [[Derrick Renaud]] and [[Stefan Jokisch]] hooked up sound effects in Triple Hunt.
 
