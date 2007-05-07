@@ -7,7 +7,7 @@ The known contributors for this version are, in first-name alphabetical order:
 
 * [[Brad Oliver]]
 * [[Chris Hardy]]
-* [[Dave W.]]
+* [[David Widel]]
 * [[Fabrice Frances]]
 * [[Marc Lafontaine]]
 * [[Michael Cuddy]]
