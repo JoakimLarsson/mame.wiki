@@ -7,6 +7,7 @@ The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
 * [[Andrew Gardner]]
+* [[Arthur Peale]]
 * [[Canim]]
 * [[David Haywood]]
 * [[Highwayman]]
@@ -14,7 +15,6 @@ The known contributors for this version are, in alphabetical order:
 * [[Malice]]
 * [[Nathan Woods]]
 * [[Olivier Galibert]]
-* [[Peale]]
 * [[Pierpaolo Prazzoli]]
 * [[R. Belmont]]
 * [[Tim Schuerewegen]]
@@ -28,7 +28,7 @@ The known contributions for this version are, in the order specified in the what
 
 * Updated astdelux and omegrace built-in overlays for the new render system.
 
-* [[Peale]] fixed inputs in the mcr68 drivers.
+* [[Arthur Peale]] fixed inputs in the mcr68 drivers.
 
 * [[Tim Schuerewegen]] fixed new debugger support for custom register lists.
 
