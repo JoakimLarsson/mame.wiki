@@ -1,0 +1,56 @@
+== Release Date ==
+MAME 0.85u2 was released on 13 August 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andrew Gardner]]
+* [[Angelo Salese]]
+* [[Brian Troha]]
+* [[David Haywood]]
+* [[El Condor]]
+* [[Inigo Luja]]
+* [[Olivier Galibert]]
+* [[R. Belmont]]
+* [[Rene Single]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Aaron Giles]] turned off autocentering by default in warlords, sbrkout, and destroyr. There are probably others that should have this as well. Please post on www.mametesters.org if you have suggestions.
+
+* [[El Condor]] fixed a number of recent errors introduced into the input port definitions of several drivers.
+
+* [[Angelo Salese]] fixed various stuff with the jalmah.c driver, including suchipi booting, improved the video emulation a bit & attempted to add controls.
+
+* [[R. Belmont]] updated the Namco Super System 22 driver to use preliminary M37710 core, but it doesn't do anything useful yet.
+
+* [[Inigo Luja]] added conditional coinage to snowbros.
+
+* [[Inigo Luja]] fixed the backwards controls in ckong.
+
+* [[Aaron Giles]] renamed PORT_CENTER to PORT_RESET to more accurates describe what it does. Also added PORT_CENTERDELTA(x) to control the autocentering behavior.
+
+* [[R. Belmont]] added a WIP Mitsu M7700 series CPU core, specifically targeting the M37710.
+
+* [[Rene Single]] removed the static MAX_DATAFILE_ENTRIES define, by retrieving the game count at runtime.
+
+* [[Aaron Giles]] fixed a bug that prevented the mixer from loading data unless all channels had been modified.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/roldfrog The Return of Lady Frog]
+* [http://www.mameworld.net/maws/romset/vf Virtua Fighter 1]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/tcobra2 Twin Cobra 2 (World)]
+* [http://www.mameworld.net/maws/romset/tcobra2u Twin Cobra 2 (US)]
+* [http://www.mameworld.net/maws/romset/countrnb Counter Run (bootleg set 1)]
+
+[[Category:Releases 2004]]
