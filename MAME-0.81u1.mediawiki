@@ -1,0 +1,32 @@
+== Release Date ==
+MAME 0.81u1 was a dev-sync update, and was never released to the public.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Olivier Galibert]]
+* [[Pierpaolo Prazzoli]]
+* [[smf]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[smf]] fixed a bug with the Beastorizer hi-score portraits
+
+* [[Pierpaolo Prazzoli]] fixed another Hyperstone bug
+
+* Partial Raiden 2 Sprite Decryption (check sprite gfx with viewer, F4)
+
+
+== Game Support ==
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/vf Virtua Fighter]
+* [http://www.mameworld.net/maws/romset/vr Virtua Racing]
+* [http://www.mameworld.net/maws/romset/swa Star Wars Arcade]
+* [http://www.mameworld.net/maws/romset/wingwar Wing War]
+* [http://www.mameworld.net/maws/romset/raidndxj Raiden DX]
+* [http://www.mameworld.net/maws/romset/nzerotea Zero Team / New Zero Team]
+
+[[Category:Releases 2004]]
