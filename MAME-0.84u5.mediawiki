@@ -76,7 +76,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Jarek Burczynski]] added new function: compute_resistor_net_outputs() in res_net.h. This function calculates outputs (not weights) of color circuits where the hardware consists of open collector PROMs.
 
-* [[Thomasz Slanina]] added a preliminary NEC V810 core (needed for mayjinsen, mayjinsen2 and jsk).
+* [[Tomasz Slanina]] added a preliminary NEC V810 core (needed for mayjinsen, mayjinsen2 and jsk).
 
 * [[Lawrence Gold]] fixed several compilation issues for LinuxPPC and other ports. 
 
