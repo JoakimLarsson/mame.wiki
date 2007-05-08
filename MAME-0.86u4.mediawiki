@@ -1,0 +1,70 @@
+== Release Date ==
+MAME 0.86u4 was released on 9 September 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Charles MacDonald]]
+* [[Curt Coder]]
+* [[Darren Hatton]]
+* [[David Haywood]]
+* [[Iñigo Luja]]
+* [[Mark McDougall]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[Sebastien Volpe]]
+* [[smf]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[R. Belmont]] updated the M37710: Added support for externally-pulsed timers (Prop Cycle uses this to read the pedals)
+
+* [[Sebastien Volpe]] reorganised and cleaned up the kaneko16.c and related drivers splitting protection related code into a separate file
+
+* [[Mark McDougall]] added tile flipping in NCV2
+
+* [[David Haywood]] added preliminary background zoom to the HNG64 driver
+
+* [[Darren Hatton]] made some misc name changes
+
+* [[Pierpaolo Prazzoli]] fixed the broken controls in Hydra
+
+* [[Curt Coder]] made some misc changes
+** Lovely Cards
+*** Converted to use tilemaps
+*** Fixed tile rendering, the tile ROM is not a bad dump, the gfx routine was bad!
+** Changed "Outrunners" to "OutRunners" as per title screen and flyers
+** Changed "Sonic the Hedgehog" to "Sonic The Hedgehog". "The" is Sonic's middle name according to "The Ultimate History of Video Games", p. 428: 'The "T" in Sonic The Hedgehog is capitalized. Sega Marketing wizard Al Nilsen had the "The" registered as Sonic's middle name.'
+** Changed "The Revenge Of Shinobi" to "The Revenge of Shinobi"
+** Changed "MegaPlay" to "Mega Play" as per system16.com
+
+* [[R. Belmont]] hooked up the eeprom in the rabbit driver
+
+* [[David Haywood]] made some improvements to tmmjprds in rabbit driver
+
+* [[R. Belmont]] added sound to SWA
+
+* [[Ville Linde]] made improvements to the SPI decryption
+
+* [[Iñigo Luja]] fixed the Beast Busters DSW
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/hotblock Hot Blocks - Tetrix II]
+* [http://www.mameworld.net/maws/romset/fghtbskt Fighting Basketball]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/tetrista Tetris (B-System, YM2203 sound)]
+* [http://www.mameworld.net/maws/romset/sf2hf Street Fighter II' - Hyper Fighting (World 921209)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/pntnpuzl Paint & Puzzle]
+
+[[Category:Releases 2004]]
