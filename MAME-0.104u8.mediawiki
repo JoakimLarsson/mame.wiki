@@ -7,7 +7,7 @@ The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
 * [[Andre Hufschmidt]]
-* [[Arzeno Fabrice]]
+* [[Fabrice Arenzo]]
 * [[Chris Law]]
 * [[Corrado Tomaselli]]
 * [[David Haywood]]
