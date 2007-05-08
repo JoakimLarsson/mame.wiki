@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.86u1 was released on 31 August 2004.
-
+MAME 0.86u2 was released on 31 August 2004.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
