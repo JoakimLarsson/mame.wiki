@@ -16,6 +16,7 @@ The known contributors for this version are, in alphabetical order:
 * [[MASH]]
 * [[Nathan Woods]]
 * [[Olivier Galibert]]
+* [[Paul Priest]]
 * [[Pierpaolo Prazzoli]]
 * [[R. Belmont]]
 * [[red]]
@@ -23,7 +24,6 @@ The known contributors for this version are, in alphabetical order:
 * [[smf]]
 * [[Stefan Jokisch]]
 * [[Tomasz Slanina]]
-* [[Tourniquet]]
 * [[Twisty]]
 
 
