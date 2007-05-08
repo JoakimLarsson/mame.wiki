@@ -8,10 +8,10 @@ The known contributors for this version are, in alphabetical order:
 * [[Aaron Giles]]
 * [[Adam Bousley]]
 * [[Alex Jackson]]
-* [[Fabrice Arzeno]]
 * [[Buddabing]]
 * [[Charles MacDonald]]
 * [[Chris Hardy]]
+* [[Fabrice Arzeno]]
 * [[Guru]]
 * [[Luigi30]]
 * [[Nathan Woods]]
@@ -20,7 +20,6 @@ The known contributors for this version are, in alphabetical order:
 * [[Pierpaolo Prazzoli]]
 * [[R. Belmont]]
 * [[smf]]
-
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
