@@ -7,8 +7,8 @@ The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
 * [[Andrew Gardner]]
-* [[Arzeno Fabrice]]
 * [[David Haywood]]
+* [[Fabrice Arenzo]]
 * [[Johan Samuelsson]]
 * [[Mariusz Wojcieszek]]
 * [[Pierpaolo Prazzoli]]
