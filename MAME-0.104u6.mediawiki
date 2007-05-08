@@ -12,7 +12,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Chaneman]]
 * [[Chris Law]]
 * [[David Haywood]]
-* [[Fabrice Arzeno]]
+* [[Fabrice Arenzo]]
 * [[Manuel Abadia]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
