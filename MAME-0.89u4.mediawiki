@@ -1,0 +1,71 @@
+== Release Date ==
+MAME 0.89u4 was released on 11 December 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andy Conroy]]
+* [[Brian Troha]]
+* [[BUT]]
+* [[Chaneman]]
+* [[Curt Coder]]
+* [[David Haywood]]
+* [[Gerald]]
+* [[Juergen Buchmueller]]
+* [[Lawrence Gold]]
+* [[Nathan Woods]]
+* [[Phil Stroffolino]]
+* [[Pierpaolo Prazzoli]]
+* [[René Single]]
+* [[Thierry]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Brian Troha]] added MVP DIP switches
+
+* [[Juergen Buchmueller]] fixed a reset crash in the decocass driver
+
+* [[David Haywood]] added support for alt bios set and changed games to use generic unknown DIP switches in the decocass driver
+
+* [[Juergen Buchmueller]] cleaned up the z80 core, removing the optional inexact emulation mode and the leading underscores from macro names to comply with C99 naming conventions
+
+* [[Lawrence Gold]] made additional 64-bit integer related cleanups in model3/ppc
+
+* [[Nathan Woods]] fixed a history list overrun in the New Debugger when the down arrow key is pressed when the history list is empty
+
+* [[Nathan Woods]] added support for DASMFLAG_STEP_OVER and DASMFLAG_STEP_OUT flags in i386 core
+
+* [[Nathan Woods]] fixed a memory.c MAX BANKS problem
+
+* [[Chaneman]] added difficulty DIP switches in Scorpion
+
+* [[BUT]] fixed artwork070u4
+
+* [[René Single]] fixed 074u1ora.diff
+
+* [[Curt Coder]] cleaned up the Jackal and Mikie driver
+
+* [[Phil Stroffolino]] fixed missing sprites in Steel Gunner
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/promutrv Desert Breaker (FD1094 317-0196)]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/astormu Alien Storm (US, 3 Players, FD1094 317-0147)]
+* [http://www.mameworld.net/maws/romset/tetris3 Tetris (Japan, System 16A, FD1094 317-0093a)]
+* [http://www.mameworld.net/maws/romset/shinobi Shinobi (set 3, System 16A, unprotected)]
+* [http://www.mameworld.net/maws/romset/wrestwa2 Wrestle War (FD1094, 317-0102)]
+* [http://www.mameworld.net/maws/romset/gt103ab Greyhound Trivia (alt questions)]
+* [http://www.mameworld.net/maws/romset/jumpcoat Jump Coaster (Taito)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/jchan2 Jackie Chan in Fists of Fire]
+
+[[Category:Releases 2004]]
