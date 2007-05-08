@@ -7,12 +7,12 @@ The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
 * [[Andrew Gardner]]
-* [[Arzeno Fabrice]]
 * [[Atari Ace]]
 * [[Brian Troha]]
 * [[Chaneman]]
 * [[Chris Law]]
 * [[David Haywood]]
+* [[Fabrice Arzeno]]
 * [[Manuel Abadia]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
