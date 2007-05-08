@@ -5,9 +5,9 @@ MAME 0.109u2 was released on 13 October 2006.
 The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
-* [[Arenzo Fabrice]]
 * [[Curt Coder]]
 * [[David Haywood]]
+* [[Fabrice Arenzo]]
 * [[Jess Askey]]
 * [[Nathan Woods]]
 * [[Roberto Fresca]]
