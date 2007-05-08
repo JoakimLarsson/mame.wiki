@@ -6,10 +6,10 @@ MAME 0.102u4 was released on 15 December 2005.
 The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
-* [[Arzeno Fabrice]]
 * [[Brian Troha]]
 * [[chaneman]]
 * [[David Haywood]]
+* [[Fabrice Arenzo]]
 * [[Guru]]
 * [[Mamesick]]
 * [[Mariusz Wojcieszek]]
