@@ -7,7 +7,7 @@ The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
 * [[Angelo Salese]]
-* [[Fabrice Arzeno]]
+* [[Fabrice Arenzo]]
 * [[Mariusz Wojcieszek]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
