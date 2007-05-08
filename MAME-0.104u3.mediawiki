@@ -8,7 +8,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Aaron Giles]]
 * [[Adam Bousley]]
 * [[Alex Jackson]]
-* [[Arzeno Fabrice]]
+* [[Fabrice Arzeno]]
 * [[Buddabing]]
 * [[Charles MacDonald]]
 * [[Chris Hardy]]
