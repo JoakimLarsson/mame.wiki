@@ -6,9 +6,9 @@ MAME 0.99u9 was released on 10 September 2005.
 The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
-* [[Arzeno Fabrice]]
 * [[David Haywood]]
 * [[Derrick Renaud]]
+* [[Fabrice Arenzo]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
 * [[R. Belmont]]
