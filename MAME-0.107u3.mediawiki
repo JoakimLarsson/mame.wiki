@@ -12,7 +12,7 @@ The known contributors for this version are, in alphabetical order:
 * [[David Widel]]
 * [[El Condor]]
 * [[f205v]]
-* [[Fabrice Arzeno]]
+* [[Fabrice Arenzo]]
 * [[Gerald Coy]]
 * [[Mike Coates]]
 * [[Nicola Salmoria]]
