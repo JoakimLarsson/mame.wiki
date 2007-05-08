@@ -1,0 +1,118 @@
+== Release Date ==
+MAME 0.87u1 was released on 29 September 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andrew Gardner]]
+* [[Barry Rodewald]]
+* [[Brad Oliver]]
+* [[Bryan McPhail]]
+* [[Derrick Renaud]]
+* [[Gondos]]
+* [[Justin Szczap]]
+* [[Manuel Abadia]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[smf]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Brad Oliver]] made minor compiler fixes
+
+* [[Brad Oliver]] removed options.color_depth (obsolete anyway)
+
+* [[Bryan McPhail]] made some compiler Fixes for VC
+** C99 fix in suprgolf.c
+** fixed warnings under VC in m37710op.h
+** fixed warnings under VC in ppc.c
+** fixed warnings under VC in ppc403.c
+
+* [[Bryan McPhail]] added a default eeprom to Recalhorn to prevent crash
+
+* [[Bryan McPhail]] fixed the Mametesters bug sotsugyo069u3gre; sotsugyo: On the result screen (the one that appears when finishing a stage i.e after the first two trials), zeroes don't appear at all.
+
+* [[Andrew Gardner]] modified tilemap.c so roz and RGB_DIRECT can be used together
+
+* [[Pierpaolo Prazzoli]] fixed I/O addresses in Hyperstone and so removed the hack from vamphalf driver
+
+* [[Gondos]] and * [[Pierpaolo Prazzoli]] updated the Yumefuda driver (eeprom etc.)
+
+* [[Pierpaolo Prazzoli]] fixed some gfx in tmmjprd
+
+* [[R. Belmont]] updated the i960 core:
+** Added support for the following opcodes: nor, addc, subc, atanr, sinr, cosr, tanr, atanrl, logrl, sinrl, cosrl, and tanrl.
+** Added those and some others to the disassembler.
+** Added parens for the compiler warning.
+** Fixed stt to only store 3 words instead of 4.
+** Added logepr and cvtri.
+** Fixed cmpr and cmprl - they were comparing garbage instead of the correct registers.
+** Added disassembly for movrl.
+** Added scanbit.
+** Rewrote flushreg, it was *totally* wrong before. HOTD now runs, among others.
+** Added hack to divo so divide by zero doesn't crash MAME (some games read back 0 from the not-yet-existing DSP and do this).
+** More disassembler improvements.
+** Added NAND, EDIV, SCALER, SCALERL, ROUNDR, ROUNDRL, EXPRL, MOVRE, and CPYSRE opcodes.
+** Fixed some errors in interrupt handling. Solves corrupt graphics in fvipers and crashes in fvipers, schamp, and dynamcop.
+** Added REMR opcode.
+
+* [[R. Belmont]] updated the SegaIC24: add 32-bit access methods for char and tile RAM.
+
+* [[Justin Szczap]] fixed the sound in Grand Champion
+
+* [[Barry Rodewald]] made some INP changes: Basically, reading/writing analog port data every single time interpolate_analog_port() isn't a good idea, especially since it's called every time readinputport() is.  I've just moved the analogue port reading/writing into the for loop, so analogue ports are only read/written if the port is actually is analogue. 
+
+* [[Derrick Renaud]] fixed DIP switches Dynagears
+
+* [[smf]] made a ZN1/ZN2 big endian fix
+
+* [[Ville Linde]] improved the SPI decryption (for rf2_2k)
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/paintlad Painted Lady (Splash) (Ver 1.3 US)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/apache3 Apache 3]
+* [http://www.mameworld.net/maws/romset/roundup5 Round Up 5]
+* [http://www.mameworld.net/maws/romset/cyclwarr Cycle Warriors]
+* [http://www.mameworld.net/maws/romset/bel Behind Enemy Lines]
+* [http://www.mameworld.net/maws/romset/daytona Daytona USA (Japan)]
+* [http://www.mameworld.net/maws/romset/daytonam Daytona USA (Japan, To The MAXX)]
+* [http://www.mameworld.net/maws/romset/daytonat Daytona USA (Japan, Turbo hack)]
+* [http://www.mameworld.net/maws/romset/doaa Dead or Alive (Model 2A)]
+* [http://www.mameworld.net/maws/romset/doa Dead or Alive (Model 2B)]
+* [http://www.mameworld.net/maws/romset/desert Desert Tank]
+* [http://www.mameworld.net/maws/romset/dynabb Dynamite Baseball '97]
+* [http://www.mameworld.net/maws/romset/dynamcop Dynamite Cop (Model 2A)]
+* [http://www.mameworld.net/maws/romset/dynmcopb Dynamite Cop (Model 2B)]
+* [http://www.mameworld.net/maws/romset/fvipers Fighting Vipers]
+* [http://www.mameworld.net/maws/romset/gunblade Gunblade NY]
+* [http://www.mameworld.net/maws/romset/hotd House of the Dead]
+* [http://www.mameworld.net/maws/romset/indy500 Indianapolis 500]
+* [http://www.mameworld.net/maws/romset/manxtt Manx TT Superbike]
+* [http://www.mameworld.net/maws/romset/pltkidsa Pilot Kids (Model 2A)]
+* [http://www.mameworld.net/maws/romset/pltkids Pilot Kids (Model 2B)]
+* [http://www.mameworld.net/maws/romset/srallyc Sega Rally Championship]
+* [http://www.mameworld.net/maws/romset/stcc Sega Touring Car Championship]
+* [http://www.mameworld.net/maws/romset/skytargt Sky Target]
+* [http://www.mameworld.net/maws/romset/schamp Sonic The Fighters]
+* [http://www.mameworld.net/maws/romset/sgt24h Super GT 24h]
+* [http://www.mameworld.net/maws/romset/topskatr Top Skater]
+* [http://www.mameworld.net/maws/romset/vcop Virtua Cop]
+* [http://www.mameworld.net/maws/romset/vcop2 Virtua Cop 2]
+* [http://www.mameworld.net/maws/romset/vf2 Virtua Fighter 2 (ver 2.1)]
+* [http://www.mameworld.net/maws/romset/vstriker Virtua Striker (Rev A)]
+* [http://www.mameworld.net/maws/romset/von Virtual On Cyber Troopers (Japan, Rev B)]
+* [http://www.mameworld.net/maws/romset/vonusa Virtual On Cyber Troopers (US, Rev B)]
+* [http://www.mameworld.net/maws/romset/zerogunj Zero Gunner (Japan Model 2B)]
+* [http://www.mameworld.net/maws/romset/zeroguna Zero Gunner (Model 2A)]
+* [http://www.mameworld.net/maws/romset/zerogun Zero Gunner (Model 2B)]
+
+[[Category:Releases 2004]]
