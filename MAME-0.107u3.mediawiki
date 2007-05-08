@@ -6,13 +6,13 @@ MAME 0.107u3 was released on 10 August 2006.
 The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
-* [[Arzeno Fabrice]]
 * [[Brian Troha]]
 * [[ClawGrip]]
 * [[David Haywood]]
 * [[David Widel]]
 * [[El Condor]]
 * [[f205v]]
+* [[Fabrice Arzeno]]
 * [[Gerald Coy]]
 * [[Mike Coates]]
 * [[Nicola Salmoria]]
