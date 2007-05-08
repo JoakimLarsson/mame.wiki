@@ -6,9 +6,9 @@ MAME 0.108u5 was released on 21 September 2006.
 The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
-* [[Arzeno Fabrice]]
 * [[Brian Troha]]
 * [[Canim]]
+* [[Fabrice Arenzo]]
 * [[Guru]]
 * [[Mariusz Wojcieszek]]
 * [[Mathias Rosenhauer]]
