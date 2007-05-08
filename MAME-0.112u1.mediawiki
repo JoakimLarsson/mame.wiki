@@ -35,6 +35,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Vas Crabb]]
 * [[Ville Linde]]
 
+
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
