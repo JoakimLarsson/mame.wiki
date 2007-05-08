@@ -24,7 +24,6 @@ The known contributors for this version are, in alphabetical order:
 * [[Trinity]]
 * [[Ville Linde]]
 
-
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew: 
 
