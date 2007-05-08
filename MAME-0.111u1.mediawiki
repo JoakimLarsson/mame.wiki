@@ -7,12 +7,12 @@ The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
 * [[Alex Jackson]]
-* [[Arzeno Fabrice]]
 * [[Atari Ace]]
 * [[Brian Troha]]
 * [[Buddabing]]
 * [[David Haywood]]
 * [[Ernesto Corvi]]
+* [[Fabrice Arenzo]]
 * [[Giuseppe Gorgoglione]]
 * [[Lord Nightmare]]
 * [[Luca Elia]]
