@@ -6,11 +6,11 @@ MAME 0.102u1 was released on 20 November 2005.
 The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
-* [[Arzeno Fabrice]]
 * [[Brian Troha]]
 * [[chaneman]]
 * [[Corrado Tomaselli]]
 * [[David Haywood]]
+* [[Fabrice Arenzo]]
 * [[Guru]]
 * [[Luca Elia]]
 * [[Nathan Woods]]
