@@ -1,0 +1,43 @@
+== Release Date ==
+MAME 0.86u5 was released on 15 September 2004.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[David Widel]]
+* [[deadscreem]]
+* [[Iñigo Luja]]
+* [[Nathan Woods]]
+* [[Pierpaolo Prazzoli]]
+* [[Sonikos]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Nathan Woods]] cleaned up some MESS related code
+
+* [[deadscreem]] improved the inputs in rabbit
+
+* [[David Widel]] fixed the drakton DIP switches
+
+* [[Pierpaolo Prazzoli]] made improvements to the Exciting Soccer II protection handling
+
+* [[Sonikos]] fixed the DIP switches in rongrong
+
+* [[Pierpaolo Prazzoli]] adjusted the sound frequency in crospang
+
+* [[Iñigo Luja]] fixed DIP switches in subs & fixed chelnov inputs
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/nmg5 (New) Multi 5]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/recalh Recalhorn (prototype)]
+* [http://www.mameworld.net/maws/romset/commandw Command Wars (prototype)]
+
+[[Category:Releases 2004]]
