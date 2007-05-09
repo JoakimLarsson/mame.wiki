@@ -1,0 +1,55 @@
+== Release Date ==
+MAME 0.65 was released on 10 February 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Acho A. Tang]]
+* [[David Haywood]]
+* [[Derrick Renaud]]
+* [[Frank Palazzolo]]
+* [[Malice]]
+* [[MooglyGuy]]
+* [[Nicola Salmoria]]
+* [[Shiriru]]
+* [[Smitdogg]]
+* [[Stephane Humbert]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Shiriru]] fixed the CPS2 raster effects.
+
+* [[Acho A. Tang]] added preliminary starfield emulation to Sidearms.
+
+* [[Nicola Salmoria]] cleaned up some Nichibutsu mahjong games, added LCD support to House Mannequin and Bijokko Yume Monogatari.
+
+* [[Nicola Salmoria]] made major improvements to the Jaleco Mega System 32 games.
+
+* [[Derrick Renaud]] fixed sound in Fire Truck, Super Bug, Monte Carlo.
+
+* [[Acho A. Tang]] fixed some issues with the uPD7759 (TMNT, 88 Games, P.O.W.)
+
+* [[Aaron Giles]] optimized the V60/V70 memory access.
+
+* [[Nicola Salmoria]] added stereo support to the X1-010 emulator and made it a proper sound core.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/orangec Orange Club - Maruhi Kagai Jugyou]
+* [http://www.mameworld.net/maws/romset/korinai Mahjong-zukino Korinai Menmen]
+* [http://www.mameworld.net/maws/romset/idhimitu Idol no Himitsu]
+* [http://www.mameworld.net/maws/romset/kanatuen Kanatsuen no Onna]
+* [http://www.mameworld.net/maws/romset/pairsten Pairs]
+* [http://www.mameworld.net/maws/romset/taotaido Tao Taido]
+* [http://www.mameworld.net/maws/romset/perestro Perestroika Girls]
+* [http://www.mameworld.net/maws/romset/kirarast Ryuusei Janshi Kirara Star]
+* [http://www.mameworld.net/maws/romset/hayaosi1 Hayaoshi Quiz Ouza Ketteisen]
+* [http://www.mameworld.net/maws/romset/mouser Mouser]
+* [http://www.mameworld.net/maws/romset/ribbit Ribbit!]
+
+[[Category:Releases 2003]]
