@@ -1,0 +1,76 @@
+== Release Date ==
+MAME 0.67 was released on 6 April 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Acho A. Tang]]
+* [[Brian Crowe]]
+* [[Bryan McPhail]]
+* [[Charles MacDonald]]
+* [[David Haywood]]
+* [[Jake Stookey]]
+* [[Jason Lo]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Paul Priest]]
+* [[Phil Stroffolino]]
+* [[Quench]]
+* [[R. Belmont]]
+* [[Steve Ellenoff]]
+* [[Toby Broyad]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Nicola Salmoria]] fixed the sample playback in the M72 games.
+
+* [[Charles MacDonald]] added Music to Battle Rangers. 
+
+* [[Toby Broyad]] made dozens of corrections to game description/flags
+
+* [[Steve Ellenoff]] made several improvements to Championship VBall.
+
+* [[Paul Priest]] added new options -autoror/-autorol. They rotate the screen only if the game is vertical; useful with "pivot" LCD monitors.
+
+* [[Aaron Giles]] added a MIPS 3/4 x86 dynamic recompiling core.
+
+* [[Quench]] added a PIC16C5x CPU core.
+
+* [[R. Belmont]] added Sega 315-5560 "MultiPCM" sound chip emulation.
+
+* [[Charles MacDonald]] added HuC6280 sound emulation.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/mystwarr Mystic Warriors]
+* [http://www.mameworld.net/maws/romset/gaiapolj Gaiapolis]
+* [http://www.mameworld.net/maws/romset/metamrpu Metamorphic Force]
+* [http://www.mameworld.net/maws/romset/dadandrn Kyukyoku Sentai Dadandarn]
+* [http://www.mameworld.net/maws/romset/viostrmu Violent Storm]
+* [http://www.mameworld.net/maws/romset/tbyahhoo Twin Bee Yahhoo!]
+* [http://www.mameworld.net/maws/romset/mtlchmpj Martial Champion]
+* [http://www.mameworld.net/maws/romset/le2 Lethal Enforcers 2]
+* [http://www.mameworld.net/maws/romset/puzldama Taisen Puzzle-Dama]
+* [http://www.mameworld.net/maws/romset/gokuparo Gokujou Parodius]
+* [http://www.mameworld.net/maws/romset/sexyparo Sexy Parodius]
+* [http://www.mameworld.net/maws/romset/daiskiss Daisu-Kiss]
+* [http://www.mameworld.net/maws/romset/tokkae Taisen Tokkae-Dama]
+* [http://www.mameworld.net/maws/romset/grdians Guardians / Denjin Makai II]
+* [http://www.mameworld.net/maws/romset/dragngun Dragongun]
+* [http://www.mameworld.net/maws/romset/tattass Tattoo Assassins]
+* [http://www.mameworld.net/maws/romset/locklodu Locked 'n Loaded]
+* [http://www.mameworld.net/maws/romset/deadang Dead Angle]
+* [http://www.mameworld.net/maws/romset/drgnmst Dragon Master]
+* [http://www.mameworld.net/maws/romset/lvgirl94 Las Vegas Girl (Girl '94)]
+* [http://www.mameworld.net/maws/romset/harddunj Hard Dunk]
+* [http://www.mameworld.net/maws/romset/orunneru Outrunners]
+* [http://www.mameworld.net/maws/romset/tbowl Tecmo Bowl]
+* [http://www.mameworld.net/maws/romset/complexx Complex X]
+
+[[Category:Releases 2003]]
