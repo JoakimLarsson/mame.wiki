@@ -152,10 +152,10 @@ The pages will essentially be wiki-ized versions of each version's whatsnew.txt,
 * [[MAME 0.60]]
 * [[MAME 0.61]]
 * [[MAME 0.62]]
-* [[MAME 0.63]]
 
 |width=20%|
 === 2003 ===
+* [[MAME 0.63]]
 * [[MAME 0.64]]
 * [[MAME 0.65]]
 * [[MAME 0.66]]
