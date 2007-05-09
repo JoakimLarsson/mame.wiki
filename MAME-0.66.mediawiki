@@ -1,0 +1,92 @@
+== Release Date ==
+MAME 0.66 was released on 10 March 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Acho A. Tang]]
+* [[Angelo Salese]]
+* [[Brian Troha]]
+* [[Bryan McPhail]]
+* [[cync]]
+* [[David Haywood]]
+* [[Derrick Renaud]]
+* [[Frank Palazzolo]]
+* [[Jarek Burczynski]]
+* [[Jim Hernandez]]
+* [[Kale]]
+* [[Keith Wilkins]]
+* [[Luca Elia]]
+* [[MooglyGuy]]
+* [[Nicola Salmoria]]
+* [[Nomax]]
+* [[Paul Priest]]
+* [[Phil Stroffolino]]
+* [[Pierpaolo Prazzoli]]
+* [[Smitdogg]]
+* [[Steve Ellenoff]]
+* [[Suppi-Chan]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Suppi-Chan]] fixed samples in Pachinko Sexy Reaction
+
+* [[cync]] made major improvements to the Namco NA sound emulation.
+
+* [[David Haywood]] added sound to IQ Block.
+
+* [[Steve Ellenoff]] and [[Jim Hernandez]] fixed the drums in Exterminator
+
+* [[Phil Stroffolino]] made misc improvements to the Namco NA driver.
+
+* [[Pierpaolo Prazzoli]] made several improvements and game additions to the Nintendo VS and Playchoice drivers.
+
+* [[Acho A. Tang]] contributed several fixes for Super Real Darwin
+
+* New option -high_priority to increase the thread priority so MAME runs better while other programs are running. It is off by default because enabling it might make MAME use too much CPU time.
+
+* [[Derrick Renaud]] and [[Keith Wilkins]] made a major update to the discrete sound system. This includes adjustable parameters controls in the UI, fixes to existing games, and new sound support in canyon, polaris, sprint and ultratnk.
+
+* [[Bryan McPhail]] fixed some bugs in the I86/NEC CPU emulation. This includes raster effect problems in Geostorm and the 99 credits bug in Lethal Thunder.
+
+* Now compiled with GCC 3.2.2. Removed the patch that was needed to work around a GCC 3.2 bug.
+
+* [[Jarek Burczynski]] added a first version of YMF262 emulator.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/fantsy95 Fantasy '95]
+* [http://www.mameworld.net/maws/romset/hanamai Hana no Mai]
+* [http://www.mameworld.net/maws/romset/mjfriday Mahjong Friday]
+* [http://www.mameworld.net/maws/romset/mjdialq2 Mahjong Dial Q2]
+* [http://www.mameworld.net/maws/romset/dondenmj Don Den Mahjong]
+* [http://www.mameworld.net/maws/romset/suzume Watashiha Suzumechan]
+* [http://www.mameworld.net/maws/romset/majs101b Mahjong Studio 101]
+* [http://www.mameworld.net/maws/romset/mjderngr Mahjong Derringer]
+* [http://www.mameworld.net/maws/romset/hnayayoi Hana Yayoi]
+* [http://www.mameworld.net/maws/romset/untoucha Untouchable]
+* [http://www.mameworld.net/maws/romset/rongrngg Rong Rong]
+* [http://www.mameworld.net/maws/romset/ddenlovr Don Den Lover Vol. 1]
+* [http://www.mameworld.net/maws/romset/quizchq Quiz Channel Question]
+* [http://www.mameworld.net/maws/romset/maddonna Mad Donna]
+* [http://www.mameworld.net/maws/romset/dorodon Dorodon]
+* [http://www.mameworld.net/maws/romset/benberob Ben Bero Beh]
+* [http://www.mameworld.net/maws/romset/halleys Halley's Comet]
+* [http://www.mameworld.net/maws/romset/trivquiz Triv Quiz]
+* [http://www.mameworld.net/maws/romset/gigasb Gigas]
+* [http://www.mameworld.net/maws/romset/gigasm2b Gigas Mark II]
+* [http://www.mameworld.net/maws/romset/madshark Mad Shark]
+* [http://www.mameworld.net/maws/romset/utoukond Ultra Toukon Densetsu]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/gratia Gratia (set 1)]
+* [http://www.mameworld.net/maws/romset/mystston Mysterious Stones (set 1)]
+* [http://www.mameworld.net/maws/romset/cosmccop Cosmic Cop (= Gallop)]
+
+[[Category:Releases 2003]]
