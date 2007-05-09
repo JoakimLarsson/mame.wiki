@@ -1,0 +1,56 @@
+== Release Date ==
+MAME 0.64 was released on 26 January 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bryan McPhail]]
+* [[David Haywood]]
+* [[Nicola Salmoria]]
+* [[Stefan Jokisch]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Aaron Giles]] fixed priorities and shadows in Skull & Crossbones.
+
+* [[Nicola Salmoria]] added sound to Reikai Doushi
+
+* [[Bryan McPhail]] simulated the 8751 protection in Fire Trap.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/tickee Tickee Tickats]
+* [http://www.mameworld.net/maws/romset/crgolf Crowns Golf]
+* [http://www.mameworld.net/maws/romset/ultennis Ultimate Tennis]
+* [http://www.mameworld.net/maws/romset/stonebal Stone Ball]
+* [http://www.mameworld.net/maws/romset/cheesech Cheese Chase]
+* [http://www.mameworld.net/maws/romset/mjkojink Mahjong Kojinkyouju (Private Teacher)]
+* [http://www.mameworld.net/maws/romset/vitaminc Mahjong Vitamin C]
+* [http://www.mameworld.net/maws/romset/mjyougo Mahjong-yougo no Kisotairyoku]
+* [http://www.mameworld.net/maws/romset/mjkinjas Mahjong Kinjirareta Asobi]
+* [http://www.mameworld.net/maws/romset/lemnangl Mahjong Lemon Angel]
+* [http://www.mameworld.net/maws/romset/jogakuen Mahjong Jogakuen]
+* [http://www.mameworld.net/maws/romset/mjikaga Mahjong Ikagadesuka]
+* [http://www.mameworld.net/maws/romset/raiga Raiga - Strato Fighter]
+* [http://www.mameworld.net/maws/romset/edrandy Edward Randy]
+* [http://www.mameworld.net/maws/romset/mutantf Mutant Fighter / Death Brade]
+* [http://www.mameworld.net/maws/romset/wizdfire Wizard Fire]
+* [http://www.mameworld.net/maws/romset/darksel2 Dark Seal 2]
+* [http://www.mameworld.net/maws/romset/zombraid Zombie Raid]
+* [http://www.mameworld.net/maws/romset/enforce Enforce]
+* [http://www.mameworld.net/maws/romset/shtrider Shot Rider]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/shadoww Shadow Warriors (set 2)]
+* [http://www.mameworld.net/maws/romset/cawingu Carrier Air Wing (US)]
+* [http://www.mameworld.net/maws/romset/7toitsu Chi-Toitsu (= Mahjong Gakuen)]
+* [http://www.mameworld.net/maws/romset/mjnanpau Mahjong Nanpa Story (Ura)]
+
+[[Category:Releases 2003]]
