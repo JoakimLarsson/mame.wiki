@@ -1,0 +1,73 @@
+== Release Date ==
+MAME 0.74u2 was released on 6 October 2003.
+
+
+== Major Announcement ==
+The TESTDRIVER system has been removed, all drivers are enabled from this version onward. The drivers that were previously TESTDRIVERS are still marked as GAME_NOT_WORKING.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Brian Troha]]
+* [[Bryan McPhail]]
+* [[BUT]]
+* [[DangSpot]]
+* [[David Haywood]]
+* [[Iñigo Luja]]
+* [[MASH]]
+* [[Mike O'Malley]]
+* [[Olivier Galibert]]
+* [[Pierpaolo Prazzoli]]
+* [[Smitdogg]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Tomasz Slanina]] added MCU emulation to Tiger Heli
+
+* [[Olivier Galibert]] fixed various issues with SegaPCM
+
+* [[Olivier Galibert]] fixed some V60 Floating Point Operations and made core exit on unhandled opcodes, note UltraX doesn't work again
+
+* [[Bryan McPhail]] fixed the missing continue graphics in actfancr
+
+* [[David Haywood]] fixed a recently introduced tp84 video bug
+
+* [[BUT]] fixed a config saving bug
+
+* [[Iñigo Luja]] made various DIP switch fixes
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/tdfever2 Touchdown Fever II]
+* [http://www.mameworld.net/maws/romset/dorachan Dorachan]
+* [http://www.mameworld.net/maws/romset/jcross Jumping Cross]
+* [http://www.mameworld.net/maws/romset/demoneye Demoneye-X]
+* [http://www.mameworld.net/maws/romset/bakubrkr Bakuretsu Breaker]
+* [http://www.mameworld.net/maws/romset/suzuka8h Suzuka 8 Hours]
+* [http://www.mameworld.net/maws/romset/homerun Moero Pro Yakyuu Homerun]
+* [http://www.mameworld.net/maws/romset/tst_galx Galaxian Test ROM]
+* [http://www.mameworld.net/maws/romset/tst_invd Space Invaders Test ROM]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/phantoma Phantomas (clone of spectar)]
+* [http://www.mameworld.net/maws/romset/dkong3b Donkey Kong 3 (bootleg on DKJr hw)]
+* [http://www.mameworld.net/maws/romset/drivfrcg Driving Force (Galaxian hw)]
+* [http://www.mameworld.net/maws/romset/foodfc Food Fight (cocktail)]
+* [http://www.mameworld.net/maws/romset/foodf2 Food Fight (rev 2)]
+* [http://www.mameworld.net/maws/romset/depthv1 Depthcharge (rev 1)]
+* [http://www.mameworld.net/maws/romset/mimonscr Mighty Monkey (original)]
+* [http://www.mameworld.net/maws/romset/dynablst Dynablaster (world)]
+* [http://www.mameworld.net/maws/romset/crgolfc Champion Golf (original?)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/dealer Dealer]
+
+[[Category:Releases 2003]]
+[[Category:Major Changes]]
