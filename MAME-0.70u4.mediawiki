@@ -1,0 +1,48 @@
+== Release Date ==
+MAME 0.70u4 was released on 21 June 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Brian Troha]]
+* [[Phil Stroffolino]]
+* [[Pierpaolo Prazzoli]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Phil Stroffolino]] changed the tilemap viewer so it now displays a more logical ordering for "tilemap#1", "tilemap#2", etc.
+
+* [[Phil Stroffolino]] broadened the support for palette_offset, and made it work in tilemap viewer
+
+* [[Phil Stroffolino]] made various Namco improvements
+** Improved Namco road emulation
+** Speedup when ROZ layer rapidly switches palettes (Metal Hawk 2nd stage)
+** Window registers in namconb1 sprite drawing (fixes the "Tank" stage of Point Blank
+** lots of consolidation/cleanup in vidhdrw/namcos2.c
+
+* [[Brian Troha]] fixed Silent Dragon Dipswitches
+
+* [[Brian Troha]] added a few Data East Rom Name Fixes / Board Info
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/finallap Final Lap]
+* [http://www.mameworld.net/maws/romset/suzuk8h2 Suzuka 8 Hours 2]
+* [http://www.mameworld.net/maws/romset/fourtrax Four Trax]
+* [http://www.mameworld.net/maws/romset/finalap2 Final Lap 2]
+* [http://www.mameworld.net/maws/romset/suzuka8h Suzuka 8 Hours]
+* [http://www.mameworld.net/maws/romset/finalp3j Final Lap 3]
+
+
+'''New TESTDRIVERS added'''
+* [http://www.mameworld.net/maws/romset/cybrcomm Cyber Commando]
+* [http://www.mameworld.net/maws/romset/airco22b Air Combat 22]
+* [http://www.mameworld.net/maws/romset/cybrcycc Cyber Cycles]
+* [http://www.mameworld.net/maws/romset/timecrsa Time Crisis]
+* [http://www.mameworld.net/maws/romset/r2dtank R2D Tank]
+
+[[Category:Releases 2003]]
