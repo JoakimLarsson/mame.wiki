@@ -8,4 +8,11 @@
 ** Hook up Cobra boardset and write tests to exercise unknown hardware features.
 ** Add support for Cobra II.
 ** Improve 6850 ACIA emulation.
-* Finish Lock-On driver
+* Finish Lock-On driver.
+
+
+== Self-reminders ==
+* Use mame_printf_ functions (see mame.h).
+* Alternatively, use popmessage().
+* Remember to set the GAME_SUPPORTS_SAVE flag if saving state.
+* Saved state can be viewed in the debugger.
