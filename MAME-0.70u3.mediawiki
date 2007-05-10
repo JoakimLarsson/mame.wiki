@@ -1,0 +1,38 @@
+== Release Date ==
+MAME 0.70u3 was released on 21 June 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[David Haywood]]
+* [[Guru]]
+* [[Leon van Rooij]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[David Haywood]] allowed the Region to be selected via Dipswitch on Banpresto games in cave.c
+
+* [[Leon van Rooij]] added a message Box prompting the user to read windows.txt if MAME.EXE is double clicked on instead of being run from the command line. Note: this still needs testing on Win9x, it works as expected on 2000/XP, if it creates new problems it might not be included. Seems to work on 98.
+
+* [[Tomasz Slanina]] fixed colors in Mustache Boy with new Proms
+
+* [[David Haywood]] fixed colors in Tricky Doc with new Proms
+
+* [[Tomasz Slanina]] added a color Map to Enigma 2, swapped sets around, used a more sensible cpu freq
+
+* [[Tomasz Slanina]] fixed Trackball controls in Country Club
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/battlcry Battle Cry]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/dockman Dock Man]
+
+[[Category:Releases 2003]]
