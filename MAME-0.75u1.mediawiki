@@ -1,0 +1,41 @@
+== Release Date ==
+MAME 0.75u1 was released on 14 October 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[BUT]]
+* [[El Condor]]
+* [[Jarek Burczynski]]
+* [[Olivier Galibert]]
+* [[Pierpaolo Prazzoli]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] attempted to fix the remaining bugs related to the timer system
+
+* [[Olivier Galibert]] cleaned up the SH-2 core a bit and added a possible kludge for Sol Divide's Music
+
+* [[Jarek Burczynski]] added sound to Mogura Desse
+
+* [[BUT]] fixed saving of default.cfg
+
+* [[El Condor]] added DIP switches to the dbz and lethalj drivers
+
+* [[Aaron Giles]] fixed the speedup for r3000 version of Area 51 / Max. Force Duo
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/gorkans Gorkans]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/tryout TryOut]
+
+[[Category:Releases 2003]]
