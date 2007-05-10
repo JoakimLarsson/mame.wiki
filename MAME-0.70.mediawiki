@@ -1,0 +1,50 @@
+== Release Date ==
+MAME 0.70 was released on 11 June 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Acho A. Tang]]
+* [[BUT]]
+* [[Curt Coder]]
+* [[Leon van Rooij]]
+* [[nono]]
+* [[Olivier Galibert]]
+* [[Paul Priest]]
+* [[Phil Stroffolino]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[Randolph]]
+* [[Santeri Saarimaa]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[R. Belmont]] improved the Konami GX sound
+
+* [[Acho A. Tang]] and [[R. Belmont]] made general Konami updates
+
+* [[Curt Coder]] fixed various DIP switches, and converted several drivers to tilemaps
+
+* [[Olivier Galibert]] removed hacks from Oriental Legend
+
+* [[Leon van Rooij]] made some D3D updates / fixes
+
+* [[Pierpaolo Prazzoli]] added sanity checks for Ports
+
+* [[Santeri Saarimaa]], [[Randolph]], and [[Leon van Rooij]] updated the documentation
+
+* [[Paul Priest]] improved the BIOS selection code, now -bios japan can be used with the NeoGeo driver for example
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/korosuke Korosuke Roller (clone of Crush Roller)]
+
+	
+'''New TESTDRIVERS added'''
+* [http://www.mameworld.net/maws/romset/djboy DJ Boy]
+
+[[Category:Releases 2003]]
