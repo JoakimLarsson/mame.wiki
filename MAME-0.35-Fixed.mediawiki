@@ -1,0 +1,23 @@
+== Release Date ==
+MAME 0.35 Fixed was released on 5 July 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Nicola Salmoria]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* Fixes
+** btimem and caractn
+** missile command with 256x224_hor = no
+** scanlines not being used when 400x300 VESA mode available
+** sfzch buttons
+** ringking color PROMs
+
+* Btimem and caractn had ROM clone issues.
+
+[[Category:Releases 1999]]
