@@ -1,0 +1,155 @@
+== Release Date ==
+MAME 0.78 was released on 25 December 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[Bryan McPhail]]
+* [[Curt Coder]]
+* [[David Haywood]]
+* [[Fabrice Arenzo]]
+* [[Luca Elia]]
+* [[Norbert Kehrer]]
+* [[Olivier Galibert]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[smf]]
+* [[Stefan Jokisch]]
+* [[Taucher]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Olivier Galibert]] added various System 24 improvements, fixing priorities, clipping issues etc.
+
+* [[Bryan McPhail]] improved the Lightgun Code / Reload Handling
+** '-lightgun' now enables the lightgun only - no button remapping is performed.
+** '-reload' (formally '-offscreen_reload') is now needed for 2nd button presses to map to offscreen shots.
+** '-dual' (formally '-dual_lightgun') adds support for the Actlabs Dual Lightgun setup, it may be used with and without '-reload' and it requires '-lightgun'. This mode attempts to automatically remap the player 1 & 2 buttons to suit the lightgun setup. If it doesn't work you probably need to delete the .cfg file for that game.
+
+* Removed '(hack?)' from descriptions of newly added raizing games, stickers on the boards seem to indicate they are genuine Korean release versions.
+
+* [[Tomasz Slanina]] improved the sound in ms32 a bit
+
+* [[Olivier Galibert]] removed the ROM filename limitation
+
+* Removed neomame / cpmame
+
+* [[Aaron Giles]] contributed various Seattle + related updates
+** MIPS3 core:
+*** fixed handling of condition codes so they are stored in CCR31 now
+*** fixed handling of CCR31 so that rounding modes are set correctly (in the DRC only)
+** Seattle:
+*** added support for Biofreaks
+*** fixed remaining issues in California Speed
+*** verified California Speed HDD dump (works in self test, not in boot ROM test)
+*** fixed timer change that broke Blitz 2000
+*** added proper PIC IDs for Wayne Gretzky and Mace
+** IDE controller:
+*** fixed final sector handling for Gauntlet: Dark Legacy
+** Midway IC:
+*** added sound auto acknowledgement option
+*** added new PIC mapping for Gauntlet: Dark Legacy
+*** fixed initial sound IRQ state
+** DCS:
+*** fixed reporting of input full/output empty states
+** Voodoo:
+*** added initial Voodoo 2 support
+*** removed hack to toss what I thought were bogus triangles
+*** improved W buffer handling
+*** improved accuracy of depth buffer handling
+
+* [[smf]] updated the PSX core
+** Fixed MVMVA disassembly
+** SWC bit in SR is ignored
+** Fixed MVMVA with LM bit set
+** Added SQR & CC opcodes
+** Added preliminary looped DMA detection
+** Improved root counter emulation
+** Improved SIO emulation
+** Preliminary SPU emulation
+** Preliminary screen flipping / blanking support
+** Added GPU packet 41, 52 & 77
+** Supports uploading 1024 pixel wide textures
+** Resetting GPU sets default texture window
+
+* [[Brian Troha]] added the GP-13 board layout
+
+* [[R. Belmont]] added NCR 53CF96-2 SCSI controller emulation
+
+* [[Tomasz Slanina]] added ADPCM and fixed jerky music in Pass
+
+* [[Luca Elia]] fixed the colors in Hana Oriduru
+
+* [[Tomasz Slanina]] added a ROM patch to fix sound cpu communication in Gundam Psycho Salamander - still need a real fix ..
+
+* [[Pierpaolo Prazzoli]] made improvements to the Speed Attack colours
+
+* [[Curt Coder]] added misc fixes / tilemap conversions (prehisle, psychic5, tunhunt + more)
+
+* [[Tomasz Slanina]] made more MS32 sound improvements
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/bnzabros Bonanza Bros]
+* [http://www.mameworld.net/maws/romset/qrouka Quiz Rouka Ni Tattenasai]
+* [http://www.mameworld.net/maws/romset/dcclub Dynamic Country Club]
+* [http://www.mameworld.net/maws/romset/biofreak Biofreaks (Prototype)]
+* [http://www.mameworld.net/maws/romset/calspeed California Speed]
+* [http://www.mameworld.net/maws/romset/cryptklr Crypt Killer]
+* [http://www.mameworld.net/maws/romset/tekken3 Tekken 3]
+* [http://www.mameworld.net/maws/romset/ehrgeiz Ehrgeiz]
+* [http://www.mameworld.net/maws/romset/fgtlayer Fighting Layer]
+* [http://www.mameworld.net/maws/romset/mrdrilr2 Mr Driller]
+* [http://www.mameworld.net/maws/romset/aquarush Aquarush]
+* [http://www.mameworld.net/maws/romset/supertnk Super Tank]
+* [http://www.mameworld.net/maws/romset/ashnojoe Ashita no Joe]
+* [http://www.mameworld.net/maws/romset/mcnpshnt Mahjong Campus Hunting]
+* [http://www.mameworld.net/maws/romset/7jigen 7jigen no Youseitachi]
+* [http://www.mameworld.net/maws/romset/yarunara Mahjong Yarunara]
+* [http://www.mameworld.net/maws/romset/mjangels Mahjong Angels]
+* [http://www.mameworld.net/maws/romset/quiztvqq Quiz TV Gassyuukoku]
+* [http://www.mameworld.net/maws/romset/brdrlinb Borderline (bootleg)]
+* [http://www.mameworld.net/maws/romset/crospang Cross Pang]
+* [http://www.mameworld.net/maws/romset/funybubl Funny Bubble]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/ldrun3 Lode Runner III - The Golden Labyrinth]
+* [http://www.mameworld.net/maws/romset/fhawk Fighting Hawk (World)]
+* [http://www.mameworld.net/maws/romset/chinher2 Chinese Hero (older)]
+* [http://www.mameworld.net/maws/romset/deltrace Delta Race (omega Race bootleg)]
+* [http://www.mameworld.net/maws/romset/rbibba Vs. Atari R.B.I. Baseball (set 2)]
+* [http://www.mameworld.net/maws/romset/prmrsocr Premier Soccer (EAB)]
+* [http://www.mameworld.net/maws/romset/pairs Pairs V1.2]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/sspirits Scramble Spirits]
+* [http://www.mameworld.net/maws/romset/sgmast Super Masters Golf]
+* [http://www.mameworld.net/maws/romset/qsww Quiz Syukudai wo Wasuremashita]
+* [http://www.mameworld.net/maws/romset/gground Gain Ground]
+* [http://www.mameworld.net/maws/romset/crkdown Crackdown]
+* [http://www.mameworld.net/maws/romset/mrdrilr2 Mr Driller 2]
+* [http://www.mameworld.net/maws/romset/starglad Star Gladiator]
+* [http://www.mameworld.net/maws/romset/ts2 Battle Arena Toshinden 2 (USA)]
+* [http://www.mameworld.net/maws/romset/shiryu2 Strider 2 (USA)]
+* [http://www.mameworld.net/maws/romset/stridr2a Strider 2 (ASIA)]
+* [http://www.mameworld.net/maws/romset/glpracr2 Gallop Racer 2 (USA)]
+* [http://www.mameworld.net/maws/romset/brvblade Brave Blade]
+* [http://www.mameworld.net/maws/romset/beastrzr Beastorizer]
+* [http://www.mameworld.net/maws/romset/primrag2 Primal Rage 2]
+* [http://www.mameworld.net/maws/romset/nbajamex NBA Jam Extreme]
+* [http://www.mameworld.net/maws/romset/jdredd Judge Dredd (Rev C)]
+* [http://www.mameworld.net/maws/romset/jdreddb Judge Dredd (Rev B)]
+* [http://www.mameworld.net/maws/romset/acedrvrw Ace Driver]
+* [http://www.mameworld.net/maws/romset/champbja Champion Baseball Japan set 2]
+* [http://www.mameworld.net/maws/romset/tgtball Target Balls]
+
+[[Category:Releases 2003]]
