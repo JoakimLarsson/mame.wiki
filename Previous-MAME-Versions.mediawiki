@@ -94,6 +94,7 @@ The pages will essentially be wiki-ized versions of each version's whatsnew.txt,
 :* [[MAME 0.35rc1]]
 :* [[MAME 0.35rc2]]
 * [[MAME 0.35]]
+:* [[MAME 0.35 Fixed]]
 :* [[MAME 0.36b1]]
 :* [[MAME 0.36b2]]
 :* [[MAME 0.36b3]]
@@ -110,6 +111,7 @@ The pages will essentially be wiki-ized versions of each version's whatsnew.txt,
 :* [[MAME 0.36b13]]
 
 |width=20%|
+
 === 2000 ===
 :* [[MAME 0.36b14]]
 :* [[MAME 0.36b15]]
