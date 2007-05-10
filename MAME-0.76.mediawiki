@@ -1,0 +1,74 @@
+== Release Date ==
+MAME 0.76 was released on 19 October 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Angelo Salese]]
+* [[Barry Harris]]
+* [[David Haywood]]
+* [[Fabrice Frances]]
+* [[Olivier Galibert]]
+* [[Peter Rittwage]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[sthief]]
+* [[Tom McClintock]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[David Haywood]], [[Olivier Galibert]], [[sthief]], and [[Angelo Salese]] made various ST-V and SH-2 improvements, shienryu is improved as are many other games but no more are really playable yet (although I have changed Shienryu to IMPERFECT_GFX instead of NOT_WORKING as it seems ok, just the sprites are black)
+
+* [[Fabrice Frances]] added Insector sound rom loading
+
+* Changed Jumping Cross default dipswitches
+
+* Fixed invalid dipswitch in Big Event Golf
+
+* Readded a bit of code that was removed from blockage driver when it was converted to use tilemap (blasto needed it)
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/supxevs VS. Super Xevious]
+* [http://www.mameworld.net/maws/romset/vsfdf VS. Freedom Force]
+* [http://www.mameworld.net/maws/romset/bishi Bishi Bashi Championship Mini Game Senshuken]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/sf2yyc Street Fighter II' - Champion Edition (YYC)]
+* [http://www.mameworld.net/maws/romset/sf2koryu Street Fighter II' - Champion Edition (Kouryu)]
+* [http://www.mameworld.net/maws/romset/sf2m4 Street Fighter II' - Champion Edition (M4)]
+* [http://www.mameworld.net/maws/romset/sf2m5 Street Fighter II' - Champion Edition (M5)]
+* [http://www.mameworld.net/maws/romset/sf2m6 Street Fighter II' - Champion Edition (M6)]
+* [http://www.mameworld.net/maws/romset/sf2m7 Street Fighter II' - Champion Edition (M7)]
+* [http://www.mameworld.net/maws/romset/gaun2pg1 Gauntlet (2 Players, German, rev 1)]
+* [http://www.mameworld.net/maws/romset/gaunt2pg Gauntlet (2 Players, German, rev 4)]
+* [http://www.mameworld.net/maws/romset/gaun2pj2 Gauntlet (2 Players, Japanese, rev 2)]
+* [http://www.mameworld.net/maws/romset/gaunt2pj Gauntlet (2 Players, Japanese, rev 5)]
+* [http://www.mameworld.net/maws/romset/gaun2pr3 Gauntlet (2 Players, rev 3)]
+* [http://www.mameworld.net/maws/romset/gauntg Gauntlet (German, rev 10)]
+* [http://www.mameworld.net/maws/romset/gauntgr3 Gauntlet (German, rev 3)]
+* [http://www.mameworld.net/maws/romset/gauntgr6 Gauntlet (German, rev 6)]
+* [http://www.mameworld.net/maws/romset/gauntgr8 Gauntlet (German, rev 8)]
+* [http://www.mameworld.net/maws/romset/gauntj12 Gauntlet (Japanese, rev 12)]
+* [http://www.mameworld.net/maws/romset/gauntj Gauntlet (Japanese, rev 13)]
+* [http://www.mameworld.net/maws/romset/gauntr1 Gauntlet (rev 1)]
+* [http://www.mameworld.net/maws/romset/gauntr2 Gauntlet (rev 2)]
+* [http://www.mameworld.net/maws/romset/gauntr4 Gauntlet (rev 4)]
+* [http://www.mameworld.net/maws/romset/gauntr9 Gauntlet (rev 9)]
+* [http://www.mameworld.net/maws/romset/gaunts Gauntlet (Spanish, rev 15)]
+* [http://www.mameworld.net/maws/romset/gaun22pg Gauntlet II (2 Players, German)]
+* [http://www.mameworld.net/maws/romset/gaun22p1 Gauntlet II (2 Players, rev 1)]
+* [http://www.mameworld.net/maws/romset/gaunt22p Gauntlet II (2 Players, rev 2)]
+* [http://www.mameworld.net/maws/romset/gaunt2g Gauntlet II (German)]
+* [http://www.mameworld.net/maws/romset/vindc2r1 Vindicators Part II (rev 1)]
+* [http://www.mameworld.net/maws/romset/vindc2r2 Vindicators Part II (rev 2)]
+* [http://www.mameworld.net/maws/romset/qberttst Q*Bert (early test)]
+* [http://www.mameworld.net/maws/romset/mplanuk Mad Planets (UK Taitel license)]
+
+[[Category:Releases 2003]]
