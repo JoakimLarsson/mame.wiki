@@ -1,0 +1,38 @@
+== Release Date ==
+MAME 0.72 was released on 9 August 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Acho A. Tang]]
+* [[Brian Troha]]
+* [[Curt Coder]]
+* [[Iñigo Luja]]
+* [[Martin Adrian]]
+* [[Paul Priest]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Paul Priest]] added a workaround for Genix Protection + tilemap scroll making it playable
+
+* [[Curt Coder]] did various Conversions to Tilemaps; some were left out as they need checking, or devs didn't like them
+
+* [[Iñigo Luja]] fixed various DIP switches
+
+* [[Acho A. Tang]] cleaned up video in Darius
+
+* [[Martin Adrian]] fixed the 6821 PIA
+
+* [[Acho A. Tang]] added a kludge for Combat School Music; might be an fm.c bug, being investigated by Jarek
+
+* [[Brian Troha]] cleaned up itech32.c, dogfgt.c
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/zeropnta Zero Point (alt)]
+
+[[Category:Releases 2003]]
