@@ -1,0 +1,160 @@
+== Release Date ==
+MAME 0.68 was released on 16 May 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Acho A. Tang]]
+* [[Angelo Salese]]
+* [[Brian Troha]]
+* [[Bryan McPhail]]
+* [[BUT]]
+* [[Chris Hardy]]
+* [[David Graves]]
+* [[David Haywood]]
+* [[David Widel]]
+* [[Ernesto Corvi]]
+* [[farfetch'd]]
+* [[Jarek Burczynski]]
+* [[Jason Lo]]
+* [[Leon van Rooij]]
+* [[Luca Elia]]
+* [[Olivier Galibert]]
+* [[Phil Stroffolino]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[Razoola]]
+* [[Ryan Holtz]]
+* [[smf]]
+* [[Stefan Jokisch]]
+* [[Tomasz Slanina]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[farfetch'd]] added SHA1 hash support, including various new command line options
+
+* [[Phil Stroffolino]] added MAME blitter generation code
+
+* [[Leon van Rooij]] added Basic Direct3D blitting support:
+** You need DirectX7 headers and libs to compile it, I'm using the set from http://caesar.logiqx.com/html/tools/compilers/mingw.shtml which has the original MS headers (the same set is used for Allegro and FB Alpha) and I've made a minor update to the ddraw code so that it compiles with this set of headers (VC++ should still be fine as well).
+** The code manually imports the DirectDrawCreateEx() function so MAME compiled with d3d support will (or rather should, I've not actually tested that yet) still run on PC's with older versions of DirectX. It should work with pretty much any 3D hardware (except perhaps older Voodoo-based cards), and the speed should be similar to the DirectDraw blit (a bit faster for some older cards).
+** -direct3d or -d3d: use Direct3D (default is off, overrides -dd);
+** -filter or -flt: use bi-linear filtering (default is on);
+** -texture_management: use DirectX texture management (default is off, but some 3D cards need this (however, there's a small-ish speed-penalty)).
+	
+* [[Acho A. Tang]] and [[R. Belmont]] Various Konami Related Fixes and Improvements
+
+* [[Acho A. Tang]], [[Jason Lo]], and [[David Haywood]] made various System 32 Updates (Priority, SVF Pitch etc.): Note, theres a chance some things may be broken
+	
+* [[Bryan McPhail]] added sound to Macross Plus & Quiz Bisyoujo Senshi Sailor Moon 
+
+* Fixes for Crashes introduced in last version in namcos1.c, namcos2.c, and shangha3.c
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/chaknpop Chack'n Pop]	
+* [http://www.mameworld.net/maws/romset/salmndr2 Salamander 2]	
+* [http://www.mameworld.net/maws/romset/tkmmpzdm Tokimeki Memorial Taisen Puzzle-dama]
+* [http://www.mameworld.net/maws/romset/dragoonj Dragoon Might]	
+* [http://www.mameworld.net/maws/romset/koikois2 Koi Koi Shimasyo 2 - Super Real Hanafuda]
+* [http://www.mameworld.net/maws/romset/vasara Vasara]
+* [http://www.mameworld.net/maws/romset/vasara2 Vasara 2]	
+* [http://www.mameworld.net/maws/romset/realbrkj Billiard Academy Real Break]	
+* [http://www.mameworld.net/maws/romset/cannonb Cannonball]	
+* [http://www.mameworld.net/maws/romset/kikstart Kick Start Wheelie King]	
+* [http://www.mameworld.net/maws/romset/truco Truco-Tron]	
+* [http://www.mameworld.net/maws/romset/groundfx (Super) Ground Effects]	
+* [http://www.mameworld.net/maws/romset/horizon Horizon]	
+* [http://www.mameworld.net/maws/romset/firebatl Fire Battle]	
+* [http://www.mameworld.net/maws/romset/raphero Rapid Hero]	
+* [http://www.mameworld.net/maws/romset/zeropnt2 Zero Point 2]	
+* [http://www.mameworld.net/maws/romset/47pie2 Idol Janshi Su-Chi-Pie 2]	
+* [http://www.mameworld.net/maws/romset/qgh Quiz Ghost Hunter]
+* [http://www.mameworld.net/maws/romset/mahmajn Tokoro San no MahMahjan]
+* [http://www.mameworld.net/maws/romset/mahmajn2 Tokoro San no MahMahjan 2]
+* [http://www.mameworld.net/maws/romset/quizmeku Quiz Mekiromeki Story]	
+* [http://www.mameworld.net/maws/romset/sflush Straight Flush]	
+* [http://www.mameworld.net/maws/romset/neobattl SD Gundam Neo Battling]	
+* [http://www.mameworld.net/maws/romset/fantland Fantasy Land]
+* [http://www.mameworld.net/maws/romset/galaxygn Galaxy Gunners]	
+* [http://www.mameworld.net/maws/romset/msisaac Metal Soldier Isaac II]	
+* [http://www.mameworld.net/maws/romset/progress Progress]	
+* [http://www.mameworld.net/maws/romset/bking3 Birdie King 3]	
+* [http://www.mameworld.net/maws/romset/darktowr Dark Tower]	
+* [http://www.mameworld.net/maws/romset/trckydoc Tricky Doc]	
+* [http://www.mameworld.net/maws/romset/tourtabl Tournament Table]	
+* [http://www.mameworld.net/maws/romset/eggor Eggor]	
+* [http://www.mameworld.net/maws/romset/rockclim Rock Climber]	
+* [http://www.mameworld.net/maws/romset/kungfut Kung-Fu Taikun]	
+* [http://www.mameworld.net/maws/romset/metlclsh Metal Clash]	
+* [http://www.mameworld.net/maws/romset/hedpanic Head Panic]
+* [http://www.mameworld.net/maws/romset/puckpkmn Puckman Pockimon]	
+* [http://www.mameworld.net/maws/romset/opwolf3 Operation Wolf 3]	
+* [http://www.mameworld.net/maws/romset/skyarmy Sky Army]	
+* [http://www.mameworld.net/maws/romset/sdtennis Super Doubles Tennis]	
+* [http://www.mameworld.net/maws/romset/eggventr Egg Venture]
+* [http://www.mameworld.net/maws/romset/lethalj Lethal Justice]	
+* [http://www.mameworld.net/maws/romset/area51mx Area 51 / Maximum Force Duo]	
+* [http://www.mameworld.net/maws/romset/pbillian Prebillian]	
+* [http://www.mameworld.net/maws/romset/bwings Bwings]
+* [http://www.mameworld.net/maws/romset/zaviga Zaviga]	
+* [http://www.mameworld.net/maws/romset/wallc Wall Crash]	
+* [http://www.mameworld.net/maws/romset/mpangj Mighty Pang]	
+* [http://www.mameworld.net/maws/romset/vshoot J-League Soccer V-Shoot]
+* [http://www.mameworld.net/maws/romset/rotaryf Rotary Fighter]
+* [http://www.mameworld.net/maws/romset/rundeep Run Deep]
+* [http://www.mameworld.net/maws/romset/thedeep The Deep]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/le2u Lethal Enforcers 2 (USA)]
+* [http://www.mameworld.net/maws/romset/viostorm Violent Storm (Europe)]
+* [http://www.mameworld.net/maws/romset/myqbert Mello Yello Q*Bert]
+* [http://www.mameworld.net/maws/romset/bigbang Big Bang (clone of Thunder Dragon 2)]
+* [http://www.mameworld.net/maws/romset/vandyjal Vandyke (Jaleco)]
+* [http://www.mameworld.net/maws/romset/blkbustr  BlockBuster (clone of Mr Jong)]
+* [http://www.mameworld.net/maws/romset/vautour Catsbee (clone of Galaga)]
+* [http://www.mameworld.net/maws/romset/croquis Croquis (clone of Logic Pro)]
+* [http://www.mameworld.net/maws/romset/spbactn Super Pinball Action (US)]
+* [http://www.mameworld.net/maws/romset/polluxa Pollux (set 2)]
+* [http://www.mameworld.net/maws/romset/vautour Vautour (clone of Phoenix)]
+* [http://www.mameworld.net/maws/romset/moonaln Moon Alien (clone of Galaxian)]
+* [http://www.mameworld.net/maws/romset/countryc Country Club (clone of Fighting Golf)]
+* [http://www.mameworld.net/maws/romset/ddonpach DoDonPachi (International Version)]
+* [http://www.mameworld.net/maws/romset/batridrk Batrider (Korea)]
+* [http://www.mameworld.net/maws/romset/vblokbrk Vs Block Breaker (clone of sarukani)]
+* [http://www.mameworld.net/maws/romset/ringfgt Ring Fighter (clone of Vs. Gong Fight)]
+* [http://www.mameworld.net/maws/romset/panic Space Panic (various alt sets)]
+* [http://www.mameworld.net/maws/romset/piranha Piranha (GL sets)]
+* [http://www.mameworld.net/maws/romset/hydrap2 Hydra (prototype set 2)]
+* [http://www.mameworld.net/maws/romset/millpac Millpac (clone of centipede)]
+* [http://www.mameworld.net/maws/romset/bangbead Bang Bead (Release Version)]
+* [http://www.mameworld.net/maws/romset/term2la1 Terminator 2 (LA1)]
+
+
+'''New TESTDRIVERS added'''
+* [http://www.mameworld.net/maws/romset/shougi Shougi]
+* [http://www.mameworld.net/maws/romset/shougi2 Shougi 2]
+* [http://www.mameworld.net/maws/romset/opengol2 Konami's Open Golf Championship]
+* [http://www.mameworld.net/maws/romset/f1gpstr2 F1 Grand Prix Star 2]
+* [http://www.mameworld.net/maws/romset/ultrax Ultra Weapon X]
+* [http://www.mameworld.net/maws/romset/jsk Joryuu Syougi Kyoushitsu]
+* [http://www.mameworld.net/maws/romset/hotroda Hot Rod]
+* [http://www.mameworld.net/maws/romset/bnzabros Bonanza Bros]
+* [http://www.mameworld.net/maws/romset/qrouka Quiz Rouka Ni Tattenasai]
+* [http://www.mameworld.net/maws/romset/tstrikea Thunder Strike]
+* [http://www.mameworld.net/maws/romset/hotsmash Hot Smash]
+* [http://www.mameworld.net/maws/romset/raiden2 Raiden 2]
+* [http://www.mameworld.net/maws/romset/grndtour Grand Tour]
+* [http://www.mameworld.net/maws/romset/shanhigw Great Wall]
+* [http://www.mameworld.net/maws/romset/chindrag China Dragon]
+* [http://www.mameworld.net/maws/romset/sbugger Space Bugger]
+* [http://www.mameworld.net/maws/romset/mainsnk Main Event (SNK)]
+
+[[Category:Releases 2003]]
