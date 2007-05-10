@@ -1,0 +1,55 @@
+== Release Date ==
+MAME 0.71 was released on 5 July 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Brian Troha]]
+* [[Curt Coder]]
+* [[David Haywood]]
+* [[Jarek Burczynski]]
+* [[Leon van Rooij]]
+* [[MooglyGuy]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
+* [[Razoola]]
+* [[smf]]
+* [[Stefan Jokisch]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[R. Belmont]] fixed MultiPCM banking for Stadium Cross
+
+* [[Jarek Burczynski]] improved the Ay8910 noise generator
+
+* [[Brian Troha]] corrected some filenames for Ajax
+
+* [[Leon van Rooij]] improved graphics in Strato Fighter and Super Pinball Action
+
+* [[Curt Coder]] converted a bunch of drivers to tilemaps, fixed dipswitches etc.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/boxer Boxer (prototype)]
+* [http://www.mameworld.net/maws/romset/starswep Star Sweep]
+* [http://www.mameworld.net/maws/romset/magspot Magical Spot]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/sengekis Sengekis Striker (Asia)]
+* [http://www.mameworld.net/maws/romset/maxforce Maximum Force (v1.05)]
+* [http://www.mameworld.net/maws/romset/sinvasn Space Invasion (Europe Original?)]
+* [http://www.mameworld.net/maws/romset/undrfirj Under Fire (Japan)]
+* [http://www.mameworld.net/maws/romset/undrfiru Under Fire (US)]
+* [http://www.mameworld.net/maws/romset/pbobblna Puzzle Bobble (NeoGeo) (set 2)]
+
+
+'''New TESTDRIVERS added'''
+* Various ZN based systems
+* [http://www.mameworld.net/maws/romset/rougien Rougien]
+
+[[Category:Releases 2003]]
