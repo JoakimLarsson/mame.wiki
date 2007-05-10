@@ -1,0 +1,60 @@
+== Release Date ==
+MAME 0.69b was released on 2 June 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Chris Kirmse]]
+* [[David Haywood]]
+* [[Manuel Abadia]]
+* [[Nicola Salmoria]]
+* [[Peter Storey]]
+* [[Quench]]
+* [[Razoola]]
+* [[Santeri Saarimaa]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Peter Storey]] fixed DIP switches and Inputs in Atlantic City Action / Broadwalk Casion
+
+* [[Santeri Saarimaa]] fixed a few Misc Typos
+
+* [[David Haywood]] added 'Right' in Moon Shuttle
+
+* [[Quench]] made various fixes to the PIC16C5x core.
+
+* [[Quench]] added working sound to BIGTWIN
+
+* [[Quench]] added PIC HEX dumps for use with DRGNMST and BIGTWIN
+
+* [[Aaron Giles]] fixed a bug in the V60 CPU core causing it to break with the new timer system
+
+* [[Chris Kirmse]] fixed a problem in snprintf.c printing out floats with fractional parts with leading zeroes
+
+* [[R. Belmont]] fixed a bug in K054539 causing bad vocals in Dadandarn
+	
+* [[Pierpaolo Prazzoli]] added a PGM Calender
+
+* [[Aaron Giles]] fixed a problem which caused sound to break in games using a YM2610 using the new timer system
+
+* [[Aaron Giles]] changed NeoGeo to use boost_interleave for tight CPU communications instead of throwing cycles away
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/spacecr Space Cruiser]
+* [http://www.mameworld.net/maws/romset/mustache Mustache Boy]
+* [http://www.mameworld.net/maws/romset/evilston Evil Stone]
+* [http://www.mameworld.net/maws/romset/glass10 Glass]
+* [http://www.mameworld.net/maws/romset/tripool Tri-Pool]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/ffightj1 Final Fight (Japan Set 2)]
+
+[[Category:Releases 2003]]
