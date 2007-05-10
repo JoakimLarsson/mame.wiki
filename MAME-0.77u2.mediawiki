@@ -1,0 +1,71 @@
+== Release Date ==
+MAME 0.77u2 was released on 1 December 2003.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[BUT]]
+* [[Curt Coder]]
+* [[David Haywood]]
+* [[ElSemi]]
+* [[Leon van Rooij]]
+* [[Luca Elia]]
+* [[Nathan Woods]]
+* [[Olivier Galibert]]
+* [[Pierpaolo Prazzoli]]
+* [[R. Belmont]] 
+* [[Ramsoft]]
+* [[Sean Young]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] updated CHDman, with added checks to make sure source chd's aren't corrupt when doing updates etc.
+
+* [[Pierpaolo Prazzoli]] fixed the Grand Striker 2 dipswitches
+
+* [[Ramsoft]] and [[Sean Young]] found the way the OTIR/INIR instructions affect the PF flag and removed the look-up tables
+
+* [[Olivier Galibert]] fixed a few v60 floating point opcodes
+
+* [[David Haywood]] merged taito_x.c and seta.c video hardware, this is correct but due to some differences in the drivers a few glitches have been introduced in twinhawk that will need investigating
+
+* [[Nathan Woods]] merged in some #ifdef MESS'd code
+
+* [[David Haywood]] improved bg gfxdecode in missb2, but the backgrounds still haven't been hooked up yet
+
+* [[Leon van Rooij]] improved / fixed the Ym2610 save states
+
+* [[ElSemi]] and [[R. Belmont]] contributed SCSP fixes (improves music in some games a little)
+
+* [[Curt Coder]] improved the Mysterious Stone driver based on the schematics
+
+* [[R. Belmont]] improved the Raiden drum volume Balance
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/gundamex Gundam Ex Revue]
+* [http://www.mameworld.net/maws/romset/runaway Runaway (prototype)]
+* [http://www.mameworld.net/maws/romset/blitz NFL Blitz]
+* [http://www.mameworld.net/maws/romset/blitz2k NFL Blitz 2000]
+* [http://www.mameworld.net/maws/romset/kyustrkr Kyuukyoku no Striker / Last Striker]
+* [http://www.mameworld.net/maws/romset/mt_tgolf MegaTech : Tournament Golf]
+* [http://www.mameworld.net/maws/romset/nettoqc Nettoh Quiz Champion]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/capitol Capitol (clone of pleiads)]
+* [http://www.mameworld.net/maws/romset/tceptor Thunder Ceptor]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/rabbit Rabbit]
+* [http://www.mameworld.net/maws/romset/tmmjprd Tokimeki Mahjong Paradise - Dear My Love]
+* [http://www.mameworld.net/maws/romset/biofreak BioFreaks]
+* [http://www.mameworld.net/maws/romset/jchan Jackie Chan]
+
+[[Category:Releases 2003]]
