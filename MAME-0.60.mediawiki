@@ -1,0 +1,108 @@
+== Release Date ==
+MAME 0.60 was released on 1 May 2002.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Acho A. Tang]]
+* [[Angelo Salese]]
+* [[David Haywood]]
+* [[Eisuke Watanabe]]
+* [[ElSemi]]
+* [[Ernesto Corvi]]
+* [[Hau]]
+* [[Ian Patterson]]
+* [[Jarek Burczynski]]
+* [[Nicola Salmoria]]
+* [[Paul Priest]]
+* [[Phil Stroffolino]]
+* [[R. Belmont]]
+* [[RAINE]]
+* [[Ron Fries]]
+* [[Stefan Jokisch]]
+* [[Stephane Humbert]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Angelo Salese]] fixed disappearing enemies in later levels of Batsugun.
+
+* [[Acho A. Tang]] improved Irem GA20 emulation, used by M92 games.
+
+* [[Acho A. Tang]] fixed several problems in Kiki KaiKai.
+
+* [[Acho A. Tang]] fixed the colors in Wec Le Mans and wrong graphics in Hot Chase.
+
+* [[Paul Priest]] and [[David Haywood]] made several fixes to Psikyo games.
+
+* [[Hau]] made several fixes to nemesis.c.
+
+* [[Ron Fries]] added support for external configuration files for special controllers; this replaces the -hotrod and -hotrodse options. See ctrl.txt for the detailed explanation.
+
+* [[Ian Patterson]] completely rewrote the cheat engine.
+
+* [[Aaron Giles]] added a new function memory_set_unmap_value(), to specify the value returned when an unmapped memory address is read.
+
+* [[Acho A. Tang]] fixed the Y8950 sample playback.
+
+* [[Jarek Burczynski]] completely rewrote the YM3812/YM3526/Y8950 emulation, verified on the real chip.
+
+* osd_opl_control() and osd_opl_write() removed; direct access to the SoundBlaster OPL chip is no longer useful.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/jdredd Judge Dredd]
+* [http://www.mameworld.net/maws/romset/primrage Primal Rage]
+* [http://www.mameworld.net/maws/romset/rrreveng Road Riot's Revenge]
+* [http://www.mameworld.net/maws/romset/wcbwl12 World Class Bowling]
+* [http://www.mameworld.net/maws/romset/tactcian Tactician]
+* [http://www.mameworld.net/maws/romset/mastkin The Masters of Kin]
+* [http://www.mameworld.net/maws/romset/iqblock IQ Block]
+* [http://www.mameworld.net/maws/romset/taxidrvr Taxi Driver]
+* [http://www.mameworld.net/maws/romset/blockgal Block Gal]
+* [http://www.mameworld.net/maws/romset/dragrace Drag Race]
+* [http://www.mameworld.net/maws/romset/poolshrk Pool Shark]
+* [http://www.mameworld.net/maws/romset/outfxies The Outfoxies]
+* [http://www.mameworld.net/maws/romset/orlegnde Oriental Legend]
+* [http://www.mameworld.net/maws/romset/news News]
+* [http://www.mameworld.net/maws/romset/shadfrce Shadow Force]
+* [http://www.mameworld.net/maws/romset/silkroad The Legend of Silk Road]
+* [http://www.mameworld.net/maws/romset/missb2 Miss Bubble 2]
+* [http://www.mameworld.net/maws/romset/blkheart Black Heart]
+* [http://www.mameworld.net/maws/romset/mustang Mustang]
+* [http://www.mameworld.net/maws/romset/manybloc Many Bloc]
+* [http://www.mameworld.net/maws/romset/xyonix Xyonix]
+* [http://www.mameworld.net/maws/romset/hyperpac Hyper Pacman]
+* [http://www.mameworld.net/maws/romset/gtmr2a Mille Miglia 2: Great 1000 Miles Rally]
+* [http://www.mameworld.net/maws/romset/formatz Formation Z]
+* [http://www.mameworld.net/maws/romset/tankbust Tank Busters]
+* [http://www.mameworld.net/maws/romset/hyprduel Hyper Duel]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/pengob Pengo (bootleg)]
+* [http://www.mameworld.net/maws/romset/bcrusher Bone Crusher (= Knuckle Joe)]
+* [http://www.mameworld.net/maws/romset/fghtatck Fighter & Attacker (= F/A)]
+* [http://www.mameworld.net/maws/romset/knckhead Knuckle Heads (World)]
+* [http://www.mameworld.net/maws/romset/herodk Hero in the Castle of Doom (Donkey Kong conversion)]
+* [http://www.mameworld.net/maws/romset/bloods11 Blood Storm (v1.10)]
+* [http://www.mameworld.net/maws/romset/fitegol2 Fighting Golf (set 2)]
+* [http://www.mameworld.net/maws/romset/clowns1 Clowns (rev 1)]
+* [http://www.mameworld.net/maws/romset/magworm Magic Worm (= Centipede)]
+* [http://www.mameworld.net/maws/romset/hstenn10 Hot Shots Tennis (V1.0)]
+* [http://www.mameworld.net/maws/romset/stratab1 Strata Bowling (V1)]
+* [http://www.mameworld.net/maws/romset/piratpet Pirate Pete (= Jungle King)]
+* [http://www.mameworld.net/maws/romset/sfp Street Fighter (prototype)]
+* [http://www.mameworld.net/maws/romset/nebulray Nebulas Ray (World)]
+* [http://www.mameworld.net/maws/romset/gunbird Gun Bird (World)]
+* [http://www.mameworld.net/maws/romset/bubsympe Bubble Symphony (Europe)]
+* [http://www.mameworld.net/maws/romset/spcnv95u Space Invaders '95 (US)]
+* [http://www.mameworld.net/maws/romset/moo C.O.W. Boys of Moo Mesa (World)]
+* [http://www.mameworld.net/maws/romset/rtypeleo R-Type Leo (World)]
+* [http://www.mameworld.net/maws/romset/drgpunch Dragon Punch (= Sports Match)]
+
+[[Category:Releases 2002]]
