@@ -1,0 +1,131 @@
+== Release Date ==
+MAME 0.57 was released on 1 January 2002.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Angelo Salese]]
+* [[Bart]]
+* [[Bryan McPhail]]
+* [[David Haywood]]
+* [[Hiromitsu Shioya]]
+* [[insideoutboy]]
+* [[Jarek Burczynski]]
+* [[Juergen Buchmueller]]
+* [[Julien Frelat]]
+* [[Luca Elia]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Paul Priest]]
+* [[Phil Stroffolino]]
+* [[Ruben Panossian]]
+* [[Stefan Jokisch]]
+* [[Takahiro Nogi]]
+* [[Uki]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Aaron Giles]] fixed the colors in Quantum.
+
+* [[Bryan McPhail]] added misc fixes to Taito F3.
+
+* [[Angelo Salese]] fixed the colors in Battle City and Vs. Tetris, plus other fixes to the vsnes driver.
+
+* [[Nicola Salmoria]] fixed the background color in Van-Van Car.
+
+* [[Olivier Galibert]] added reverb to the 054539, improving sound in Xexex and Twinbee Yahhoo.
+
+* [[Jarek Burczynski]] added MSM5232 support to Fairy Land Story and Buggy Challenge.
+
+* [[Uki]] fixed the missing speech in Twinbee.
+
+* [[Uki]] fixed the sound in Kirameki.
+
+* [[Stefan Jokisch]] and [[Ruben Panossian]] improved C-Chip simulation in Bonze Adventure.
+
+* [[Paul Priest]] simulated protection in Pop Flamer.
+
+* New function get_black_pen() which allows to fillbitmap() the background with black without relying on a palette entry.
+
+* [[Jarek Burczynski]] and [[Hiromitsu Shioya]] added a MSM5232 sound emulator.
+
+* [[Aaron Giles]] added a BSMT2000 sound emulator.
+
+* [[Jarek Burczynski]] added SSG EG type support to the YM2203 emulation (which is now complete). This fixes hbarrel wave sound on start of level 1, and some sound effects in other games (e.g. Dark Seal).
+
+* [[Juergen Buchmueller]] added a Z180 emulator.
+
+* [[Bart]] fixed a bug in the nec V30 disassembler.
+
+* [[Julien Frelat]] fixed OUTSB/OUTSW bugs in I86 emulation.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/Quiz Kokology 2 Quiz Kokology 2]
+* [http://www.mameworld.net/maws/romset/agallet Air Gallet]
+* [http://www.mameworld.net/maws/romset/keithlcy Dramatic Adventure Quiz Keith & Lucy]
+* [http://www.mameworld.net/maws/romset/survartu Survival Arts]
+* [http://www.mameworld.net/maws/romset/drifto94 Drift Out '94 - The Hard Order]
+* [http://www.mameworld.net/maws/romset/janjans1 Lovely Pop Mahjong Jan Jan Shimasyo]
+* [http://www.mameworld.net/maws/romset/meosism Meosis Magic]
+* [http://www.mameworld.net/maws/romset/hypreac2 Mahjong Hyper Reaction 2]
+* [http://www.mameworld.net/maws/romset/mslider Monster Slider]
+* [http://www.mameworld.net/maws/romset/ryorioh Gourmet Battle Quiz Ryorioh CooKing]
+* [http://www.mameworld.net/maws/romset/sxyreact Pachinko Sexy Reaction]
+* [http://www.mameworld.net/maws/romset/witsWit's]
+* [http://www.mameworld.net/maws/romset/sdgndmps SD Gundam Psycho Salamander no Kyoui]
+* [http://www.mameworld.net/maws/romset/subroc3d Subroc 3D]
+* [http://www.mameworld.net/maws/romset/buckrog Buck Rogers: Planet of Zoom]
+* [http://www.mameworld.net/maws/romset/revx Revolution X]
+* [http://www.mameworld.net/maws/romset/btoads Battle Toads]
+* [http://www.mameworld.net/maws/romset/playball Playball!]
+* [http://www.mameworld.net/maws/romset/acrobatm Acrobat Mission]
+* [http://www.mameworld.net/maws/romset/destroyr Destroyer]
+* [http://www.mameworld.net/maws/romset/onna34ro Onna Sansirou  - Typhoon Gal]
+* [http://www.mameworld.net/maws/romset/40love Forty-Love]
+* [http://www.mameworld.net/maws/romset/undoukai The Undoukai]
+* [http://www.mameworld.net/maws/romset/welltrij Welltris]
+* [http://www.mameworld.net/maws/romset/ultramhm Ultra Maru-hi Mahjong]
+* [http://www.mameworld.net/maws/romset/renaiclb Mahjong Ren-ai Club]
+* [http://www.mameworld.net/maws/romset/crystalg Crystal Gal]
+* [http://www.mameworld.net/maws/romset/uchuuai Mahjong Uchuu yori Ai wo komete]
+* [http://www.mameworld.net/maws/romset/av2mj2rg AV2Mahjong No.2 Rouge no Kaori]
+* [http://www.mameworld.net/maws/romset/nekkyoku Rettou Juudan Nekkyoku Janshi - Higashi Nippon Hen]
+* [http://www.mameworld.net/maws/romset/ojankoy Ojanko Yakata]
+* [http://www.mameworld.net/maws/romset/ojanko2 Ojanko Yakata 2bankan]
+* [http://www.mameworld.net/maws/romset/ccasino Chinese Casino]
+* [http://www.mameworld.net/maws/romset/ojankohs Ojanko High School]
+* [http://www.mameworld.net/maws/romset/fromanc2 Taisen Idol-Mahjong Final Romance 2]
+* [http://www.mameworld.net/maws/romset/fromancr Taisen Mahjong FinalRomance R]
+* [http://www.mameworld.net/maws/romset/fromanc4 Taisen Mahjong FinalRomance 4]
+* [http://www.mameworld.net/maws/romset/ponchin Mahjong Pon Chin Kan]
+* [http://www.mameworld.net/maws/romset/mosaic Mosaic]
+* [http://www.mameworld.net/maws/romset/skybase Sky Base]
+* [http://www.mameworld.net/maws/romset/carjmbre Car Jamboree]
+* [http://www.mameworld.net/maws/romset/popper Popper]
+* [http://www.mameworld.net/maws/romset/sprcros2 Super Cross 2]
+* [http://www.mameworld.net/maws/romset/reikaids Reikai Doushi]
+* [http://www.mameworld.net/maws/romset/fa F/A]
+* [http://www.mameworld.net/maws/romset/numanath Numan Athletics]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/roadbls2 Road Blasters (set 2)]
+* [http://www.mameworld.net/maws/romset/blckoutj Block Out (Japan)]
+* [http://www.mameworld.net/maws/romset/club90sa Mahjong CLUB 90's (set 2)]
+* [http://www.mameworld.net/maws/romset/popflame Pop Flamer (protected)]
+* [http://www.mameworld.net/maws/romset/gunbirdk Gun Bird (Korea)]
+* [http://www.mameworld.net/maws/romset/demonwld Demon's World (set 2)]
+* [http://www.mameworld.net/maws/romset/sailormo Pretty Soldier Sailor Moon (set 2)]
+* [http://www.mameworld.net/maws/romset/spacecho Space Echo (= Speak & Rescue)]
+* [http://www.mameworld.net/maws/romset/volfiedu Volfied (US)]
+* [http://www.mameworld.net/maws/romset/volfied Volfied (World)]
+* [http://www.mameworld.net/maws/romset/donpackr Don Pachi (Korea)]
+* [http://www.mameworld.net/maws/romset/catch22 Catch-22 (= Combat)]
+
+[[Category:Releases 2002]]
