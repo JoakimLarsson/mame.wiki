@@ -1,0 +1,169 @@
+== Release Date ==
+MAME 0.61 was released on 4 July 2002.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Acho A. Tang]]
+* [[Angelo Salese]]
+* [[Barry Rodewald]]
+* [[Bryan McPhail]]
+* [[Charles MacDonald]]
+* [[David Graves]]
+* [[David Haywood]]
+* [[ElSemi]]
+* [[Fabio R. Schmidlin]]
+* [[Jarek Burczynski]]
+* [[Juergen Buchmueller]]
+* [[MASH]]
+* [[Mike Herrin]]
+* [[Nicola Salmoria]]
+* [[Paul Priest]]
+* [[Quench]]
+* [[Razoola]]
+* [[Robin Merrill]]
+* [[RYO]]
+* [[Shiriru]]
+* [[Stefan Jokisch]]
+* [[Stephane Humbert]]
+* [[Uki]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Nicola Salmoria]] fixed the tilemaps in Sotsugyo Shousho.
+
+* [[Zsolt Vasvari]] fixed the graphics in Pinbo.
+
+* [[Razoola]] improved the raster effects handling in the NeoGeo games.
+
+* [[Acho A. Tang]] improved the graphics in HAL21.
+
+* [[Barry Rodewald]] added preliminary support for raster effects in CPS2 games.
+
+* [[Paul Priest]] added alpha blending to the Psikyo games.
+
+* [[Jarek Burczynski]] fixed the Y8950 conflicting with YM3812/YM3526 in some SNK games.
+
+* [[Nicola Salmoria]] fixed sound in Spinal Breakers.
+
+* [[Acho A. Tang]] added sound to HAL21.
+
+* [[Bryan McPhail]] fixed controls & gfx in Outrun and Space Harrier.
+
+* [[Acho A. Tang]] simulated the protection in S.P.Y.
+
+* [[Acho A. Tang]] fixed Rip cord.
+
+* [[Acho A. Tang]] fixed the collision detection in Labyrinth Runner and Fast Lane.
+
+* [[Bryan McPhail]] and [[Stephane Humbert]] fixed the protection in Funky Jet
+
+* [[Shiriru]] and made several fixes to the F3 games.
+
+* [[Bryan McPhail]] added light gun support.
+
+* [[Aaron Giles]] did a major redesign of the OS interface for the display update.
+** VIDEO_SUPPORTS_DIRTY flag removed
+** osd_mark_dirty() removed
+** osd_create_display() now takes an extra parameter rgb_components
+** osd_set_visible_area() removed
+** osd_allocate_colors() removed
+** osd_modify_pen() removed
+** osd_update_video_and_audio() now takes a mame_display pointer
+** osd_debugger_focus() removed
+** osd_set/get_gamma() removed
+** osd_set/get_brightness() removed
+
+* [[Aaron Giles]] completely redesigned the artwork handling. Any game can now use artwork, with no specific support in the driver. Configuration is done with external .art files.
+** -[[no]]artcrop -- crops artwork to the game screen area only
+** -[[no]]backdrop -- enables/disables backdrop art
+** -[[no]]overlay -- enables/disables overlay art
+** -[[no]]bezel -- enables/disables bezel art
+
+* [[Aaron Giles]] changed the Windows version so it now rotates the screen at blit time instead of requiring the core to do so. Since the new code is usually faster than the old one, and it allows for great simplifications in the core, rotation at blit time will probably be a requirement in next release. Porters are advised to begin implementing it now.
+
+* [[Fabio R. Schmidlin]] and [[Charles MacDonald]] added a new YM-2413 emulator.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/suprslam Super Slams]
+* [http://www.mameworld.net/maws/romset/macrossp Macross Plus]
+* [http://www.mameworld.net/maws/romset/quizmoon Quiz Bisyoujo Senshi Sailor Moon - Chiryoku Tairyoku Toki no Un]
+* [http://www.mameworld.net/maws/romset/jumpkids Jump Kids]
+* [http://www.mameworld.net/maws/romset/toffy Toffy]
+* [http://www.mameworld.net/maws/romset/stoffy Super Toffy]
+* [http://www.mameworld.net/maws/romset/battlex Battle Cross]
+* [http://www.mameworld.net/maws/romset/gulfwar2 Gulf War II]
+* [http://www.mameworld.net/maws/romset/bubl2000 Bubble 2000]
+* [http://www.mameworld.net/maws/romset/4in1 4 Fun in 1]
+* [http://www.mameworld.net/maws/romset/kickgoal Kick Goal]
+* [http://www.mameworld.net/maws/romset/usg185 Games V18.7C]
+* [http://www.mameworld.net/maws/romset/usg252 Games V25.4X]
+* [http://www.mameworld.net/maws/romset/usg32 Super Duper Casino (California V3.2)]
+* [http://www.mameworld.net/maws/romset/usg83 Super Ten V8.3]
+* [http://www.mameworld.net/maws/romset/wilytowr Wily Tower]
+* [http://www.mameworld.net/maws/romset/crshrace Lethal Crash Race]
+* [http://www.mameworld.net/maws/romset/f1gp F-1 Grand Prix]
+* [http://www.mameworld.net/maws/romset/dogfgtj Dog-Fight]
+* [http://www.mameworld.net/maws/romset/findout Find Out]
+* [http://www.mameworld.net/maws/romset/glfgreat Golfing Greats]
+* [http://www.mameworld.net/maws/romset/3kokushi Sankokushi]
+* [http://www.mameworld.net/maws/romset/sshangha Super Shanghai Dragon's Eye]
+* [http://www.mameworld.net/maws/romset/mechatt Mechanized Attack]
+* [http://www.mameworld.net/maws/romset/bbusters Beast Busters]
+* [http://www.mameworld.net/maws/romset/thndzone Thunder Zone / Desert Assault]
+* [http://www.mameworld.net/maws/romset/tnexspce The Next Space]
+* [http://www.mameworld.net/maws/romset/bakutotu Bakutotsu Kijuutei]
+* [http://www.mameworld.net/maws/romset/equites Equites]
+* [http://www.mameworld.net/maws/romset/bullfgtr Bull Fighter]
+* [http://www.mameworld.net/maws/romset/kouyakyu The Koukouyakyuh]
+* [http://www.mameworld.net/maws/romset/splndrbt Splendor Blast]
+* [http://www.mameworld.net/maws/romset/hvoltage High Voltage]
+* [http://www.mameworld.net/maws/romset/redrobin Red Robin]
+* [http://www.mameworld.net/maws/romset/netwars Net Wars]
+* [http://www.mameworld.net/maws/romset/clayshoo Clay Shoot]
+* [http://www.mameworld.net/maws/romset/mrkougar Mr. Kougar]
+* [http://www.mameworld.net/maws/romset/carpolo Car Polo]
+* [http://www.mameworld.net/maws/romset/dingo Dingo]
+* [http://www.mameworld.net/maws/romset/bking Birdie King]
+* [http://www.mameworld.net/maws/romset/minferno Inferno]
+* [http://www.mameworld.net/maws/romset/dribling Dribbling]
+* [http://www.mameworld.net/maws/romset/triplhnt Triple Hunt]
+* [http://www.mameworld.net/maws/romset/orbit Orbit]
+* [http://www.mameworld.net/maws/romset/montecar Monte Carlo]
+* [http://www.mameworld.net/maws/romset/tubep Tube Panic]
+* [http://www.mameworld.net/maws/romset/rjammer Roller Jammer]
+* [http://www.mameworld.net/maws/romset/mayumi Kikiippatsu Mayumi-chan]
+* [http://www.mameworld.net/maws/romset/kov Knights of Valour / Sango]
+* [http://www.mameworld.net/maws/romset/bbakraid Battle Bakraider]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/esprade ESP Ra.De (International Ver 1998 4/22)]
+* [http://www.mameworld.net/maws/romset/espradej ESP Ra. De. (Japan Ver 1998 4/21)]
+* [http://www.mameworld.net/maws/romset/outfxesj The Outfoxies (Japan)]
+* [http://www.mameworld.net/maws/romset/tactcan2 Tactician (set 2)]
+* [http://www.mameworld.net/maws/romset/battles Battles (=Xevious)]
+* [http://www.mameworld.net/maws/romset/pspikes Power Spikes (World)]
+* [http://www.mameworld.net/maws/romset/condor Condor (= Phoenix)]
+* [http://www.mameworld.net/maws/romset/grindsta Grind Stormer (set 2)]
+* [http://www.mameworld.net/maws/romset/battleg Battle Garegga (set 2)]
+* [http://www.mameworld.net/maws/romset/hellfir1 Hell Fire (1 player)]
+* [http://www.mameworld.net/maws/romset/samesam2 Same! Same! Same! (2 players)]
+* [http://www.mameworld.net/maws/romset/gravp Gravitar (prototype)]
+* [http://www.mameworld.net/maws/romset/lunarba1 Lunar Battle (= Gravitar)]
+* [http://www.mameworld.net/maws/romset/scobrase Super Cobra (Sega)]
+* [http://www.mameworld.net/maws/romset/spy S.P.Y. (World)]
+* [http://www.mameworld.net/maws/romset/airbustr Air Buster (English)]
+* [http://www.mameworld.net/maws/romset/baraduka Baraduke (set 2)]
+* [http://www.mameworld.net/maws/romset/metrocra Metro-Cross (set 2)]
+* [http://www.mameworld.net/maws/romset/redhawk Red Hawk (= Stagger I)]
+* [http://www.mameworld.net/maws/romset/bagmanmc Bagman (bootleg on Galaxian hardware)]
+
+[[Category:Releases 2002]]
