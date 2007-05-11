@@ -1,0 +1,175 @@
+== Release Date ==
+MAME 0.62 was released on 12 November 2002.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Angelo Salese]]
+* [[Barry Rodewald]]
+* [[Bryan McPhail]]
+* [[David Haywood]]
+* [[ElSemi]]
+* [[Frank Palazzolo]]
+* [[insideoutboy]]
+* [[Jarek Burczynski]]
+* [[John Wil]]
+* [[Ken Reneris]]
+* [[Manbow-J]]
+* [[Mike Haaland]]
+* [[Nicola Salmoria]]
+* [[Ohsaki Masayuki]]
+* [[Olivier Galibert]]
+* [[Paul Priest]]
+* [[Phil Stroffolino]]
+* [[R. Belmont]]
+* [[Robin Merrill]]
+* [[Shiriru]]
+* [[Stefan Jokisch]]
+* [[Stephane Humbert]]
+* [[Sylvain Glaize]]
+* [[Takahiro Nogi]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew: 
+
+* [[Barry Rodewald]] improved the raster effects in CPS2 games.
+
+* [[Aaron Giles]] fixed priorities in several Atari games.
+
+* [[Shiriru]] added sprite alpha blending to the Taito F3 games.
+
+* [[Ken Reneris]] improved the sound in Asteroids.
+
+* [[Olivier Galibert]] added sound to Bal Cube and Bang Bang Ball, and in the Psikyo games.
+
+* [[Manbow-J]] rewrote the sound support for the Seta games.
+
+* [[R. Belmont]] added sound to Blazing Tornado.
+
+* [[R. Belmont]] fixed sound in Battle Bakraid.
+
+* [[ElSemi]] fixed cracking and missing sounds in some neogeo games especially kof99 "how to play" loop and shocktro end of attract missing sound.
+
+* [[Aaron Giles]] added sound to Hard Drivin'.
+
+* [[John Wil]] added CusKey simulation for Namco games.
+
+* [[Paul Priest]] fixed keyboard LEDs being messed up on program exit.
+
+* [[Nicola Salmoria]] added TESTDRIVER's to the database used by -romident and -isknown.
+
+* [[Aaron Giles]] moved the screen rotation to the OS layer. The core no longer prerotates the bitmap.
+
+* [[R. Belmont]] added preliminary YMF278B emulation (missing FM support).
+
+* [[R. Belmont]] implemented the SH7604 internal timers, giving sound to Sol Divide and the Super Kaneko Nova System games.
+
+* [[Olivier Galibert]] added V70 CPU support.
+
+* [[Aaron Giles]] added DSP32 CPU emulation.
+
+* [[Aaron Giles]] added TMS32013 CPU emulation.
+
+
+== Game Support ==
+'''New Games supported or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/fantsia2 Fantasia II]
+* [http://www.mameworld.net/maws/romset/gfire2 Golden Fire II]
+* [http://www.mameworld.net/maws/romset/bballs Bouncing Balls]
+* [http://www.mameworld.net/maws/romset/drgw2 Dragon World II]
+* [http://www.mameworld.net/maws/romset/tengai Tengai / Sengoku Blade]
+* [http://www.mameworld.net/maws/romset/mcatadv Magical Cat Adventure]
+* [http://www.mameworld.net/maws/romset/nost Nostradamus]
+* [http://www.mameworld.net/maws/romset/s1945 Strikers 1945]
+* [http://www.mameworld.net/maws/romset/ipminvad IPM Invader]
+* [http://www.mameworld.net/maws/romset/greenber Green Beret]
+* [http://www.mameworld.net/maws/romset/esckidsj Escape Kids]
+* [http://www.mameworld.net/maws/romset/solvalou Solvalou]
+* [http://www.mameworld.net/maws/romset/starblad Star Blade]
+* [http://www.mameworld.net/maws/romset/propcycl Prop Cycle]
+* [http://www.mameworld.net/maws/romset/luckywld Lucky & Wild]
+* [http://www.mameworld.net/maws/romset/sws95 Super World Stadium '95]
+* [http://www.mameworld.net/maws/romset/metlhawk Metal Hawk]
+* [http://www.mameworld.net/maws/romset/sgunner2 Steel Gunner 2]
+* [http://www.mameworld.net/maws/romset/amazon Amazon]
+* [http://www.mameworld.net/maws/romset/horekid Kid no Hore Hore Daisakusen]
+* [http://www.mameworld.net/maws/romset/legion Legion]
+* [http://www.mameworld.net/maws/romset/dbz2 Dragonball Z 2 Super Battle]
+* [http://www.mameworld.net/maws/romset/daioh Daioh]
+* [http://www.mameworld.net/maws/romset/cyvern Cyvern]
+* [http://www.mameworld.net/maws/romset/senknow Sen-Know]
+* [http://www.mameworld.net/maws/romset/galpani4 Gals Panic 4]
+* [http://www.mameworld.net/maws/romset/galpanis Gals Panic S - Extra Edition]
+* [http://www.mameworld.net/maws/romset/galpans2 Gals Panic S2]
+* [http://www.mameworld.net/maws/romset/panicstr Panic Street]
+* [http://www.mameworld.net/maws/romset/puzzloop PuzzLoop]
+* [http://www.mameworld.net/maws/romset/jjparads Jan Jan Paradise]
+* [http://www.mameworld.net/maws/romset/jjparad2 Jan Jan Paradise 2]
+* [http://www.mameworld.net/maws/romset/ryouran Otome Ryouran]
+* [http://www.mameworld.net/maws/romset/teljan Tel Jan]
+* [http://www.mameworld.net/maws/romset/sengekij Sengeki Striker]
+* [http://www.mameworld.net/maws/romset/spdball Speed Ball]
+* [http://www.mameworld.net/maws/romset/racedriv Race Drivin']
+* [http://www.mameworld.net/maws/romset/steeltal Steel Talons]
+* [http://www.mameworld.net/maws/romset/asylum Asylum]
+* [http://www.mameworld.net/maws/romset/crusnusa Cruis'n USA]
+* [http://www.mameworld.net/maws/romset/crusnw23 Cruis'n World]
+* [http://www.mameworld.net/maws/romset/area51a Area 51]
+* [http://www.mameworld.net/maws/romset/maxf_102 Maximum Force]
+* [http://www.mameworld.net/maws/romset/vcircle Vicious Circle]
+* [http://www.mameworld.net/maws/romset/skyraid Sky Raider]
+* [http://www.mameworld.net/maws/romset/starshp1 Starship 1]
+* [http://www.mameworld.net/maws/romset/desertwr Desert War]
+* [http://www.mameworld.net/maws/romset/gratia Gratia - Second Earth]
+* [http://www.mameworld.net/maws/romset/gametngk The Game Paradise - Master of Shooting!]
+* [http://www.mameworld.net/maws/romset/oneshot One Shot One Kill]
+* [http://www.mameworld.net/maws/romset/tetrisp Tetris Plus]
+* [http://www.mameworld.net/maws/romset/bbbxi Best Bout Boxing]
+* [http://www.mameworld.net/maws/romset/sslam Super Slam]
+* [http://www.mameworld.net/maws/romset/aquarium Aquarium]
+* [http://www.mameworld.net/maws/romset/ssmissin S.S. Mission]
+* [http://www.mameworld.net/maws/romset/fitfight Fit of Fighting]
+* [http://www.mameworld.net/maws/romset/histryma The History of Martial Arts]
+* [http://www.mameworld.net/maws/romset/idsoccer Indoor Soccer]
+* [http://www.mameworld.net/maws/romset/diverboy Diver Boy]
+* [http://www.mameworld.net/maws/romset/speedspn Speed Spin]
+* [http://www.mameworld.net/maws/romset/kamenrid Masked Riders Club Battle Race]
+* [http://www.mameworld.net/maws/romset/hanaroku Hanaroku]
+* [http://www.mameworld.net/maws/romset/fncywld Fancy World - Earth of Crisis]
+* [http://www.mameworld.net/maws/romset/flower Flower]
+* [http://www.mameworld.net/maws/romset/ace Ace]
+* [http://www.mameworld.net/maws/romset/nycaptor N.Y. Captor]
+* [http://www.mameworld.net/maws/romset/beaminv Beam Invader]
+* [http://www.mameworld.net/maws/romset/zaryavos Zarya Vostoka]
+* [http://www.mameworld.net/maws/romset/megadon Megadon]
+* [http://www.mameworld.net/maws/romset/catapult Catapult]
+* [http://www.mameworld.net/maws/romset/4enraya 4 En Raya]
+* [http://www.mameworld.net/maws/romset/skyskipr Sky Skipper]
+* [http://www.mameworld.net/maws/romset/gomoku Gomoku Narabe Renju]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/ssanchan Sanrin San Chan (= Spatter)]
+* [http://www.mameworld.net/maws/romset/nrallyx New Rally X (vertical bootleg)]
+* [http://www.mameworld.net/maws/romset/loderdfa Lode Runner - The Dig Fight (ver. A)]
+* [http://www.mameworld.net/maws/romset/samuraia Samurai Aces (= Sengoku Ace)]
+* [http://www.mameworld.net/maws/romset/bigstrkb Big Striker (bootleg)]
+* [http://www.mameworld.net/maws/romset/xmcotaa X-Men (US 2 Players)]
+* [http://www.mameworld.net/maws/romset/matchit MatchIt (= Sichuan 2)]
+* [http://www.mameworld.net/maws/romset/sbasketb Super Basketball (version G)]
+* [http://www.mameworld.net/maws/romset/thndrx2a Thunder Cross II (Asia)]
+* [http://www.mameworld.net/maws/romset/alphaho Alpha Fighter / Head On]
+* [http://www.mameworld.net/maws/romset/dkongo Donkey Kong (US set 2)]
+* [http://www.mameworld.net/maws/romset/triplfun Triple Fun (= Oishii Puzzle)]
+* [http://www.mameworld.net/maws/romset/blandia Blandia]
+* [http://www.mameworld.net/maws/romset/centtime Centipede (1 player, timed)]
+* [http://www.mameworld.net/maws/romset/raident Raiden (Taiwan)]
+* [http://www.mameworld.net/maws/romset/goindol Goindol (World)]
+* [http://www.mameworld.net/maws/romset/goindolj Goindol (Japan)]
+* [http://www.mameworld.net/maws/romset/svolleyu Super Volleyball (US)]
+
+[[Category:Releases 2002]]
