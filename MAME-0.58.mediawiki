@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.57 was released on 6 February 2002.
-
+MAME 0.58 was released on 6 February 2002.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
