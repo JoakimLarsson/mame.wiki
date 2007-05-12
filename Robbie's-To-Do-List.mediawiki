@@ -30,12 +30,14 @@
 
 '''<s>Emulate protection in [http://www.mameworld.net/maws/romset/magicfly Magic Fly]:</s>'''
 
-* Done. Added proper emulation to the game protection that allow boot the game without patchs/hacks.
+* Done.
+** Added proper emulation to the game protection that allow boot the game without patchs/hacks.
 
 
 '''<s>Emulate protection in [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo]:</s>'''
 
-* Done. Added proper emulation to the game protection that allow boot the game without patchs/hacks.
+* Done.
+** Added proper emulation to the game protection that allow boot the game without patchs/hacks.
 
 
 '''<s>Hook the inputs properly in pmpoker.c games:</s>'''
