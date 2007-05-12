@@ -3,7 +3,7 @@
 * <s>Emulate protection in [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo].</s>
 * <s>Hook the inputs properly in pmpoker.c games.</s>
 * Rewrite the ltcasino driver.
-* Demux and rework inputs in [http://www.mameworld.net/maws/romset/magicfly Magic Fly] and [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo].
+* <s>Demux and rework inputs in [http://www.mameworld.net/maws/romset/magicfly Magic Fly] and [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo].</s>
 
 
 == Details / Status ==
@@ -63,6 +63,22 @@
 Analyze the ltcasino & ltcasin2 program ROMs to fix all wrong aspects of emulation.
 
 
-'''Demux and rework inputs in [http://www.mameworld.net/maws/romset/magicfly Magic Fly] and [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo]'''
+'''<s>Demux and rework inputs in [http://www.mameworld.net/maws/romset/magicfly Magic Fly] and [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo]</s>'''
 
-Analyze how inputs are multiplexed and handled through different buffers.
+* Done.
+** Figured out how the protection works.
+** Removed the hacks/patchs that formerly allow boot the games.
+** Figured out how the buffered inputs works.
+** Demuxed all inputs for both games.
+** Unified the memory maps from both games.
+** Added NVRAM support to both games.
+** Crystal documented via #define.
+** CPU clock derived from #defined crystal value.
+** Changed CPU clock to 833 kHz.
+** Mapped DIP switches.
+** Found the maximum bet DIP switch in magicfly.
+** Removed flag GAME_NOT_WORKING for both games.
+** Managed the planes to get the 3bpp GFX colors accurate.
+** Renamed the ROMs acording to pcb pictures and ROM contents.
+** Cleaned up and optimized the driver.
+** Reworked/updated technical notes.
