@@ -1,0 +1,132 @@
+== Release Date ==
+MAME 0.37b16 was released on 2 July 2001.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bryan McPhail]]
+* [[David Graves]]
+* [[David Haywood]]
+* [[inkling]]
+* [[Luca Elia]]
+* [[Mark McDougall]]
+* [[Nicola Salmoria]]
+* [[Paul Hampson]]
+* [[Phil Stroffolino]]
+* [[Shiriru]]
+* [[Stefan Jokisch]]
+* [[Takahiro Nogi]]
+* [[Uki]]
+* [[Yochizo]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] fixed colors and other things in Arabian.
+
+* [[Uki]] fixed colors and other stuff in ninjakun.
+
+* [[Shiriru]] fixed sprite priorities in CPS2 games.
+
+* [[Nicola Salmoria]] fixed colors in World Tennis.
+
+* [[Stefan Jokisch]] fixed incomplete first credit sound in MetalB and other F2 games, and bonzeadv player shoot sound.
+
+* [[Nicola Salmoria]] decrypted the Seibu sound CPU, giving sound in raidena, dynduke, toki, cabal.
+
+* [[Zsolt Vasvari]] rewrote the Galaxian PCB drivers.
+
+* [[Phil Stroffolino]] partially simulated the protection in Avengers.
+
+* [[David Graves]] and [[Bryan McPhail]] fixed the original Toki versions.
+
+* [[Nicola Salmoria]] fixed the original Cabal version.
+
+* [[Stefan Jokisch]] fixed some protection issues in Wiz.
+
+* [[David Widel]] decrypted the original Ms. Pac Man
+
+* [[Aaron Giles]] added a new command line parameter to the Windows port: -effect <string>
+** -effect none:   no blitting effects
+** -effect scan25: 25% scanlines
+** -effect scan50: 50% scanlines
+** -effect scan75: 75% scanlines
+** -effect rgb3
+** -effect rgb4
+** -effect rgb6
+** -effect rgb16
+** -effect rgbtiny
+** -effect rgb4v
+** -effect scan75v
+
+* New subdirectory "includes" for driver-specific header files.
+
+* [[Phil Stroffolino]] added new flags for the tilemap subsystem: TILE_SWAXY and TILE_4BPP. Also added tile_info.skip. SET_TILE_INFO() now has a third parameter (flags), tilemap_set_transmask() sets independently the transparency masks for the front and back layer, and tilemap_draw() can be called with a NULL tilemap (in that case, only the priority bitmap is updated).
+
+* [[Nicola Salmoria]] added support for GFX_RAW in GfxLayout (see drawgfx.h).
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/gridlee Gridle]
+* [http://www.mameworld.net/maws/romset/slither Slither]
+* [http://www.mameworld.net/maws/romset/extdwnhl Extreme Downhill]
+* [http://www.mameworld.net/maws/romset/burglarx Burglar X]
+* [http://www.mameworld.net/maws/romset/zeropnt Zero Point]
+* [http://www.mameworld.net/maws/romset/gundhara Gundhara]
+* [http://www.mameworld.net/maws/romset/stagger1 Stagger I]
+* [http://www.mameworld.net/maws/romset/grdnstrm Sen Jin - Guardian Storm]
+* [http://www.mameworld.net/maws/romset/multchmk Multi Champ]
+* [http://www.mameworld.net/maws/romset/gakusai Mahjong Gakuensai]
+* [http://www.mameworld.net/maws/romset/gakusai2 Mahjong Gakuensai 2]
+* [http://www.mameworld.net/maws/romset/undrfire Under Fire]
+* [http://www.mameworld.net/maws/romset/volfiedj Volfied]
+* [http://www.mameworld.net/maws/romset/prmrsocj Premier Soccer]
+* [http://www.mameworld.net/maws/romset/raiders5 Raiders 5]
+* [http://www.mameworld.net/maws/romset/markham Markham]
+* [http://www.mameworld.net/maws/romset/strnskil Strength & Skill]
+* [http://www.mameworld.net/maws/romset/pettanp Pettan Pyuu]
+* [http://www.mameworld.net/maws/romset/ikki Ikki]
+* [http://www.mameworld.net/maws/romset/ncv1 Namco Classics vol. 1]
+* [http://www.mameworld.net/maws/romset/hangonjr Hang-On Jr.]
+* [http://www.mameworld.net/maws/romset/transfrm Transformer]
+* [http://www.mameworld.net/maws/romset/ridleofp Riddle of Pythagoras]
+* [http://www.mameworld.net/maws/romset/wwfsstau WWF Superstars]
+* [http://www.mameworld.net/maws/romset/wwfwfest WWF Wrestlefest]
+* [http://www.mameworld.net/maws/romset/chinagat China Gate]
+* [http://www.mameworld.net/maws/romset/nebulryj Nebulas Ray]
+* [http://www.mameworld.net/maws/romset/gunbulet Gun Bullet]
+* [http://www.mameworld.net/maws/romset/gslgr94u Great Sluggers '94]
+* [http://www.mameworld.net/maws/romset/sws96 Super World Stadium '96]
+* [http://www.mameworld.net/maws/romset/sws97 Super World Stadium '97]
+* [http://www.mameworld.net/maws/romset/redclsha Red Clash]
+* [http://www.mameworld.net/maws/romset/exzisus Exzisus]
+* [http://www.mameworld.net/maws/romset/bonzeadv Bonze's Adventure]
+* [http://www.mameworld.net/maws/romset/srmp2 Super Real Mahjong P2]
+* [http://www.mameworld.net/maws/romset/idolmj Idol-Mahjong Housoukyoku]
+* [http://www.mameworld.net/maws/romset/mjnatsu Mahjong Natsu Monogatari]
+* [http://www.mameworld.net/maws/romset/mfunclub Mahjong Fun Club - Idol Saizensen]
+* [http://www.mameworld.net/maws/romset/daiyogen Mahjong Daiyogen]
+* [http://www.mameworld.net/maws/romset/nmsengen Nekketsu Mahjong Sengen! AFTER 5]
+* [http://www.mameworld.net/maws/romset/fromance Idol-Mahjong Final Romance]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/mstadium Main Stadium (= Bottom of the Ninth)]
+* [http://www.mameworld.net/maws/romset/cgangpzl Cosmo Gang the Puzzle (US)]
+* [http://www.mameworld.net/maws/romset/aafbc All American Football (rev C)]
+* [http://www.mameworld.net/maws/romset/wboy Wonder Boy (set 1, new encryption)]
+* [http://www.mameworld.net/maws/romset/stinger2 Stinger (set 1)]
+* [http://www.mameworld.net/maws/romset/bullfgt Bull Fight (English)]
+* [http://www.mameworld.net/maws/romset/discof Disco (rev F)]
+* [http://www.mameworld.net/maws/romset/perfrmau Performan (US)]
+* [http://www.mameworld.net/maws/romset/wc90a World Cup '90 (set 2)]
+* [http://www.mameworld.net/maws/romset/mspacman Ms. Pac-Man (original)]
+* [http://www.mameworld.net/maws/romset/mspacmat Ms. Pac Attack]
+* [http://www.mameworld.net/maws/romset/ladykill Lady Killer (Mitchell)]
+
+[[Category:Releases 2001]]
