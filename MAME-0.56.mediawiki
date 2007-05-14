@@ -1,0 +1,48 @@
+== Release Date ==
+MAME 0.56 was released on 1 November 2001.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Chack'n]]
+* [[farfetch'd]]
+* [[Ian Patterson]]
+* [[Luca Elia]]
+* [[Miguel Angel Horna]]
+* [[Nicola Salmoria]]
+* [[Pete Ashdown]]
+* [[R. Belmont]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Miguel Angel Horna]] fixed Gururin.
+
+* [[Luca Elia]] added rowscroll to the Kaneko16 games.
+
+* [[Pete Ashdown]] added an overlay for Demon.
+
+* [[Aaron Giles]] fixed the sound in Venture and other Exidy games.
+
+* [[Ian Patterson]] updated the cheat engine.
+
+* [[farfetch'd]] and [[R. Belmont]] added a V60 CPU core.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/wmatch Water Match]
+* [http://www.mameworld.net/maws/romset/spatter Spatter]
+* [http://www.mameworld.net/maws/romset/raflesia Raflesia]
+* [http://www.mameworld.net/maws/romset/myangel Kosodate Quiz My Angel]
+* [http://www.mameworld.net/maws/romset/myangel2 Kosodate Quiz My Angel 2]
+* [http://www.mameworld.net/maws/romset/pzlbowl Puzzle De Bowling]
+* [http://www.mameworld.net/maws/romset/chameleo Chameleon]
+* [http://www.mameworld.net/maws/romset/wwjgtin Wai Wai Jockey Gate-In!]
+* [http://www.mameworld.net/maws/romset/metmqstr Metamoqester]
+* [http://www.mameworld.net/maws/romset/stargrds Star Guards]
+
+[[Category:Releases 2001]]
