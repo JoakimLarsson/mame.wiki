@@ -1,0 +1,69 @@
+== Release Date ==
+MAME 0.36b16 was released on 4 February 2000.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andrea Mazzoleni]]
+* [[Andrew Prime]]
+* [[Juergen Buchmueller]]
+* [[Luca Elia]]
+* [[Mathias Rosenhauer]]
+* [[Nicola Salmoria]]
+* [[Phil Stroffolino]]
+* [[Takahiro Nogi]]
+* [[Vernon C. Brooks]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Vernon C. Brooks]] fixed shadow/highlight in the Namco System 1 games (check Dangerous Seed's title screen!).
+
+* [[Juergen Buchmueller]] added sound to Warp Warp.
+
+* [[Zsolt Vasvari]] fixed sound in Sindbad Mystery.
+
+* [[Mathias Rosenhauer]] added vector intensity control to the On Screen Display (for vector games).
+
+* [[Andrea Mazzoleni]] unified the keyboard and joystick interfaces, now they are all assigned in the "Input" menu and you can mix them at will.
+
+* [[Bernd Wiebelt]] added MMX optimized video blitting functions to the DOS version.
+
+* The transition to the GAME() macro is complete. struct GameDriver must no longer be used. Alro removed the old ROM_REGION() and ROM_REGION_DISPOSE() macros, and renamed ROM_REGIONX() to ROM_REGION().
+
+* The functionality of osd_skip_this_frame() is now more strictly defined (see osdepend.h). Ports not complying with that must be updated, otherwise problems with certain drivers might arise.
+
+* [[Aaron Giles]] changed the sources so that mixer.c now does all sound mixing, generating one single sample stream, played using the new osd_XXX_audio_stream() functions. All other OS dependant sample functions (osd_play_sample() etc.) have been removed. This should standardize the sound output across ports, and allow porters to write much cleaner sound code.
+
+* Removed some obsolete fields from struct GameOptions.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/bombbee Bomb Bee]
+* [http://www.mameworld.net/maws/romset/cutieq Cutie Q]
+* [http://www.mameworld.net/maws/romset/navarone Navarone]
+* [http://www.mameworld.net/maws/romset/kaitei Kaitei Takara Sagash]
+* [http://www.mameworld.net/maws/romset/sos SOS]
+* [http://www.mameworld.net/maws/romset/ftsoccer Fighting Soccer]
+* [http://www.mameworld.net/maws/romset/toryumon Toryumon]
+* [http://www.mameworld.net/maws/romset/berlwalt Berlin Wall]
+* [http://www.mameworld.net/maws/romset/kodure Kodure Ookami]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/geebee Gee Bee (Namco)]
+* [http://www.mameworld.net/maws/romset/crazycop Crazy Cop (= Gang Busters)]
+* [http://www.mameworld.net/maws/romset/champwrj Champion Wrestler (Japan)]
+* [http://www.mameworld.net/maws/romset/bigprowr Big Pro Wrestling (= Tag Team Wrestling)]
+* [http://www.mameworld.net/maws/romset/gwar Guerilla War (version 1)]
+* [http://www.mameworld.net/maws/romset/gwarj Guevara (= Guerilla War)]
+* [http://www.mameworld.net/maws/romset/bermudaa Bermuda Triangle (older)]
+* [http://www.mameworld.net/maws/romset/worldwar World Wars (= Bermuda Triangle)]
+* [http://www.mameworld.net/maws/romset/gtmr Great 1000 Miles Rally (set 2)]
+
+[[Category:Releases 2000]]
