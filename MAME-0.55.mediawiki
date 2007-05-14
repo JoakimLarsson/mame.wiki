@@ -1,0 +1,57 @@
+== Release Date ==
+MAME 0.55 was released on 17 September 2001.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Bryan McPhail]]
+* [[Darren Olafson]]
+* [[David Graves]]
+* [[David Haywood]]
+* [[Luca Elia]]
+* [[Mathias Rosenhauer]]
+* [[Mike Coates]]
+* [[Nicola Salmoria]]
+* [[Sports Match]]
+* [[Tatsuyuki Satoh]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[David Graves]] added preliminary road support in the Taito Z games.
+
+* [[Tatsuyuki Satoh]] added support for using AY8910 and YM2203 at the same time, fixing sound in City Connection.
+
+* [[Nicola Salmoria]] added sound to Money Money and Jack Rabbit.
+
+* [[Mathias Rosenhauer]] changed the vector games to use direct RGB modes.
+
+* New data type pen_t, use it instead of UINT32 when dealing with pens and colortables.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/nbbatman Ninja Baseball Batman]
+* [http://www.mameworld.net/maws/romset/sprtmtch Sports Match]
+* [http://www.mameworld.net/maws/romset/zerohour Zero Hour]
+* [http://www.mameworld.net/maws/romset/skysmash Sky Smasher]
+* [http://www.mameworld.net/maws/romset/nyny New York New York]
+* [http://www.mameworld.net/maws/romset/crzrally Crazy Rally]
+* [http://www.mameworld.net/maws/romset/spacefrt Space Fortress]
+* [http://www.mameworld.net/maws/romset/umanclub Ultraman Club - Tatakae! Ultraman Kyoudai!!]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/dsccr94j Dream Soccer '94 (Japan)]
+* [http://www.mameworld.net/maws/romset/spacedx Space Invaders DX (Japan v2.0)]
+* [http://www.mameworld.net/maws/romset/typhoon Typhoon (= Ajax)]
+* [http://www.mameworld.net/maws/romset/rambo3ae Rambo III (Europe set 2)]
+* [http://www.mameworld.net/maws/romset/spacedx Space Invaders DX (US)]
+* [http://www.mameworld.net/maws/romset/thehand The Hand (=Got-Ya)]
+* [http://www.mameworld.net/maws/romset/mschamp Ms. Pacman Champion Edition / Super Zola Pac Gal]
+* [http://www.mameworld.net/maws/romset/kurikinu Kuri Kinton (Japan, US)]
+* [http://www.mameworld.net/maws/romset/blmbycar Blomby Car (encrypted)]
+
+[[Category:Releases 2001]]
