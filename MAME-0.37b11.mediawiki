@@ -1,0 +1,126 @@
+== Release Date ==
+MAME 0.37b11 was released on 16 January 2001.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bryan McPhail]]
+* [[David Graves]]
+* [[David Haywood]]
+* [[David Widel]]
+* [[Eddie Edwards]]
+* [[Eisuke Watanabe]]
+* [[Howard Cohen]]
+* [[Jarek Burczynski]]
+* [[Keith Wilkins]]
+* [[Luca Elia]]
+* [[Nicola Salmoria]]
+* [[Shiriru]]
+* [[Stefan Jokisch]]
+* [[Yochizo]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Shiriru]] fixed sprite zooming in the Cave games.
+
+* [[Eddie Edwards]] fixed the collision detection in Thunder Cross. 
+
+* [[Shiriru]] made some fixes to the YMZ280B emulation.
+
+* [[Stefan Jokisch]] added better fixes to Rainbow cchip, the secret rooms now work and display the correct secret codes.
+
+* [[Keith Wilkins]] added some support for discrete component sound emulation.
+
+* [[Aaron Giles]] added ES5505/6 emulation.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/spacegun Space Gun]
+* [http://www.mameworld.net/maws/romset/opwolfb Operation Wolf]
+* [http://www.mameworld.net/maws/romset/othunder Operation Thunderbolt]
+* [http://www.mameworld.net/maws/romset/darius Darius]
+* [http://www.mameworld.net/maws/romset/slapshot Slap Shot]
+* [http://www.mameworld.net/maws/romset/butasan Butasan]
+* [http://www.mameworld.net/maws/romset/jumpshot Jump Shot]
+* [http://www.mameworld.net/maws/romset/stratab Strata Bowling]
+* [http://www.mameworld.net/maws/romset/arlingtn Arlington Horse Racing]
+* [http://www.mameworld.net/maws/romset/timekill Time Killers]
+* [http://www.mameworld.net/maws/romset/hardyard Hard Yardage]
+* [http://www.mameworld.net/maws/romset/bloodstm Blood Storm]
+* [http://www.mameworld.net/maws/romset/lastfort Last Fortress - Toride]
+* [http://www.mameworld.net/maws/romset/pangpoms Pang Poms]
+* [http://www.mameworld.net/maws/romset/skyalert Sky Alert]
+* [http://www.mameworld.net/maws/romset/dharma Dharma]
+* [http://www.mameworld.net/maws/romset/daitorid Daitoride]
+* [http://www.mameworld.net/maws/romset/balcube Bal Cube]
+* [http://www.mameworld.net/maws/romset/blockcar Block Carnival]
+* [http://www.mameworld.net/maws/romset/ninjakd2 Ninja Kid]
+* [http://www.mameworld.net/maws/romset/blkpnthr Black Panther]
+* [http://www.mameworld.net/maws/romset/nyanpani Nyan Nyan Panic]
+* [http://www.mameworld.net/maws/romset/citybomb City Bomber]
+* [http://www.mameworld.net/maws/romset/shangha2 Shanghai II]
+* [http://www.mameworld.net/maws/romset/btlecity Battle City]
+* [http://www.mameworld.net/maws/romset/cstlevna Vs Castlevania]
+* [http://www.mameworld.net/maws/romset/cluclu Clu Clu Land]
+* [http://www.mameworld.net/maws/romset/drmario Dr. Mario]
+* [http://www.mameworld.net/maws/romset/duckhunt Duck Hunt]
+* [http://www.mameworld.net/maws/romset/excitebk Excitebike]
+* [http://www.mameworld.net/maws/romset/goonies VS The Goonies]
+* [http://www.mameworld.net/maws/romset/hogalley Hogan's Alley]
+* [http://www.mameworld.net/maws/romset/iceclimb Ice Climber]
+* [http://www.mameworld.net/maws/romset/ladygolf Lady Golf]
+* [http://www.mameworld.net/maws/romset/machridr Mach Rider]
+* [http://www.mameworld.net/maws/romset/rbibb Atari RBI Baseball]
+* [http://www.mameworld.net/maws/romset/suprmrio VS Super Mario Bros]
+* [http://www.mameworld.net/maws/romset/vsskykid Super SkyKid]
+* [http://www.mameworld.net/maws/romset/tkoboxng VS TKO Boxing]
+* [http://www.mameworld.net/maws/romset/ladygolf VS Golf]
+* [http://www.mameworld.net/maws/romset/vspinbal Pinball]
+* [http://www.mameworld.net/maws/romset/vsslalom VS Slalom]
+* [http://www.mameworld.net/maws/romset/vssoccer Unisystem Soccer]
+* [http://www.mameworld.net/maws/romset/vsgradus VS Gradius]
+* [http://www.mameworld.net/maws/romset/vstetris VS Tetris]
+* [http://www.mameworld.net/maws/romset/platoon Platoon]
+* [http://www.mameworld.net/maws/romset/vstennis VS Tennis]
+* [http://www.mameworld.net/maws/romset/wrecking VS Wrecking Crew]
+* [http://www.mameworld.net/maws/romset/balonfgt VS Balloon Fight]
+* [http://www.mameworld.net/maws/romset/vsmahjng VS Mahjong]
+* [http://www.mameworld.net/maws/romset/vsbball VS Baseball]
+* [http://www.mameworld.net/maws/romset/ringrage Ring Rage]
+* [http://www.mameworld.net/maws/romset/arabianm Arabian Magic]
+* [http://www.mameworld.net/maws/romset/ridingf Riding Fight]
+* [http://www.mameworld.net/maws/romset/gseeker Grid Seeker: Project Stormhammer]
+* [http://www.mameworld.net/maws/romset/gunlock Gunlock]
+* [http://www.mameworld.net/maws/romset/scfinals Super Cup Finals]
+* [http://www.mameworld.net/maws/romset/trstar Top Ranking Stars]
+* [http://www.mameworld.net/maws/romset/lightbr Lightbringer]
+* [http://www.mameworld.net/maws/romset/kaiserkn Kaiser Knuckle]
+* [http://www.mameworld.net/maws/romset/bubblem Bubble Bobble 2]
+* [http://www.mameworld.net/maws/romset/spcinvdj Space Invaders DX]
+* [http://www.mameworld.net/maws/romset/pwrgoal Power Goal]
+* [http://www.mameworld.net/maws/romset/qtheater Quiz Theater - 3tsu no Monogatari]
+* [http://www.mameworld.net/maws/romset/akkanvdr Akkanvader]
+* [http://www.mameworld.net/maws/romset/quizhuhu Moriguchi Hiroko no Quiz de Hyuuhyuu]
+* [http://www.mameworld.net/maws/romset/pbobble2 Puzzle Bobble 2]
+* [http://www.mameworld.net/maws/romset/ktiger2 Kyukyoku Tiger 2]
+* [http://www.mameworld.net/maws/romset/bubblem Bubble Memories - The Story Of Bubble Bobble 3]
+* [http://www.mameworld.net/maws/romset/cleopatr Cleopatra Fortune]
+* [http://www.mameworld.net/maws/romset/pbobble3 Puzzle Bobble 3]
+* [http://www.mameworld.net/maws/romset/arkretrn Arkanoid Returns]
+* [http://www.mameworld.net/maws/romset/kirameki Kirameki Star Road]
+* [http://www.mameworld.net/maws/romset/puchicrj Puchi Carat]
+* [http://www.mameworld.net/maws/romset/popnpopj Pop 'N Pop]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/ninjawj The Ninja Warriors (Japan)]
+* [http://www.mameworld.net/maws/romset/wgpjoy World Grand Prix (joystick)]
+* [http://www.mameworld.net/maws/romset/gundealt Gun Dealer (Tecmo)]
+* [http://www.mameworld.net/maws/romset/sbasketu Super Basketball (encrypted)]
+
+[[Category:Releases 2001]]
