@@ -1,0 +1,84 @@
+== Release Date ==
+MAME 0.37b15 was released on 24 May 2001.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bernd Wiebelt]]
+* [[Bryan McPhail]]
+* [[David Graves]]
+* [[David Haywood]]
+* [[Frotz]]
+* [[Ian Patterson]]
+* [[Luca Elia]]
+* [[Owen Rubin]]
+* [[Phil Stroffolino]]
+* [[Stefan Jokisch]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Ian Patterson]] fixed scrolling in Top Secret.
+
+* [[Bryan McPhail]] improved special effects and fixed pixel layer colors in the Taito F3 games.
+
+* [[David Graves]] fixed sprites in World Grand Prix.
+
+* [[Stefan Jokisch]] fixed sound in Atari Basketball.
+
+* [[Frotz]] fixed the Arkanoid "instant death in final round" bug.
+
+* [[Zsolt Vasvari]] fixed the spinner in Dark Planet.
+
+* [[Aaron Giles]] simulated controls in Slick Shot.
+
+* [[Bryan McPhail]] fixed the NEC cpu bug that caused slowdowns in Raiden.
+
+* [[Bryan McPhail]] fixed some 68020 emulation bugs that prevented many Taito F3 games from working.
+
+* [[Ian Patterson]] rewrote the cheat engine.
+
+* [[Aaron Giles]] and [[Bernd Wiebelt]] changed MAME so the main binary distribution of MAME is now a completely new win32 console port. Some of the benefits are: support for full screen hardware stretching (if you have a decent video card), and a much better command line / options file parsing (ported from xmame). To create the mame.ini configuration file on startup, use the -createconfig option. -showusage lists all available options.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/powrplay Power Play]
+* [http://www.mameworld.net/maws/romset/neckneck Neck & Neck]
+* [http://www.mameworld.net/maws/romset/shufshot Shuffleshot]
+* [http://www.mameworld.net/maws/romset/elvactr Elevator Action Returns]
+* [http://www.mameworld.net/maws/romset/dariusgx Darius Gaiden]
+* [http://www.mameworld.net/maws/romset/pbobble4 Puzzle Bobble 4]
+* [http://www.mameworld.net/maws/romset/landmakr Land Maker]
+* [http://www.mameworld.net/maws/romset/twinqix Twin Qix]
+* [http://www.mameworld.net/maws/romset/gekirido Gekirindan]
+* [http://www.mameworld.net/maws/romset/magicbub Magic Bubble]
+* [http://www.mameworld.net/maws/romset/jjsquawk J. J. Squawkers]
+* [http://www.mameworld.net/maws/romset/gogomile Go Go! Mile Smile]
+* [http://www.mameworld.net/maws/romset/bangball Bang Bang Ball]
+* [http://www.mameworld.net/maws/romset/jitsupro Jitsuryoku!! Pro Yakyuu]
+* [http://www.mameworld.net/maws/romset/clshroad Clash Road]
+* [http://www.mameworld.net/maws/romset/dommy Dommy]
+* [http://www.mameworld.net/maws/romset/ixion Ixion]
+* [http://www.mameworld.net/maws/romset/vandyke Vandyke]
+* [http://www.mameworld.net/maws/romset/tunhuntc Tunnel Hunt]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/wfortuna Wheel of Fortune (set 2)]
+* [http://www.mameworld.net/maws/romset/rimrck16 Rim Rockin' Basketball (v1.6)]
+* [http://www.mameworld.net/maws/romset/marble Marble Madness (set 1)]
+* [http://www.mameworld.net/maws/romset/vindictr Vindicators (4/26/88)]
+* [http://www.mameworld.net/maws/romset/slikshot Slick Shot (V2.2)]
+* [http://www.mameworld.net/maws/romset/junglhbr Jungle Hunt (Brazil)]
+* [http://www.mameworld.net/maws/romset/tshingna Shingen Samurai-Fighter (= Takeda Shingen)]
+* [http://www.mameworld.net/maws/romset/ddragon2 Double Dragon 2 (World)]
+* [http://www.mameworld.net/maws/romset/sftm Street Fighter: The Movie (v1.12)]
+* [http://www.mameworld.net/maws/romset/tmntj TMNT (Japan 4 Players)]
+* [http://www.mameworld.net/maws/romset/strahla Strahl (set 2)]
+
+[[Category:Releases 2001]]
