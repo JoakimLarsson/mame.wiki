@@ -1,0 +1,4 @@
+== Release Date ==
+MAME 0.37b12 Fixed was released on 17 February 2001.
+
+[[Category:Releases 2001]]
