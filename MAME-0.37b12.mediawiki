@@ -1,0 +1,132 @@
+== Release Date ==
+MAME 0.37b12 was released on 15 February 2001.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andrea Mazzoleni]]
+* [[Bryan McPhail]]
+* [[David Widel]]
+* [[Ernesto Corvi]]
+* [[Guru]]
+* [[Howard Cohen]]
+* [[Luca Elia]]
+* [[Mitsutaka Okazaki]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Paul Hampson]]
+* [[Phil Stroffolino]]
+* [[Ralf Willenbacher]]
+* [[Sean Young]]
+* [[Shica]]
+* [[Shiriru]]
+* [[Takahiro Nogi]]
+* [[Ville Laitinen]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Nicola Salmoria]] fixed the colors in Wiz.
+
+* [[Nicola Salmoria]] fixed the colors in Funny Mouse.
+
+* [[Ralf Willenbacher]] fixed the auto animation speed in the NeoGeo games.
+
+* [[Nicola Salmoria]] fixed raster effects in mosyougi (title screen) and viewpoint (Sammy logo).
+
+* [[Nicola Salmoria]] added accurate emulation of sprite multiplexing in Gyruss (also emulating the slave 6809) and Time Pilot.
+
+* [[Shiriru]] added some fixes to the Cave games.
+
+* [[Nicola Salmoria]] fixed colors and music tempo in Battle Lane.
+
+* [[Shica]] fixed the engine sound in After Burner.
+
+* [[Olivier Galibert]] added 054539 sound emulation, used in X-Men, Xexex, GI Joe.
+
+* [[Olivier Galibert]] added a new set of functions for alpha blending support, used in Xexex. Porters: you have to support direct mapped 15 and 32 bits video modes. Remember to update osd_alloc_bitmap() too! See osdepend.h for the changes in osd_create_display() and osd_allocate_colors().
+
+* [[Nicola Salmoria]] added draw_crosshair().
+
+* Introduced the GAME_IMPERFECT_GRAPHICS flag for game drivers.
+
+* [[Mitsutaka Okazaki]] and [[Sean Young]] added a standalone YM2413 emulator, giving much better sound in e.g. Pang.
+
+* The DOS version is now compiled with Allegro WIP 3.9.34, this fixes problems with the Sidewinder gamepad. GNU Binutils 2.9.5.1 might also be needed to compile.
+
+* New filtering code for the audio mixer. It is applied to audio streams generated at a sampling rate different from the sound card's one, improving quality. Some examples with a very audible difference are: fantasy, polyplay, galaxian (the background effect when playing), nibbler, vanguard and all the Seta games.
+
+* [[Andrea Mazzoleni]] changed the DOS version so the "resamplefilter" option can be used to turn the filtering off.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/karatour The Karate Tournament]
+* [http://www.mameworld.net/maws/romset/poitto Poitto!]
+* [http://www.mameworld.net/maws/romset/toride2g Toride II Adauchi Gaiden]
+* [http://www.mameworld.net/maws/romset/pururun Pururun]
+* [http://www.mameworld.net/maws/romset/cannball Cannon Ball]
+* [http://www.mameworld.net/maws/romset/shocking Shocking]
+* [http://www.mameworld.net/maws/romset/stg Strike Gunner S.T.G]
+* [http://www.mameworld.net/maws/romset/msgundam Mobile Suit Gundam]
+* [http://www.mameworld.net/maws/romset/qzkklogy Quiz Kokology]
+* [http://www.mameworld.net/maws/romset/uballoon Ultra Balloon]
+* [http://www.mameworld.net/maws/romset/blmbycau Blomby Car]
+* [http://www.mameworld.net/maws/romset/grchamp Grand Champion]
+* [http://www.mameworld.net/maws/romset/cgangpzj Cosmo Gang the Puzzle]
+* [http://www.mameworld.net/maws/romset/emeraldj Emeraldia]
+* [http://www.mameworld.net/maws/romset/tinklpit Tinkle Pit]
+* [http://www.mameworld.net/maws/romset/chinhero Chinese Hero]
+* [http://www.mameworld.net/maws/romset/vsgongf VS Gong Fight]
+* [http://www.mameworld.net/maws/romset/looping Looping]
+* [http://www.mameworld.net/maws/romset/skybump Sky Bumper]
+* [http://www.mameworld.net/maws/romset/firetrk Fire Truck]
+* [http://www.mameworld.net/maws/romset/vball Championship V'Ball]
+* [http://www.mameworld.net/maws/romset/bakuhatu Mahjong Bakuhatsu Junjouden]
+* [http://www.mameworld.net/maws/romset/cmehyou Mahjong Circuit no Mehyou]
+* [http://www.mameworld.net/maws/romset/finalbny Mahjong Final Bunny]
+* [http://www.mameworld.net/maws/romset/mjgottsu Mahjong Gottsu ee-kanji]
+* [http://www.mameworld.net/maws/romset/hyouban Mahjong Hyouban Musume]
+* [http://www.mameworld.net/maws/romset/mkeibaou Mahjong Keibaou]
+* [http://www.mameworld.net/maws/romset/koinomp Mahjong Koi no Magic Potion]
+* [http://www.mameworld.net/maws/romset/mjkoiura Mahjong Koi Uranai]
+* [http://www.mameworld.net/maws/romset/mjlaman Mahjong La Man]
+* [http://www.mameworld.net/maws/romset/patimono Mahjong Pachinko Monogatari]
+* [http://www.mameworld.net/maws/romset/sailorws Mahjong Sailor Wars]
+* [http://www.mameworld.net/maws/romset/sailorwr Mahjong Sailor Wars-R]
+* [http://www.mameworld.net/maws/romset/mjuraden Mahjong Uranai Densetsu]
+* [http://www.mameworld.net/maws/romset/mmehyou Medal Mahjong Circuit no Mehyou]
+* [http://www.mameworld.net/maws/romset/mjanbari Medal Mahjong Janjan Baribari]
+* [http://www.mameworld.net/maws/romset/pachiten Medal Mahjong Pachi-Slot Tengoku]
+* [http://www.mameworld.net/maws/romset/ngpgal Nekketsu Grand-Prix Gal]
+* [http://www.mameworld.net/maws/romset/pastelg Pastel Gal]
+* [http://www.mameworld.net/maws/romset/shootbul Shoot the Bull]
+* [http://www.mameworld.net/maws/romset/fightrol Fighting Roller]
+* [http://www.mameworld.net/maws/romset/sftm Street Fighter: The Movie]
+* [http://www.mameworld.net/maws/romset/bcruzm12 Battle Cruiser M12]
+* [http://www.mameworld.net/maws/romset/starlstr Star Luster]
+* [http://www.mameworld.net/maws/romset/iceclmrj Ice Climber Dual]
+* [http://www.mameworld.net/maws/romset/ddtodu Dungeons & Dragons: Tower of Doom]
+* [http://www.mameworld.net/maws/romset/vampj Vampire: The Night Warriors]
+* [http://www.mameworld.net/maws/romset/sfa Street Fighter Alpha: Warriors' Dreams]
+* [http://www.mameworld.net/maws/romset/vsavu Vampire Savior: The Lord of Vampire]
+* [http://www.mameworld.net/maws/romset/xmcotau X-Men: Children of the Atom]
+* [http://www.mameworld.net/maws/romset/ssf2u Super Street Fighter 2: The New Challengers]
+* [http://www.mameworld.net/maws/romset/avspu Alien vs. Predator]
+* [http://www.mameworld.net/maws/romset/sfa2 Street Fighter Alpha 2]
+* [http://www.mameworld.net/maws/romset/mshh Marvel Super Heroes]
+* [http://www.mameworld.net/maws/romset/robocp2u Robocop 2]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/skykido Sky Kid (set 2)]
+* [http://www.mameworld.net/maws/romset/pangpomm Pang Poms (Mitchell)]
+* [http://www.mameworld.net/maws/romset/nbahangt NBA Hangtime]
+* [http://www.mameworld.net/maws/romset/spelnkrj Spelunker (Japan)]
+* [http://www.mameworld.net/maws/romset/kittenk Kitten Kaboodle (= Nyan Nyan Panic)]
+* [http://www.mameworld.net/maws/romset/klaxd Klax (Germany)]
+
+[[Category:Releases 2001]]
