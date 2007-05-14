@@ -1,0 +1,54 @@
+== Release Date ==
+MAME 0.36b15 was released on 21 January 2000.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andrew Prime]]
+* [[Bryan McPhail]]
+* [[Frank Palazzolo]]
+* [[Juergen Buchmueller]]
+* [[Luca Elia]]
+* [[Nicola Salmoria]]
+* [[Sebastian Ojeda]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Sebastian Ojeda]] enabled raster effets in Metal Slug 2 (needed for the dunes at the beginning)
+
+* [[Andrew Prime]] fixed the System 16 games in 16-bit video modes. With -depth 16, shadows are also color accurate, otherwise the old gray scale shadows are used.
+
+* [[Nicola Salmoria]] fixed colors in Side Pocket.
+
+* [[Zsolt Vasvari]] fixed colors in Cosmic Alien.
+
+* [[Frank Palazzolo]] added samples to Star Cruiser.
+
+* [[Frank Palazzolo]] added collision detection to Star Cruiser.
+
+* [[Bryan McPhail]] simulated the protection in the original version of Side Pocket.
+
+* stream_init() and stream_init_multi() no longer have a sample_bits parameter. Sound emulators are required to generate 16-bit samples. Also removed osd_play_streamed_sample() and mixer_play_streamed_sample(): only the 16-bit version is available now.
+
+* Added gain support to mixer.c, through the new MIXERG() macro (extension of MIXER()). Removed the gain filed from AY8910, YM2204, YM2610 structures.
+
+* make68k.exe now requires as parameter the path of the comptab.asm include file (see makefile).
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/gtmre Great 1000 Miles Rally]
+* [http://www.mameworld.net/maws/romset/shanghai Shanghai]
+* [http://www.mameworld.net/maws/romset/geebee Gee Bee]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/wizt Wiz (Taito)]
+* [http://www.mameworld.net/maws/romset/toramich Tora eno Michi (= Tiger Road)]
+* [http://www.mameworld.net/maws/romset/svolly91 Super Volley '91 (= Power Spikes)]
+
+[[Category:Releases 2000]]
