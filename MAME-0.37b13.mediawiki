@@ -1,0 +1,88 @@
+== Release Date ==
+MAME 0.37b13 was released on 10 March 2001.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bryan McPhail]]
+* [[David Graves]]
+* [[David Haywood]]
+* [[Jarek Burczynski]]
+* [[Juergen Buchmueller]]
+* [[Luca Elia]]
+* [[Manuel Abadia]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Phil Stroffolino]]
+* [[Uki]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Bryan McPhail]] and [[David Graves]] fixed raster-style effects in Metal Black.
+
+* [[Nicola Salmoria]] fixed the NeoGeo raster effects:
+** Pulstar (level 2 boss)
+** AoF (title screen)
+** Double Dragon (levels with water)
+** AoDK (100 mega shock logo - is it correct?)
+** Eight Man (title screen)
+** Super Dodgeball (flames in attract mode)
+** Top Hunter (waves when entering bonus stages).
+
+* [[Jarek Burczynski]] fixed linescroll effects in the Taito B system.
+
+* [[Nicola Salmoria]] added speech to Champion Wrestler.
+
+* [[insideoutboy]] fixed crashes in Land Sea Air Squad.
+
+* [[Nicola Salmoria]] added a workaround for the slow PC keyboard interface in the DOS version. This makes it easier to accomplish special moves that require two or three keys pressed at the same time, but delays response by at least one frame. The change doesn't affect josyticks and keypads connected through the game or USB ports.
+
+* 16-bit and 32-bit read memory handlers now have the additional mem_mask argument, like write handlers.
+
+* Removed TRANSPARENCY_THROUGH mode for drawgfx().
+
+* [[Juergen Buchmueller]] added NEC UPD7810 CPU emulation.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/decocass DECO Cassette System]
+* [http://www.mameworld.net/maws/romset/sadari Sadari]
+* [http://www.mameworld.net/maws/romset/hotdogst Hot Dog Storm]
+* [http://www.mameworld.net/maws/romset/othldrby Othello Derby]
+* [http://www.mameworld.net/maws/romset/moegonta Moeyo Gonta!! (Lady Killer)]
+* [http://www.mameworld.net/maws/romset/puzzli Puzzli]
+* [http://www.mameworld.net/maws/romset/blzntrnd Blazing Tornado]
+* [http://www.mameworld.net/maws/romset/overdriv Over Drive]
+* [http://www.mameworld.net/maws/romset/chqflag Chequered Flag]
+* [http://www.mameworld.net/maws/romset/gunbustr Gun Buster]
+* [http://www.mameworld.net/maws/romset/superchs Super Chase]
+* [http://www.mameworld.net/maws/romset/bioship Bioship Paladin]
+* [http://www.mameworld.net/maws/romset/pairsa Pairs]
+* [http://www.mameworld.net/maws/romset/gijoe G.I. Joe]
+* [http://www.mameworld.net/maws/romset/asterix Asterix]
+* [http://www.mameworld.net/maws/romset/bounty The Bounty]
+* [http://www.mameworld.net/maws/romset/tetrisp2 Tetris Plus 2]
+* [http://www.mameworld.net/maws/romset/sbm Sonic Blast Man]
+* [http://www.mameworld.net/maws/romset/gunnail GunNail]
+* [http://www.mameworld.net/maws/romset/tdragon Thunder Dragon]
+* [http://www.mameworld.net/maws/romset/sgladiat Gladiator 1984]
+* [http://www.mameworld.net/maws/romset/momoko Momoko 120%]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/sonsonj Son Son (Japan)]
+* [http://www.mameworld.net/maws/romset/3wonders 3 Wonders (World)]
+* [http://www.mameworld.net/maws/romset/salamand Salamander (version J)]
+* [http://www.mameworld.net/maws/romset/vendetta Vendetta (4 players)]
+
+
+'''Games removed'''
+* Moon Ranger (gfx hack of Moon Patrol with no code changes)
+
+[[Category:Releases 2001]]
