@@ -1,0 +1,72 @@
+== Release Date ==
+MAME 0.36rc2 was released on 13 March 2000.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[Jarek Burczynski]]
+* [[Juergen Buchmueller]]
+* [[Keith Wilkins]]
+* [[Nicola Salmoria]]
+* [[Phil Stroffolino]]
+* [[Quench]]
+* [[Vernon C. Brooks]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Zsolt Vasvari]] correct colors in Space Invaders Part II, Lunar Rescue and Balloon Bomber, colors should also be close in Space Chaser (minus the "green lane" effect) and Rolling Crash/Moon Base.
+
+* [[Juergen Buchmueller]] rewrote the sound emulation in Phoenix, samples are no longer used.
+
+* [[Aaron Giles]] fixed the volume control in the MCR games.
+
+* [[Nicola Salmoria]] emulated the protection in Combat School.
+
+* [[Aaron Giles]] fixed Vindicators 1&2 colors.
+
+* [[Jarek Burczynski]] modified the SEAL audio library for the DOS version so it outputs real 16-bit samples instead of truncating the least significant 8 bits.
+
+* Added two options to the DOS version for Hot Rod key mapping, -hotrod and -hotrodse. The latter remaps NeoGeo games to use the lower row of buttons.
+
+* There's a new game flag GAME_NO_COCKTAIL to mark drivers that don't support screen flip, please use it because gamelist.txt is now generated automatically and this is the only way to know whether a driver supports it or not.
+
+* [[Juergen Buchmueller]] added TMS36XX emulation (Phoenix, Pleiads, Naughty Boy, Pop Flamer, Monster Bash).
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/gotya Got-Ya]
+* [http://www.mameworld.net/maws/romset/desertgu Desert Gun]
+* [http://www.mameworld.net/maws/romset/shuffle Shuffleboard]
+* [http://www.mameworld.net/maws/romset/beraboho Beraboh Man]
+* [http://www.mameworld.net/maws/romset/ws World Stadium]
+* [http://www.mameworld.net/maws/romset/ws89 World Stadium '89]
+* [http://www.mameworld.net/maws/romset/puzlclub Puzzle Club]
+* [http://www.mameworld.net/maws/romset/kyukaidk Kyukai Douchuuki]
+* [http://www.mameworld.net/maws/romset/lasso Lasso]
+* [http://www.mameworld.net/maws/romset/ghox Ghox]
+* [http://www.mameworld.net/maws/romset/vfive V-Five]
+* [http://www.mameworld.net/maws/romset/dogyuun Dogyuun]
+* [http://www.mameworld.net/maws/romset/batsugun Batsugun]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/cobracom Cobra Command (World)]
+* [http://www.mameworld.net/maws/romset/hypsptsp Hyper Sports Special (= 88 Games)]
+* [http://www.mameworld.net/maws/romset/cosmica2 Cosmic Alien (set 2)]
+* [http://www.mameworld.net/maws/romset/kangaroo Kangaroo (Sun)]
+* [http://www.mameworld.net/maws/romset/actfancr Act-Fancer (World revision 2)]
+* [http://www.mameworld.net/maws/romset/shootouj Shoot Out (Japan)]
+* [http://www.mameworld.net/maws/romset/shootoub Shoot Out (Korean Bootleg)]
+* [http://www.mameworld.net/maws/romset/asteroib Asteroids (bootleg)]
+* [http://www.mameworld.net/maws/romset/rompers Rompers (old)]
+* [http://www.mameworld.net/maws/romset/crimfgt2 Crime Fighters (2 players)]
+* [http://www.mameworld.net/maws/romset/bosco Bosconian (new version)]
+
+[[Category:Releases 2000]]
