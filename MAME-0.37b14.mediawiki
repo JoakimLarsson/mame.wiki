@@ -1,0 +1,86 @@
+== Release Date ==
+MAME 0.37b14 was released on 7 April 2001.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andrea Mazzoleni]]
+* [[Bryan McPhail]]
+* [[David Haywood]]
+* [[Jarek Burczynski]]
+* [[Jeoff Krontz]]
+* [[Juergen Buchmueller]]
+* [[Luca Elia]]
+* [[Mathias Rosenhauer]]
+* [[Mike Coates]]
+* [[Nicola Salmoria]]
+* [[Phil Stroffolino]]
+* [[Tatsuyuki Satoh]]
+* [[Uki]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Nicola Salmoria]] fixed sprite priorities in Hachoo.
+
+* [[Mathias Rosenhauer]] added sound to Looping.
+
+* [[Tatsuyuki Satoh]] improved speech in Double Dribble.
+
+* [[Andrea Mazzoleni]] improved the subwoofer sounds in ninjaw and darius2d.
+
+* [[Mike Coates]] changed the DOS version so the keyboard special handling introduced in the previous beta, which makes it easier to register two- or three-button presses, is now optional. By default it's off; to turn it on, use -steadykey.
+
+* [[Jeoff Krontz]] changed the 4-way emulation on a 8-way joystick to "sticky" mode. This makes Lady Bug and other 4-way games more playable. Explanation here: http://www.rentrondesign.homestead.com/JoyPrimer.html
+
+* [[Jarek Burczynski]] added MB87078 emulation, used by some Taito B games.
+
+* New helper macros BITSWAP8(), BITSWAP16() and BITSWAP24().
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/hexion Hexion]
+* [http://www.mameworld.net/maws/romset/mouja Mouja]
+* [http://www.mameworld.net/maws/romset/rranger Rough Ranger]
+* [http://www.mameworld.net/maws/romset/hardhead Hard Head]
+* [http://www.mameworld.net/maws/romset/pbancho Gyakuten!! Puzzle Bancho]
+* [http://www.mameworld.net/maws/romset/shangkid Shanghai Kid]
+* [http://www.mameworld.net/maws/romset/dynamski Dynamic Ski]
+* [http://www.mameworld.net/maws/romset/bkrtmaq Bakuretsu Quiz Ma-Q Dai Bouken]
+* [http://www.mameworld.net/maws/romset/exvania Exvania]
+* [http://www.mameworld.net/maws/romset/knckhedj Knuckle Heads]
+* [http://www.mameworld.net/maws/romset/quiztou Nettou! Gekitou! Quiztou!!]
+* [http://www.mameworld.net/maws/romset/swcourtj Super World Court]
+* [http://www.mameworld.net/maws/romset/qgakumon Quiz Gakumon no Susume]
+* [http://www.mameworld.net/maws/romset/xxmissio XX Mission]
+* [http://www.mameworld.net/maws/romset/wndrplnt Wonder Planet]
+* [http://www.mameworld.net/maws/romset/ryujin Ryu Jin]
+* [http://www.mameworld.net/maws/romset/tdragon2 Thunder Dragon 2]
+* [http://www.mameworld.net/maws/romset/cubybop Cuby Bop]
+* [http://www.mameworld.net/maws/romset/bbonk Bigfoot Bonkers]
+* [http://www.mameworld.net/maws/romset/igmo IGMO]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/tricktrp Trick Trap (= Labyrinth Runner)]
+* [http://www.mameworld.net/maws/romset/ffantasy Fighting Fantasy (Japan revision 2)]
+* [http://www.mameworld.net/maws/romset/sws93 Super World Stadium '92 Gekitouban]
+* [http://www.mameworld.net/maws/romset/boxyboy Boxy Boy (= Souko Ban Deluxe)]
+* [http://www.mameworld.net/maws/romset/rimrck12 Rim Rockin' Basketball (V1.2)]
+* [http://www.mameworld.net/maws/romset/block Block Block (World 911106)]
+* [http://www.mameworld.net/maws/romset/rodlandj RodLand (Japan original)]
+* [http://www.mameworld.net/maws/romset/skyadvnt Sky Adventure (Japan)]
+* [http://www.mameworld.net/maws/romset/tantrbl2 Tant-R (Puzzle & Action) (Japan) (bootleg set 2)]
+* [http://www.mameworld.net/maws/romset/puyobl Puyo Puyo (English) (bootleg)]
+* [http://www.mameworld.net/maws/romset/punkshtj Punk Shot (Japan)]
+* [http://www.mameworld.net/maws/romset/theglob The Glob (dedicated)]
+* [http://www.mameworld.net/maws/romset/suprglob Super Glob]
+* [http://www.mameworld.net/maws/romset/tubeit Tube-It (= Cachat)]
+* [http://www.mameworld.net/maws/romset/fround Final Round (version M)]
+* [http://www.mameworld.net/maws/romset/galaga3a Galaga 3 (set 1)]
+
+[[Category:Releases 2001]]
