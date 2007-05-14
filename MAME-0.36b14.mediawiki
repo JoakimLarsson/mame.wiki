@@ -1,0 +1,66 @@
+== Release Date ==
+MAME 0.36b14 was released on 11 January 2000.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Keith Wilkins]]
+* [[Luca Elia]]
+* [[Nicola Salmoria]]
+* [[Phil Stroffolino]]
+* [[Takahiro Nogi]]
+* [[Vernon C. Brooks]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] added sprite multiplexing support in the Exidy440 games, this fixes Chiller's start screen.
+
+* Fixed the internal orientation of the Cinematronics games, if you use artwork files for those games you'll have to manually flip them (or redownload).
+
+* [[Phil Stroffolino]] improved Capcom Avengers, the wrong colors are caused by the protection.
+
+* [[Takahiro Nogi]] added the noise generator to the Namco sound emulation.
+
+* [[Nicola Salmoria]] removed *rom_decode and *opcode_decode from struct GameDriver. Decryption must now be handled by *driver_init. If opcodes and data are decrypted separately, remember to allocate a larger chunk of memory in the ROM declaration, decode the opcodes there, and call memory_set_opcode_base() to tell the memory system where the opcodes are. Note that this new system allows bank switching with encrypted ROMs, which wasn't possible before.
+
+* [[Nicola Salmoria]] removed *hiscore_load and *hiscore_save from the GameDriver structure. To manage  nvram/eeprom/cmos/etc the new *nvram_handler in struct MachineDriver must be used. High score save is temporarily disabled. It will be added again in a future release using an external .dat file.
+
+* The struct GameDriver reorganization is finally complete. Drivers should now use the GAME() and GAMEX() macros and not directly the GameDriver structure. IMPORTANT FOR PORTERS: Note that the clone_of field now is not necessarily 0 even if the game is not a clone. If clone_of is not 0, to know if the game is a clone you have to check (clone_of->flags & NOT_A_DRIVER) is 0.
+
+* Added OSD_FILETYPE_NVRAM.
+
+* MachineDriver->frames_per_second is now a float.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/hopmappy Hopping Mappy]
+* [http://www.mameworld.net/maws/romset/skykiddx Sky Kid Deluxe]
+* [http://www.mameworld.net/maws/romset/plumppop Plump Pop]
+* [http://www.mameworld.net/maws/romset/spyu S.P.Y. (not playable due to protection)]
+* [http://www.mameworld.net/maws/romset/baluba Baluba-louk no Densetsu]
+* [http://www.mameworld.net/maws/romset/sws93 Super World Stadium '93 Gekitouban]
+* [http://www.mameworld.net/maws/romset/streakng Streaking]
+* [http://www.mameworld.net/maws/romset/blkhole Black Hole]
+* [http://www.mameworld.net/maws/romset/tankfrce Tank Force]
+* [http://www.mameworld.net/maws/romset/soldamj Soldam]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/pinbo Pinbo (Jaleco)]
+* [http://www.mameworld.net/maws/romset/cosmogng Cosmo Gang (US)]
+* [http://www.mameworld.net/maws/romset/marvland Marvel Land (US)]
+* [http://www.mameworld.net/maws/romset/galaga88 Galaga 88 (set 2)]
+* [http://www.mameworld.net/maws/romset/polepos Pole Position (Namco)]
+* [http://www.mameworld.net/maws/romset/junglek Jungle King (newer)]
+* [http://www.mameworld.net/maws/romset/knockout Knockout (= Triple Punch)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+
+[[Category:Releases 2000]]
