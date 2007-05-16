@@ -1,9 +1,5 @@
 [[SWP Hardware]]
 
-* Investigate JPM Impact SWP system
-** Find TMS34010 core issue causing incorrect GFX decompression.
-** Hook-up remaining I/O.
-
 * Improve BFM Cobra driver
 ** Hook up Cobra boardset and write tests to exercise unknown hardware features.
 ** Add support for Cobra II.
