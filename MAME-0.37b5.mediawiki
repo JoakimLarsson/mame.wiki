@@ -1,0 +1,123 @@
+== Release Date ==
+MAME 0.37b5 was released on 28 July 2000.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[CAB]]
+* [[Colin Douglas Howell]]
+* [[David Graves]]
+* [[Edgardo E. Contini Salvan]]
+* [[Eisuke Watanabe]]
+* [[Ernesto Corvi]]
+* [[Jarek Burczynski]]
+* [[Juergen Buchmueller]]
+* [[Luca Elia]]
+* [[Nicola Salmoria]]
+* [[Takahiro Nogi, PongKang]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Nicola Salmoria]] fixed black blobs in Carrier Air Wing.
+
+* [[Colin Douglas Howell]] fixed multiple beer trucks in Cops 'n Robbers
+
+* [[Aaron Giles]] completely rewrote the 34010 drivers.
+
+* [[Nicola Salmoria]] fixed the protection in Slam Masters.
+
+* [[David Graves]] made lots of improvements to the Taito F2 driver.
+
+* [[Ernesto Corvi]] fixed Terminator 2 crashes.
+
+* New video flag VIDEO_NEEDS_6BITS_PER_GUN to indicate to the OS dependant layer that a 16-bit display is not enough to reproduce the whole game's palette and a 24-bit display is preferred.
+
+* [[CAB]] added support for compressed PCM playback in the C140 emulator.
+
+* [[Aaron Giles]] added YMZ280B sound emulation, used by the Cave games.
+
+* [[Ernesto Corvi]] added ADSP2105 cpu emulation, used by Mortal Kombat 2 sound.
+
+* [[Juergen Buchmueller]] added new functions in cpuintrf.c: cpu_get/set_cycle_table(), cpu_set_irq_callback().
+
+* [[Juergen Buchmueller]] added new cpu cores and fixed old ones.
+
+* [[Nicola Salmoria]] added a new graphic primitive copyrozbitmap(). This replaces copybitmapzoom() which was a special case. A side effect is that, thanks to the better precision, the boxer on the Punch Out hall of fame looks much better.
+
+* [[Nicola Salmoria]] abstracted the Taito F2 gfx chip emulation to vidhrdw/taitoic.c (there's also some non-gfx chips in there). There are many other Taito games using these chips.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/fstarfrc Final StarForce]
+* [http://www.mameworld.net/maws/romset/ginkun Ganbare Ginkun]
+* [http://www.mameworld.net/maws/romset/ddonpchj Dodonpachi]
+* [http://www.mameworld.net/maws/romset/sngkace Sengoku Ace]
+* [http://www.mameworld.net/maws/romset/gunbirdj Gun Bird]
+* [http://www.mameworld.net/maws/romset/calibr50 Caliber 50]
+* [http://www.mameworld.net/maws/romset/drgnunit Dragon Unit]
+* [http://www.mameworld.net/maws/romset/blandiap Blandia]
+* [http://www.mameworld.net/maws/romset/shangha3 Shanghai 3]
+* [http://www.mameworld.net/maws/romset/heberpop Hebereke no Popoon]
+* [http://www.mameworld.net/maws/romset/blocken Blocken]
+* [http://www.mameworld.net/maws/romset/lsasquad LSA Squad]
+* [http://www.mameworld.net/maws/romset/olibochu Oli-Boo-Chu]
+* [http://www.mameworld.net/maws/romset/ttmahjng TT Mahjong]
+* [http://www.mameworld.net/maws/romset/royalmah Royal Mahjong]
+* [http://www.mameworld.net/maws/romset/gunfront Gun Frontier]
+* [http://www.mameworld.net/maws/romset/koshien Ah Eikou no Koshien]
+* [http://www.mameworld.net/maws/romset/thndfoxj Thunder Fox]
+* [http://www.mameworld.net/maws/romset/ninjakj Ninja Kids]
+* [http://www.mameworld.net/maws/romset/solfigtr Solitary Fighter]
+* [http://www.mameworld.net/maws/romset/dinorex Dino Rex]
+* [http://www.mameworld.net/maws/romset/qzchikyu Quiz Chikyu Bouei Gun]
+* [http://www.mameworld.net/maws/romset/qtorimon Quiz Torimonochou]
+* [http://www.mameworld.net/maws/romset/quizhq Quiz HQ]
+* [http://www.mameworld.net/maws/romset/yuyugogo Yuuyu no Quiz de GO!GO!]
+* [http://www.mameworld.net/maws/romset/mjnquest Mahjong Quest]
+* [http://www.mameworld.net/maws/romset/qzquest Quiz Quest - Hime to Yuusha no Monogatari]
+* [http://www.mameworld.net/maws/romset/dondokdj Don Doko Don]
+* [http://www.mameworld.net/maws/romset/pulirula PuLiRuLa]
+* [http://www.mameworld.net/maws/romset/deadconx Dead Connection]
+* [http://www.mameworld.net/maws/romset/footchmp Football Champ]
+* [http://www.mameworld.net/maws/romset/finalb Final Blow]
+* [http://www.mameworld.net/maws/romset/driftout Drift Out]
+* [http://www.mameworld.net/maws/romset/cameltry Camel Try]
+* [http://www.mameworld.net/maws/romset/yesnoj Yes/No Sinri Tokimeki Chart]
+* [http://www.mameworld.net/maws/romset/qjinsei Quiz Jinsei Gekijoh]
+* [http://www.mameworld.net/maws/romset/qcrayon Quiz Crayon Shinchan]
+* [http://www.mameworld.net/maws/romset/qcrayon Quiz Crayon Shinchan Orato Asobo]
+* [http://www.mameworld.net/maws/romset/rambo3a Rambo III - Release 2]
+* [http://www.mameworld.net/maws/romset/spacedxj Space Invaders DX]
+* [http://www.mameworld.net/maws/romset/viofight Violence Fight]
+* [http://www.mameworld.net/maws/romset/masterw Master of Weapon]
+* [http://www.mameworld.net/maws/romset/silentd Silent Dragon]
+* [http://www.mameworld.net/maws/romset/toypop Toypop]
+* [http://www.mameworld.net/maws/romset/mk3r20 Mortal Kombat 3]
+* [http://www.mameworld.net/maws/romset/umk3 Ultimate Mortal Kombat 3]
+* [http://www.mameworld.net/maws/romset/wwfmania WWF: Wrestlemania]
+* [http://www.mameworld.net/maws/romset/openice 2 On 2 Open Ice Challenge]
+* [http://www.mameworld.net/maws/romset/nbamht1 NBA Maximum Hangtime]
+* [http://www.mameworld.net/maws/romset/rmpgwt Rampage: World Tour]
+* [http://www.mameworld.net/maws/romset/brutforc Brute Force]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/blsthead Blasteroids (with heads)]
+* [http://www.mameworld.net/maws/romset/cyberba2 Cyberball (version 2)]
+* [http://www.mameworld.net/maws/romset/rackemup Rack 'em Up (= The Hustler)]
+* [http://www.mameworld.net/maws/romset/sformula Super Formula (= Tail to Nose)]
+* [http://www.mameworld.net/maws/romset/tndrcadj Tokusyu Butai UAG (= Thundercade)]
+* [http://www.mameworld.net/maws/romset/ddragonu Double Dragon (original)]
+* [http://www.mameworld.net/maws/romset/arkatour Tournament Arkanoid]
+* [http://www.mameworld.net/maws/romset/tmnt2po TMNT (Oceania)]
+* [http://www.mameworld.net/maws/romset/lkageb2 Legend of Kage (bootleg set 2)]
+* [http://www.mameworld.net/maws/romset/lkageb3 Legend of Kage (bootleg set 3)]
+* [http://www.mameworld.net/maws/romset/sonicwi Sonic Wings (= Aero Fighters)]
+
+[[Category:Releases 2000]]
