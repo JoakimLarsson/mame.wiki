@@ -1,0 +1,4 @@
+== Release Date ==
+MAME 0.36 was released on 21 March 2000.
+
+[[Category: Releases 2000]]
