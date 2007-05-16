@@ -1,0 +1,99 @@
+== Release Date ==
+MAME 0.37b10 was released on 6 December 2000.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bernd Wiebelt]]
+* [[Bryan McPhail]]
+* [[David Graves]]
+* [[Eddie Edwards]]
+* [[John Bennett]]
+* [[Luca Elia]]
+* [[Mathias Rosenhauer]]
+* [[Mike Coates]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Phil Stroffolino]]
+* [[Philip Bennett]]
+* [[Quench]]
+* [[Stefan Jokisch]]
+* [[Yochizo]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] fixed priorities in Pac 'n Pal
+
+* [[Nicola Salmoria]] improved colors in Mr. Do!.
+
+* [[Olivier Galibert]] contributed fixes to Xexex.
+
+* [[John Bennett]] and [[Philip Bennett]] improved the sound in World Cup '90
+
+* [[Bernd Wiebelt]] fixed a YMZ280B bug that caused bad sound in the Cave games.
+
+* [[Stefan Jokisch]] improved the C-chip simulation in Rainbow Island, fixing secret rooms.
+
+* [[Eddie Edwards]] improved collision detection in Thunder Cross.
+
+* Paddles now map linearly to the analog joystick.
+
+* [[Aaron Giles]] added new functions draw_scanline8() and draw_scanline16() to help bitmap based games in supporting display rotation and 16-bit video modes. Converted a number of drivers to this new system.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/holeland Hole Land]
+* [http://www.mameworld.net/maws/romset/amspdwy American Speedway]
+* [http://www.mameworld.net/maws/romset/cosmos Cosmos]
+* [http://www.mameworld.net/maws/romset/darkwar Dark Warrior]
+* [http://www.mameworld.net/maws/romset/8ball Video Eight Ball]
+* [http://www.mameworld.net/maws/romset/logger Logger]
+* [http://www.mameworld.net/maws/romset/dazzler Dazzler]
+* [http://www.mameworld.net/maws/romset/wallst Wall Street]
+* [http://www.mameworld.net/maws/romset/radarzon Radar Zone]
+* [http://www.mameworld.net/maws/romset/goldbug Gold Bug]
+* [http://www.mameworld.net/maws/romset/heartatk Heart Attack]
+* [http://www.mameworld.net/maws/romset/hunchbak Hunchback]
+* [http://www.mameworld.net/maws/romset/superbik Superbike]
+* [http://www.mameworld.net/maws/romset/hero Hero]
+* [http://www.mameworld.net/maws/romset/huncholy Hunchback Olympic]
+* [http://www.mameworld.net/maws/romset/bea Beat Head (prototype)]
+* [http://www.mameworld.net/maws/romset/stompin Stompin']
+* [http://www.mameworld.net/maws/romset/wfortune Wheel Of Fortune]
+* [http://www.mameworld.net/maws/romset/gtg Golden Tee Golf]
+* [http://www.mameworld.net/maws/romset/slikshot Slick Shot]
+* [http://www.mameworld.net/maws/romset/gtg2 Golden Tee Golf II]
+* [http://www.mameworld.net/maws/romset/peggle Peggle]
+* [http://www.mameworld.net/maws/romset/hstennis Hot Shots Tennis]
+* [http://www.mameworld.net/maws/romset/rimrockn Rim Rockin' Basketball]
+* [http://www.mameworld.net/maws/romset/ninclown Ninja Clowns]
+* [http://www.mameworld.net/maws/romset/robokid Atomic Robokid]
+* [http://www.mameworld.net/maws/romset/omegaf Omega Fighter]
+* [http://www.mameworld.net/maws/romset/syvalion Syvalion]
+* [http://www.mameworld.net/maws/romset/recordbr Record Breaker]
+* [http://www.mameworld.net/maws/romset/dleague Dynamite League]
+* [http://www.mameworld.net/maws/romset/argus Argus]
+* [http://www.mameworld.net/maws/romset/valtric Valtric]
+* [http://www.mameworld.net/maws/romset/mrflea Mr. F. Lea]
+* [http://www.mameworld.net/maws/romset/wgp World Grand Prix]
+* [http://www.mameworld.net/maws/romset/darius2 Darius 2]
+* [http://www.mameworld.net/maws/romset/warriorb Warrior Blade]
+* [http://www.mameworld.net/maws/romset/topspeed Top Speed]
+* [http://www.mameworld.net/maws/romset/ninjaw Ninja Warriors]
+* [http://www.mameworld.net/maws/romset/chinatwn China Town]
+* [http://www.mameworld.net/maws/romset/perfrman Performan]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/indytemd Indiana Jones (German)]
+* [http://www.mameworld.net/maws/romset/gmgalax Ghost Muncher (= Pac Man)]
+* [http://www.mameworld.net/maws/romset/bzonec Battle Zone (cocktail)]
+* [http://www.mameworld.net/maws/romset/pipedrm Pipe Dreams (US)]
+* [http://www.mameworld.net/maws/romset/pkladiel Poker Ladies (Leprechaun)]
+
+[[Category:Releases 2000]]
