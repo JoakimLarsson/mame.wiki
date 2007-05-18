@@ -114,12 +114,10 @@ NOTE: This hardware is not to be confused with Proteus, which also ran some of t
 
 = Maygay =
 === M1 ===
-CPU: 6809? <br>
+CPU: 68000 variant <br>
 Video: ? <br>
 Sound: ? <br>
-Medium: CD?<br>
-* Aladdin's Cave
-* Big Break
+Medium: CD<br>
 * The Krypton Factor
 
 === M2 ===
