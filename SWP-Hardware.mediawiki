@@ -127,5 +127,9 @@ CPU: MC68306FC16 <br>
 Video: CL-GD5429 <br>
 Sound: M6650 <br>
 Medium: ROM<br>
+* Aladdin's Cave
+* Big Break
 * London Underground
+* Risk
+* Super Clue
 * The Guinness Book of Records
