@@ -110,6 +110,8 @@ Medium: ROM<br>
 * Snakes and Ladders
 * Trivial Pursuit
 
+Supported as of MAME 0.115u1.
+
 NOTE: This hardware is not to be confused with Proteus, which also ran some of these games, but was a Pentium II PC in a cab, running ports.
 
 = Maygay =
