@@ -8,12 +8,14 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 
 ==Video==
 * (done 0.113u1) <strike>move throttling and frameskipping code into the core</strike>
+* (done 0.115u1) <strike>add support for separate visible versus blanking rects</strike>
+* render crosshairs in UI layer not in game containers
+* game-specific crosshair bitmaps and sizes
+** user selectable?
+* fix crosshair rendering to understand scale and offset factors
 * add OSD-specified max frame rate and do intelligent frameskipping to not go above it
 * add code to not throttle if the video doesn't change? (maybe only for 1 frame)
 * change some page-flipping drivers to return UPDATE_HAS_NOT_CHANGED if no front buffer access and no page flip since last frame
-* add support for separate visible versus blanking rects
-* game-specific crosshair bitmaps and sizes
-** user selectable?
 * font improvements:
 ** (done: 0.112u1) <strike>change UI logic to allow for minimum font sizes</strike>
 ** (done: 0.113u1) <strike>built-in font that is smaller, proportional</strike>
@@ -106,11 +108,11 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * add CHD viewer window
 
 ==Driver cleanups/To do==
+* (done: 0.115u1) <strike>astrocde.c</strike>
+* (done by Zsolt) <strike>vicdual.c</strike>
 * cliffhgr.c:
 ** add proper latching/buffering to ensure no dropouts
 ** fix 9928a emulation to match [http://www.sventech.com/~dereks/gallery2/main.php?g2_view=core:ShowItem&g2_itemId=2499 screenshot]
-* astrocde.c
-* vicdual.c
 * Cubo CD32 (Amiga AGA-based)
 * 3DO-based systems
 
