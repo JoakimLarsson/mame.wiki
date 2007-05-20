@@ -115,12 +115,16 @@ Supported as of MAME 0.115u1.
 NOTE: This hardware is not to be confused with Proteus, which also ran some of these games, but was a Pentium II PC in a cab, running ports.
 
 = Maygay =
-=== M1 ===
-CPU: 68000 variant <br>
-Video: ? <br>
-Sound: ? <br>
-Medium: CD<br>
-* The Krypton Factor
+=== Maygay Video ===
+CPU: 68000-12 <br>
+Video: Unknown MHS IC <br>
+Sound: 8032, uPD7759C <br>
+Medium: ROM <br>
+* Believe it or Not
+* Crossword Puzzle
+* Give us a Clue
+* Screenplay
+* The Krypton Factor (CD-based with MPEG decoding)
 
 === M2 ===
 CPU: MC68306FC16 <br>
