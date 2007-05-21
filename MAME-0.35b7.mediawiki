@@ -1,0 +1,42 @@
+== Release Date ==
+MAME 0.35b7 was released on 18 March 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Bryan McPhail]]
+* [[Eric Hustvedt]]
+* [[Juergen Buchmueller]]
+* [[Nicola Salmoria]]
+* [[Valerio Verrando]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Bryan McPhail]] added the missing background layer to Cobra Command.
+
+* [[Bryan McPhail]] fixed the colors & sprites in Super Real Darwin.
+
+* [[Eric Hustvedt]] added char/sprite priority in Lode Runner 2 & 3 and in Battle Road.
+
+* [[Bryan McPhail]] fixed the in game timer in Captain Silver, this probably fixes other gameplay glitches.
+
+* [[Bryan McPhail]] fixed controls in Gondomania and Last Mission.
+
+* [[Valerio Verrando]] added a new switch "-waitvsync /-nowaitvsync" (use it with -novsync); it waits for video sync before drawing the screen but uses the normal MAME throttling. This gives smoother display with scrolling game (like vsync), but works with video modes with higher refresh frequency, and is more win-friendly.
+
+* [[Juergen Buchmueller]] made a major overhaul to the cpu cores. Note that the debugger doesn't work in this release.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/battroad The Battle-Road]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/blockbl Block Block (bootleg)]
+* [http://www.mameworld.net/maws/romset/tnzs TNZS (bbotleg)]
+
+[[Category:Releases 1999]]
