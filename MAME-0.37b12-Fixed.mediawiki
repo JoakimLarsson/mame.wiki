@@ -1,4 +1,20 @@
 == Release Date ==
 MAME 0.37b12 Fixed was released on 17 February 2001.
 
+
+== Contributors ==
+
+* [[Nicola Salmoria]]
+
+
+== Specific Contributions ==
+
+* Fixed (broken) binaries of [[MAME 0.37b12]]
+** ASM 68k core
+** CPS-2 Qsound ROM loading
+** Neo Geo games
+** Critical alpha blending bug
+
+* Note however that Taito F3 sound and Namco System 2 games are not working in this version.
+
 [[Category:Releases 2001]]
