@@ -1,0 +1,103 @@
+== Release Date ==
+MAME 0.35b11 was released on 22 April 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Allard van der Bas]]
+* [[Brad Oliver]]
+* [[Bryan McPhail]]
+* [[Carlos A. Lozano]]
+* [[Ernesto Corvi]]
+* [[Jarek Parchanski]]
+* [[Jim Hernandez]]
+* [[Manuel Abadia]]
+* [[Marco Cassili]]
+* [[Mirko Buffoni]]
+* [[Nathan Sturm]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Phil Stroffolino]]
+* [[Richard Davies]]
+* [[Thierry Lescot]]
+* [[Victor Trucco]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Zsolt Vasvari]] made several fixes and improvements to D-Day.
+
+* [[Nicola Salmoria]] fixed foreground transparency in Pac-Land round 19.
+
+* [[Nathan Sturm]] added a better backdrop for Battle Zone (bzone.png).
+
+* [[Olivier Galibert]] fixed the background in Street Fighter 1.
+
+* [[Nicola Salmoria]] fixed sprite glitches in Jail Break and Iron Horse.
+
+* [[Nicola Salmoria]] fixed sprite colors in Galivan.
+
+* [[Jim Hernandez]] added support for Eliminator 2/4 player samples and additional sounds for Zektor.
+
+* [[Richard Davies]] fixed the tune in Phoenix.
+
+* [[Bryan McPhail]] added ADPCM samples to Mad Gear.
+
+* [[Aaron Giles]] added support for .wav samples. The custom .sam samples are no longer supported (you can use the sam2wav converter to convert them).
+
+* [[Nicola Salmoria]] added rough triple buffering support in VESA modes to the DOS version. You can turn it on with the -triplebuffer switch. It is not guaranteed to work well, but if it does, it offers results similar to -waitvsync but without the performance drop. Do NOT use it together with -vsync or -waitvsync.
+
+* [[Nicola Salmoria]] changed MAME so a missing ROM for which no good dump is known to exist no longer produces a fatal error - you can start the emulation even if the file is missing. Its space will be filled with random data. Of course the game will probably malfunction. The output of -verifyroms is slightly changed, it says "NO GOOD DUMP KNOWN" now and doesn't print 00000000 checksums.
+
+* [[Aaron Giles]] did a major overhaul to the Atari games, and fixes to the 68000 and 6502 cores to get them going properly.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/prehisle Prehistoric Isle in 1930]
+* [http://www.mameworld.net/maws/romset/ddribble Double Dribble]
+* [http://www.mameworld.net/maws/romset/terraf Terra Force]
+* [http://www.mameworld.net/maws/romset/armedf Armed Formation]
+* [http://www.mameworld.net/maws/romset/Wiping Wiping]
+* [http://www.mameworld.net/maws/romset/cabal Cabal]
+* [http://www.mameworld.net/maws/romset/wndrmomo Wonder Momo]
+* [http://www.mameworld.net/maws/romset/insectx Insector X]
+* [http://www.mameworld.net/maws/romset/sichuan2 Sichuan II]
+* [http://www.mameworld.net/maws/romset/goindolu Goindol]
+* [http://www.mameworld.net/maws/romset/vindctr2 Vindicators part II]
+* [http://www.mameworld.net/maws/romset/dangar Ufo Robo Dangar]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/ddayc D-Day (Olympia)]
+* [http://www.mameworld.net/maws/romset/zaxxon2 Zaxxon (set 2)]
+* [http://www.mameworld.net/maws/romset/eagle2Eagle (set 2)]
+* [http://www.mameworld.net/maws/romset/dorunru2 Do! Run Run (set 2)]
+* [http://www.mameworld.net/maws/romset/dorunruc Do! Run Run (Do's Castle hardware)]
+* [http://www.mameworld.net/maws/romset/intrepi2 Intrepid (set 2)]
+* [http://www.mameworld.net/maws/romset/suprmous Super Mouse (set 2)]
+* [http://www.mameworld.net/maws/romset/myhero My Hero (Japan)]
+* [http://www.mameworld.net/maws/romset/gberetb Green Beret (bootleg)]
+* [http://www.mameworld.net/maws/romset/punkshot Punk Shot (4 players)]
+* [http://www.mameworld.net/maws/romset/blckout2 Block Out (set 2)]
+* [http://www.mameworld.net/maws/romset/aerofgtc Aero Fighters (Turbo Force hardware set 2)]
+* [http://www.mameworld.net/maws/romset/spiders2 Spiders (set 1)]
+* [http://www.mameworld.net/maws/romset/lstduela Last Duel (US set 2)]
+* [http://www.mameworld.net/maws/romset/ledstorm Led Storm]
+* [http://www.mameworld.net/maws/romset/bubbobr1 Bubble Bobble (US)]
+* [http://www.mameworld.net/maws/romset/rastanu Rastan (US)]
+* [http://www.mameworld.net/maws/romset/stratvob Stratovox (bootleg)]
+* [http://www.mameworld.net/maws/romset/pacgal Pac Gal]
+* [http://www.mameworld.net/maws/romset/starwars Star Wars (revision 2)]
+* [http://www.mameworld.net/maws/romset/indytem2 Indiana Jones (set 2)]
+* [http://www.mameworld.net/maws/romset/blstroid Blasteroids (version 4)]
+* [http://www.mameworld.net/maws/romset/eprom2 Escape From the Planet of Robot Monsters (set 2)]
+* [http://www.mameworld.net/maws/romset/majest12 Majestic Twelve]
+* [http://www.mameworld.net/maws/romset/galivan2 Cosmo Police Galivan (set 2)]
+* [http://www.mameworld.net/maws/romset/naughtya Naughty Boy (Jaleco and bootleg)]
+
+[[Category:Releases 1999]]
