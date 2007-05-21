@@ -1,0 +1,80 @@
+== Release Date ==
+MAME 0.35b6 was released on 15 March 1999.
+
+
+== Major Announcement ==
+The CPU cores have been completely torn apart and rearranged in this release. A large number of games did not work at all. For example, Twin Cobra did not boot, and most of the games using a 6803 locked up.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bryan McPhail]]
+* [[Jeff Mitchell]]
+* [[Juergen Buchmueller]]
+* [[Michael Soderstrom]]
+* [[Neil Bradley]]
+* [[Nicola Salmoria]]
+* [[Tatsuyuki Satoh]]
+* [[Thierry Lescot]]
+* [[Zonn Moore]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Nicola Salmoria]] fixed colors in Lode Runner 2. Also fixed the layout of round 8 and 28.
+
+* [[Nicola Salmoria]] added a new -stretch option to the DOS version to optionally stretch low resolution games to fill the screen. The default is -stretch=off, which is the same behaviour as before. -stretch=1024x768 automatically uses the "quadra" mode for horizontal games whose resolution is less or equal to 256x256. -stretch=800x600 uses the "triple" mode. The -quadra and -triple options are no longer needed and have been removed. 1024x768 will be perfect (for 256x256 games) or almost perfect (for 256x240 and 256x224 games) without monitor adjustment, so it is indicated for LCD displays. However, it is slower than 800x600. 800x600 is faster but the games are stretched to resolutions from 768x448 to 768x512, so they don't fill the screen and are squashed vertically. Here's the tip: if your monitor is good enough, you can use the controls to expand the picture and make it fit perfectly in the screen. Note that this tip  applies not only to stretched modes, but also to med-res games like Lode Runner (384x256) and the CPS1 games (384x224). The CPS1 games in particular are unbearably squashed unless you adjust the monitor.
+
+* [[Nicola Salmoria]] added a new option -volume n to the DOS version to set the startup volume. The volume is an attenuation in dB, e. g. "-volume -12" will start with a -12dB attenuation.
+
+* [[Nicola Salmoria]] added options e user interface is rotated by -rol and -ror.
+
+* [[Tatsuyuki Satoh]] improvements to the YM2610 timers, added an interface for external volume control.
+
+* [[Juergen Buchmueller]] made major changes to the whole CPU interface and cores.
+
+* [[Nicola Salmoria]] added all new, completely rewritten autoframeskip code to the DOS version.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/spacewar Space Wars]
+* [http://www.mameworld.net/maws/romset/barrier Vectorbeam]
+* [http://www.mameworld.net/maws/romset/starhawk Star Hawk]
+* [http://www.mameworld.net/maws/romset/starcas1 Star Castle]
+* [http://www.mameworld.net/maws/romset/tailg Tailgunner]
+* [http://www.mameworld.net/maws/romset/ripoff Rip Off]
+* [http://www.mameworld.net/maws/romset/speedfrk Speed Freak]
+* [http://www.mameworld.net/maws/romset/sundance Sundance]
+* [http://www.mameworld.net/maws/romset/warrior Warrior]
+* [http://www.mameworld.net/maws/romset/armora Armor Attack]
+* [http://www.mameworld.net/maws/romset/solarq Solar Quest]
+* [http://www.mameworld.net/maws/romset/demon Demon]
+* [http://www.mameworld.net/maws/romset/wotwc War of the Worlds]
+* [http://www.mameworld.net/maws/romset/boxingb Boxing Bugs]
+* [http://www.mameworld.net/maws/romset/mysticm Mystic Marathon]
+* [http://www.mameworld.net/maws/romset/tshoot Turkey Shoot]
+* [http://www.mameworld.net/maws/romset/inferno Inferno]
+* [http://www.mameworld.net/maws/romset/joust2 Joust 2]
+* [http://www.mameworld.net/maws/romset/pontoon Pontoon]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/darkseal Dark Seal (revision 3)]
+* [http://www.mameworld.net/maws/romset/pcktgal2 Pocket Gal 2]
+* [http://www.mameworld.net/maws/romset/spool3 Super Pool III]
+* [http://www.mameworld.net/maws/romset/scramble Scramble (Konami)]
+* [http://www.mameworld.net/maws/romset/scramblb Scramble (bootleg)]
+* [http://www.mameworld.net/maws/romset/yiear Yie-Ar Kung Fu (set 1)]
+* [http://www.mameworld.net/maws/romset/tazmani2 Tazz-Mania (Strategy X hardware)]
+* [http://www.mameworld.net/maws/romset/elim2a Eliminator (2 Players, set 2)]
+* [http://www.mameworld.net/maws/romset/sbbros Super Buster Bros]
+* [http://www.mameworld.net/maws/romset/nprincsu Ninja Princes (not encrypted)]
+* [http://www.mameworld.net/maws/romset/rthundro Rolling Thunder (set 2)]
+
+[[Category:Releases 1999]]
+[[Category:Major Changes]]
