@@ -1,0 +1,117 @@
+== Release Date ==
+MAME 0.35b3 was released on 15 February 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andrew Prime]]
+* [[Brad Oliver]]
+* [[Bryan McPhail]]
+* [[Chris Hardy]]
+* [[Eric Hustvedt]]
+* [[Eugenio De Renzi]]
+* [[Howard Cohen]]
+* [[Jim Hernandez]]
+* [[Julian Eggebrecht]]
+* [[Lee Taylor]]
+* [[Mike Balfour]]
+* [[Mike Coates]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Phil Stroffolino]]
+* [[Quench]]
+* [[Roberto Fresca]]
+* [[Russell Nash]]
+* [[Steve S.]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Nicola Salmoria]] added the interesting parts to Gals Panic.
+
+* [[Nicola Salmoria]] fixed big sprites in Tokio, and unified it with Bubble Bobble.
+
+* [[Nicola Salmoria]] added sprite zoom support to Aero Fighters.
+
+* [[Nicola Salmoria]] added 16-bit color support to the NeoGeo driver. It's enabled in a few games which were particularly affected by reduction to 256 colors.
+
+* CPS1 games are being worked on, they are temporarily slower but accuracy is improved.
+
+* [[Olivier Galibert]] improved Star Fire.
+
+* [[Mike Coates]] added samples support in Cosmic Guerilla.
+
+* [[Jim Hernandez]] added new sample support in Tac/Scan.
+
+* [[Roberto Fresca]] added high score support to Ghost Busters, Maze Hunter, Canyon Bomber.
+
+* [[Howard Cohen]] added high score support to Last Duel, Mad Gear, M79 Ambush, Lode Runner 2 & 3, Lot Lot, Dead Eye.
+
+* [[Eugenio De Renzi]] added high score support to Speed Rumbler, Liquid Kids, Growl.
+
+* [[Nicola Salmoria]] added support for the ORIGINAL version of Bubble Bobble, with 68705 code from a pirate board. Wizards do throw stones in this version.
+
+* [[Eugenio De Renzi]] removed the protection in Fatal Fury 2.
+
+* [[Quench]] emulated the protection (TMS32010) in Twin Cobra, which is now fully playable.
+
+* [[Andrew Prime]] fixed the protection in Frisky Tom.
+
+* [[Nicola Salmoria]] properly emulated the 68705 protection in The Electric Yo-Yo, Kram, Space Dungeon, Zoo Keeper.
+
+* [[Eric Hustvedt]] simulated the 8751 protection in F1 Dream, but it seems to work on Macs only (endian issue?).
+
+* [[Zsolt Vasvari]] improved Birdie King 2 which is now playable.
+
+* [[Bryan McPhail]] fixed the speed in Oscar.
+
+* [[Bryan McPhail]] fixed Super Real Darwin so it is fully working.
+
+* [[Brad Oliver]] made a couple of bug fixes in the 6808 core.
+
+* [[Quench]] added a TMS32010 emulator. This is used by Twin Cobra.
+
+* [[Phil Stroffolino]] added new experimental TileMap code, used by Ninja Gaiden and Ghosts and Goblins. This makes the driver code cleaner and gives a major performance boost in the video rendering. DON'T USE IN NEW CODE UNTIL FURTHER NOTICE!!
+
+* [[Juergen Buchmueller]] added a X86 asm Z80 core to the DOS version.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/devilfsh Devil Fish]
+* [http://www.mameworld.net/maws/romset/magspot2 Magical Spot II]
+* [http://www.mameworld.net/maws/romset/devzone Devil Zone]
+* [http://www.mameworld.net/maws/romset/turbofrc Turbo Force]
+* [http://www.mameworld.net/maws/romset/spaceint Space Intruder]
+* [http://www.mameworld.net/maws/romset/troangel Tropical Angel]
+* [http://www.mameworld.net/maws/romset/cworld2j Capcom World 2]
+* [http://www.mameworld.net/maws/romset/qadj Quiz and Dragons]
+* [http://www.mameworld.net/maws/romset/wof Warriors of Fate]
+* [http://www.mameworld.net/maws/romset/dino Cadillacs and Dinosaurs]
+* [http://www.mameworld.net/maws/romset/punisher Punisher]
+* [http://www.mameworld.net/maws/romset/slammast Slam Masters (not working)]
+* [http://www.mameworld.net/maws/romset/mbombrd Muscle Bomber Duo (not working)]
+* [http://www.mameworld.net/maws/romset/ambush Ambush]
+* [http://www.mameworld.net/maws/romset/fireone Fire One]
+* [http://www.mameworld.net/maws/romset/sf Street Fighter]
+* [http://www.mameworld.net/maws/romset/gondo Gondomania]
+* [http://www.mameworld.net/maws/romset/lastmisn Last Mission]
+* [http://www.mameworld.net/maws/romset/shackled Shackled]
+* [http://www.mameworld.net/maws/romset/csilverj Captain Silver]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/spacbat2 Space Battle (= japirem)]
+* [http://www.mameworld.net/maws/romset/amidaro Amidar (Olympia)]
+* [http://www.mameworld.net/maws/romset/vs10yard 10 Yard Fight (Vs. version set 1)]
+* [http://www.mameworld.net/maws/romset/astdelu2 Asteroids Deluxe (version 1)]
+* [http://www.mameworld.net/maws/romset/zookeep2 Zoo Keeper (set 2)]
+* [http://www.mameworld.net/maws/romset/qixaQix (set 2)]
+* [http://www.mameworld.net/maws/romset/canyonp Canyon Bomber (prototype)]
+* [http://www.mameworld.net/maws/romset/mbrush Magic Brush (= Make Trax)]
+* [http://www.mameworld.net/maws/romset/fitter Fitter (= Round Up)]
+
+[[Category:Releases 1999]]
