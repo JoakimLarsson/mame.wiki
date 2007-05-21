@@ -16,9 +16,9 @@ The known contributors for this version are, in alphabetical order:
 * [[Juergen Buchmueller]]
 * [[Luca Elia]]
 * [[Nicola Salmoria]]
-* [[Takahiro Nogi, PongKang]]
+* [[PongKang]]
+* [[Takahiro Nogi]]
 * [[Zsolt Vasvari]]
-
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
