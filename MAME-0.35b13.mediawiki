@@ -1,0 +1,109 @@
+== Release Date ==
+MAME 0.35b13 was released on 24 May 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bret Wallace]]
+* [[Darren Olafson]]
+* [[Eric Hustvedt]]
+* [[Gerald Vanderick]]
+* [[Jarek Parchanski]]
+* [[Juergen Buchmueller]]
+* [[Manuel Abadia]]
+* [[Mathias Rosenhauer]]
+* [[Mike Coates]]
+* [[Mike Haaland]]
+* [[Nicola Salmoria]]
+* [[Tatsuyuki Satoh]]
+* [[Valerio Verrando]]
+* [[Yasuhiro Ogawa]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Bret Wallace]] added sound to Demolition Derby.
+
+* [[Zsolt Vasvari]] fixed the sound in World Tennis.
+
+* [[Aaron Giles]] made lots of improvements to the Atari drivers.
+
+* [[Nicola Salmoria]] fixed all known problems in Xain'd Sleena.
+
+* [[Zsolt Vasvari]] fixed the decryption in Treasure Hunt
+
+* [[Nicola Salmoria]] enabled the -triplebuffer option again in the DOS version, and triple buffering is disabled by default. Remember that -triplebuffer disables -vsync, so if you absolutely want to use -vsync in VESA modes, don't use -triplebuffer.
+
+* [[Tatsuyuki Satoh]] improved the VLM5030 emulation.
+
+* [[Mike Coates]] fixed a couple of bugs in the 68000 emulation (both asm and C). They affected Power Spikes 2 and F1 Dream.
+
+* [[Juergen Buchmueller]] improved uPD7759 ADPCM decode.
+
+* [[Nicola Salmoria]] changed the DOS version so -stretch 1024x768 can be used with Sichuan II and Golden Star.
+
+* [[Nicola Salmoria]] moved mixer control out of streams.c and into the new mixer.c. Now the On Screen Display can be used to change the volume of any channel, not just ones handled by streams.c. The configuration is also saved on exit and is automatically reloaded the next time you start the game.
+
+* The zlib library is required to build MAME, it can be downloaded from http://www.cdrom.com/pub/infozip/zlib/.
+
+* [[Mathias Rosenhauer]] and [[Mike Haaland]] added PNG save support. save_screen_snapshot() may be called by osd_save_snapshot() to save a standardized shot. Under DOS, .png files go go to the SNAP directory.
+
+* [[Nicola Salmoria]] removed the volume field in the struct GameSample (since it is not stored in .wav files), to replace that struct Samplesinterface has an additional volume field which affects all samples played.
+
+* Replaced osd_adjust_sample() with osd_set_sample_freq() and osd_set_sample_volume(), and the OSD_PAN_xxx macros with MIXER_PAN_xxx.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/hatena Adventure Quiz 2 Hatena no Dai-Bouken]
+* [http://www.mameworld.net/maws/romset/cyberb23 Cyberball 2072 (2 Players)]
+* [http://www.mameworld.net/maws/romset/rampart Rampart]
+* [http://www.mameworld.net/maws/romset/shuuz Shuuz]
+* [http://www.mameworld.net/maws/romset/skullxb3 Skull & Crossbones]
+* [http://www.mameworld.net/maws/romset/badlands Bad Lands]
+* [http://www.mameworld.net/maws/romset/grobda Grobda]
+* [http://www.mameworld.net/maws/romset/phozon Phozon]
+* [http://www.mameworld.net/maws/romset/genpeitd Genpei ToumaDen]
+* [http://www.mameworld.net/maws/romset/roishtar The Return of Ishtar]
+* [http://www.mameworld.net/maws/romset/wanted Wanted]
+* [http://www.mameworld.net/maws/romset/truxton Truxton / Tatsujin]
+* [http://www.mameworld.net/maws/romset/outzonea Out Zone]
+* [http://www.mameworld.net/maws/romset/extrmatn Extermination]
+* [http://www.mameworld.net/maws/romset/mmonkey Minky Monkey]
+* [http://www.mameworld.net/maws/romset/marineb Marine Boy]
+* [http://www.mameworld.net/maws/romset/changes Changes]
+* [http://www.mameworld.net/maws/romset/springer Springer]
+* [http://www.mameworld.net/maws/romset/hoccer Hoccer]
+* [http://www.mameworld.net/maws/romset/funkybee Funky Bee]
+* [http://www.mameworld.net/maws/romset/skylancr Sky Lancer]
+* [http://www.mameworld.net/maws/romset/zodiack Zodiack]
+* [http://www.mameworld.net/maws/romset/dogfight Dog Fight]
+* [http://www.mameworld.net/maws/romset/moguchan Moguchan]
+* [http://www.mameworld.net/maws/romset/retofinv Return of the Invaders]
+* [http://www.mameworld.net/maws/romset/nomnlnd No Man's Land]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/ninjak2b Ninja Kid 2 (set 3)]
+* [http://www.mameworld.net/maws/romset/rdaction Rad Action (= Ninja Kid 2)]
+* [http://www.mameworld.net/maws/romset/crush2 Crush Roller (Kural Samno)]
+* [http://www.mameworld.net/maws/romset/sf2red Street Fighter II' (Red Wave)]
+* [http://www.mameworld.net/maws/romset/shisen Shisensho (Joshiryo-Hen) (= Sichuan II)]
+* [http://www.mameworld.net/maws/romset/mtrap4 Mouse Trap (version 3 and 4)]
+* [http://www.mameworld.net/maws/romset/arabian Arabian (Sun Electronics)]
+* [http://www.mameworld.net/maws/romset/dangarb Dangar (bootleg)]
+* [http://www.mameworld.net/maws/romset/bombjack Bomb Jack (set 1)]
+* [http://www.mameworld.net/maws/romset/cruisin Cruisin (=City Connection)]
+* [http://www.mameworld.net/maws/romset/hangly2 Hangly-Man (set 2)]
+* [http://www.mameworld.net/maws/romset/headonb Head On (set 2)]
+* [http://www.mameworld.net/maws/romset/quantump Quantum (prototype)]
+* [http://www.mameworld.net/maws/romset/galaga84 Galaga '84]
+* [http://www.mameworld.net/maws/romset/zzyzzyx2 Zzyzzyxx (set 2)]
+* [http://www.mameworld.net/maws/romset/popflamb Pop Flamer (set 2)]
+* [http://www.mameworld.net/maws/romset/hitnmiss Hit'n Miss (version 2.0)]
+
+[[Category:Releases 1999]]
