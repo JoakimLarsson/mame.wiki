@@ -1,0 +1,83 @@
+== Release Date ==
+MAME 0.35b12 was released on 1 May 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bryan McPhail]]
+* [[Chris Hardy]]
+* [[Eric Hustvedt]]
+* [[Fabrice Martinez]]
+* [[Gerald Vanderick]]
+* [[José Miguel Morales Farreras]]
+* [[Leandro Dardini]]
+* [[Luca Elia]]
+* [[Manuel Abadia]]
+* [[Mike Balfour]]
+* [[Mike Coates]]
+* [[Mirko Buffoni]]
+* [[Nicola Salmoria]]
+* [[Phil Stroffolino]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Nicola Salmoria]] fixed missing arrow in the radar in Over Top, but this breaks the Nam-1975 screen when you insert a coin.
+
+* [[Nicola Salmoria]] fixed the Block Block title screen.
+
+* [[Mike Coates]] fixed the spider gfx, and sky color, in Rainbow Islands.
+
+* [[Aaron Giles]] made major improvements to Atari sound (e.g. speech in Toobin')
+
+* [[Mike Coates]] added sound to Rainbow Islands.
+
+* [[Bryan McPhail]] emulated the protection in Hippodrome, which is now working 100%.
+
+* [[Nicola Salmoria]] drastically reduced load times of the larger NeoGeo games.
+
+* [[José Miguel Morales Farreras]] fixed the boss order in Super Real Darwin.
+
+* [[Mike Coates]] fixed Rainbow Islands to make it playable (using the C-Chip dump from Jumping).
+
+* [[Fabrice Martinez]] added memory card support to the NeoGeo driver. Card data is saved to the MEMCARD directory (you have to create it). Use the TAB menu to access the memory card options.
+
+* [[Mike Coates]] fixed the F1 Dream protection workaround (note that the game still doesn't work correctly with the 68000 C core).
+
+* [[Nicola Salmoria]] fixed all flickering problems with triple buffering in the DOS version, so it's now always ON. Let me know if you have problems with it, and I'll add back an option to disable it. vsync and waitvsync are automatically disabled, so you can leave them enabled - they will only be used in tweaked VGA modes or if your video card doesn't have enough RAM to do triple buffering.
+
+* [[Fabrice Martinez]] added OSD_FILETYPE_MEMCARD for memory cards.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/ballbomb Balloon Bomber]
+* [http://www.mameworld.net/maws/romset/cloud9 Cloud 9]
+* [http://www.mameworld.net/maws/romset/yamyam Yam! Yam!?]
+* [http://www.mameworld.net/maws/romset/qtono1 Quiz Tonosama no Yabou]
+* [http://www.mameworld.net/maws/romset/alibaba Ali Baba and 40 Thieves]
+* [http://www.mameworld.net/maws/romset/airbustj Air Buster]
+* [http://www.mameworld.net/maws/romset/salamand Salamander]
+* [http://www.mameworld.net/maws/romset/megaznik Mega Zone]
+* [http://www.mameworld.net/maws/romset/actfanc1 Act Fancer]
+* [http://www.mameworld.net/maws/romset/dyger Dyger]
+* [http://www.mameworld.net/maws/romset/combascb Combat School]
+* [http://www.mameworld.net/maws/romset/mnight Mutant Night]
+* [http://www.mameworld.net/maws/romset/wtennis World Tennis]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/vigilntu Vigilante (US)]
+* [http://www.mameworld.net/maws/romset/bagnard Le Bagnard (= Bagman)]
+* [http://www.mameworld.net/maws/romset/cninja Caveman Ninja (revision 3)]
+* [http://www.mameworld.net/maws/romset/sf2ceua Street Fighter II' - Champion Edition (US rev A)]
+* [http://www.mameworld.net/maws/romset/sf2ceub Street Fighter II' - Champion Edition (US rev B)]
+* [http://www.mameworld.net/maws/romset/sinvasnb Space Invasion (= Commando)]
+* [http://www.mameworld.net/maws/romset/sspaceat Sega Space Attack (upright)]
+* [http://www.mameworld.net/maws/romset/mooncrs2 Moon Cresta (bootleg)]
+
+[[Category:Releases 1999]]
