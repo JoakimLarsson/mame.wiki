@@ -1,0 +1,52 @@
+== Release Date ==
+MAME 0.35rc2 was released on 24 June 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Bryan McPhail]]
+* [[Darren Olafson]]
+* [[Ernesto Corvi]]
+* [[Karl Stenerud]]
+* [[Mathias Rosenhauer]]
+* [[Nicola Salmoria]]
+* [[Quench]]
+* [[Yasuhiro Ogawa]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Karl Stenerud]] added rotary control support to Top Gunner. This works in topgunbl *only* - the gun turret cannot be rotated in jackal and topgunr, those games don't support the rotary joystick.
+
+* [[Nicola Salmoria]] incresed the horizontal resolution for NeoGeo to 320. This looks strange with some games, but it is definitely the correct value as I verified it on the real thing. Games like Puzzle Bobble and Baseball Stars use the extra area, while most of the other games draw just two bars in there. If a game looks odd, adjust your monitor to send the extra area offscreen.
+
+* [[Ernesto Corvi]] and [[Nicola Salmoria]] fixed the slapstic emulation in Gauntlet, Gauntlet II, Xybots, Empire Strikes Back, Rampart.
+
+* [[Mathias Rosenhauer]] fixed crashes in Demon, added analog controls to Tailgunner, fixed reset bug in Space Wars, added glove control to Boxing Bugs, added color to War of the Worlds and Boxing Bugs (seems to be wrong compared to Retrocade).
+
+* [[Nicola Salmoria]] added scroll to Pinball Action when you push button 4, but I'm not sure it's correct.
+
+* [[Nicola Salmoria]] simplified the error message when ROMs are missing. It now gives a list of all the missing ROMs, it doesn't stop at the first one.
+
+* IMPORTANT FOR PORTERS: the "safety area" allocated by osd_new_bitmap() must now be 16 pixels instead of 8. This is required by the NeoGeo driver.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/sercharu SAR - Search and Rescue]
+* [http://www.mameworld.net/maws/romset/streetsm Street Smart]
+* [http://www.mameworld.net/maws/romset/demonwl1 Demon's World / Horror Story]
+* [http://www.mameworld.net/maws/romset/rallybik Rally Bike / Dash Yarou]
+* [http://www.mameworld.net/maws/romset/fshark Flying Shark / Sky Shark]
+* [http://www.mameworld.net/maws/romset/pyros Wardners Forest / Pyros]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/terracrb Terra Cresta (YM3526 set 2)]
+* [http://www.mameworld.net/maws/romset/indytem3 Indiana Jones and the Temple of Doom]
+* [http://www.mameworld.net/maws/romset/makaimur Makai-Mura (2 new sets)]
+* [http://www.mameworld.net/maws/romset/mizubaku Mizubaku Daibouken (= Liquid Kids)]
+
+[[Category:Releases 1999]]
