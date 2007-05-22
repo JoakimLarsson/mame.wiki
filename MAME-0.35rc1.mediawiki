@@ -1,0 +1,103 @@
+== Release Date ==
+MAME 0.35rc1 was released on 13 June 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Al Kossow]]
+* [[Andrea Mazzoleni]]
+* [[Brad Oliver]]
+* [[Brian Lewis]]
+* [[Bryan McPhail]]
+* [[Elestir]]
+* [[Eric Hustvedt]]
+* [[Jarek Burczynski]]
+* [[Jarek Parchanski]]
+* [[Marco Cassili]]
+* [[Nicola Salmoria]]
+* [[Phil Stroffolino]]
+* [[Roberto Fresca]]
+* [[Santeri Saarimaa]]
+* [[Tatsuyuki Satoh]]
+* [[Yasuhiro Ogawa]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Jarek Parchanski]] fixed the background colors in Great Swordsman.
+
+* [[Nicola Salmoria]] fixed the colors in Blue Print.
+
+* [[Bryan McPhail]] fixed Caveman Ninja.
+
+* [[Tatsuyuki Satoh]] added sound to Great Swordsman, fixed ADPCM playback in Great Swordsman and Gladiator.
+
+* [[Nicola Salmoria]] fixed Street Fighter.
+
+* [[Elestir]] improved Nemesis/Gradius/Twinbee/Salamander.
+
+* [[Nicola Salmoria]] added music to Block Block, Hatena etc.
+
+* [[Jarek Burczynski]] fixed sound in LED Storm / Mad Gear.
+
+* [[Nicola Salmoria]] added dip switches to the Atari System 2 games.
+
+* [[Nicola Salmoria]] added a configuration option for the pause key in the "Keys (defaults)" configuration menu.
+
+* [[Nicola Salmoria]] added a palette viewer to the gfx viewer (F4).
+
+* [[Brian Lewis]] added new new video modes from CabMAME to the DOS version: low scanrate modes for connection to NTSC/PAL and arcade monitors. -monitor NNNN selects the monitor type: "standard" (default), "ntsc", "pal", "arcade". -centerx N and -centery N each take a signed value (-8 to 8 for centerx, -16 to 16 for centery) and let you shift the low scanrate modes around. -waitinterlace forces update of both odd and even fields of an interlaced display for each game loop.
+
+* [[Nicola Salmoria]] turned off the many tweaked VGA modes in the DOS version, which may have caused compatibility problems with some video cards / monitors. By default, VESA is used; the -vesa command line switch is no longer used. Instead, there is a -tweak switch which enables the VGA tweaked modes.
+
+* [[Brian Lewis]] and [[Andrea Mazzoleni]] added new tweaked VGA modes to the DOS version: 384x240 (for CPS1, Pang etc.), 384x256 (for Lode Runner etc.), 336x240 (for Gauntlet and other Atari games), 320x240 (for NeoGeo and others). They are used automatically, if your video card/monitor can't handle them, use -notweak (or try adjusting the parameters in mame.cfg if you know what you are doing).
+
+* [[Nicola Salmoria]] removed the -nodouble command line option from the DOS version. Use -nostretch instead. If you are updating from an earlier beta, make sure to delete mame.cfg (or manually update it) otherwise stretch will be disabled.
+
+* [[Nicola Salmoria]] changed the analog port handling to avoid problems with keyboard control (e.g. Arkanoid 2).
+
+* [[Tatsuyuki Satoh]] added support for the slave mode to the MSM5205 emulation.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/mars Mars]
+* [http://www.mameworld.net/maws/romset/newsin7 New Sinbad 7]
+* [http://www.mameworld.net/maws/romset/hotshock Hot Shocker]
+* [http://www.mameworld.net/maws/romset/levers Levers]
+* [http://www.mameworld.net/maws/romset/azurian Azurian Attack]
+* [http://www.mameworld.net/maws/romset/saturn Saturn]
+* [http://www.mameworld.net/maws/romset/qsangoku Quiz Sangokushi]
+* [http://www.mameworld.net/maws/romset/spelunkr Spelunker]
+* [http://www.mameworld.net/maws/romset/freeze Freeze]
+* [http://www.mameworld.net/maws/romset/mgakuen Mahjong Gakuen]
+* [http://www.mameworld.net/maws/romset/mgakuen2 Mahjong Gakuen 2 Gakuen-chou no Fukushuu]
+* [http://www.mameworld.net/maws/romset/marukin Super Marukin-Ban]
+* [http://www.mameworld.net/maws/romset/pkladies Poker Ladies]
+* [http://www.mameworld.net/maws/romset/cworld Capcom World]
+* [http://www.mameworld.net/maws/romset/qtono2 Quiz Tonosama no Yabou 2]
+* [http://www.mameworld.net/maws/romset/pang3j Pang! 3]
+* [http://www.mameworld.net/maws/romset/appoooh Appoooh]
+* [http://www.mameworld.net/maws/romset/lkage The Legend of Kage]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/tank Tank]
+* [http://www.mameworld.net/maws/romset/mhavocp Major Havoc (prototype)]
+* [http://www.mameworld.net/maws/romset/devilfsg Devil Fish]
+* [http://www.mameworld.net/maws/romset/route16 Route 16 (original)]
+* [http://www.mameworld.net/maws/romset/nebulbee Nebulous Bee (= Galaga)]
+* [http://www.mameworld.net/maws/romset/blockj Block Block (Japan)]
+* [http://www.mameworld.net/maws/romset/sf2accp2 Street Fighter II' - Champion Edition (Accelerator Pt.II)]
+* [http://www.mameworld.net/maws/romset/snowbroj Snow Bros (Japan)]
+* [http://www.mameworld.net/maws/romset/qixb Qix (set 3)]
+* [http://www.mameworld.net/maws/romset/dinoj Cadillacs & Dinosaurs (Japan)]
+* [http://www.mameworld.net/maws/romset/pleiadce Pleiads (original)]
+* [http://www.mameworld.net/maws/romset/digdug Dig Dug (Namco set 2)]
+* [http://www.mameworld.net/maws/romset/digdug2 Dig Dug 2 (set 2)]
+* [http://www.mameworld.net/maws/romset/alcon Alcon (= Slap Fight)]
+
+[[Category:Releases 1999]]
