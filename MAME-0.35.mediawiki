@@ -1,0 +1,4 @@
+== Release Date ==
+MAME 0.35 was released on 4 July 1999.
+
+[[Category:Releases 1999]]
