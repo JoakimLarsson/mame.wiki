@@ -2,9 +2,14 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 
 ==Immediate Bugs==
 * (done: 0.112u2) <strike>add back font size reduction</strike>
-* add warning/error about wacky performance counter results
-* identify and fix up 64-bit specific errors
-* add 64-bit debugging code to force allocations above 4GB
+
+==Devices==
+* create new generic device model based off of sndintrf
+* devices are specified in machine driver with tags, just like sound cores (except tags are required)
+* generic device I/O handlers that can be referenced via new memory map primitives
+* convert sound cores into generic devices
+** how does routing work?
+** fix routing anyways
 
 ==Video==
 * (done 0.113u1) <strike>move throttling and frameskipping code into the core</strike>
@@ -31,6 +36,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * add timed interrupt generator: cpunum_toggle_input_line_timed(cpu, input, time). This will ASSERT_LINE immediately and then CLEAR_LINE after the specified time. 'time' can be zero, which is equivalent to PULSE_LINE, though perhaps we should discourage such usage since it's not realistic. If you've asserted the line via this function, and another cpunum_assert_input_line_timed() call is made, it will override the previous CLEAR_LINE time with the new time. Note that this is not a proper wire-OR, so we could alternatively reschedule the CLEAR_LINE to the maximum of the new time and the previously pending time.
 
 ==Sound==
+* change OSD sound interface so it creates sound "targets" much like render targets
 * (done: 0.112u4) <strike>fix all sound cores to be independent of Machine->sample_rate</strike>
 * (done: 0.112u4) <strike>fix all custom sound generators to be independent of Machine->sample_rate</strike>
 * (done: 0.112u3) <strike>remove OSD hack that allows changing of sample rates on the fly</strike>
@@ -87,6 +93,9 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 
 ==Misc==
 * Allow setting of realtime clock to fixed value for regression testing
+* add warning/error about wacky performance counter results
+* identify and fix up 64-bit specific errors
+* add 64-bit debugging code to force allocations above 4GB
 
 ==Sources==
 * (done: 0.112u3) <strike>add laserdisc VANC extraction and generation tool to tools</strike>
