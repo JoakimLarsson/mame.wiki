@@ -1,0 +1,76 @@
+== Release Date ==
+MAME 0.36b3 was released on 22 August 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Alessio Manuele]]
+* [[Andrew Prime]]
+* [[Bryan McPhail]]
+* [[Ernesto Corvi]]
+* [[Gerald Vanderick]]
+* [[Karl Stenerud]]
+* [[Manuel Abadia]]
+* [[Marco Cassili]]
+* [[Mike Coates]]
+* [[Nicola Salmoria]]
+* [[Phil Stroffolino]]
+* [[Yasuhiro Ogawa]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Nicola Salmoria]] fixed colors in Empire City: 1931.
+
+* [[Bryan McPhail]] fixed the background in Led Storm.
+
+* [[Nicola Salmoria]] added the zooming/rotating layer to Ajax.
+
+* [[Nicola Salmoria]] added support for external volume control to the K007232 and fixed Aliens, Ajax etc.
+
+* [[Nicola Salmoria]] emulated the 68705 protection in Mania Challenge.
+
+* [[Ernesto Corvi]] changed the UPD7759 emulator to support two chips ('88 Games needed this) and fixed a bug in the ADPCM decoding.
+
+* [[Nicola Salmoria]] changed the gfxdata field of the GfxElement structure so it is no longer a osd_bitmap *; it is instead a simple unsigned char *, pointing to a continuous stream of pixel data. The new line_modulo and char_modulo fields are helpers to find the offset in the array.
+
+* [[Karl Stenerud]] updated the 68000 C core.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/flashgal Flash Gal]
+* [http://www.mameworld.net/maws/romset/airwolf Air Wolf]
+* [http://www.mameworld.net/maws/romset/parodisj Parodius]
+* [http://www.mameworld.net/maws/romset/88games '88 Games]
+* [http://www.mameworld.net/maws/romset/vendtaso Vendetta]
+* [http://www.mameworld.net/maws/romset/thunderx Thunder Cross]
+* [http://www.mameworld.net/maws/romset/scontra Super Contra]
+* [http://www.mameworld.net/maws/romset/offtwall Off the Wall]
+* [http://www.mameworld.net/maws/romset/enduror Enduro Racer]
+* [http://www.mameworld.net/maws/romset/tsamurai Samurai (Taito)]
+* [http://www.mameworld.net/maws/romset/nunchaku Nunchackun]
+* [http://www.mameworld.net/maws/romset/yamagchi Go Go Mr. Yamaguchi / Yuke Yuke Yamaguchi-kun]
+* [http://www.mameworld.net/maws/romset/hunchbks Hunchback (Scramble and Donkey Kong conversions)]
+* [http://www.mameworld.net/maws/romset/dokaben Dokaben]
+* [http://www.mameworld.net/maws/romset/cbasebal Capcom Baseball]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/empcity Empire City: 1931 (= Street Fight)]
+* [http://www.mameworld.net/maws/romset/repulse Repulse (= Son of Phoenix)]
+* [http://www.mameworld.net/maws/romset/99lstwar '99 The Last War (= Son of Phoenix)]
+* [http://www.mameworld.net/maws/romset/stridrja Strider (Japan set 2)]
+* [http://www.mameworld.net/maws/romset/ssriders Sunset Riders (5 new sets)]
+* [http://www.mameworld.net/maws/romset/aliensj Aliens (Japan)]
+* [http://www.mameworld.net/maws/romset/simps2pj Simpsons (Japan)]
+* [http://www.mameworld.net/maws/romset/gryzor Gryzor (= Contra)]
+* [http://www.mameworld.net/maws/romset/hcastlej Akuma-Jou Dracula (= Haunted Castle)]
+* [http://www.mameworld.net/maws/romset/eswatu E-Swat (protected, not working)]
+* [http://www.mameworld.net/maws/romset/bermudao Bermuda Triangle (Japan)]
+* [http://www.mameworld.net/maws/romset/64streej 64th Street (Japan)]
+
+[[Category:Releases 1999]]
