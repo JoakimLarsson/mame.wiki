@@ -1,0 +1,16 @@
+== Release Date ==
+MAME 0.36b9.1 was released on 14 November 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] fixed a few bugs in the TMS34010 games.
+
+[[Category:Releases 1999]]
