@@ -1,0 +1,85 @@
+== Release Date ==
+MAME 0.36b6 was released on 29 September 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bryan McPhail]]
+* [[Eisuke Watanabe]]
+* [[Jess Askey]]
+* [[Manuel Abadia]]
+* [[Mike Coates]]
+* [[Nicola Salmoria]]
+* [[Oliver Bergmann]]
+* [[Phil Stroffolino]]
+* [[suz]]
+* [[Takahiro Nogi]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Eisuke Watanabe]] improved screen priority in Lifeforce, Salamander, Gradius, etc.
+
+* [[suz]] fixed priorities and scroll offset in the Toaplan games.
+
+* [[Aaron Giles]] fixed Xenophobe.
+
+* [[Mike Coates]] added samples and DAC support in Space Panic.
+
+* [[Takahiro Nogi]] fixed Ginga Ninkyouden.
+
+* [[Takahiro Nogi]] fixed Genpei Toumaden.
+
+* [[Zsolt Vasvari]] added gun support to Terminator 2. You must use the calibration screen to calibrate the gun.  When it asks the shoot the upper left corner, move the mouse towards (0,0), the middle is (128, 128) and the lower right corner is obviously (255, 255). If you have problems, delete hi/term2.hi.
+
+* [[Phil Stroffolino]] simulated the protection in Renegade.
+
+* [[Jess Askey]] fixed a bug in the 6800 CMPX instructions.
+
+* [[Aaron Giles]] changed the 6821 PIA interface.
+
+* [[Oliver Bergmann]] added new NEC CPU cores.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/kikcubic Meikyu Jima (Kickle Cubicle)]
+* [http://www.mameworld.net/maws/romset/rtypejp R-Type]
+* [http://www.mameworld.net/maws/romset/rtype2 R-Type II]
+* [http://www.mameworld.net/maws/romset/majtitle Major Title (preliminary)]
+* [http://www.mameworld.net/maws/romset/hharry Hammerin' Harry]
+* [http://www.mameworld.net/maws/romset/Gallop Gallop]
+* [http://www.mameworld.net/maws/romset/bmaster Blade Master]
+* [http://www.mameworld.net/maws/romset/gunforce Gunforce (preliminary)]
+* [http://www.mameworld.net/maws/romset/hook Hook (preliminary)]
+* [http://www.mameworld.net/maws/romset/uccops Undercover Cops]
+* [http://www.mameworld.net/maws/romset/rtypelej R-Type Leo]
+* [http://www.mameworld.net/maws/romset/majtitl2 Major Title 2 (preliminary)]
+* [http://www.mameworld.net/maws/romset/inthunt In The Hunt (preliminary)]
+* [http://www.mameworld.net/maws/romset/lethalth Lethal Thunder]
+* [http://www.mameworld.net/maws/romset/pandoras Pandora's Palace]
+* [http://www.mameworld.net/maws/romset/rockrage Rock 'n Rage]
+* [http://www.mameworld.net/maws/romset/bladstle Blades of Steel (not working due to protection)]
+* [http://www.mameworld.net/maws/romset/powerdrv Power Drive]
+* [http://www.mameworld.net/maws/romset/turbotag Turbo Tag]
+* [http://www.mameworld.net/maws/romset/sercharu Zwackery]
+* [http://www.mameworld.net/maws/romset/spyhunt2 Spy Hunter 2]
+* [http://www.mameworld.net/maws/romset/blasted Blasted]
+* [http://www.mameworld.net/maws/romset/archrivl Arch Rivals]
+* [http://www.mameworld.net/maws/romset/trisport Tri-Sports]
+* [http://www.mameworld.net/maws/romset/pigskin Pigskin 621AD]
+* [http://www.mameworld.net/maws/romset/nametune Name that Tune]
+* [http://www.mameworld.net/maws/romset/triviag2 Trivial Pursuit (Genus II)]
+* [http://www.mameworld.net/maws/romset/triviabb Trivial Pursuit (Baby Boomer Edition)]
+* [http://www.mameworld.net/maws/romset/triviayp Trivial Pursuit (Young Player's Edition)]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/tappera Tapper (set 2)]
+* [http://www.mameworld.net/maws/romset/demoderm Demolition Derby (2 players)]
+
+[[Category:Releases 1999]]
