@@ -1,0 +1,94 @@
+== Release Date ==
+MAME 0.36b4 was released on 4 September 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andrew Prime]]
+* [[Brian Lewis]]
+* [[Chad Hendrickson]]
+* [[Darren Olafson]]
+* [[Ernesto Corvi]]
+* [[Gamester]]
+* [[Gerald Vanderick]]
+* [[HIGHWAYMAN]]
+* [[Luca Elia]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Paolo Venturi]]
+* [[Phil Hopely]]
+* [[Tatsuyuki Satoh]]
+* [[Yasuhiro Ogawa]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Zsolt Vasvari]] fixed colors in Mysterious Stones.
+
+* [[Ernesto Corvi]] improved the protection workaround in Sunset Riders.
+
+* [[Ernesto Corvi]] protection workaround in Thunder Cross - still not perfect.
+
+* [[Gamester]] fixed scores in Bosconian.
+
+* [[Andrew Prime]] made several fixes and improvmeents to the System 16 games.
+
+* [[Chad Hendrickson]] fixed cocktail mode in several games.
+
+* [[Darren Olafson]] fixed a 68000 "bug" (actually an undocumented feature of the cpu) that caused the timer to roll over from 00 to 99 in KOF98.
+
+* [[Ernesto Corvi]] fixed a Konami CPU bug which caused problems with Parodius.
+
+* [[Brian Lewis]] changed the tweked VGA modes definitions to be more compatible in the DOS version. It is suggested to delete mame.cfg to get rid of the obsolete tweak parameters. Remember to set tweak = yes after doing so.
+
+* [[Phil Hopely]] added functionality to allow saving screen shots while the game is paused.
+
+* [[Phil Hopely]] added code to allow single step while the game is paused, press Shift+P to advance to next frame.
+
+* [[Nicola Salmoria]] added a new PORT_SERVICE() macro, use it instead of the long declaration needed for the service mode dip switch.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/bottom9 Bottom of the Ninth]
+* [http://www.mameworld.net/maws/romset/detatwin Detana!! Twin Bee]
+* [http://www.mameworld.net/maws/romset/rollerg Rollergames]
+* [http://www.mameworld.net/maws/romset/suratkj Surprise Attack]
+* [http://www.mameworld.net/maws/romset/shadowld Shadow Land]
+* [http://www.mameworld.net/maws/romset/dspirito Dragon Spirit]
+* [http://www.mameworld.net/maws/romset/blazer Blazer]
+* [http://www.mameworld.net/maws/romset/pacmania Pacmania]
+* [http://www.mameworld.net/maws/romset/galaga88 Galaga '88]
+* [http://www.mameworld.net/maws/romset/mmaze Marchen Maze]
+* [http://www.mameworld.net/maws/romset/wldcourt World Court]
+* [http://www.mameworld.net/maws/romset/splattej Splatter House]
+* [http://www.mameworld.net/maws/romset/rompers Rompers]
+* [http://www.mameworld.net/maws/romset/blastoff Blast Off]
+* [http://www.mameworld.net/maws/romset/dangseed Dangerous Seed]
+* [http://www.mameworld.net/maws/romset/ws90 World Stadium 90]
+* [http://www.mameworld.net/maws/romset/pistoldm Pistol Daimyo no Bouken]
+* [http://www.mameworld.net/maws/romset/soukobdx Souko Ban Deluxe]
+* [http://www.mameworld.net/maws/romset/fhawkj Fighting Hawk]
+* [http://www.mameworld.net/maws/romset/raimaisj Raimais]
+* [http://www.mameworld.net/maws/romset/champwr Champion Wrestler]
+* [http://www.mameworld.net/maws/romset/puzznicj Puzznic]
+* [http://www.mameworld.net/maws/romset/plottina Plotting]
+* [http://www.mameworld.net/maws/romset/palamed Palamedes]
+* [http://www.mameworld.net/maws/romset/horshoes American Horseshoes]
+* [http://www.mameworld.net/maws/romset/cachat Cachat]
+* [http://www.mameworld.net/maws/romset/arkarea Ark Area]
+* [http://www.mameworld.net/maws/romset/wecleman WEC Le Mans 24]
+* [http://www.mameworld.net/maws/romset/hotchase Hot Chase]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/konami88 Konami '88]
+* [http://www.mameworld.net/maws/romset/thnderxj Thunder Cross (Japan)]
+* [http://www.mameworld.net/maws/romset/crimfgtj Crime Fighters (Japan)]
+* [http://www.mameworld.net/maws/romset/garuka Garuka (= Devastators)]
+* [http://www.mameworld.net/maws/romset/arkblock Block (= Arkanoid)]
+
+[[Category:Releases 1999]]
