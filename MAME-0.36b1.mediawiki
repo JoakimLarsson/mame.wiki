@@ -1,0 +1,136 @@
+== Release Date ==
+MAME 0.36b1 was released on 19 July 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andrew Prime]]
+* [[Brian Lewis]]
+* [[Bryan McPhail]]
+* [[Carlos A. Lozano]]
+* [[Charlie Miltenberger]]
+* [[Chris Hardy]]
+* [[Jarek Parchanski]]
+* [[Mathias Rosenhauer]]
+* [[Mirko Buffoni]]
+* [[Nicola Salmoria]]
+* [[Oliver Bergmann]]
+* [[Paul Leaman]]
+* [[Phil Stroffolino]]
+* [[Randy Mongenel]]
+* [[Richard Bush]]
+* [[Tatsuyuki Satoh]]
+* [[Yasuhiro Ogawa]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Zsolt Vasvari]] fixed hanging sound in 4D Warriors.
+
+* [[Zsolt Vasvari]] added "Get Ready!" speech to Grobda.
+
+* [[Jarek Parchanski]] fixed sound in Ninja Kid 2.
+
+* [[Paul Leaman]] fixed bad tiles in some CPS1 games.
+
+* [[Nicola Salmoria]] fixed sprite flipping in Xevious.
+
+* [[Mirko Buffoni]] fixed title colors in Pinball Action.
+
+* [[Jarek Parchanski]] and [[Charlie Miltenberger]] improved sprite colors in Great Swordman.
+
+* [[Zsolt Vasvari]] added sprite-sprite collision detection and other improvements in the Taito SJ games. This fixes Bio Attack. Wild Western is now fully playable.
+
+* [[Chris Hardy]] fixed Mega Zone high score display.
+
+* [[Phil Stroffolino]] fixed text colors in Legend of Kage.
+
+* [[Andrew Prime]] made major improvements to the System 16 driver, most games are working now. Many still lack sound though.
+
+* [[Nicola Salmoria]] fixed controls and graphics in Commando (Sega), which is now fully playable. This also fixes diagonal shots in Bosconian. Jungler shots are broken though.
+
+* [[Tatsuyuki Satoh]] added a new digital YM3812/YM3526 emulator (in the DOS version, use -noym3812opl to enable it). It doesn't support the rhythm section yet, but is overall better than the old one.
+
+* [[Brian Lewis]] added triple buffer support in tweaked VGA modes to the DOS version. Warning: this is slower than standard tweaked modes.
+
+* [[Nicola Salmoria]] added the -hotrod switch to adjust the default keyboard settings if you are using a HotRod with the DOS version.
+
+* [[Nicola Salmoria]] changed the DOS version to be compiled with Allegro WIP 3.9.23. IMPORTANT: there is a bug in Allegro's new keyboard handling, which will prevent numeric pad keys from working properly when used together with ctrl and alt. Until it is fixed in the main Allegro distribution, you will have to replace the source file allegro\src\misc\pckeys.c with the provided one, and recompile Allegro.
+
+* [[Nicola Salmoria]] added new options for the -joy parameter, since the new Allegro provides support for PSX and N64 pads (info here: http://www.debaser.force9.co.uk/ccmame), and for the Wingman Warrior:
+** psxlpt1
+** psxlpt2
+** psxlpt3
+** n64lpt1
+** n64lpt2
+** n64lpt3
+** wingwarrior
+
+* [[Nicola Salmoria]] rewrote the OS dependant keyboard interface. A rewrite of the koystick interface will follow. The OS dependant code now only has to provide four functions:
+** osd_get_key_list()
+** osd_is_key_pressed()
+** osd_customize_inputport_defaults() [optional]
+** osd_wait_keypress() [optional]
+** everything else is handled by the main core.
+
+* [[Phil Stroffolino]] added a new sprite manager, used in System 16, Ninja Gaiden, Shoot Out, Blood Bros.
+
+* [[Nicola Salmoria]] took the gfx drawing functions out of common.c into the new dragfx.c. In preparation for further changes to the data structures, abstracted the low level data copying and used macros to generate 8-bit and 16-bit versions.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/csk234it Champion Skill]
+* [http://www.mameworld.net/maws/romset/vaportru Vapor Trail - Hyper Offence Formation]
+* [http://www.mameworld.net/maws/romset/meteor Meteoroids]
+* [http://www.mameworld.net/maws/romset/razmataz Razzmatazz]
+* [http://www.mameworld.net/maws/romset/psurge Power Surge]
+* [http://www.mameworld.net/maws/romset/hwrace High Way Race]
+* [http://www.mameworld.net/maws/romset/bloodbro Blood Bros]
+* [http://www.mameworld.net/maws/romset/riotcity Riot City]
+* [http://www.mameworld.net/maws/romset/bodyslam Body Slam]
+* [http://www.mameworld.net/maws/romset/quartet Quartet]
+* [http://www.mameworld.net/maws/romset/atomicp Atomic Point]
+* [http://www.mameworld.net/maws/romset/mwalkbl Moonwalker]
+* [http://www.mameworld.net/maws/romset/shdancer Shadow Dancer]
+* [http://www.mameworld.net/maws/romset/hangon Hang-On]
+* [http://www.mameworld.net/maws/romset/raiden Raiden]
+* [http://www.mameworld.net/maws/romset/hydra Hydra]
+* [http://www.mameworld.net/maws/romset/pitfigh4 Pit Fighter]
+* [http://www.mameworld.net/maws/romset/kikstart Kick Start]
+* [http://www.mameworld.net/maws/romset/skysoldr Sky Soldiers]
+* [http://www.mameworld.net/maws/romset/timesold Time Soldiers]
+* [http://www.mameworld.net/maws/romset/skyadvnu Sky Adventure]
+* [http://www.mameworld.net/maws/romset/gangwars Gang Wars]
+* [http://www.mameworld.net/maws/romset/goldmedl Gold Medalist]
+* [http://www.mameworld.net/maws/romset/sbasebal Super Champion Baseball (not working)]
+* [http://www.mameworld.net/maws/romset/hopprobo Hopper Robo]
+* [http://www.mameworld.net/maws/romset/ikari3 Ikari III - The Rescue]
+* [http://www.mameworld.net/maws/romset/cchasm Cosmic Chasm]
+* [http://www.mameworld.net/maws/romset/mnchmobl Munch Mobile]
+* [http://www.mameworld.net/maws/romset/marvins Marvin's Maze]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/midresj Midnight Resistance (Japan)]
+* [http://www.mameworld.net/maws/romset/wbmljo WBML (Japan)]
+* [http://www.mameworld.net/maws/romset/wwester1 Wild Western (set 2)]
+* [http://www.mameworld.net/maws/romset/pompingw Pomping World (=Pang)]
+* [http://www.mameworld.net/maws/romset/mariojp Mario Bros. (Japan)]
+* [http://www.mameworld.net/maws/romset/altbeas4 Altered Beast (Ver 1)]
+* [http://www.mameworld.net/maws/romset/goldnaxe Golden Axe (Ver 1)]
+* [http://www.mameworld.net/maws/romset/shinobl Shinobi (Sys16A Bootleg)]
+* [http://www.mameworld.net/maws/romset/tturf Tough Turf]
+* [http://www.mameworld.net/maws/romset/wb3 Wonderboy 3 - Monster Lair]
+* [http://www.mameworld.net/maws/romset/cyberbal Cyberball (4 players)]
+* [http://www.mameworld.net/maws/romset/cyberbt1 Tournament Cyberball 2072]
+* [http://www.mameworld.net/maws/romset/toobin2 Toobin' (version 2)]
+* [http://www.mameworld.net/maws/romset/toobin1 Toobin' (prototype)]
+* [http://www.mameworld.net/maws/romset/combasct Combat School (trackball)]
+* [http://www.mameworld.net/maws/romset/bootcamp Boot Camp (= Combat School)]
+
+[[Category:Releases 1999]]
