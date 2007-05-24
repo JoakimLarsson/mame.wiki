@@ -1,0 +1,80 @@
+== Release Date ==
+MAME 0.36b5 was released on 18 September 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andrea Mazzoleni]]
+* [[Bryan McPhail]]
+* [[Luca Elia]]
+* [[Manuel Abadia]]
+* [[Mathias Rosenhauer]]
+* [[Nathan Sturm]]
+* [[Nicola Salmoria]]
+* [[Quench]]
+* [[Yasuhiro Ogawa]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Andrea Mazzoleni]] fixed colors in Return of the Invaders.
+
+* [[Aaron Giles]] improved sound in the Exidy 440 games.
+
+* [[Zsolt Vasvari]] added samples support to Depthcharge.
+
+* [[Bryan McPhail]] extracted all the data from the Heavy Barrel microcontroller, so all special weapons and powerups appear correctly. Also a lot of other fixes to Data East games.
+
+* [[Nathan Sturm]] added Artwork to Space Wars.
+
+* [[Mathias Rosenhauer]] fixed the steering wheel in Speed Freak.
+
+* [[Mathias Rosenhauer]] changed the Cinematronics driver to handle games with backdrop + overlay. The pngs have to be renamed:
+** backdrop: drivername + b.png
+** overlay:  drivername + o.png
+
+* [[Aaron Giles]] added a new input type IPT_PEDAL.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/sentetst Sente Diagnostic Cartridge]
+* [http://www.mameworld.net/maws/romset/cshift Chicken Shift]
+* [http://www.mameworld.net/maws/romset/gghost Goalie Ghost]
+* [http://www.mameworld.net/maws/romset/hattrick Hat Trick]
+* [http://www.mameworld.net/maws/romset/otwalls Off the Wall (Sente)]
+* [http://www.mameworld.net/maws/romset/snakepit Snake Pit]
+* [http://www.mameworld.net/maws/romset/snakjack Snacks'n Jaxson]
+* [http://www.mameworld.net/maws/romset/stocker Stocker]
+* [http://www.mameworld.net/maws/romset/triviag1 Trivial Pursuit (Genus I)]
+* [http://www.mameworld.net/maws/romset/triviasp Trivial Pursuit (All Sports Edition)]
+* [http://www.mameworld.net/maws/romset/gimeabrk Gimme A Break]
+* [http://www.mameworld.net/maws/romset/minigolf Mini Golf]
+* [http://www.mameworld.net/maws/romset/toggle Toggle]
+* [http://www.mameworld.net/maws/romset/stocker Night Stocker]
+* [http://www.mameworld.net/maws/romset/sfootbal Street Football]
+* [http://www.mameworld.net/maws/romset/rescraid Rescue Raider]
+* [http://www.mameworld.net/maws/romset/gbusters Gang Busters]
+* [http://www.mameworld.net/maws/romset/battlnts Battlantis]
+* [http://www.mameworld.net/maws/romset/quarth Quarth]
+* [http://www.mameworld.net/maws/romset/mrgoemon Mr. Goemon]
+* [http://www.mameworld.net/maws/romset/madmotor Mad Motor]
+* [http://www.mameworld.net/maws/romset/astyanax The Astyanax]
+* [http://www.mameworld.net/maws/romset/hachoo Hachoo!]
+* [http://www.mameworld.net/maws/romset/stdragon Saint Dragon]
+* [http://www.mameworld.net/maws/romset/cybattlr Cybattler]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/lostwrld Lost Worlds]
+* [http://www.mameworld.net/maws/romset/trojan Trojan (US)]
+* [http://www.mameworld.net/maws/romset/secretag Secret Agent (= Sly Spy)]
+* [http://www.mameworld.net/maws/romset/indytem4 Indiana Jones and the Temple of Doom (set 4)]
+* [http://www.mameworld.net/maws/romset/rodland RodLand]
+* [http://www.mameworld.net/maws/romset/phantasm Phantasm]
+
+[[Category:Releases 1999]]
