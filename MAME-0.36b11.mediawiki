@@ -1,0 +1,74 @@
+== Release Date ==
+MAME 0.36b11 was released on 5 December 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Bernd Wiebelt]]
+* [[Brad Oliver]]
+* [[Bryan McPhail]]
+* [[CAB]]
+* [[Ernesto Corvi]]
+* [[Juergen Buchmueller]]
+* [[Luca Elia]]
+* [[Manuel Abadia]]
+* [[Miguel Angel Horna]]
+* [[Paul Leaman]]
+* [[Raphael Nabet]]
+* [[Tatsuyuki Satoh]]
+* [[Vernon C. Brooks]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Paul Leaman]] fixed the gfx in Muscle Bomber Duo and continue screen in Captain Commando.
+
+* [[Juergen Buchmueller]] and [[Tatsuyuki Satoh]] improved emulation of the Galaxians sound subsystem. Samples are no longer used.
+
+* [[CAB]] and [[Bryan McPhail]] added 051649 emulation, used in Haunted Castle.
+
+* [[Vernon C. Brooks]] fixed Bosconian score handling.
+
+* [[Zsolt Vasvari]] fixed Frisky Tom (note: delete friskyt.hi to fix coins).
+
+* [[Juergen Buchmueller]] rewrote the sample listing routines for -listsamples, -listsamdir, -verifysamples and -listinfo.
+
+* [[Bernd Wiebelt]] added the new command -verifysets to the DOS version, this verifies all available games and reports their status (good/best available/bad). Also changed the format of the -verifyroms output. Some frontends might need small adjustments to parse the new output.
+
+* [[Bryan McPhail]] took the 005289 emulation out of namco.c.
+
+* [[CAB]], [[Paul Leaman]], and [[Miguel Angel Horna]] added a QSound player (preliminary)
+
+* [[Raphael Nabet]] made some changes to the TMS9900 emulation that completely screw up Cosmic Guerilla.
+
+* [[Tatsuyuki Satoh]] added a Y8950 emulator, used by ginganin.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/poleposa Pole Position]
+* [http://www.mameworld.net/maws/romset/poleps2b Pole Position II]
+* [http://www.mameworld.net/maws/romset/drgnbstr Dragon Buster]
+* [http://www.mameworld.net/maws/romset/skykid Sky Kid]
+* [http://www.mameworld.net/maws/romset/soccer Atari Soccer]
+* [http://www.mameworld.net/maws/romset/cischeat Cisco Heat]
+* [http://www.mameworld.net/maws/romset/f1gpstar F1 Grand Prix Star]
+* [http://www.mameworld.net/maws/romset/percuss The Percussor]
+* [http://www.mameworld.net/maws/romset/turbob Turbo]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/centipdb Centipede (bootleg set 2)]
+* [http://www.mameworld.net/maws/romset/mx5000 MX5000 (= Flak Attack)]
+* [http://www.mameworld.net/maws/romset/vimanan Vimana (Nova Apparate GMBH & Co)]
+* [http://www.mameworld.net/maws/romset/dairesya Dai-ressya Goutou (= Iron Horse)]
+* [http://www.mameworld.net/maws/romset/bladestl Blades of Steel (version T)]
+* [http://www.mameworld.net/maws/romset/searchar Search and Rescue (World)]
+* [http://www.mameworld.net/maws/romset/punishru Punisher (US)]
+* [http://www.mameworld.net/maws/romset/phoenixb Phoenix (Centuri)]
+
+[[Category:Releases 1999]]
