@@ -1,0 +1,67 @@
+== Release Date ==
+MAME 0.36b13 was released on 30 December 1999.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andrea Mazzoleni]]
+* [[Bryan McPhail]]
+* [[Manuel Abadia]]
+* [[Mathias Rosenhauer]]
+* [[Matthew Conte]]
+* [[Nicola Salmoria]]
+* [[Paul Leaman]]
+* [[Raphael Nabet]]
+* [[Takahiro Nogi]]
+* [[wwtk@mail.com]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Nicola Salmoria]] added grid and stars in Radar Scope.
+
+* [[Mathias Rosenhauer]] added 16-bit support in the vector games.
+
+* [[Bryan McPhail]] added Blood Bros.
+
+* [[wwtk@mail.com]] fixed many SNK 8-bit games (Guerilla War, Psycho Soldier, Ikari Warriors, etc.)
+
+* [[Paul Leaman]] fixed a crash at the end of Gun Smoke level 3.
+
+* [[Paul Leaman]] fixed the protection in Slam Masters.
+
+* [[Manuel Abadia]] fixed the protection in Devastators and Blades of Steel.
+
+* [[Andrea Mazzoleni]] changed MAME so alongside the AND key sequences introduced in the previous beta, it is now possible to have OR and NOT sequences. For recording OR key/joy sequences in the key/joy setup menu simply press UI_SELECT (usually ENTER) after the first recorded sequence. Don't press any UI_UP/UI_DOWN/UI_CANCEL keys beetwen the two sequences. To insert a NOT key/joy simply press it two times. The first obvious use for this is to wire button 1 to both the joystick and mouse button.
+
+* [[Matthew Conte]] and [[wwtk@mail.com]] added new NES sound emulation for Punch Out and Donkey Kong 3.
+
+* [[Raphael Nabet]] added other members of the TMS99xx family.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/thndrx2 Thunder Cross II]
+* [http://www.mameworld.net/maws/romset/gradius3 Gradius III]
+* [http://www.mameworld.net/maws/romset/splash Splash]
+* [http://www.mameworld.net/maws/romset/dotrikun Dottori Kun (a cabinet test board)]
+* [http://www.mameworld.net/maws/romset/minivadr Minivader (a cabinet test board)]
+* [http://www.mameworld.net/maws/romset/ninjemak Ninja Emaki]
+* [http://www.mameworld.net/maws/romset/fastlane Fast Lane (not playable due to protection)]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/blswhstl Bells & Whistles (= Detana Twin Bee)]
+* [http://www.mameworld.net/maws/romset/mrvikngj Mr. Viking (Japan)]
+* [http://www.mameworld.net/maws/romset/nova2001 Nova 2001]
+* [http://www.mameworld.net/maws/romset/99lstwra '99 The Last War (alternate version with different gameplay)]
+* [http://www.mameworld.net/maws/romset/pacnchmp Pac-Man & Chomp Chomp (= Pac & Pal)]
+* [http://www.mameworld.net/maws/romset/darkseaj Dark Seal (Japan)]
+* [http://www.mameworld.net/maws/romset/devstor3 Devastators (version V)]
+* [http://www.mameworld.net/maws/romset/dkongjo1 Donkey Kong (Japan, old version)]
+* [http://www.mameworld.net/maws/romset/aliensu Aliens (US)]
+* [http://www.mameworld.net/maws/romset/blockhl Block Hole (= Quarth)]
+
+[[Category:Releases 1999]]
