@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.112u1 was released on 5 February 2007.
-
+MAME 0.112 was released on 5 February 2007.
 
 == Major Announcement ==
 This release of MAME happened 10 years after the original release of 0.1. After 10 years, hundreds of developers, thousands of games, and tens of thousands (if not more) of hours of hard work, MAME development is still going strong. 
