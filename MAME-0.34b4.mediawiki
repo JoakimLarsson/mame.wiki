@@ -71,6 +71,14 @@ The known contributions for this version are, in the order specified in the what
 * [[Nicola Salmoria]] added a new command -listcrc to the DOS version. It lists the CRC-32 for all the supported ROMs. 00000000 means that the ROM is known to be bad.
 
 * [[Stephane Humbert]] made some improvements to the cheat system.
+** Possibility of "circular" values in search method 1:
+*** if you press OSD_KEY_LEFT or OSD_KEY_DOWN when value is 0, it turns to 0xFF
+*** if you press OSD_KEY_RIGHT or OSD_KEY_UP when value is 0xFF, it turns to 0.
+** Added the possibility of toggling the watches display ON (Insert) and OFF (Del) .
+** Possibility to work on another cheat file (CHEAT.DAT is just the default one) by using option "-cheatfile xx"
+** Added new types of cheats:
+*** 20-24 : same as 0-4 but they force bits to 1
+*** 40-44 : same as 0-4 but they force bits to 0.
 
 * [[Brad Oliver]] fixed a bug in the 68000 interrupt handling which causes Rastan Saga to not boot correctly.
 
@@ -112,7 +120,6 @@ The known contributions for this version are, in the order specified in the what
 *** As mentioned before, full screen zooms are not correct.
 *** The MVS memory card is not supported.
 *** Probably many other small bugs too.
-
 
 == Game Support ==
 '''New Games added or promoted from GAME_NOT_WORKING status'''
