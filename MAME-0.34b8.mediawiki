@@ -1,0 +1,134 @@
+== Release Date ==
+MAME 0.34b8 was released on 29 November 1998.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andrea Mazzoleni]]
+* [[Andrew Prime]]
+* [[Barry Rodewald]]
+* [[Brad Oliver]]
+* [[Bryan McPhail]]
+* [[Chris Moore]]
+* [[Cristopher Kirmse]]
+* [[David Widel]]
+* [[David Winter]]
+* [[Dick Millikan]]
+* [[Ernesto Corvi]]
+* [[Gareth Hall]]
+* [[Howard Cohen]]
+* [[Jarek Parchanski]]
+* [[Jim Hernandez]]
+* [[Joseba Epalza]]
+* [[Juergen Buchmueller]]
+* [[Lee Taylor]]
+* [[Luca Elia]]
+* [[Mathias Rosenhauer]]
+* [[Nicola Salmoria]]
+* [[Olivier Galibert]]
+* [[Peter Hirschberg]]
+* [[Roberto Fresca]]
+* [[Stephane Humbert]]
+* [[Victor Trucco]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* Neo Geo status
+** All games work, both in arcade and home mode. If you are stuck with a copyright message or the coin inputs don't work, delete the .CFG and .HI file for that game. This will fix the problem. Super Sidekicks 2 controls still stop working after a couple of minutes, though. Crossed Swords doesn't let you start a game in arcade mode. It works in home mode.
+** Sound support is 95% complete. If you experience garbled sound and you get NO GOOD DUMP EXISTS errors, this is caused by bad ROMs, not by imperfect emulation. There is NO WAY to fix that apart from redumping the bad ROMs.
+** If you get a Z80 ERROR message, it means that the sound program ROM is bad. Run the game without sound.
+** A few games have graphics glitches which are not easily fixed.
+** "ROM length mismatch" errors. If you get these, you are just using ROMs larger than the ones MAME expects. This is not a fatal error and the game will still run fine (provided the ROMs are good, of course). You can "fix" the ROMs yourself just by removing the second half of the file. Note that the sizes used by MAME are sort of arbitrary. In many cases it is difficult to know for sure which size the ROMs are really supposed to be, so we decided to consistently use the smallest possible files. The real ROMs *might* be larger than that, but the extra space is not used by the game - it is either all FF, or contains a verbatim copy of the first half.
+
+* [[Dick Millikan]] added better colors in Scion (still not accurate)
+
+* [[Cristopher Kirmse]] added artwork support to Lunar Lander.
+
+* [[Peter Hirschberg]] and [[Mathias Rosenhauer]] added artwork support to Asteroid Deluxe.
+
+* [[Mathias Rosenhauer]] added background light support in Discs of Tron.
+
+* [[Barry Rodewald]] fixed mooncrgx.
+
+* [[Nicola Salmoria]] added high resolution sprites to Blasteroids.
+
+* [[Nicola Salmoria]] fixed Intrepid so rooms are now properly hidden until you enter them. Also fixed the bridges in Round Up.
+
+* [[Andrew Prime]] fixed flickering sprites in SSI.
+
+* [[Roberto Fresca]] added high score support to Penguin-Kun Wars.
+
+* [[David Widel]] added high score support to Cloak and Dagger, Frenzy, Future Spy, Cop 01.
+
+* [[Jarek Parchanski]] added high score support to Exciting Soccer.
+
+* [[Howard Cohen]] added high score support to Bionic Commando, Blasto, Tomahawk, Astro Invader, plus many fixes.
+
+* [[Juergen Buchmueller]] improved the Pokey emulation.
+
+* [[Nicola Salmoria]] added support for stereo output. This is implelemented in the YM2610 and in Tatsuyuki's YM2151. It can be used by other games, for example the Atari System 2 games (Paper Boy etc.) have two Pokeys, one per channel.
+
+* [[Jim Hernandez]] fixed bass track in Do Run Run.
+
+* [[Nicola Salmoria]] added partial sound in Satan of Saturn.
+
+* [[Bryan McPhail]] fixed Chelnov so it is now playable! Plus many other fixes to the driver including slowdowns in Karnov.
+
+* Stereo sound support in the DOS version. It is a little slower than mono, to turn it off use -nostereo. Stereo is enabled only for YM2610 and YM2151 games. The others always use mono.
+
+* [[Andrea Mazzoleni]] added the new -listinfo command to the DOS version to give details on all of the supported games.
+
+* [[Stephane Humbert]] made several changes to the cheat system, you'll have to download a new cheat database if you want to use it.
+
+* [[Nicola Salmoria]] changed the DOS version to use a new beta version of the SEAL audio library which further improves the dynamic range. You'll notice louder and better balanced sound in many games. Let me know about games with bad balance.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/esb The Empire Strikes Back]
+* [http://www.mameworld.net/maws/romset/liquidk Liquid Kids]
+* [http://www.mameworld.net/maws/romset/growlu Growl]
+* [http://www.mameworld.net/maws/romset/speedbal Speed Ball]
+* [http://www.mameworld.net/maws/romset/sauro Sauro]
+* [http://www.mameworld.net/maws/romset/mswordu Magic Sword (USA)]
+* [http://www.mameworld.net/maws/romset/pow P.O.W.]
+* [http://www.mameworld.net/maws/romset/ghostb Ghostbusters]
+* [http://www.mameworld.net/maws/romset/mazeh Maze Hunter]
+* [http://www.mameworld.net/maws/romset/oscarj0 Oscar (Japan revision 0)]
+* [http://www.mameworld.net/maws/romset/oscar Oscar (US)]
+* [http://www.mameworld.net/maws/romset/rf2 RF2]
+* [http://www.mameworld.net/maws/romset/gradius Gradius]
+* [http://www.mameworld.net/maws/romset/gwarrior Galactic Warriors]
+* [http://www.mameworld.net/maws/romset/twinbee TwinBee]
+* [http://www.mameworld.net/maws/romset/galivan Galivan]
+* [http://www.mameworld.net/maws/romset/jailbrek Jail Break]
+* [http://www.mameworld.net/maws/romset/kram Kram (set 1)]
+* [http://www.mameworld.net/maws/romset/kram2 Kram (set 2)]
+* [http://www.mameworld.net/maws/romset/medlanes Meadows Lanes]
+* [http://www.mameworld.net/maws/romset/heiankyo Heiankyo Alien]
+* [http://www.mameworld.net/maws/romset/cheekyms Cheeky Mouse]
+* [http://www.mameworld.net/maws/romset/kidnikiu Kid Niki]
+* [http://www.mameworld.net/maws/romset/spelunk2 Spelunker II]
+* [http://www.mameworld.net/maws/romset/gng Ghosts'n Goblins]
+* [http://www.mameworld.net/maws/romset/yankeedo Yankee Do!]
+* [http://www.mameworld.net/maws/romset/gunsmoka Gun.Smoke (US set 2)]
+* [http://www.mameworld.net/maws/romset/lwings2 Legendary Wings (US set 2)]
+* [http://www.mameworld.net/maws/romset/smashtv5 Smash TV (rev 5)]
+* [http://www.mameworld.net/maws/romset/trog3 Trog (rev 3)]
+* [http://www.mameworld.net/maws/romset/totcarnp Total Carnage (prototype)]
+* [http://www.mameworld.net/maws/romset/mrdofix Mr. Do!]
+* [http://www.mameworld.net/maws/romset/grescue Galaxy Rescue]
+* [http://www.mameworld.net/maws/romset/helifira Heli Fire (set 2)]
+* [http://www.mameworld.net/maws/romset/invrvnga Invader's Revenge (Dutchford)]
+* [http://www.mameworld.net/maws/romset/sinvemag Super Invaders]
+* [http://www.mameworld.net/maws/romset/sinista2 Sinistar (revision 2)]
+* [http://www.mameworld.net/maws/romset/pacland Pacland (set 1)]
+* [http://www.mameworld.net/maws/romset/polarisa Polaris (set 2)]
+* [http://www.mameworld.net/maws/romset/snowbros Snow Bros (set 1)]
+* [http://www.mameworld.net/maws/romset/atetckt2 Tetris (Cocktail set 1)]
+
+[[Category:Releases 1998]]
