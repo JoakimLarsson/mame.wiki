@@ -1,0 +1,79 @@
+== Release Date ==
+MAME 0.34b7 was released on 10 November 1998.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Alex Pasadyn]]
+* [[Brad Oliver]]
+* [[Ernesto Corvi]]
+* [[Gerald Vanderick]]
+* [[Jarek Parchanski]]
+* [[Juan Carlos Lorente]]
+* [[Kurt Mahan]]
+* [[Mike Balfour]]
+* [[Mirko Buffoni]]
+* [[Nicola Salmoria]]
+* [[Paul Leaman]]
+* [[Thierry Lescot]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Nicola Salmoria]] fixed bad graphics in Champion Baseball.
+
+* [[Mike Balfour]] added accurate colors in Qwak.
+
+* [[Nicola Salmoria]] added some more sound effects to Juno First. The shoot sound is still missing.
+
+* [[Juan Carlos Lorente]] added high score support to Tiger Heli.
+
+* [[Nicola Salmoria]] The DOS version is now using a beta version of the SEAL audio library which will improve the dynamic range. This change isn't complete yet.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/smashtv Smash Tv]
+* [http://www.mameworld.net/maws/romset/totcarn Total Carnage]
+* [http://www.mameworld.net/maws/romset/mkla3 Mortal Kombat]
+* [http://www.mameworld.net/maws/romset/narc Narc]
+* [http://www.mameworld.net/maws/romset/strkforc Strike Force]
+* [http://www.mameworld.net/maws/romset/trog Trog]
+* [http://www.mameworld.net/maws/romset/trogp Trog] 
+* [http://www.mameworld.net/maws/romset/hiimpac3 Hi Impact Football]
+* [http://www.mameworld.net/maws/romset/shimpact Super Hi Impact]
+* [http://www.mameworld.net/maws/romset/term2 Terminator 2]
+* [http://www.mameworld.net/maws/romset/mk2 Mortal Kombat II]
+* [http://www.mameworld.net/maws/romset/nbajam NBA Jam]
+* [http://www.mameworld.net/maws/romset/exctsccr Exciting Soccer]
+* [http://www.mameworld.net/maws/romset/exctsccb Exciting Soccer (bootleg)]
+* [http://www.mameworld.net/maws/romset/mercs Mercs (World)]
+* [http://www.mameworld.net/maws/romset/mercsu Mercs (US 900302)]
+* [http://www.mameworld.net/maws/romset/sucasino Super Casino]
+* [http://www.mameworld.net/maws/romset/pickin Pickin']
+* [http://www.mameworld.net/maws/romset/treahunt Treasure Hunt]
+* [http://www.mameworld.net/maws/romset/jumpshot Jump Shot]
+* [http://www.mameworld.net/maws/romset/sidearmr Sidearms (US)]
+* [http://www.mameworld.net/maws/romset/defence Defence Command]
+* [http://www.mameworld.net/maws/romset/vastar2 Vastar (set 2)]
+* [http://www.mameworld.net/maws/romset/maniach2 Mania Challenge (set 2)]
+* [http://www.mameworld.net/maws/romset/scionc Scion (Seibu Denshi)]
+* [http://www.mameworld.net/maws/romset/roadf2 Road Fighter (set 2)]
+* [http://www.mameworld.net/maws/romset/timepltc Time Pilot (Centuri)]
+* [http://www.mameworld.net/maws/romset/tp84a Time Pilot 84 (set 2)]
+* [http://www.mameworld.net/maws/romset/trackflc Track & Field (Centuri)]
+* [http://www.mameworld.net/maws/romset/kungfud Kung-Fu Master (Data East)]
+* [http://www.mameworld.net/maws/romset/kungfub2 Kung-Fu Master (bootleg set 2)]
+* [http://www.mameworld.net/maws/romset/wexpress Western Express (World?)]
+* [http://www.mameworld.net/maws/romset/wexpresb Western Express (bootleg set 1)]
+* [http://www.mameworld.net/maws/romset/billiard The Billiards]
+* [http://www.mameworld.net/maws/romset/gundeala Gun Dealer (set 2)]
+* [http://www.mameworld.net/maws/romset/jack2 Jack the Giant Killer (set 2)]
+* [http://www.mameworld.net/maws/romset/jack3 Jack the Giantkiller (set 3)]
+* [http://www.mameworld.net/maws/romset/cawing Carrier Air Wing (World)]
+* [http://www.mameworld.net/maws/romset/goldstbl Golden Star (blue version)]
+
+[[Category:Releases 1998]]
