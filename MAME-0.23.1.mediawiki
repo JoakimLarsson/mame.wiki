@@ -1,0 +1,4 @@
+== Release Date ==
+MAME 0.23.1 was released on 3 June 1997.
+
+[[Category:Releases 1997]]
