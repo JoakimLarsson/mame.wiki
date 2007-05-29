@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.215 was released on 16 May 1997.
-
+MAME 0.21.5 was released on 16 May 1997.
 
 == Contributors ==
 The known contributors for this version are, in first-name alphabetical order:
