@@ -1,0 +1,4 @@
+== Release Date ==
+MAME 0.26.1 was released on 18 July 1997.
+
+[[Category:Releases 1997]]
