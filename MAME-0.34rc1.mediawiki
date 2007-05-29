@@ -1,0 +1,48 @@
+== Release Date ==
+MAME 0.34rc1 was released on 14 December 1998.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Dan Boris]]
+* [[David Widel]]
+* [[Howard Cohen]]
+* [[Mike Coates]]
+* [[Nicola Salmoria]]
+* [[Paul Leaman]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Mike Coates]] added accurate colors in Space Panic.
+
+* [[Dan Boris]] added preliminary sound support in the Exidy games.
+
+* [[Nicola Salmoria]] fixed the music in Moon Patrol, Traverse USA and the other Irem games.
+
+* [[Zsolt Vasvari]] added samples support to Astro Fighter.
+
+* NOTE: the high score save format has changed in some games to make it cross platform. The old scores for those games will be lost. If you see garbage in the high score table, or otherwise strange behaviour, delete the .hi file.
+
+* [[Zsolt Vasvari]] added high score support to Scion, Stinger.
+
+* [[Howard Cohen]] added high score support to Block Out, Dark Seal, Cosmic Alien, Crazy Balloon, Radarscope, Side Track.
+
+* [[David Widel]] added high score support to Lode Runner (all versions), Kid Niki, Spelunker II, Jail Break, The Main Event, King of Boxer, Express Raider, Pac Land, Speed Ball.
+
+* [[Paul Leaman]] fixed srumbler2.
+
+* [[Carl-Henrik Skårstedt]] changed MAME that when using the SoundBlaster OPL chip, YM3812 commands are 
+
+converted to play at the correct frequency.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/panicger Space Panic (German)]
+* [http://www.mameworld.net/maws/romset/cookrace Cook Race]
+
+[[Category:Releases 1998]]
