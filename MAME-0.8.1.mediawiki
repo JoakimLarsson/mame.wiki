@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.81 was released on 4 March 1997.
-
+MAME 0.8.1 was released on 4 March 1997.
 
 == Contributors ==
 The known contributors for this version are, in first-name alphabetical order:
