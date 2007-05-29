@@ -1,0 +1,121 @@
+== Release Date ==
+MAME 0.34b1 was released on 16 August 1998.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Al Kossow]]
+* [[Allard van der Bas]]
+* [[Brad Oliver]]
+* [[Chris Moore]]
+* [[Christoff Feldtmann]]
+* [[Dani Portillo]]
+* [[Jarek Parchanski]]
+* [[Mike Coates]]
+* [[Mirko Buffoni]]
+* [[Nicola Salmoria]]
+* [[Paul Leaman]]
+* [[Phil Stroffolino]]
+* [[Quench]]
+* [[Steve Ellenoff]]
+* [[Steven Frew]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* Fixed colors in Fast Freddie (sorry... this slipped by in 0.33 final).
+
+* [[Brad Oliver]] changed Mario Bros. so the screen bounces when you hit POW.
+
+* [[Christoff Feldtmann]] improved Slap Fight.
+
+* [[Nicola Salmoria]] added accurate colors in Money Money and Jack Rabbit.
+
+* [[Chris Moore]] made the enemies in TNZS visible, using the gfx ROMs from a new set (which is not supported yet).
+
+* [[Paul Leaman]] fixed sticking sprites in Pnickies and Nemo.
+
+* [[Steve Ellenoff]] added sound to Gladiator.
+
+* [[Dani Portillo]] added high score support to Pinball Action.
+
+* [[Nicola Salmoria]] fixed the original Elevator Action so it now works, using the 68705 mcu ROM which was missing. Since there is one additional CPU to emulate, it is slower than the bootleg version.
+
+* [[Nicola Salmoria]] replaced Front Line with the complete set containing the 68705 code. It still doesn't work though.
+
+* [[Mirko Buffoni]] replaced Golden Star with the original, encrypted set.
+
+* [[Nicola Salmoria]] made improvements to the System 8 driver.
+
+* [[Mike Coates]] fixed a bug in the NOT instruction of the 68000 core.
+
+* [[Nicola Salmoria]] changed MAME so you can proceed from the "press OK to continue" screen by pushing left then right. You can also immediately quit by pressing ESC.
+
+* [[Nicola Salmoria]] moved the Sega encryption code used by Flicky, Future Spy, and many others to machine/segacrpt.c.
+
+* [[Nicola Salmoria]] added memory_region_length field to the RunningMachine structure. This could be useful for drivers which handle several games on similar hardware.
+
+
+== Game Support ==
+'''New Games added or promoted from GAME_NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/higemaru HigeMaru]
+* [http://www.mameworld.net/maws/romset/nprincso Ninja Princess]
+* [http://www.mameworld.net/maws/romset/seganinj Sega Ninja]
+* [http://www.mameworld.net/maws/romset/seganinu Sega Ninja (not encrypted)]
+* [http://www.mameworld.net/maws/romset/myhero My Hero]
+* [http://www.mameworld.net/maws/romset/imsorry I'm Sorry]
+* [http://www.mameworld.net/maws/romset/flicky Flicky]
+* [http://www.mameworld.net/maws/romset/teddybb TeddyBoy Blues]
+* [http://www.mameworld.net/maws/romset/starjack Star Jacker]
+* [http://www.mameworld.net/maws/romset/starjacs Star Jacker (Stern)]
+* [http://www.mameworld.net/maws/romset/mrviking Mister Viking]
+* [http://www.mameworld.net/maws/romset/futspy Future Spy]
+* [http://www.mameworld.net/maws/romset/avengers Avengers (US set 1)]
+* [http://www.mameworld.net/maws/romset/avenger2 Avengers (US set 2)]
+* [http://www.mameworld.net/maws/romset/bionicc1 Bionic Commando]
+* [http://www.mameworld.net/maws/romset/dynwar Dynasty Wars]
+* [http://www.mameworld.net/maws/romset/varthr1 Varth]
+* [http://www.mameworld.net/maws/romset/elecyoyo Electric Yo-Yo]
+* [http://www.mameworld.net/maws/romset/tagteam Tag Team Wrestling]
+* [http://www.mameworld.net/maws/romset/gridiron Gridiron Fight]
+* [http://www.mameworld.net/maws/romset/3countb 3 Count Bout / Fire Suplex]
+* [http://www.mameworld.net/maws/romset/alpham2 Alpha Mission II / ASO II - Last Guardian]
+* [http://www.mameworld.net/maws/romset/aof Art of Fighting / Ryuuko no Ken]
+* [http://www.mameworld.net/maws/romset/burningf Burning Fight (set 1)]
+* [http://www.mameworld.net/maws/romset/cyberlip Cyber-Lip]
+* [http://www.mameworld.net/maws/romset/fatfury1 Fatal Fury - King of Fighters / Garou Densetsu - shukumei no tatakai]
+* [http://www.mameworld.net/maws/romset/fbfrenzy Football Frenzy]
+* [http://www.mameworld.net/maws/romset/gpilots Ghost Pilots]
+* [http://www.mameworld.net/maws/romset/lresort Last Resort]
+* [http://www.mameworld.net/maws/romset/mutnat Mutation Nation]
+* [http://www.mameworld.net/maws/romset/nam1975 NAM-1975]
+* [http://www.mameworld.net/maws/romset/neogeo Neo-Geo]
+* [http://www.mameworld.net/maws/romset/joyjoy Puzzled / Joy Joy Kid]
+* [http://www.mameworld.net/maws/romset/ridhero Riding Hero (set 1)]
+* [http://www.mameworld.net/maws/romset/ssideki Super Sidekicks / Tokuten Ou]
+* [http://www.mameworld.net/maws/romset/superspy The Super Spy]
+* [http://www.mameworld.net/maws/romset/2020bb 2020 Super Baseball (set 1)]
+* [http://www.mameworld.net/maws/romset/eightman Eight Man]
+* [http://www.mameworld.net/maws/romset/kingball King & Balloon]
+* [http://www.mameworld.net/maws/romset/suprmous Super Mouse]
+* [http://www.mameworld.net/maws/romset/intrepid Intrepid]
+* [http://www.mameworld.net/maws/romset/moonwar Moon War II]
+* [http://www.mameworld.net/maws/romset/calipso Calipso]
+* [http://www.mameworld.net/maws/romset/hardhat Hard Hat]
+* [http://www.mameworld.net/maws/romset/psychic5 Psychic 5]
+* [http://www.mameworld.net/maws/romset/gsword Great Swordsman]
+* [http://www.mameworld.net/maws/romset/maxrpm Max RPM]
+* [http://www.mameworld.net/maws/romset/tinstar The Tin Star]
+* [http://www.mameworld.net/maws/romset/laser Astro Laser]
+* [http://www.mameworld.net/maws/romset/spclaser Space Laser]
+* [http://www.mameworld.net/maws/romset/potogold Pot of Gold]
+* [http://www.mameworld.net/maws/romset/m79amb M79 Ambush]
+* [http://www.mameworld.net/maws/romset/twincobr Twin Cobra]
+* [http://www.mameworld.net/maws/romset/kick Kick (upright version)]
+* [http://www.mameworld.net/maws/romset/gladiatr Golden Castle]
+* [http://www.mameworld.net/maws/romset/speakres Speak & Rescue]
+
+[[Category:Releases 1998]]
