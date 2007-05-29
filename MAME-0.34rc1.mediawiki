@@ -35,10 +35,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Paul Leaman]] fixed srumbler2.
 
-* [[Carl-Henrik Skårstedt]] changed MAME that when using the SoundBlaster OPL chip, YM3812 commands are 
-
-converted to play at the correct frequency.
-
+* [[Carl-Henrik Skårstedt]] changed MAME that when using the SoundBlaster OPL chip, YM3812 commands are converted to play at the correct frequency.
 
 == Game Support ==
 '''New Games added or promoted from GAME_NOT_WORKING status'''
