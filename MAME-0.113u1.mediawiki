@@ -11,7 +11,7 @@ The known contributors for this version are, in alphabetical order:
 * [[couriersud]]
 * [[David Haywood]]
 * [[Don Maeby]]
-* [[Highwayman]]
+* [[HIGHWAYMAN]]
 * [[Ian Patterson]]
 * [[Justin Szczap]]
 * [[Mike Ellery]]
