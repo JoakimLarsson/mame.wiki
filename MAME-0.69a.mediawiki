@@ -19,7 +19,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Guru]]
 * [[Jarek Burczynski]]
 * [[Leon van Rooij]]
-* [[Mame32Plus]]
+* [[MAME32Plus]]
 * [[Paul Priest]]
 * [[Pierpaolo Prazzoli]]
 * [[R. Belmont]]
@@ -32,7 +32,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Aaron Giles]] made a few tweaks/minor optimizations to MIPS3 Dynacrec
 
-* [[Mame32Plus]] improved the Save-State support for NeoGeo games.
+* [[MAME32Plus]] improved the Save-State support for NeoGeo games.
 
 * [[David Haywood]] changed the NeoGeo Resolution to be 320 wide, this is correct, the glitches it causes are verified against a real MVS
 
