@@ -12,8 +12,8 @@ The known contributors for this version are, in alphabetical order:
 * [[Bernd Wiebelt]]
 * [[Brad Oliver]]
 * [[Brian Levine]]
+* [[Chris Kirmse]]
 * [[Chris Moore]]
-* [[Christopher Kirmse]]
 * [[Eric Smith]]
 * [[F. Kurokawa]]
 * [[Fabrice Frances]]
@@ -110,7 +110,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Brad Oliver]] wrote the new sndhrdw/pokyintf.c file. It handles most of the pokey interface to pokey.c. Rather than call milliped_sh_start() or whatever, call pokeyx_sh_start(), where x is the number of pokeys. It will keep track of the pokey count and use the appropriate clipping. I'm not sure 3 pokeys is a possible combination so there is no such pokey3_sh_start() routine.
 
-* [[Christopher Kirmse]] ported MAME to Win32. It compiles from the same source tree as the DOS version; to compile using visual c++ 5, just do nmake -fmakefile.w32 To build mame32.exe, you also need the SEAL audio library for win32.
+* [[Chris Kirmse]] ported MAME to Win32. It compiles from the same source tree as the DOS version; to compile using visual c++ 5, just do nmake -fmakefile.w32 To build mame32.exe, you also need the SEAL audio library for win32.
 
 * [[Tatsuyuki Satoh]] changed the SN76496 emulation (added SN76496UpdateB function to emulate 2 chips on 8 channel PCM sound cards), added Z80PIO and Z80CTC emulator, in COMMON.C, 'TRANSPARENCY_PEN' and 'TRANSPARENCY_COLOR' mode were speeded up (for X/Y dual scroll games).
 
