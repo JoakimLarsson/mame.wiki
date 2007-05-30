@@ -9,7 +9,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Bryan McPhail]]
 * [[Ernesto Corvi]]
 * [[Gerald]]
-* [[Highwayman]]
+* [[HIGHWAYMAN]]
 * [[Jarek Burczynski]]
 * [[Juergen Buchmueller]]
 * [[MAME32Plus]]
