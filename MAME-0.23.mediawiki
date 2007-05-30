@@ -6,7 +6,7 @@ MAME 0.23 was released on 2 June 1997.
 The known contributors for this version are, in alphabetical order:
 
 * [[Dock Cutlip]]
-* [[Ed. Muller]]
+* [[Ed Mueller]]
 * [[Gabrio Secco]]
 * [[Ishmair]]
 * [[John Butler]]
@@ -28,7 +28,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Tormod Tjaberg]] provided several modifications to Invaders Deluxe driver which has now Hi-score Name saving feature (the only one Space Invaders Emulator doing so at the moment!). All Invaders have now Tilt too.  Keys and Dip Switch adjusted. REMEMBER TO DELETE PREVIOUS .DSW and .KEY FILES.
 
-* [[John Butler]] and [[Ed. Muller]] provided a driver for QIX! High Score saving supported too.
+* [[John Butler]] and [[Ed Mueller]] provided a driver for QIX! High Score saving supported too.
 
 * [[Dock Cutlip]] fixed the colors in Pacman Plus so they are 100% arcade correct.
 
