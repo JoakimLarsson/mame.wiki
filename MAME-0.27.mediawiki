@@ -146,13 +146,13 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Nicola Salmoria]] exchanged the infamous two sprite banks in Moon Cresta.
 
-* [[Nicola Salmoria]] changed osd_obtain_pen() so it doesn't return pens sequentially. This ensures that MSDOS driver writes are aware of the existence of Machine->pens* [[]] and use it appropriately. Drivers which don't do this will have wrong colors.
+* [[Nicola Salmoria]] changed osd_obtain_pen() so it doesn't return pens sequentially. This ensures that MSDOS driver writes are aware of the existence of Machine->pens[] and use it appropriately. Drivers which don't do this will have wrong colors.
 
 * [[Nicola Salmoria]] modified readinputport() to scan the keyboard only once per frame, and handle everything more efficiently. It is now MUCH faster than before - useful with games which continuously poll a port for VBlank.
 
 * [[Nicola Salmoria]] changed generic_vh_start() to check that videoram_size has been initialized and fails otherwise.
 
-* [[Nicola Salmoria]] changed MAME so When using TRANSPARENCY_COLOR and TRANSPARENCY_THROUGH with drawgfx(), the argument must now be the pen code instead of the remapped pen number, e.g. instead of Machine->background_pen (= machine->pens* [[0]]) you just specify 0. I also removed the background_pen field from Machine: use Machine->pens* [[0]] instead.
+* [[Nicola Salmoria]] changed MAME so When using TRANSPARENCY_COLOR and TRANSPARENCY_THROUGH with drawgfx(), the argument must now be the pen code instead of the remapped pen number, e.g. instead of Machine->background_pen (= machine->pens[0]) you just specify 0. I also removed the background_pen field from Machine: use Machine->pens[0] instead.
 
 * [[Nicola Salmoria]] changed the ROM_LOAD() macro so it requires four parameters, the last one being the checksum. To quickly upgrade from previous sources you can be used (temporarily) ROM_OBSOLETELOAD(), however adding the checksum is easy (just do a cut & paste from the warning message) so it's better to put them in as soon as possible.
 
