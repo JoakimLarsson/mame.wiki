@@ -13,7 +13,7 @@ The known contributors for this version are, in alphabetical order:
 * [[ElSemi]]
 * [[Jeff Mitchell]]
 * [[Lawrence Gold]]
-* [[Mame32Plus]]
+* [[MAME32Plus]]
 * [[MASH]]
 * [[Nicola Salmoria]]
 * [[Olivier Galibert]]
@@ -31,7 +31,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Charles MacDonald]] and [[Nicola Salmoria]] added emulation of the Sega FD1094 encrypted 68k CPUs, this will allow for significant progress in the emulation of the remaining encrypted Sega games.  Note that we require working CPUs to extract encryption data from in order to emulate the encrypted titles, see http://cgfm2.emuviews.com/ for more details.  As a result of this code several of the encrypted games will now boot (astorm, ddcrew, wb3a, wb3b, tetris, ddux, sonicbom etc.)
 
-* [[Mame32Plus]] contributed misc fixes:
+* [[MAME32Plus]] contributed misc fixes:
 ** ay.diff: add save state support for AY8910 and friends
 ** crbaloon.diff: add music support
 ** darius.diff: adjust FM/ADPCM balance
