@@ -14,7 +14,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Lord Nightmare]]
 * [[MAME Plus! team]]
 * [[Nathan Woods]]
-* [[Nicola Salmora]]
+* [[Nicola Salmoria]]
 * [[R. Belmont]]
 * [[smf]]
 * [[stephh]]
@@ -63,7 +63,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[MAME Plus! team]] and [[Aaron Giles]] added support for more flexible word wrapping with CJK characters. Also added wrapping on hyphens.
 
-* [[Nicola Salmora]], [[Lord Nightmare]], and [[Ernesto Corvi]] added T5182 support, which gives sound to darkmist, mustache and panicr. Also changed the YM2151 to prevent timer problems, and added the missing flip X in Mustache Boy.
+* [[Nicola Salmoria]], [[Lord Nightmare]], and [[Ernesto Corvi]] added T5182 support, which gives sound to darkmist, mustache and panicr. Also changed the YM2151 to prevent timer problems, and added the missing flip X in Mustache Boy.
 
 * [[Derrick Renaud]] made more input fixes and improvements:
 ** fixed some obscure masking, shifting, overflow, and signed problems in the input system. Most noticeably this fixes the analog controls in sfootbal and stops the pedal in redlin2p from rotating through gas/no gas as the pedal is pressed.
