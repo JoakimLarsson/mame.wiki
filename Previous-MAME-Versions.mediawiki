@@ -1,13 +1,12 @@
-This page is being set up to provide information about prior versions of MAME.  MAME derivatives and their respective features will not be covered.
+This page provides information about prior versions of MAME. MAME derivatives and their respective features are not covered.
 
-The general information presented on each page will be:
+The general information presented on each page:
+:* Release date
+:* List of contributors for that version
+:* List of modifications for that version
+:* List of games added for that version
 
-* Release date
-* List of contributors for that version
-* List of modifications for that version
-* List of games added for that version
-
-The pages will essentially be wiki-ized versions of each version's whatsnew.txt, with hyperlinks to the appropriate pages on [http://www.mameworld.net/maws/ MAWS] and the wiki itself.  Additional information may also be added, just be kind and create a properly formatted new section on the given version's page, and ensure that you conform to the pre-existing page style.
+The pages mostly are wiki-ized versions of each version's whatsnew.txt, with hyperlinks to the appropriate pages on [http://www.mameworld.net/maws/ MAWS] and the wiki itself. Additional information may also be added, such as major changes to the MAME source code or milestones of the project.
 
 
 == Versions by release year ==
