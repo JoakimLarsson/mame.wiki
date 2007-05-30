@@ -14,7 +14,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Inigo Luja]]
 * [[Olivier Galibert]]
 * [[R. Belmont]]
-* [[Rene Single]]
+* [[René Single]]
 * [[Tomasz Slanina]]
 
 
@@ -37,7 +37,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[R. Belmont]] added a WIP Mitsu M7700 series CPU core, specifically targeting the M37710.
 
-* [[Rene Single]] removed the static MAX_DATAFILE_ENTRIES define, by retrieving the game count at runtime.
+* [[René Single]] removed the static MAX_DATAFILE_ENTRIES define, by retrieving the game count at runtime.
 
 * [[Aaron Giles]] fixed a bug that prevented the mixer from loading data unless all channels had been modified.
 
