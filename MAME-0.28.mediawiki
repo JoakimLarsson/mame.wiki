@@ -8,7 +8,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Aaron Giles]]
 * [[Bernd Wiebelt]]
 * [[Brad Oliver]]
-* [[Christopher Kirmse]]
+* [[Chris Kirmse]]
 * [[David Winter]]
 * [[Fabrice Frances]]
 * [[Frank Palazzolo]]
@@ -43,7 +43,7 @@ The known contributions for this version are, in the order specified in the what
 
 * Nibbler and Vanguard are back to (hopefully) normal speed.
 
-* [[Christopher Kirmse]], [[Aaron Giles]], and [[Brad Oliver]] provided a MCR I/II/III driver
+* [[Chris Kirmse]], [[Aaron Giles]], and [[Brad Oliver]] provided a MCR I/II/III driver
 
 * [[Aaron Giles]] perfected the CTC emulation, needed by the MCR driver.
 
