@@ -12,14 +12,16 @@ The known contributors for this version are, in alphabetical order:
 * [[Nathan Woods]]
 * [[Olivier Galibert]]
 * [[Pierpaolo Prazzoli]]
+* [[R. Belmont]]
 * [[smf]]
+* [[Tomasz Slanina]]
 * [[Ville Linde]]
 
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew: 
 
-* [[R.Belmont]] and [[Tomasz Slanina]] added sound in the ST0016 driver: Neratte Chu & Renju Kizoku now have sound
+* [[R. Belmont]] and [[Tomasz Slanina]] added sound in the ST0016 driver: Neratte Chu & Renju Kizoku now have sound
 	
 * [[Lawrence Gold]] made some misc Cleanups
 
