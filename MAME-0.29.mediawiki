@@ -122,7 +122,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Aaron Giles]] made several fixes and enhancements to the Williams driver.
 
-* [[Marc LaFontaine]] made several fixes to the Williams driver: Blaster is finished, Sinistar is playable but there are some blitter bugs, Bubbles is better but still resets itself from time to time.
+* [[Marc Lafontaine]] made several fixes to the Williams driver: Blaster is finished, Sinistar is playable but there are some blitter bugs, Bubbles is better but still resets itself from time to time.
 
 * [[Nicola Salmoria]] fixed a bug in Naughty Boy coin insertion/start game handling.
 
@@ -146,7 +146,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Nicola Salmoria]] added Gamma correction controls. Use Shift + Numeric pad +/- to change it. There are some games which are too dark on the default setting, instead of using the monitor settings use these controls to brighten the picture. Gamma correction also affects colors, like the girders in Donkey Kong.
 
-* [[Marc LaFontaine]] added a "Pro Action Replay"-like cheat finder. It is only available when -cheat is specified on the command line.
+* [[Marc Lafontaine]] added a "Pro Action Replay"-like cheat finder. It is only available when -cheat is specified on the command line.
 
 * [[Tatsuyuki Satoh]] made some optimizations to the 6809 emulator.
 
