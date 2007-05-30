@@ -11,7 +11,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Brian Troha]]
 * [[David Haywood]]
 * [[El Condor]]
-* [[Inigo Luja]]
+* [[Iñigo Luja]]
 * [[Olivier Galibert]]
 * [[R. Belmont]]
 * [[René Single]]
@@ -29,7 +29,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[R. Belmont]] updated the Namco Super System 22 driver to use preliminary M37710 core, but it doesn't do anything useful yet.
 
-* [[Inigo Luja]] added conditional coinage to snowbros.
+* [[Iñigo Luja]] added conditional coinage to snowbros.
 
 * [[Inigo Luja]] fixed the backwards controls in ckong.
 
