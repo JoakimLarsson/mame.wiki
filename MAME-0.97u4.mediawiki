@@ -9,7 +9,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Brian Troha]]
 * [[Corrado Tomaselli]]
 * [[David Haywood]]
-* [[Highwayman]]
+* [[HIGHWAYMAN]]
 * [[Mamesick]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
