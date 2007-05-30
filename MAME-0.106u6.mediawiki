@@ -10,7 +10,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Arthur Peale]]
 * [[Canim]]
 * [[David Haywood]]
-* [[Highwayman]]
+* [[HIGHWAYMAN]]
 * [[Luca Elia]]
 * [[Malice]]
 * [[Nathan Woods]]
