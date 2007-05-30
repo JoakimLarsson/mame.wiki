@@ -7,7 +7,7 @@ The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
 * [[Brian Troha]]
-* [[Inigo Luja]]
+* [[Iñigo Luja]]
 * [[Mamesick]]
 * [[Pierpaolo Prazzoli]]
 * [[R. Belmont]]
@@ -20,7 +20,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Mamesick]] fixed input port definition errors in megasys1.
 
-* [[Inigo Luja]] fixed input port definition errors in tnzs.
+* [[Iñigo Luja]] fixed input port definition errors in tnzs.
 
 * [[Aaron Giles]] fixed input port definition errors in taitosj, galaxian.
 
@@ -28,7 +28,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Stefan Jokisch]] fixed the colors in the Status trivia games.
 
-* [[Inigo Luja]] added conditional DIP switches to rallyx, mcatadv, galpanic.
+* [[Iñigo Luja]] added conditional DIP switches to rallyx, mcatadv, galpanic.
 
 * [[Aaron Giles]] fixed loading of ctrlr files so that they actually take effect now.
 
