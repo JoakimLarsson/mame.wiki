@@ -12,7 +12,7 @@ The known contributors for this version are, in alphabetical order:
 * [[ElSemi]] 
 * [[f205v]]
 * [[Giuseppe Gorgoglione]]
-* [[Mame32Plus]]
+* [[MAME32Plus]]
 * [[MooglyGuy]]
 * [[Nathan Woods]]
 * [[Quench]]
