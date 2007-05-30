@@ -11,7 +11,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Eugene Sandulenko]]
 * [[Nicola Salmoria]]
 * [[Patrik Styrnell]]
-* [[Rene Single]]
+* [[René Single]]
 * [[robiza]]
 * [[wolf676]]
 
@@ -19,7 +19,7 @@ The known contributors for this version are, in alphabetical order:
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
-* [[Rene Single]] fixed a bug that prevented in-game MNG recording from working.
+* [[René Single]] fixed a bug that prevented in-game MNG recording from working.
 
 * [[Brian Troha]] added more extensive documentation to several of the Sega 16-bit drivers.
 
