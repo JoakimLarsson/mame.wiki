@@ -10,7 +10,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Bernd Wiebelt]]
 * [[Brad Oliver]]
 * [[Brian Levine]]
-* [[Christopher Kirmse]]
+* [[Chris Kirmse]]
 * [[Dan Boris]]
 * [[Ed Mueller]]
 * [[Fabrice Frances]]
