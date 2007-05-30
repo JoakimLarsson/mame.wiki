@@ -62,7 +62,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Stefan Jokisch]] fixed the gberet bad ram message
 
-* [[R.Belmont]] fixed MX5000 / Flak Attack bad ram
+* [[R. Belmont]] fixed MX5000 / Flak Attack bad ram
 	
 * [[Brian Troha]] fixed DIP switches in Indoor Soccer
 
