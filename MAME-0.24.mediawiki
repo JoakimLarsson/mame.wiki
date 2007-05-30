@@ -9,7 +9,7 @@ The known contributors for this version are, in alphabetical order:
 * [[David Caldwell]]
 * [[Fabrice Frances]]
 * [[Lee Taylor]]
-* [[Marc LaFontaine]]
+* [[Marc Lafontaine]]
 * [[Mike Coates]]
 * [[Mirko Buffoni]]
 * [[Nicola Salmoria]]
@@ -36,7 +36,7 @@ The known contributions for this version are, in the order specified in the what
 
 * In Seicross now shots are enabled. REMEMBER TO DELETE PREVIOUS .DSW FILE, AND SET "DEMO & DEBUG MODE" TO OFF, AND "SW7B" to 1. Setting SW7B to 0 will cause to play the game without FIRE facility.
 
-* [[Marc LaFontaine]] provided drivers for Robotron, Splat, Defender, Joust, Stargate, Bubbles, Blaster and Sinistar. Bubbles doesn't start, and Sinistar do weird things at startup.  The other games work very well, though. For this version I provide a set of fonts that can be used to avoid jerkiness in williams games.  If you use zipped roms remember to include them in the ZIP files.
+* [[Marc Lafontaine]] provided drivers for Robotron, Splat, Defender, Joust, Stargate, Bubbles, Blaster and Sinistar. Bubbles doesn't start, and Sinistar do weird things at startup.  The other games work very well, though. For this version I provide a set of fonts that can be used to avoid jerkiness in williams games.  If you use zipped roms remember to include them in the ZIP files.
 
 * [[Mike Coates]] added SpaceZap support. It is based mainly on WOW driver, which is now more stable too.
 
