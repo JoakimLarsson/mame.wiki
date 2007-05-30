@@ -8,7 +8,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Aaron Giles]]
 * [[Chris Hardy]]
 * [[Curt Coder]]
-* [[Mame32Plus]]
+* [[MAME32Plus]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
 
@@ -34,7 +34,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Pierpaolo Prazzoli]] fixed the colors in Super Stingray with new proms
 
-* [[Mame32Plus]] improved the sample support for rockola driver
+* [[MAME32Plus]] improved the sample support for rockola driver
 
 
 == Game Support ==
