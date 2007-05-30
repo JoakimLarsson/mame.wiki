@@ -66,7 +66,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Vas Crabb]] added save state support for all games in gng.c, gunsmoke.c, lasso.c, solomon.c and terracre.c.
 
-* [[Nicola Salmora]], [[Ernesto Corvi]], and [[Guru]] replaced the implementation of Namco 54xx sound chip with new MB8844 CPU core running the original embedded ROM code. Removed old sound core. Pole Position and Bosconian no longer require samples as a result.
+* [[Nicola Salmoria]], [[Ernesto Corvi]], and [[Guru]] replaced the implementation of Namco 54xx sound chip with new MB8844 CPU core running the original embedded ROM code. Removed old sound core. Pole Position and Bosconian no longer require samples as a result.
 
 * [[Nathan Woods]] added a new function driver_get_count() to return the number of drivers.
 
