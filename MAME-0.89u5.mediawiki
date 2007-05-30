@@ -12,7 +12,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Highwayman]]
 * [[Jarek Burczynski]]
 * [[Juergen Buchmueller]]
-* [[Mame32Plus]]
+* [[MAME32Plus]]
 * [[Mariusz Wojcieszek]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
@@ -63,7 +63,7 @@ The known contributions for this version are, in the order specified in the what
 	
 * [[David Haywood]] starteda  minor cleanup of the System 32 driver (some things are probably broken for now)
 
-* [[Mame32Plus]] fixed sound in hypereac2, sh2 bounds overflow fix, atarijsa memcpy fix
+* [[MAME32Plus]] fixed sound in hypereac2, sh2 bounds overflow fix, atarijsa memcpy fix
 
 * [[Jarek Burczynski]] improved the Namco 54xx Noise Generator: Type A, and B emulated, type C algo still unknown 
 
