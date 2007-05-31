@@ -119,6 +119,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ==Driver cleanups/To do==
 * (done: 0.115u1) <strike>astrocde.c</strike>
 * (done by Zsolt) <strike>vicdual.c</strike>
+* write tests to figure out 3dfx mipmapping algorithm
 * cliffhgr.c:
 ** add proper latching/buffering to ensure no dropouts
 ** fix 9928a emulation to match [http://www.sventech.com/~dereks/gallery2/main.php?g2_view=core:ShowItem&g2_itemId=2499 screenshot]
