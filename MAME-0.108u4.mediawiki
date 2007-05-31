@@ -13,7 +13,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Patrik Styrnell]]
 * [[R. Belmont]]
 * [[Robert]]
-* [[Robzia]]
+* [[Robiza]]
 * [[steph]]
 * [[Tomasz Slanina]]
 * [[Vas Crabb]]
@@ -35,7 +35,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Nicola Salmoria]] fixed the UI for cheat system watchpoints, making them usable again.
 
-* [[Robzia]] fixed flipscreen mode for liquidk and other games using the same Taito graphics chips.
+* [[Robiza]] fixed flipscreen mode for liquidk and other games using the same Taito graphics chips.
 
 * [[steph]] added many more notes/info to the arkanoid driver.
 
