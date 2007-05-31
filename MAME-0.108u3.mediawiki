@@ -17,7 +17,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Nathan Woods]]
 * [[Peter Townson]]
 * [[Roberto Fresca]]
-* [[robzia]]
+* [[Robiza]]
 * [[Steph]]
 * [[wolf676]]
 
@@ -25,7 +25,7 @@ The known contributors for this version are, in alphabetical order:
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
-* [[robzia]] improved offsets of the "normal spites" in the SSV games twineag2, ultrax, and dynagear.
+* [[Robiza]] improved offsets of the "normal spites" in the SSV games twineag2, ultrax, and dynagear.
 
 * [[David Haywood]] added a missing video change to the lethalen driver.
 
