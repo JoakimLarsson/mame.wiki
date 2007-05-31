@@ -15,7 +15,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Patrik Styrnell]]
 * [[Pierpaolo Prazzoli]]
 * [[Robert]]
-* [[robzia]]
+* [[Robiza]]
 * [[stephh]]
 * [[Tomasz Slanina]]
 * [[Ville Linde]]
