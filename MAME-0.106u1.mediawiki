@@ -10,7 +10,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Andrew Gardner]]
 * [[Don Maeby]]
 * [[El Condor]]
-* [[MamePlus!]]
+* [[MAME32Plus]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
 * [[R. Belmont]]
@@ -37,7 +37,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Nicola Salmoria]] fixed the background color in the Deco cassette games.
 
-* [[MamePlus!]] fixed a potential crash in the micro3d driver.
+* [[MAME32Plus]] fixed a potential crash in the micro3d driver.
 
 * [[R. Belmont]] made improvements to CHD-CD support:
 ** additional RAW CD sector conversion support, so a game can request e.g. 2048-byte data sectors from a RAW CHD-CD and still get the right data
