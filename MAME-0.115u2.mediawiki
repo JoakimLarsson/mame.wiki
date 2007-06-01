@@ -8,7 +8,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Aaron Giles]]
 * [[ClawGrip]]
 * [[Luigi30]]
-* [[MAME Plus!]]
+* [[MAME32Plus]]
 * [[Mariusz Wojcieszek]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
@@ -21,7 +21,7 @@ The known contributors for this version are, in alphabetical order:
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew: 
 
-* [[MAME Plus!]] merged in a couple of minor tweaks from MAME Plus!
+* [[MAME32Plus]] merged in a couple of minor tweaks from MAME Plus!
 
 * [[Robbert]] fixed high scores in China Gate.
 
