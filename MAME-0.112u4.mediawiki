@@ -12,7 +12,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Jarek Burczynski]]
 * [[Justin Szczap]]
 * [[Lord Nightmare]]
-* [[MAME Plus! team]]
+* [[MAME32Plus]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
 * [[R. Belmont]]
@@ -61,7 +61,7 @@ The known contributions for this version are, in the order specified in the what
 ** added support for pool_realloc() with a size of zero, which effectively frees a pointer within a pool
 ** added testing code to validate pool behavior
 
-* [[MAME Plus! team]] and [[Aaron Giles]] added support for more flexible word wrapping with CJK characters. Also added wrapping on hyphens.
+* [[MAME32Plus]] and [[Aaron Giles]] added support for more flexible word wrapping with CJK characters. Also added wrapping on hyphens.
 
 * [[Nicola Salmoria]], [[Lord Nightmare]], and [[Ernesto Corvi]] added T5182 support, which gives sound to darkmist, mustache and panicr. Also changed the YM2151 to prevent timer problems, and added the missing flip X in Mustache Boy.
 
