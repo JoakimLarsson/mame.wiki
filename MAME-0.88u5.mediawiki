@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.88u5 was released on 15 November 2004.
-
+MAME 0.88u5 was never released to the public. It was released privately to MAMEDEV on 15 November 2004.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
