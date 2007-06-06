@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.71u3p was never released to the public.
-
+MAME 0.71u3p was never released to the public. It was released privately to MAMEDEV on 7 August 2003.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
