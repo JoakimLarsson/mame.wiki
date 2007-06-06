@@ -249,6 +249,7 @@ The pages mostly are wiki-ized versions of each version's whatsnew.txt, with hyp
 :* [[MAME 0.87u2]]
 :* [[MAME 0.87u3]]
 :* [[MAME 0.87u4]]
+:* [[MAME 0.87u5]]
 * [[MAME 0.88]]
 :* [[MAME 0.88u1]]
 :* [[MAME 0.88u2]]
@@ -266,6 +267,7 @@ The pages mostly are wiki-ized versions of each version's whatsnew.txt, with hyp
 :* [[MAME 0.89u6]]
 
 |width=20%|
+
 === 2005 ===
 * [[MAME 0.90]]
 :* [[MAME 0.90u1]]
