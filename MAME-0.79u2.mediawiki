@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.79u2 was released on 21 February 2004.
-
+MAME 0.79u2 was never released to the public. It was released privately to MAMEDEV on 21 February 2004.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
