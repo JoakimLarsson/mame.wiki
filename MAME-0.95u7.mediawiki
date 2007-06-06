@@ -1,0 +1,4 @@
+== Release Date ==
+MAME 0.95u7 was never released to the public. It was released privately to MAMEDEV on 2 May 2005.
+
+[[Category:Releases 2005]]
