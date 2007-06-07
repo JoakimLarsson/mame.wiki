@@ -131,7 +131,7 @@ The known contributions for this version are, in the order specified in the what
 * [http://www.mameworld.net/maws/romset/gryzor Gryzor]
 * [http://www.mameworld.net/maws/romset/solomonj Solomon's Key]
 * [http://www.mameworld.net/maws/romset/roundup Round-Up]
-* [http://www.mameworld.net/maws/romset/tehkanwcTehkan World Cup]
+* [http://www.mameworld.net/maws/romset/tehkanwc Tehkan World Cup]
 * [http://www.mameworld.net/maws/romset/teedoff Tee'd Off]
 * [http://www.mameworld.net/maws/romset/vindict4 Vindicators]
 * [http://www.mameworld.net/maws/romset/stactics Space Tactics]
