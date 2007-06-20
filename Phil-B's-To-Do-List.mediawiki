@@ -30,3 +30,4 @@ Eventually.
 * Alternatively, use popmessage().
 * Remember to set the GAME_SUPPORTS_SAVE flag if saving state.
 * Saved state can be viewed in the debugger.
+* When updating stuff per scanline "Use a timer to fire at the start of each scanline. Do your clocking in the timer callback for that scanline. Then use video_screen_update_partial() to force the VIDEO_UPDATE callback to be called for that scanline so you can do the mixing and rendering directly to the game bitmap."
