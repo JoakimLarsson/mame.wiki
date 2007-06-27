@@ -33,4 +33,4 @@ All games on this system suffer from a corner case involving audio track playbac
 === Bemani Twinkle ===
 * '''Beatmania IIDX series''' (prior to 10th Mix)
 
-This PSX-based hardware would certainly be possible (probably even easy) to emulate, and Guru has many of the CD-ROMs in hand.  We need a dump of the BIOS ROM(s) however.
+This PSX-based hardware would certainly be possible (probably even easy) to emulate, and Guru has many of the CD-ROMs in hand.
