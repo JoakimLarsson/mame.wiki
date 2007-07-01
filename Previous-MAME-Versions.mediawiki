@@ -439,5 +439,6 @@ The pages mostly are wiki-ized versions of each version's whatsnew.txt, with hyp
 * [[MAME 0.116]]
 :* [[MAME 0.116u1]]
 :* [[MAME 0.116u2]]
+:* [[MAME 0.116u3]]
 
 |}
