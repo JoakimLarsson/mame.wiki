@@ -59,10 +59,10 @@ The known contributions for this version are, in the order specified in the what
 
 * [[JohnBoy]] fixed some incorrect information in the Neo Geo ROMsets.
  
-* [[Aaron Giles]] integrated platform-specific changes into the core makefile, mostly taken from the SDLMAME makefile. Changed the MAMEOS configuration variable to OSD, indicating which OSD layer is being compiled. Added
-a new configuration variable TARGETOS which specifies the target OS platform.
+* [[Aaron Giles]] integrated platform-specific changes into the core makefile, mostly taken from the SDLMAME makefile. Changed the MAMEOS configuration variable to OSD, indicating which OSD layer is being compiled. Added a new configuration variable TARGETOS which specifies the target OS platform.
 
 
+==Game Support==
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/punchita Punch-Out!! (Italian bootleg)]
 
