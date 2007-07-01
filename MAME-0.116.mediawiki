@@ -56,6 +56,7 @@ The known contributions for this version are, in the order specified in the what
 * Removed usage of unsigned char/short/int from the drivers code in favor of UINT8/UINT16/UINT32.
 
 
+==Game Support==
 '''New games added or promoted from NOT_WORKING status'''
 * [http://www.mameworld.net/maws/romset/mjgtaste Mahjong G-Taste]
 
