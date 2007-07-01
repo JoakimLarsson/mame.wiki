@@ -48,6 +48,7 @@ The known contributions for this version are, in the order specified in the what
 * [[Aaron Giles]] removed a number of common but useless and/or frequently incorrect comment patterns throughout the code.
 
 
+==Game Support==
 '''New clones added'''
 * [http://www.mameworld.net/maws/romset/asuka Asuka & Asuka (World)]
 
