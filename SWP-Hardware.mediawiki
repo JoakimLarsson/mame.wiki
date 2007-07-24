@@ -4,7 +4,7 @@
 ===MPU4 + Video===
 CPU: 6809, 68000-10<br>
 Video: SCN2674<br>
-Sound: SAA1099<br>
+Sound: SAA1099, any one of AY8913, YM2413, MSM6376<br>
 Medium: ROM<br>
 * Skill Trek
 * The Crystal Maze
