@@ -1,0 +1,84 @@
+== Release Date ==
+MAME 0.117 was released on 10 July 2007.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Atari Ace]]
+* [[David Haywood]]
+* [[Guru]]
+* [[Nathan Woods]]
+* [[neoforma]]
+* [[Pete Rittwage]]
+* [[R. Belmont]]
+* [[Roberto Fresca]]
+* [[robiza]]
+* [[smf]]
+* [[Tomasz Slanina]]
+* [[Wilbert Pol]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[R. Belmont]] added save state support to the bzone.c games.
+
+* [[Zsolt Vasvari]] fixed the missing sound in Leprechaun.
+
+* [[Nathan Woods]] fixed some bugs involving empty or null ROM regions.
+
+* [[Atari Ace]] fixed a potential crash in the speglsht driver.
+
+* [[Wilbert Pol]] changed the 6532riot code to split r6532_init into r6532_init and r6532_reset.
+
+* [[R. Belmont]] fixed the CPS3 code to be big-endian friendly.
+
+* [[David Haywood]] added alpha blending effects to the CPS3 driver and improved sprite positioning.
+
+* [[David Haywood]] moved the "Pandora" sprite chip implementation to its own file. Updated Snow Bros, Air Buster, DJ Boy and Heavy Unit to use ths new generic implementation.
+
+* [[Zsolt Vasvari]] fixed a regression in the segasyse driver.
+
+* [[Pete Rittwage]] reverted a patch to the 6526CIA as it was causing issues with the Amiga/Arcadia emulation.
+
+* [[robiza]] deduced a few more opcodes for gussun. The game now boots and you can coin up.
+
+* [[Zsolt Vasvari]] fixed a regression in the vmetal and tatsumi drivers.
+
+* [[Zsolt Vasvari]] fixed the Taito version of chinhero.
+
+* [[Zsolt Vasvari]] simplified code in the tms9928 video system.
+
+* [[Zsolt Vasvari]] fixed the ROL opcode in the 68000 emulator.
+
+* [[neoforma]] cleaned up the tiny MAME target.
+
+* [[Zsolt Vasvari]] fixed a regression in Exidy sounds.
+
+* [[Aaron Giles]] improved the accuracy of mame_timer_scale_up.
+
+* [[Aaron Giles]] rotated the mame_rand() results by 16 bits to reduce periodicity of the resuls.
+
+* [[Aaron Giles]] fixed winalloc.c to be thread-safe.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/hotgm4ev Taisen Hot Gimmick 4 Ever (Japan)]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/photof Photo Finish]
+* [http://www.mameworld.net/maws/romset/goldnpkc Golden Poker (no double up)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/39in1 39 in 1 MAME bootleg]
+* [http://www.mameworld.net/maws/romset/suprpool Super Pool (Italy)]
+* [http://www.mameworld.net/maws/romset/gtrfrk6m Guitar Freaks 6th Mix (G*B06 VER. JAA)]
+* [http://www.mameworld.net/maws/romset/gtfrk11m Guitar Freaks 11th Mix (G*D39 VER. JAA)]
+
+[[Category:Releases 2007]]
