@@ -7,6 +7,8 @@ For the use of MAME on a TV screen, you need a video card that provides TV-out s
 For some examples of what MAME looks on a computer monitor, an arcade monitor and a TV screen, see [http://www.oscarcontrols.com/monitors.shtml this monitor output comparison] courtesy of [http://www.oscarcontrols.com/ Oscar Controls].
 
 ==Can I play vector games on a vector monitor?==
+Indeed you can. With the [http://www.zektor.com/zvg/ Zektor's Vector Generator], you can use a special DOS-only version of MAME on a suitable vector monitor or Vectrex game console.
+
 ==How do I get the best look with MAME on an LCD display?==
 ==Can I take a picture of my screen while I am playing?==
 ==All the games appear sideways on the screen (ie. rotated by 90 degrees).==
