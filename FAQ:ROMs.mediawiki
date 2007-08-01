@@ -2,6 +2,24 @@ Return to the main [[Frequently Asked Questions]] page.
 
 Disclaimer: The following information is not legal advice and was not written by a lawyer. 
 
+==Why does MAME report "missing files" even if I have the ROMs?==
+It is not unusual for the ROMs to change for a game between releases of MAME. Why would this happen? Oftentimes, better or more complete ROM dumps are made, or errors are found in the way the ROMs were previously defined. Early versions of MAME were not as meticulous about this issue, but more recent MAME builds are.
+
+In addition, you may find that some games require CHD files. A CHD file is a compressed representation of a game's hard disk, CD-ROM, or laserdisc, and is generally not included as part of a game's ROMs. However, in most cases, these files are required to run the game, and MAME will complain if they cannot be found.
+
+==How can I be sure I have the right ROMs?==
+MAME checks to be sure you have the right ROMs before emulation begins. If you see any error messages, your ROMs are not those tested to work properly with MAME. You will need to obtain a correct set of ROMs through legal methods.
+
+If you have several games and you wish to verify that they are compatible with the current version of MAME, you can use the <code>-verifyroms</code> parameter. For example:
+
+ mame -verifyroms robby
+
+...checks your ROMs for the game [http://mamedev.org/roms/robby Robby Roto] and displays the results on the screen.
+
+ mame -verifyroms * >verify.txt
+
+...checks the validity of ALL the ROMs in your ROMS directory, and writes the results to a textfile called verify.txt.
+
 ==How do I legally obtain ROMs or disk images to run on MAME?==
 You have several options: 
 
