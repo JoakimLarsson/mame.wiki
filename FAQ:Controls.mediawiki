@@ -1,5 +1,12 @@
 Return to the main [[Frequently Asked Questions]] page.
 ==What control devices does MAME support?==
+MAME supports three basic classes of controllers:
+* standard keyboards
+* mouse-like controllers (this includes most trackballs and lightguns)
+* any DirectInput-visible control that has digital buttons or analog axes (this includes most joysticks and steering wheels)
+
+Please note that most of MAME's controls are set up for development purposes, which means that most games will work fine with just some form of keyboard control. If you wish to use fancier control schemes, you will probably need to configure them within MAME to your liking.
+
 ==How do I configure the keys?==
 ==Why doesn't the Tab key work anymore?==
 ==How can I change what axes the mouse and joystick control?==
