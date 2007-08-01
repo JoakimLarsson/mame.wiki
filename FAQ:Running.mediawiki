@@ -1,5 +1,27 @@
 Return to the main [[Frequently Asked Questions]] page.
 ==How do I launch MAME?==
+To launch the MAME in Windows, you first need to open up a command prompt. The easiest way to do this is to choose "Run" from the Start menu and type "cmd" in the dialog box (for Windows 98/Me you need to type "command.com" instead).
+
+In the command prompt, you need to first switch to the directory where the mame.exe program lives. To do this type:
+
+ cd <directory>
+
+Executing MAME once you are there is easy. MAME takes a game name (using an 8-character abbreviated name) followed by optional parameters:
+
+ mame <gamename> <parameters> 
+
+The parameters are not required, so to just launch a game, type for example: 
+
+ mame robby
+
+This will run the game [http://mamedev.org/roms/robby Robby Roto] with the default settings. If you want to specify parameters, try this for example: 
+
+ mame robby -ror
+
+This will run the game [http://mamedev.org/roms/robby Robby Roto] with the screen rotated clockwise 90 degrees. For a complete list of parameters, see the WINDOWS.TXT file that is included with MAME.
+
+For more flexible control over your configuration, you can create a mame.ini file (use the command <code>mame -cc</code> to make one initially) and modify that file.
+
 ==I click on the program and a window flashes for a second==
 ==How do I "press OK"?==
 When you run a game, MAME displays important messages (copyright notice, problems with game), then asks you to press OK to proceed. Press the '''O''' key, then the '''K''' key. 
