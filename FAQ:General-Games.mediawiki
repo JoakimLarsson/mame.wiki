@@ -46,4 +46,6 @@ Mahjong is very popular in Japan, so literally dozens (if not hundreds) of mahjo
 Anyway, mahjong isn't actually too hard to learn, and it can greatly expand your selection of puzzle/strategy type games.  Several online guides exist, including [http://tokyo.cool.ne.jp/barfhappy/ Introduction to Ma-Jan Video Games], [http://www.sys2064.com/faq/mahjong.txt SYS 2064], [http://www16.brinkster.com/mahjong/ Mahjong for Dummies], and [http://mahjonginmame.nm.ru/ Mahjong In MAME], which teaches you Mahjong using MAME and some of the mahjong games it emulates.
 
 ==How do I play Truco / Hanafuda / Shougi?==
+Like mahjong, there are many online guides.  Use your favorite search engine, or try these to get you started: [http://www.pagat.com/put/truco.html Truco], [http://en.wikipedia.org/wiki/Hanafuda Hanafuda], and [http://www.ricoh.co.jp/SHOGI/rules/erules.html Shougi].
+
 ==Can I build my own arcade cabinet?==
