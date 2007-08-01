@@ -11,4 +11,8 @@ Please keep in mind that MAME is the work of hundreds of volunteers. These volun
 Because MAME has been around for over 10 years, almost all of the easy work is complete. Most everything that remains unemulated is due to some very difficult issues. If your favorite game is not yet emulated, the best thing you can do is sit back and wait. Nagging, complaining, or otherwise asking what is happening is not going to make emulation happen any faster, and may in fact hinder further progress.
 
 ==I found a bug, what do I do?==
+First of all, make sure you are using the latest official version of MAME. Bugs get fixed all the time, so you shouldn't be wasting time with an older version. Also, unofficial versions of MAME may introduce new bugs that the MAME team really does not want to hear about.
+
+If you are using the latest official version, chances are good that other people have already experienced it and reported it. You can check this at the excellent [http://www.mametesters.org/ MAME Testers] site. MAME Testers has a message board (accessible from their site) where you can post your newly discovered bug if it's still unknown. MAME developers constantly go there to get bug reports and announce fixes. Also, try to gather as much information as you can about the bug.
+
 ==Why don't the devs fix old games instead of adding new ones?==
