@@ -22,3 +22,6 @@ If you have settings you don't want to lose, you can also try to edit default.cf
 ==My joystick/controller still doesn't work.==
 ==I don't remember how to control this game.==
 ==What if I only want authentic arcade controls?==
+There are several high-quality control panels available.  The first one, and now the most basic, is the [http://www.hanaho.com/Products/HotRodJoystick.php HotRod].  It's been joined by the [http://www.x-arcade.com/ X-Arcade], which is also relatively basic but can be used with many popular home consoles in addition to computers, and the insanely customizable [http://www.slikstik.com/ SlikStik].
+
+It's also possible to build your own: you can get plans, guidance, and support at [http://www.arcadecontrols.net/ Build Your Own Arcade Controls].
