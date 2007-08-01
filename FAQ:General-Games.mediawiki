@@ -26,6 +26,12 @@ Dumping this code is often a very difficult, or even an impossible task. However
 Of course, it gets even better if all of these are combined. The Dallas DS5002FP security chip (manufactured by Dallas Semiconductor) combines encryption of the internal ROM with a sort-of suicide battery that destroys the contents of the internal ROM if it is tampered with. It is also completely custom as opposed to for example the M68705 which has been used in many arcade games (for example Bubble Bobble) and therefore there is a lot of information available about it on the Internet. The Dallas security chip prevents a lot of Gaelco games from being emulated, for example. It's not invincible, though, since [http://www.cl.cam.ac.uk/~mgk25/ Markus Kuhn] claims to have cracked it, although the process he describes is not easy.
 
 ==What are "custom chips"?==
+Custom chips are chips that were specifically designed by the game manufacturer, usually for one specific hardware system (although that doesn't have to be the case - Konami and Taito both heavily reused their customs across multiple PCBs and systems).  These chips are often what gives a game it's special features that make it stand out, in much the same way that the [http://en.wikipedia.org/wiki/Amiga Commodore Amiga] was defined largely by the capabilities of it's custom chips.
+
+Most typically the graphics hardware of a game is on a custom chip (or an FPGA in the case of newer games), while the CPU, sound, and other hardware are off-the-shelf parts from makers like Motorola, Zilog, or Yamaha.  In earlier games, when the technology wasn't yet capable of allowing cheap production of high-powered custom chips, often large arrays of simple logic gates (so-called "74xx-series" chips) were used to perform the same function.  Also, while a majority of games used stock audio hardware, Sega, Namco, and Konami all used custom audio processors to try and gain an additional advantage.
+
+Sometimes "semi-custom" chips were used - these were custom-made for a home computer or console but ended up being pressed into arcade service.  For instance, Sega used the Genesis/Megadrive video chip to provide additional layers in System 18, and later used the Saturn's SCSP sound processor in Model 2 and 3.  (I am not counting arcade systems based entirely on their home counterparts here).
+
 ==What is a bootleg version?==
 ==What are flyers?==
 ==What are the Mahjong games doing in MAME?==
