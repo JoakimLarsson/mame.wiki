@@ -41,5 +41,9 @@ A "flyer" is a printed advertisement.  For arcade games, flyers were primarily u
 You can see flyers for thousands of games at [http://www.arcadeflyers.com/ The Arcade Flyers Archive].
 
 ==What are the Mahjong games doing in MAME?==
+Mahjong is very popular in Japan, so literally dozens (if not hundreds) of mahjong games have been made for [http://en.wikipedia.org/wiki/Japan_Domestic_Market JDM] consumption.  While this may seem strange to people outside of Japan, there are other similar situations in the world of sport.  American football, cricket, and rugby each are big sellers in specific countries and largely unheard of elsewhere.
+
+Anyway, mahjong isn't actually too hard to learn, and it can greatly expand your selection of puzzle/strategy type games.  Several online guides exist, including [http://tokyo.cool.ne.jp/barfhappy/ Introduction to Ma-Jan Video Games], [http://www.sys2064.com/faq/mahjong.txt SYS 2064], [http://www16.brinkster.com/mahjong/ Mahjong for Dummies], and [http://mahjonginmame.nm.ru/ Mahjong In MAME], which teaches you Mahjong using MAME and some of the mahjong games it emulates.
+
 ==How do I play Truco / Hanafuda / Shougi?==
 ==Can I build my own arcade cabinet?==
