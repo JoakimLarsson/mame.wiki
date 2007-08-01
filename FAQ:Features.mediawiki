@@ -23,6 +23,16 @@ Officially, no. Empirical evidence shows that network play tends to attract the 
 Do not ask for such a feature to be implemented, and do not ask us for any support using 3rd party programs. Specifically, do not ask about a well-known but license violating build that starts with a 'K'. That such a build exists and openly flaunts their violation of the MAME license only serves to reinforce the assertion that this feature attracts the wrong crowd.
 
 ==What is Cocktail Mode?==
+Quite a number of games from the "classic" era (early-to-mid 80's) came in both traditional upright cabinets and in a glass-topped cocktail table cabinet. At the table, two players typically sat across from each other, each with their own independent set of controls. Between turns, the display flipped 180 degrees so each player could play the game in its natural orientation while the other player observed the action flipped upside-down. (Note that not all cocktail cabinets had players sitting across from each other, but the vast majority were configured that way.)
+
+MAME supports cocktail mode in many games. To see if it is available for a game:
+
+# Press '''Tab''' to access the main menu.
+# Select Dip Switches.
+# Select Cabinet Type, and use the left/right arrows to select between Upright and Cocktail (and any other styles).
+
+Before playing, it is a good idea to reset the game (you can reset by default with the '''F3''' key) or exit/restart the game. Note that not all games with a cocktail mode DIP switch actually have the necessary cocktail mode support in MAME; normally, you should see a warning at startup when running such a game.
+
 ==I'm a bad loser. How can I cheat in the games?==
 ==How do I add cheats to the CHEAT.DAT file?==
 ==Why doesn't my favorite game save my high scores?==
