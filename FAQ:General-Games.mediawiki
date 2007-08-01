@@ -33,6 +33,8 @@ Most typically the graphics hardware of a game is on a custom chip (or an FPGA i
 Sometimes "semi-custom" chips were used - these were custom-made for a home computer or console but ended up being pressed into arcade service.  For instance, Sega used the Genesis/Megadrive video chip to provide additional layers in System 18, and later used the Saturn's SCSP sound processor in Model 2 and 3.  (I am not counting arcade systems based entirely on their home counterparts here).
 
 ==What is a bootleg version?==
+The most accurate definition in relation to arcade games is "unauthorized pirate version". Usually this word is used to refer to the games that are hacked or ported to different hardware by someone other than the game manufacturer. Often this is coupled with removing the copy protection, and the bootleggers may also have modified the game itself.  Frequently the game is also degraded to run on lower-cost hardware, increasing the bootlegger's profits.  Amusingly, many bootlegs include their own new protection scheme to prevent other bootleggers from using it.
+
 ==What are flyers?==
 ==What are the Mahjong games doing in MAME?==
 ==How do I play Truco / Hanafuda / Shougi?==
