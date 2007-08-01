@@ -9,6 +9,10 @@ Please note that most of MAME's controls are set up for development purposes, wh
 
 ==How do I configure the keys?==
 ==Why doesn't the Tab key work anymore?==
+Most likely you have re-configured the normal menu key, Tab to something else. To restore the default settings, you'll have to delete the default.cfg file from the cfg/ subdirectory below the main MAME directory.
+
+If you have settings you don't want to lose, you can also try to edit default.cfg with any text editor, since the input configuration files are in XML format. Find the line that says <code>&lt;port type="UI_CONFIGURE"&gt;</code> and delete the adjacent <code>&lt;newseq...</code> line, leaving only the <code>&lt;defseg...</code> line within the <code>&lt;port&gt;</code> tag.
+
 ==How can I change what axes the mouse and joystick control?==
 ==Mouse control is too sensitive / not sensitive enough.==
 ==Why doesn't my joystick work?==
