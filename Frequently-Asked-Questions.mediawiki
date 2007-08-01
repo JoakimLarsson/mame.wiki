@@ -1,13 +1,3 @@
-==Original Sections==
-[[FAQ:General|General Questions]]<br/>
-[[FAQ:Starting Up|Starting Up]]<br/>
-[[FAQ:How-To|How-To]]<br/>
-[[FAQ:Troubleshooting|General Troubleshooting]]<br/>
-[[FAQ:Games|Game-Specific Troubleshooting]]<br/>
-[[FAQ:Misc|Miscellaneous Questions]]<br/>
-[[FAQ:ROMs|ROMs Questions]]<br/>
-
-==Reordered Sections==
 [[FAQ:About|About MAME]]<br/>
 [[FAQ:Setting Up|Setting Up MAME]]<br/>
 [[FAQ:Running|Running MAME]]<br/>
