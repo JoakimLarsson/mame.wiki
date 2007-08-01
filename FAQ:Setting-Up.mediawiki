@@ -2,6 +2,11 @@ Return to the main [[Frequently Asked Questions]] page.
 ==Where can I get MAME?==
 MAME is always available from the [http://mamedev.org/release.html Latest Release page] on the [http://mamedev.org official MAME developer site] or from other mirrors like [http://mame.net mame.net]. Many other sites have MAME online, too, but you will always find the latest version at the sites mentioned above.
 
+==What is a frontend? Do I need one? If so, which one should I use, and where can I get it?==
+A frontend is a GUI (Graphical User Interface) for the command-line versions of MAME. A frontend is generally responsible for discovering what games are installed on your system and presenting you with a nice user interface for choosing which one to run using MAME. Frontends often have many spiffy features like cool animations, pictures of cabinets and artwork, details about the games, and other useful tidbits.
+
+Most frontends are separate from MAME itself. One common exception is [http://www.classicgaming.com/mame32qa/ MAME32], which is a version of the standard Windows MAME build with the frontend built directly into the application.
+
 ==Where can I get the games (ROMs) for MAME?==
 There are several means of obtaining ROM images for use in MAME:
 
