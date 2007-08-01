@@ -36,6 +36,10 @@ Sometimes "semi-custom" chips were used - these were custom-made for a home comp
 The most accurate definition in relation to arcade games is "unauthorized pirate version". Usually this word is used to refer to the games that are hacked or ported to different hardware by someone other than the game manufacturer. Often this is coupled with removing the copy protection, and the bootleggers may also have modified the game itself.  Frequently the game is also degraded to run on lower-cost hardware, increasing the bootlegger's profits.  Amusingly, many bootlegs include their own new protection scheme to prevent other bootleggers from using it.
 
 ==What are flyers?==
+A "flyer" is a printed advertisement.  For arcade games, flyers were primarily used to entice operators into buying a new game.  Some were also aimed at game players so that they would demand their local operators to buy specific games.
+
+You can see flyers for thousands of games at [http://www.arcadeflyers.com/ The Arcade Flyers Archive].
+
 ==What are the Mahjong games doing in MAME?==
 ==How do I play Truco / Hanafuda / Shougi?==
 ==Can I build my own arcade cabinet?==
