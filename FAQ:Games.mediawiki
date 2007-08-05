@@ -29,3 +29,12 @@ For rowing the rowboat, move the joysticks up and down in sync (both up, both do
 For rowing the canoe, move the joysticks up and down independently: the left one if the canoe is veering to the left or the right one if the canoe is veering to the right. (One of the buttons is involved as well, but it's too hard to make out in the photo.) You have to press one of the buttons (not sure which one) to right your canoe when it capsizes. 
 
 ==How do I start a PlayChoice-10 game?==
+The Playchoice-10 system was a multigame arcade machine. MAME emulates a Playchoice-10 with one game in it. However, the "channel select" menus and timer still are there in MAME. PC-10 games are timer-based, which means coins buy playing time, instead of a certain number of lives. Game ends when time is up, although you can reset, start and continue unlimited times, as long as you have time left). 
+
+To start the game, do the following: 
+# Run MAME with the PC-10 game you want to play (ex. "MAME PC_SMB3" would run Super Mario Bros 3, or "MAME PC_RCPAM" would run RC Pro-AM). 
+# Insert a coin by pressing '''5''' to put some time on the timer (300 Units Per coin). 
+# Press '''0''' to select channel one. 
+# Press '''-''' to "Enter" the game. 
+# Press '''1''' to select Options. 
+# Press '''2''' to Start Game.
