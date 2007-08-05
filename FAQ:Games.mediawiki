@@ -1,9 +1,21 @@
 Return to the main [[Frequently Asked Questions]] page.
 ==The volume in the Mortal Kombat and other recent Williams games is very low.==
+When the game is running, hit '''F2''' to get to its own internal service menu. Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu. Now navigate to the "Volume adjust" option with arrow keys or your joystick, and adjust the volume. Then exit the menu with the appropriate selections. 
+
 ==The newest Neo Geo games lock up when loading the ROMs.==
+Many more recent games require large amounts of memory to hold game data and the large quantity of graphics data that generally go with a modern game. It is not unusual for some of these games to require upwards of 256 MB or 512 MB of RAM to run. If the game loads very slowly or the graphics decode very slowly, and your hard drive is running the whole time it is happening, then you probably don't really have enough available RAM to run the game on your system.
+
 ==How do I turn on blood in the Metal Slug and King of Fighters games?==
+Hit '''F2''', use the player 1 controls to navigate to "Setting up the soft dip", hit the primary button ('''Left Control'''), navigate to "Slot 1 (game name)", hit the primary button and finally navigate to the "Blood" selection and turn it on by hitting the primary button. To exit the menu, press the third button ('''Space''') two times and select "Exit". 
+
 ==Simpsons Bowling (or any other post-1986 Konami game) says a ROM is bad or BAD EEPROM etc.==
+To re-initialize the EEPROM, hold down the test switch ('''F2''') and tap reset ('''F3''') once. Do not let go of '''F2''' until you see a message that says "Initializing EEPROM". 
+
 ==Die Hard Arcade says "operation of this cartridge is disallowed in this country".==
+The default BIOS of the Sega ST-V system is Japanese, because most of the games on that system were primarily for the Japanese market. However, Die Hard Arcade only runs with the US version of the BIOS. You can select it with the -bios parameter as follows: 
+
+ mame diehard -bios us 
+
 ==Hard Drivin' is uncontrollable! It brakes all the time!==
 The problem is that the calibration wasn't done correctly. So the first thing you need to do is toss out the existing NVRAM file. This is generally going to be found in your NVRAM directory, called harddriv.nv or racedriv.nv. 
 
