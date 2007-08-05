@@ -34,5 +34,9 @@ MAME supports cocktail mode in many games. To see if it is available for a game:
 Before playing, it is a good idea to reset the game (you can reset by default with the '''F3''' key) or exit/restart the game. Note that not all games with a cocktail mode DIP switch actually have the necessary cocktail mode support in MAME; normally, you should see a warning at startup when running such a game.
 
 ==I'm a bad loser. How can I cheat in the games?==
+Go to [http://cheat.retrogames.com/ Pugsy's MAME Cheat Page] and obtain a file called CHEAT.DAT, which includes technical data that enables you to cheat in the games. Put this file in the same directory with MAME. Then edit your MAME.INI file (if you do not see it, run MAME with the parameter -createconfig or -cc). Change the line that says cheat 0 to read cheat 1. Alternately, you can run MAME with the -cheat command line parameter.
+
+When you run the game, press '''Tab''' to display the configuration menu. Select Cheat to see the list of cheats for that particular game and to enable them.
+
 ==How do I add cheats to the CHEAT.DAT file?==
 ==Why doesn't my favorite game save my high scores?==
