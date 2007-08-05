@@ -5,7 +5,36 @@ Return to the main [[Frequently Asked Questions]] page.
 ==Simpsons Bowling (or any other post-1986 Konami game) says a ROM is bad or BAD EEPROM etc.==
 ==Die Hard Arcade says "operation of this cartridge is disallowed in this country".==
 ==Hard Drivin' is uncontrollable! It brakes all the time!==
+The problem is that the calibration wasn't done correctly. So the first thing you need to do is toss out the existing NVRAM file. This is generally going to be found in your NVRAM directory, called harddriv.nv or racedriv.nv. 
+
+The next thing you need to do is understand how the controls are mapped in MAME. It's not very intuitive, so pay attention: 
+
+* Steering wheel: Player 1 Paddle control, by default maps to the mouse and the left/right arrow keys 
+* Gas pedal: Pedal 1 control, by default maps to the '''Left Control''' key. Pressing the key will quickly depress the analog control; releasing the key will release it. 
+* Brake pedal: Pedal 2 control, by default maps to the '''Left Alt''' key. Operates the same way as the gas pedal. 
+* Clutch pedal: Pedal 3 control, by default maps to the '''Space''' key. Operates the same way as the gas and brake pedals. 
+* Analog Shifter: (found in the non-compact versions only) Maps to the Player 2 analog joystick X/Y axes, which are mapped by default to the keys '''R''', '''F''', '''D''', '''G'''. 
+* Digital Shifter: (found in the compact versions only) Maps to Player 1 buttons 2, 3, 4 and 5. First gear is button 2 (default: '''Left Alt'''). Second gear is button 3 (default: '''Space'''). Third gear is button 4 (default: '''Left Shift'''). Fourth gear is button 5 (default: '''Z''' key). 
+* Key: Maps to Player 1 start button (default: '''1''' key). 
+* Abort: Maps to Player 2 start button (default: '''2''' key). 
+
+Finally, here is a step-by-step tour through the Hard Drivin' calibration. Note that even if you have an analog control connected to any of the analog controls in the game, it is much easier to do calibration with the keyboard. 
+
+# Take your hands and feet off all controls then turn key. Make absolutely sure you haven't touched any of the controls up to this point, then press the '''1''' key.
+# Turn wheel counterclockwise as far as it will go then turn key. At this point, press and hold the '''Left''' key for about 5 seconds. After 5 seconds, press the '''1''' key while still holding down the left arrow. It should say New min 256. 
+# Turn wheel clockwise as far as it will go then turn key. At this point, press and hold the '''Right''' key for about 10 seconds. After 10 seconds, press the '''1''' key while still holding down the right arrow. It should say Max 3840. 
+# Put transmission in first then turn key and release. Since first gear is in the upper-left corner, press and hold the '''D''' and '''R''' keys for 5 seconds. After 5 seconds, press the '''1''' key while still holding down the '''D''' and '''R''' keys. 
+# Put transmission in fourth then turn key again. Since fourth gear is in the lower-right corner, press and hold the '''F''' and '''G''' keys for 10 seconds. After 10 seconds, press the '''1''' key while still holding down the '''F''' and '''G''' keys. 
+# Move seat full forward then turn key and release. Since the seat feedback isn't implemented in the MAME driver, just go ahead and press the '''1''' key here. 
+# Move fully back and to side then turn key again. Just press the '''1''' key here again to move on. 
+# Take your foot off the brake turn key to abort. Now this is the tricky part. When you see this screen do nothing. Wait for a couple of seconds until it displays New max 4064. Do NOT press the '''1''' key prematurely here or you will screw up the calibration! 
+# Now step on brake firmly and release. Do this by pressing and holding the '''Left Alt''' key for 3 seconds, and then letting go. If all is well, it should display Range 4064 and move on to the game. 
+
+There, now that wasn't so hard, was it? 
+
 ==Hard Drivin', Metal Slug 2 and Double Dragon are choppy, but I have enough CPU power.==
+Although the FPS counter shows 100% speed for these games, they may appear choppy. This is true to the original &mdash; even the original hardware of these games struggled with them and therefore the choppiness is actually accurate emulation of these games. You may be able to get rid of it in some cases by using the -cheat parameter, hitting the tilde key and browsing the on screen menu until you find "CPU overclocking". This will run the emulated CPU faster which may or may not fix it. It may also cause the emulation to have errors, so don't bug people if overclocking screws up a game. 
+
 ==How can I play Cruis'n USA when it frameskips so badly?==
 Short Answer: It isn't as bad as you think. Turn off autoframeskipping. Set your frameskip value to 0. 
 
