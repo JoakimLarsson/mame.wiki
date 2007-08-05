@@ -30,8 +30,8 @@ If you are only using a joystick, you can also "type" OK by wiggling the joystic
 ==I get through the copyright and info screens, but the game won't start or work at all.==
 There are three possibilities:
 # Read the info screens carefully to see if the game is working. Do not just blindly skip them. They actually tell you important information.
-# Some games require you to do something special to start them. (For example, you must keep 1 pressed when starting Super Pang.) Check the game-specific information, either in this FAQ or in the [http://mamedev.org/source/src/mame/drivers driver source code] for answers. 
-# Some drivers may be broken and therefore don't work. Check [http://mametesters.org MAME Testers] for information on known bugs. 
+# Some games require you to do something special to start them. (For example, you must keep 1 pressed when starting Super Pang.) Check the game-specific information, either in [FAQ:Games|this FAQ] or in the [http://mamedev.org/source/src/mame/drivers driver source code] for answers. 
+# Some drivers may be broken and therefore don't work. Check [http://mametesters.org MAME Testers] for information on known bugs.
 
 ==Why does it take so long for the game to start?==
 Most arcade games have a POST (Power-On Self Test) process where they go through and check to make sure all of the hardware components are working on. This is similar to what happens when you first turn on your computer. For some games, this passes quickly, while for others it takes quite a long time. Usually you will see a bunch of garbage and colors flash by on the screen while all of the video RAM is tested. Just be patient and the game will eventually start running.
