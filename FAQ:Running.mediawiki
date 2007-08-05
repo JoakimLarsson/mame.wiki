@@ -48,5 +48,3 @@ Remember, these are not re-creations of arcade games, but the original arcade ga
 Once you've inserted enough coins to have a credit in the game, you need to start the game. Many games had separate buttons for 1 player start, 2 player start, etc. By default, MAME maps these switches to the '''1''', '''2''', '''3''' and '''4''' keys on the keyboard.
 
 Some games didn't have separate start buttons; instead you just pressed any of the game's action buttons to start a game. For these games you need to press one of the action buttons. By default, the first three buttons for all games are mapped to the '''Left Control''' key, the '''Left Alt''' key, and the '''Spacebar'''.
-
-==Startup error: Dxxxxxxx.DLL (other than DINPUT.DLL)==
