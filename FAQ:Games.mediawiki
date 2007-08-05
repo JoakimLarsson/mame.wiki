@@ -7,8 +7,28 @@ Return to the main [[Frequently Asked Questions]] page.
 ==Hard Drivin' is uncontrollable! It brakes all the time!==
 ==Hard Drivin', Metal Slug 2 and Double Dragon are choppy, but I have enough CPU power.==
 ==How can I play Cruis'n USA when it frameskips so badly?==
+Short Answer: It isn't as bad as you think. Turn off autoframeskipping. Set your frameskip value to 0. 
+
+Long Answer: Many games use bitmaps and blitters to draw their graphics, much like modern computer hardware. With these games, they talk to a blitter chip, and give it commands to draw certain graphics into memory. This memory is also accessible to the main CPU directly, so it is free to manually hand-draw pixels just by writing to graphics memory. Furthermore, the CPU can also read graphics memory, thus allowing it to, for example, read back the data that was written there by the graphics chip. Because of this tight relationship between the CPU and graphics memory, it is important that all drawing commands sent to the blitter actually get executed, regardless of whether they will be displayed on the screen this frame. 
+
+Thus, when it comes time to draw the bitmap to the screen, all MAME has to do is copy the contents of graphics memory to the screen. Compared to other arcade hardware that uses tilemaps and sprites, this is a relatively quick and easy process. The problem comes when your computer is not fast enough to run the emulation of the game, the blitter, and the graphics. When this happens, MAME kicks in with "autoframeskipping", where it will gradually increase the frameskip count in order to hopefully save enough time to get the game running 100%. In order to save time, MAME skips the video rendering portion of the emulation periodically. 
+
+Now, for games which have fairly complex video rendering with tilemaps and sprites, this can save a lot of time, which is why autoframeskipping is generally a good thing. But in the case of games that use blitters and bitmaps, the only thing MAME can skip is the copying of the graphics memory to the screen. All the blitter commands still must be executed, and so increasing the frameskip value will make very little impact on the overall emulation speed. What's worse is that if your computer is too slow to run these games at frameskip 0, it is also likely too slow to run them at frameskip 11, and so the autoframeskip will shoot right to 11 and display only 1 out of every 12 frames. This is called a "slideshow". 
+
+The solution is to identify these kinds of games, and forget all about using autoframeskipping. In this case, you want to always run with a fixed frameskip of 0, because the amount of frameskipping doesn't matter much for performance, and a frameskip of 11 (which is what you'll get with the autoframeskipping) looks really, really bad. 
+
+Games that are affected by this pattern: All Williams games, the Cruis'n series of games, the Incredible Technologies games, Police Trainer, and several others. 
+
 ==How do I set up D&D - Shadow over Mystara or other games for 4 player use?==
+Usually the default number of players for most games is two &mdash; even if they support more. The most common way to set them for four players is to access the dipswitches, but sometimes the setting is not there. In these cases, try using the service mode (by default '''F2''' key) and investigate the service mode options. Follow the screen instructions on how to move between the menus and save the options (usually by exiting the service mode properly). 
+
 ==How do I calibrate the guns in Terminator 2? Can I use a light gun?==
+Terminator 2 will automatically ask you to calibrate the guns when you start the game for the first time. Simply put, use your mouse or keyboard to "target" the top left corner when the game asks so. There aren't any visual cues to help this, so you'll have to go by the numerical coordinates that are visible on the screen. The numbers you see are in a simple 8-bit scale going from 0 to 255. To "target" the top left corner, keep moving your mouse until you get P1 X and P1 Y as near to 0 as possible. The middle is located at about 127, 127, and the bottom right corner is 255, 255. Repeat the process for the second player. 
+
+As for the light gun, the short answer is no. A longer answer is that Terminator 2 didn't actually have a light gun &mdash; it had two analog joysticks mounted as guns, and emulating them with a proper light gun is not viable. Try to use mouse control with this game. 
+
+Revolution X can be calibrated much the same way. Follow the instructions above. 
+
 ==How do I calibrate the guns in Namco games? (Golly! Ghost, Lucky & Wild etc.)==
 While holding the service coin ('''9''') key, press the service mode button ('''F2'''). Shoot at the targets it shows using the crosshair. The target briefly lights up red while you shoot. After you've shot the target, press the service coin key ('''9''') again to move onto the next one and it will also ask you to calibrate the second player's gun. Once the whole thing repeats, press the service mode button ('''F2''') to exit. 
 
