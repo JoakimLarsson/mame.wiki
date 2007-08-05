@@ -39,4 +39,6 @@ Go to [http://cheat.retrogames.com/ Pugsy's MAME Cheat Page] and obtain a file c
 When you run the game, press '''Tab''' to display the configuration menu. Select Cheat to see the list of cheats for that particular game and to enable them.
 
 ==How do I add cheats to the CHEAT.DAT file?==
+Please visit [http://cheat.retrogames.com/ Pugsy's MAME Cheat Page] for a tutorial on how to fully make use of the cheat engine and find more cheats.
+
 ==Why doesn't my favorite game save my high scores?==
