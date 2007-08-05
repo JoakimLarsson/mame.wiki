@@ -31,7 +31,11 @@ Beyond these options, you are on your own.
 
 ==Isn't copying ROMs a legal gray area?==
 
-No, it's not. The law is quite clear: it is illegal, period. Even the companies that went under had their assets purchased by somebody, and that person is the copyright owner. 
+No, it's not. You are not permitted to make copies of software without the copyright owner's permission. This is a black & white issue. 
+
+==Can't game ROMs be considered abandonware?==
+
+No. Even the companies that went under had their assets purchased by somebody, and that person is the copyright owner.
 
 ==What about those arcade cabinets on eBay that come with all the ROMs?==
 
@@ -41,9 +45,7 @@ If the seller does not have a proper license to include the ROMs with his system
 
 What they are doing is just as illegal as selling the ROMs outright. As long as somebody owns the copyright, making illegal copies is illegal, period. If someone went on the internet and started a business of selling cheap copies of the latest U2 album for the price of media, do you think they would get away with it? 
 
-==But buying ROM DVDs from these people helps the MAME team doesn't it?==
-
-No, not at all. In fact, they only create more problems for the MAME team. We are not associated with these people in any way regardless of how "official" they may attempt to appear. You are only helping criminals make a profit through selling software they have no right to sell. Anybody using the MAME name and/or logo to sell such products is also in violation of the MAME trademark. 
+Even worse, a lot of these folks like to claim that they are helping the project. In fact, they only create more problems for the MAME team. We are not associated with these people in any way regardless of how "official" they may attempt to appear. You are only helping criminals make a profit through selling software they have no right to sell. Anybody using the MAME name and/or logo to sell such products is also in violation of the MAME trademark. 
 
 ==But isn't there a special DMCA exemption that makes ROM copying legal?==
 
