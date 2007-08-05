@@ -37,6 +37,8 @@ There are three possibilities:
 Most arcade games have a POST (Power-On Self Test) process where they go through and check to make sure all of the hardware components are working on. This is similar to what happens when you first turn on your computer. For some games, this passes quickly, while for others it takes quite a long time. Usually you will see a bunch of garbage and colors flash by on the screen while all of the video RAM is tested. Just be patient and the game will eventually start running.
 
 ==When I start the game, I see a bunch of scrambled colors, or odd references to coins, ROMs, RAM, etc==
+Have you ever seen an arcade game power up at the arcade? It goes through self-tests, diagnostics, etc. to be sure its hardware is okay. Some games have a VERY long self-test when they start. Be patient; the self-test will eventually end and the "attract" screen will appear. If you think you're having a real problem, check the Troubleshooting sections.
+
 ==Can I skip past the startup tests?==
 No. MAME aims to accurately reproduce the arcade hardware. This includes allowing the startup tests to proceed as normal. If you are impatient, you are welcome to "fast forward" through this part of the process. By default, the "fast forward" key is mapped to the '''Insert''' key on the keyboard.
 
