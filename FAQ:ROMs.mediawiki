@@ -60,12 +60,3 @@ Absolutely not. Not only is it against the MAME license to use MAME for commerci
 ==But I've seen Ultracade cabinets out in public places? Why can they do it?==
 
 Ultracade has two separate products. The Ultracade product is a commercial machine with commercial licenses to the games. These machines were designed to be put on location and make money, like traditional arcade machines. Their other product is the Arcade Legends series. These are home machines with non- commercial licenses for the games, and can only be legally operated in a private environment.
-
-==Additional Topics==
-[[FAQ:General|General Questions]]<br/>
-[[FAQ:Starting Up|Starting Up]]<br/>
-[[FAQ:How-To|How-To]]<br/>
-[[FAQ:Troubleshooting|General Troubleshooting]]<br/>
-[[FAQ:Games|Game-Specific Troubleshooting]]<br/>
-[[FAQ:Misc|Miscellaneous Questions]]<br/>
-ROMs Questions (this page)<br/>
