@@ -10,9 +10,17 @@ Return to the main [[Frequently Asked Questions]] page.
 ==How do I set up D&D - Shadow over Mystara or other games for 4 player use?==
 ==How do I calibrate the guns in Terminator 2? Can I use a light gun?==
 ==How do I calibrate the guns in Namco games? (Golly! Ghost, Lucky & Wild etc.)==
-==Why doesn't 720 Degrees work with my analog joystick?==
+While holding the service coin ('''9''') key, press the service mode button ('''F2'''). Shoot at the targets it shows using the crosshair. The target briefly lights up red while you shoot. After you've shot the target, press the service coin key ('''9''') again to move onto the next one and it will also ask you to calibrate the second player's gun. Once the whole thing repeats, press the service mode button ('''F2''') to exit. 
+
+==Why doesn't 720 Degrees use a spinner?==
+The original controller for 720 Degrees was a joystick that was hardware-limited to only travel along the outermost edges in a circle. The internal mechanism for reading this control was similar to a spinner except that it had the additional benefit of knowing which direction the joystick was pointing. Because this knowledge is an important aspect of the game, the current emulation of the controller maps an analog joystick to the underlying controls instead of a spinner.
+
 ==I am trying to play a Williams game (Joust, Defender, Bubbles, etc.) and I can't get into the game itself.==
+The first time you run these games, they will say "Factory settings restored". Press '''F2''' to proceed. This works for most Williams games. Otherwise, try '''F3''', or '''F1''' and '''F2''' together. 
+
 ==When I run Zookeeper, I get stuck on a THIS LOCATION screen.==
+The first time you run the game, it will ask the location. You can change the name using '''F5''' / '''F6''' and '''F2''', then '''F1''' to proceed through the configuration screens. Or just reset ('''F3'''). 
+
 ==What's wrong with the NVRAM in Food Fight?==
 The first time you run the game, it re-initializes the NVRAM (Non-volatile RAM) memory. To get past the initialization screen, hit the primary fire button ('''Left Control''' key, or the first joystick button). 
 
