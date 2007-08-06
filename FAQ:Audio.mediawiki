@@ -6,4 +6,5 @@ Yes. If you just want to record the sound effects and music from a session of pl
 
 If you'd like to record specific sound effects on their own, you can use other programs such as [http://www.emuhype.com/index.phtml?s=misc&ss=index M1], which is a sound playback program that supports many of the same games that MAME does.
 
-==I don't get an error message, but I can't get sound or music.==
+==What is the best output frequency to use?==
+By default, MAME generates audio at 48000Hz. For most modern sound cards, this is the native sound rate and should produce the best results. Earlier sound cards tended to support 44100Hz as a different rate, so you can optionally try that if you're not happy with the sound quality.
