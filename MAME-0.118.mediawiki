@@ -1,0 +1,59 @@
+== Release Date ==
+MAME 0.118 was released on 5 August 2007.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Atari Ace]]
+* [[BisonSAS]]
+* [[Brian Troha]]
+* [[Darren Atkinson]]
+* [[James Wallace]]
+* [[Lord Nightmare]]
+* [[Mike Haaland]]
+* [[Nathan Woods]]
+* [[Oliver Stoneberg]]
+* [[smf]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] changed INI parsing so that mame.ini is parsed twice, picking up changes to the inipath.
+
+* [[Nathan Woods]] fixed a bug in options handling introduced with recent changes.
+
+* [[Mike Haaland]] fixed macros in stvcd.c to work with C89 compilers.
+
+* [[Oliver Stoneberg]] fixed some more 64-bit warnings and unused functions.
+
+* [[BisonSAS]] fixed the DIP switch "Difficulty" in fstarfrc. Also added DIP locations to the tecmo16 driver.
+
+* [[Atari Ace]] simplified the nemesis video driver code.
+
+* [[Lord Nightmare]] modularized the TMS5220 code.
+
+* [[Brian Troha]] fixed issues with recent R-Type ROMset.
+
+* [[Darren Atkinson]] fixed a number of issues in the HD6309 core.
+
+* [[James Wallace]] imported some changes from AGEMAME:
+** removed the 'lamps.c' module from the source tree
+** cleaned up names in the BFM BD1 driver
+** moved VFD drawing functions out of the video update
+** overhauled the sound system in the MPU4 driver
+
+* [[Aaron Giles]] changed the windows builds so that all tools use the utf8_main entry point consistently.
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/maxf_ng Maximum Force (No Gore version)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/dsem2 Dancing Stage Euro Mix 2]
+
+[[Category:Releases 2007]]
