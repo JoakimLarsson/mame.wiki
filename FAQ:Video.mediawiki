@@ -27,6 +27,12 @@ Yes. At any time you can take a snapshot of all the active video screens (there 
 PNG files are viewable in most image programs, and directly in Explorer under Windows by double-clicking them (assumes you have Windows XP or later).
 
 ==All the games appear sideways on the screen (ie. rotated by 90 degrees).==
+This commonly occurs with certain Intel onboard graphics chipsets, often in conjunction with LCD monitors. Also, some Gateway, Dell, and other brands of laptops also may experience this issue.
+
+This bug is not a problem with MAME, but a feature of this video chipset. To fix it, you either specify a resolution to use (i.e. add -640x480, -800x600, -1024x768, etc to the command line), enable hardware stretch, and Keep Aspect Ratio. The other workaround is to enter your Windows display control panel, click on "Settings", click on "Advanced" and search for an autorotate option, and disable it. 
+
+If you have Intel onboard video, also try updating the display drivers.
+
 ==Why do I get lots of screen tearing when I play certain games?==
 ==When will MAME use Direct3D/OpenGL to emulate 3D games?==
 Probably not ever, at least in the sense this question is likely being asked.  MAME now uses Direct3D (and SDLMAME uses OpenGL) to composite and scale the game graphics, artwork elements, and MAME UI displays, but the actual 3D rendering is always done in software in order to ensure consistent operation across different video cards and operating systems.
