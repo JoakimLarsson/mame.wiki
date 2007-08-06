@@ -10,7 +10,7 @@ For some examples of what MAME looks on a computer monitor, an arcade monitor an
 Indeed you can. With the [http://www.zektor.com/zvg/ Zektor's Vector Generator], you can use a special DOS-only version of MAME on a suitable vector monitor or Vectrex game console.
 
 ==How do I get the best look with MAME on an LCD display?==
-LCD displays have a fixed resolution, and this resolution is always always higher than most games in MAME. This means that somebody has to scale/stretch the video from the game's original resolution to the LCD's native resolution. In general, it is best to let your graphics card do this work. The default parameters for MAME are actually set up fine for this purpose.
+LCD displays have a fixed resolution, and this resolution is almost always higher than most games in MAME. This means that somebody has to scale/stretch the video from the game's original resolution to the LCD's native resolution. In general, it is best to let your graphics card do this work. The default parameters for MAME are actually set up fine for this purpose.
 
 What's important to know is that it doesn't make sense to ever "switch resolutions" on an LCD display. There is really only one resolution; all other resolutions are simulated via stretching. Thus, the default behavior of MAME is fine.
 
