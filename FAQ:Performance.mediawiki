@@ -1,5 +1,6 @@
 Return to the main [[Frequently Asked Questions]] page.
 ==Why do some games run so slowly on my system?==
+Some games have more system demands than others. While a simple game may only have one CPU to emulate, others may have many. The more hardware the game required in the arcade, the more slowly it will tend to run in MAME. (Donkey Kong's demands were simple, so it plays well on most computers. San Francisco Rush and Gauntlet Legacy, on the other hand, doesn't run fast on anyone's system.)
 
 ==How can I get games to run faster?==
 ==There are occasional speed problems.==
