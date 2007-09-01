@@ -14,7 +14,6 @@ Not sure the best way to organize this yet, but we'll try it by manufacturer fir
 * [[Microprose]]
 * [[Midway]]
 * [[Other]]
-* [[P&A Games]]
 * [[Psikyo]]
 * [[SNK]]
 * [[Sega]]
@@ -23,4 +22,3 @@ Not sure the best way to organize this yet, but we'll try it by manufacturer fir
 * [[Tatsumi]]
 * [[Tecmo]]
 * [[TCH]]
-* [[Unknown]]
