@@ -1,1 +1,1 @@
-* '''Magic Fly''' - Protection: Color RAM is checked for a mirrored bit. Also all inputs are piped to a single 8bits port, using three buffers (and some calculations) to get each single input value. (see also 7 e Mezzo under [[Unknown]])
+
