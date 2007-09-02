@@ -39,7 +39,7 @@ No. Even the companies that went under had their assets purchased by somebody, a
 
 ==I had ROMs that worked with an old version of MAME and now they don't.  What happened?==
 
-As time passes, MAME is perfecting the emulation of older games, even when the results aren't immediately obvious to the user.  Often times the better emulation requires more data from the original game to operate.  Sometimes the data was overlooked, sometimes it simply wasn't feasible to get at it (for instance, chip "decapping" is a technique that only became affordable very recently for people not working in high-end laboratories.  In other cases it's much simpler: more sets of a game were dumped and it was decided to change which sets were which version.
+As time passes, MAME is perfecting the emulation of older games, even when the results aren't immediately obvious to the user.  Often times the better emulation requires more data from the original game to operate.  Sometimes the data was overlooked, sometimes it simply wasn't feasible to get at it (for instance, chip "decapping" is a technique that only became affordable very recently for people not working in high-end laboratories).  In other cases it's much simpler: more sets of a game were dumped and it was decided to change which sets were which version.
 
 ==What about those arcade cabinets on eBay that come with all the ROMs?==
 
