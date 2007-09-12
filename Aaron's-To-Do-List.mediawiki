@@ -18,8 +18,8 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * game-specific crosshair bitmaps and sizes
 ** user selectable?
 * fix crosshair rendering to understand scale and offset factors
-* add OSD-specified max frame rate and do intelligent frameskipping to not go above it
-* add code to not throttle if the video doesn't change? (maybe only for 1 frame)
+* (done: 0.118u1) <strike>add OSD-specified max frame rate and do intelligent frameskipping to not go above it</strike>
+* (done: 0.119) <strike>add code to not throttle if the video doesn't change? (maybe only for 1 frame)</strike>
 * change some page-flipping drivers to return UPDATE_HAS_NOT_CHANGED if no front buffer access and no page flip since last frame
 * font improvements:
 ** (done: 0.112u1) <strike>change UI logic to allow for minimum font sizes</strike>
@@ -42,14 +42,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * (done: 0.112u3) <strike>remove OSD hack that allows changing of sample rates on the fly</strike>
 
 ==Graphics==
-* add generic palette object
-** shared, so it must be refcounted
-** can be attached to a bitmap
-** can have clients register to get notified of changes (clients have to request changelists)
-** can be any size
-** support global brightness
-** support automatic shadows?
-** always have white/black pens
+* (done: 0.118u5) <strike>add generic palette object</strike>
 * fix drawgfx/palette global palette-ness
 * add laserdisc video viewer in F4 menu if A/V CHD is attached
 ** support straight playback with frame info
@@ -130,7 +123,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * write description for how to compute crosshair parameters
 
 ==mamedev.org==
-* source code browsing (a la MAWS but with proper spacing) [http://www.newty.de/lsc/index.html option 1] [http://www.andre-simon.de/ option 2]
+* (done) <strike>source code browsing (a la MAWS but with proper spacing)</strike>
 
 ==Other Stuff==
 * (done 0.113) <strike>add regression testing tools to the tools directory</strike>
