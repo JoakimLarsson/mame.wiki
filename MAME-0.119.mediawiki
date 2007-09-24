@@ -1,0 +1,38 @@
+== Release Date ==
+MAME 0.119 was released on 13 September 2007.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[David Haywood]]
+* [[Ernesto Corvi]]
+* [[stephh]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[David Haywood]] and [[Tomasz Slanina]] improved graphics and cleaned up the driver for srmp6.
+
+* [[Ernesto Corvi]] fixed a bug in model 2 polygon clipping.
+
+* [[stephh]] fixed input ports so that shadfrcj doesn't skip straight to the end sequence.
+
+* [[Aaron Giles]] fixed recent changes to the MB86233 core that broke Virtua Racing.
+
+* [[Aaron Giles]] added intelligence around the UPDATE_HAS_NOT_CHANGED flag, which is returned from VIDEO_UPDATE. If all screens in the game return UPDATE_HAS_NOT_CHANGED, then that frame is effectively skipped (up to 3 frames in a row) in terms of throttling. This allows games that render every other frame to not throttle during their "off frames". Updated the midvunit driver to return UPDATE_HAS_NOT_CHANGED. You should see an improvement in framerate with throttling enabled for these games. Note that this only kicks in if frameskip is set to 0.
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/turpins Turpin (bootleg on Scramble hardware)]
+* [http://www.mameworld.net/maws/romset/opwolfa Operation Wolf (World, set 2)]
+* [http://www.mameworld.net/maws/romset/starforb Star Force (encrypted, bootleg)]
+* [http://www.mameworld.net/maws/romset/galaxbsf Galaxian (bootleg)]
+* [http://www.mameworld.net/maws/romset/kkgalax Crazy Kong (bootleg on Galaxian hardware, set 2)]
+* [http://www.mameworld.net/maws/romset/vandykeb Vandyke (bootleg with PIC16c57)]
+
+[[Category:Releases 2007]]
