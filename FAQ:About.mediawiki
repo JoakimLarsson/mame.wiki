@@ -78,7 +78,7 @@ Yes, MAME is really free. The source code is freely available, too, though it is
 According to the [http://mamedev.org/license.html license], it is ''illegal'' to sell MAME or its source.
 
 ==Is MAME illegal?==
-No. Emulating another platform, in itself, is perfectly legal.
+No. Emulating another platform, in itself, is perfectly legal.  This is established US case law from the ''Sony v. Connectix'' and ''Sony v. bleem!'' cases.
 
 ROM and CHD images are a different matter. There is a [http://mamedev.org/romsfaq.html separate FAQ] available on this site that deals with common questions surrounding the legality of owning and copying ROM and CHD images.
 
