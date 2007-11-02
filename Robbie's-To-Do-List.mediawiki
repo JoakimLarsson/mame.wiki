@@ -4,6 +4,7 @@
 * <s>Hook the inputs properly in pmpoker.c games.</s>
 * Rewrite the ltcasino driver.
 * <s>Demux and rework inputs in [http://www.mameworld.net/maws/romset/magicfly Magic Fly] and [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo].</s>
+* Rewrite the ampoker2 driver.
 
 
 == Details / Status ==
@@ -82,3 +83,8 @@ Analyze the ltcasino & ltcasin2 program ROMs to fix all wrong aspects of emulati
 ** Renamed the ROMs acording to pcb pictures and ROM contents.
 ** Cleaned up and optimized the driver.
 ** Reworked/updated technical notes.
+
+
+'''Rewrite the ampoker2 driver:'''
+
+Analyze supported sets to fix all wrong aspects of emulation.
