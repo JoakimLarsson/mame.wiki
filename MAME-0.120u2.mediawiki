@@ -1,0 +1,90 @@
+== Release Date ==
+MAME 0.120u2 was released on 1 November 2007.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Atari Ace]]
+* [[Curt Coder]]
+* [[Guru]]
+* [[James Wallace]]
+* [[Mike Haaland]]
+* [[Nicola Salmoria]]
+* [[Razoola]]
+* [[smf]]
+* [[sonikos]]
+* [[Stefan Jokish]]
+* [[Tiago Pierezan Camargo]]
+* [[Ville Linde]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Curt Coder]] rewrote the ACIA6850 implementation.
+
+* [[Stefan Jokish]] did a complete overhaul of the Mad Alien driver.
+** merged memory maps and added mirror addresses
+** doubled sound chip frequency
+** implemented IRQ acknowledge for the sound CPU
+** added stub functions for missing discrete sounds
+** re-implemented tilemaps (now the tunnel walls scroll into view)
+** hooked up 6845 CRT controller
+** made several fixes related to color handling
+** cleaned up inputs and added dip switch locations
+** raised main CPU speed (guesswork)
+** added save state support
+
+* [[James Wallace]] repaired the IC24 timer behaviour to fix some of Deal 'Em's bugs, and also added inputs.
+
+* [[Mike Haaland]] added save state support to skykid.
+
+* [[Tiago Pierezan Camargo]] fixed tiny.mak based on new source reorg.
+
+* [[smf]] added support for CR-589 firmware to the System 573 driver. Made substantial changes to the SCSI support, making it require fewer hacks, and allowing one device to be derived from another. Also added save state support.
+
+* [[Curt Coder]] added SCI support to M6803/HD63701.
+
+* [[Atari Ace]] fixed several misnamed sound samples interfaces.
+
+* [[Atari Ace]] switched model1 lookup functions to be index based rather than requiring a linear scan.
+
+* [[smf]] added generic I2C bus memory support. Hooked up to the cubocd32 driver.
+
+* [[Aaron Giles]] cleaned up the inline assembly support:
+** moved all inlinable functions into new module eminline.h
+** defined a number of new inline functions, including:
+*** 32x32 -> 64 bit multiply
+*** fast approximate floating point reciprocal
+** removed old inline definitions from osinline.h, osd_cpu.h, etc.
+** eminline.h contains C implementations of everything
+** new module eigccx86.h contains GCC-compatible x86/64 versions
+** new module eigccppc.h contains GCC-compatible PowerPC versions
+** eminline.h automatically detects GCC environments and includes appropriate file
+** osinline.h now only used in non-GCC environments
+** updated osd/windows/osinline.h to contain MSVC-compatible versions
+
+* [[Aaron Giles]] added NORM implementation to the TMS32031 core.
+
+* [[Aaron Giles]] created a new module rgbutil which consists of inline functions for common RGB manipulation. This module can be accelerated with SSE2 or other SIMD operations. By default, only 64-bit Intel builds make use of SSE, since it can be assumed on those platforms. Reimplemented the namcos22 rasterizer in terms of these inline functions. Also updated the gaelco3d rasterizer to use this module for faster bilinear filtering.
+
+* [[Aaron Giles]] made some progress on the Midway Zeus-based system. The 3d command stream is now parsed and the format is partially understood, enough to display some polygons but with incorrect textures in Mortal Kombat 4.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/cr589fwa Konami CD-ROM Drive Updater (700A04)]
+* [http://www.mameworld.net/maws/romset/bnstars1 Vs. Janshi Brandnew Stars]
+
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/ecofghtu Eco Fighters (USA 940215)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/timemchn Time Machine v2.0]
+* [http://www.mameworld.net/maws/romset/jetwave Jet Wave]
+
+[[Category:Releases 2007]]
