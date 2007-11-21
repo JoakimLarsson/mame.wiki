@@ -4,7 +4,7 @@
 * <s>Hook the inputs properly in pmpoker.c games.</s>
 * Rewrite the ltcasino driver.
 * <s>Demux and rework inputs in [http://www.mameworld.net/maws/romset/magicfly Magic Fly] and [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo].</s>
-* Rewrite the ampoker2 driver.
+* <s>Rewrite the ampoker2 driver.</s>
 
 
 == Details / Status ==
@@ -85,6 +85,37 @@ Analyze the ltcasino & ltcasin2 program ROMs to fix all wrong aspects of emulati
 ** Reworked/updated technical notes.
 
 
-'''Rewrite the ampoker2 driver:'''
+'''<s>Rewrite the ampoker2 driver:</s>'''
 
-Analyze supported sets to fix all wrong aspects of emulation.
+* Done.
+** Crystal documented via #define. 
+** CPU and sound clocks derived from #defined crystal value. 
+** Reworked TILE_GET_INFO to handle the proper tiles/color codes. 
+** Fixed interrupts (NMI). 
+** Corrected AY8910 frequency to 1.5 MHz to match the real thing. 
+** Arranged the AY8910 volume in all games to avoid clips. 
+** Corrected the screen visible area. 
+** Added NVRAM support. 
+** Reworked the memory map, mapping all the hardware I/O ports. 
+** Reworked the Inputs for all sets. 
+** Added implementation of Operator and Supervisor Keys. 
+** Fixed some timing troubles. 
+** Mapped the input buttons in the same way I mapped them in other poker games. 
+** Added partial DIP switch support with diplocations to all sets. 
+** Removed the hack in DRIVER_INIT. 
+** Hooked write handlers for output ports. 
+** Added watchdog routines. 
+** Dumped, hooked, wired and decoded the color PROM in all sets. Colors are perfect. 
+** Modified the refresh rate to 60 fps according to hardware measurements. 
+** Cleaned up and renamed all sets, defining parent-clone relationship. 
+** Wired the lamps for all sets. Created their respective layouts. 
+** Updated flags in game drivers. 
+** Splitted the driver to driver/video. 
+** Other minor fixes. 
+** New set dumped/added: American Poker 95. 
+** New set dumped/added: American Poker 2 (bootleg, set 1). 
+** New set dumped/added: Sigma Poker. 
+** New set dumped/added: Sigma Poker 2000. 
+** Fixed graphics/tiles in Sigma Poker 2000.
+** Rewritten the technical notes from the scratch (still in progress). 
+** Added a PCB layout to the technical notes.
