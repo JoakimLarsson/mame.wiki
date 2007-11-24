@@ -12,6 +12,8 @@ Please keep in mind that MAME is the work of hundreds of volunteers. These volun
 
 Because MAME has been around for over 10 years, almost all of the easy work is complete. Most everything that remains unemulated is due to some very difficult issues. If your favorite game is not yet emulated, the best thing you can do is sit back and wait. Nagging, complaining, or otherwise asking what is happening is not going to make emulation happen any faster, and may in fact hinder further progress.
 
+If you do have technical information that can help the MAME team emulate a certain game, it is best to set up a web page with the information.  Technical information would include things like schematics, detailed technical info about the hardware that particular game runs on, info about custom or protection chips, video hardware, sound hardware, etc.   Contributing this kind of information might be useful to the MAME team.  ROMs alone and begging the team are not useful in terms of getting a game emulated, but useful tech information may sometimes spark developer interest in that particular game.  However, since the developers are volunteers, there is no guarantee that a specific game will be emulated even with this approach but again this "research" approach might improve your chances, too.
+
 ==I found a bug, what do I do?==
 First of all, make sure you are using the latest official version of MAME. Bugs get fixed all the time, so you shouldn't be wasting time with an older version. Also, unofficial versions of MAME may introduce new bugs that the MAME team really does not want to hear about.
 
