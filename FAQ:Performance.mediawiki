@@ -16,6 +16,17 @@ MAME itself also has many options that can increase your speed:
 * Use frameskip to speed up animation. Frameskip skips a certain number of frames per second, so your system does less work. Sometimes the trade-off is choppy animation; sometimes the difference is negligible. Experiment. While playing, press '''F8''' / '''F9''' to control frameskip; or set global frameskip in mame.ini. Some games don't benefit from frameskip though, for example the newer Williams bitmap graphics games or the Atari filled polygon games.
 
 ==There are occasional speed problems.==
+
+This can be caused by several factors.  If you press F11 when playing, you can see the FPS meter.  if it is normally running at full speed, but ocassionally gets slow, you might check the following:
+
+1) See if there are any background processes running.  Sometimes other applications open at the same time as MAME can cause slowness.  
+
+2) Try increasing or decreasing frameskip
+
+3) It is possible that you have a virus or spyware on your computer
+
+4) Some games require more CPU power at certain times in the game than other times.
+
 ==Does MAME benefit from SMP (symmetric multiprocessing) / HT (Hyper-Threading) / dual cores?==
 Recent versions of MAME include a -mt switch which allows some tasks to be threaded off for use by SMP or multicore systems.  Thus far the benefits from this are relatively small, because accurate emulation such as MAME strives for cannot easily be broken up into parallel subtasks (it would be like trying to have a baby in one month by impregnating nine women).  There are exceptions of course, and MAME will support them via this mechanism in the future.
 
