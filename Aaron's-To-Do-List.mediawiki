@@ -20,7 +20,7 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * fix crosshair rendering to understand scale and offset factors
 * (done: 0.118u1) <strike>add OSD-specified max frame rate and do intelligent frameskipping to not go above it</strike>
 * (done: 0.119) <strike>add code to not throttle if the video doesn't change? (maybe only for 1 frame)</strike>
-* change some page-flipping drivers to return UPDATE_HAS_NOT_CHANGED if no front buffer access and no page flip since last frame
+* (done) <strike>change some page-flipping drivers to return UPDATE_HAS_NOT_CHANGED if no front buffer access and no page flip since last frame</strike>
 * font improvements:
 ** (done: 0.112u1) <strike>change UI logic to allow for minimum font sizes</strike>
 ** (done: 0.113u1) <strike>built-in font that is smaller, proportional</strike>
@@ -50,10 +50,10 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 
 ==CPUs==
 * automatically respect CPUINFO_INT_CLOCK_DIVIDER
-* finish work on 64-bit DRC engine
-* write 64-bit MIPS3 DRC
+* (done) <strike>finish work on 64-bit DRC engine</strike>
+* (done) <strike>write 64-bit MIPS3 DRC</strike>
 * investigate and fix TMS32031 calculation bug
-* optimize hyperstone core
+* (done: 0.121u1) <strike>optimize hyperstone core</strike>
 * (in progress, thanks Zsolt!) move video timing crap out of cpuexec.c and into video.c
 * replace cpuexec.c with more generic schedule.c
 
