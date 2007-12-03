@@ -312,3 +312,45 @@ $zzzzzzzz<br/>
 
 An interesting note here is that this command intersects the FIFO command $25/$30 perfectly. That is, MK4 uses $25 in the FIFO and $25 in the model data. Invasion uses $30 in the FIFO and $30 in the model data. This bolsters the case that the commands are related.
 |}
+
+==== Zeus Textures ====
+Texture references are a little baffling at the moment. It is clear that a texture is specified by the third word in FIFO command $67 (used by MK4), or in part by a write to register $06 (used by Invasion).
+
+The format of the FIFO command word, based on analyzing the code, appears to be something like this:
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- 
+| ||A||A||A||A||A||A||B||W||W||W||D||C||C||C||C||C||A||A||A||A||A||A||A||A||A||A||A||A||A||A||A||A
+|}
+
+The various 'A' bits seem to go together to form an address of sorts (more on that in a minute).
+
+The 'B' bit's purpose is unknown at this time.
+
+The three 'W' bits control the width of the texture. The width appears to be 512 >> W, giving potential widths of 512, 256, 128, 64, 32, 16, 8, and 4.
+
+The 'D' bit controls whether the texture data is 8bpp or 4bpp. All textures so far appear to be palettized, so a palette base must be set prior to rendering.
+
+The purpose of the 5 'C' bits is unknown at this time.
+
+So, back to the address. The weird thing about texture addressing is that the width specified by the 'W' bits seems to affect the texture address. In essence, if you treat Wave RAM as an array of bytes arranged with a width of 'W', the address 'A' is simply the row number.
+
+{| border="1"
+! W || Width || Wave RAM Address
+|-
+| 0 || 512(?) || 'A' << 9
+|-
+| 1 || 256 || 'A' << 8
+|-
+| 2 || 128 || 'A' << 7
+|-
+| 3 || 64 || 'A' << 6
+|-
+| 4 || 32 || 'A' << 5
+|-
+| 5 || 16 || 'A' << 4
+|-
+| 6 || 8 || 'A' << 3
+|-
+| 7 || 4 || 'A' << 2
+|}
