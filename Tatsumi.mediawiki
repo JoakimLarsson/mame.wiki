@@ -1,3 +1,1 @@
-* '''Buggy Boy and TX-1''' both have rather complex road-drawing hardware that isn't fully understood. Yet.
-
 * '''Lock-On's''' hardware is mostly understood but remains to be implemented in the driver.
