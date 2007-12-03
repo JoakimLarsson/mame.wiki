@@ -14,6 +14,23 @@ As with most external chips, the memory map for the Zeus consists of a number of
 
 The 512 registers on the chip are described by their addresses. So register 0 maps to address $000, while register 1 maps to address $002, etc. This helps keep things straight when referring back to the code.
 
+==== Zeus Wave RAM ====
+
+The Zeus chip provides access to some local RAM called "Wave RAM" in the diagnostic tests. There are two banks of Wave RAM, 8MB each, for a total of 16MB of 3D graphics RAM. Wave RAM holds the frame buffers, textures, model data, palettes, and other tables used by the Zeus.
+
+Most references to Wave RAM are done in terms of what I suspect are row/column addresses. The low 12 bits of an address are the column, and the upper 12 bits of an address are the row (the top 8 bits are used for other purposes). Wave RAM appears to be configured as 512 columns, so really only 9 of the 12 lower bits are used. 11 of the 12 upper bits are used, giving 512 * 2048 (1M) addressable locations.
+
+Direct access to Wave RAM from the CPU is done in 8 byte (64-bit) chunks. This is where the 8MB comes from (512 * 2048 * 8). Data is written/read via two 32-bit registers $0B0 and $0B2. The address of writes is controlled by register $0B4, and writing modes are controlled by register $0B6.
+
+The frame buffer consists of 15-bit RGB pixels. It appears that the frame buffer and depth buffer are interleaved at two-pixel intervals. If Pn represents a pixel value, and Zn represents a depth value, it is ordered as:
+
+{| border="1"
+|-
+|P0 || P1 || Z0 || Z1 || P2 || P3 || Z2 || Z3 || ...
+|}
+
+When initializing buffers, the depth value is often written as $7FFF.
+
 ==== Zeus Register Map ====
 
 {| border="1"
@@ -38,6 +55,18 @@ The 512 registers on the chip are described by their addresses. So register 0 ma
 |W
 |Written at startup:
 :$00030000 = toggled on then off at startup
+|-
+|$070
+|W
+|Seems to specify the X coordinate of a model (written as 16-bit from FIFO command $17)
+|-
+|$072
+|W
+|Seems to specify the Y coordinate of a model (written as 16-bit from FIFO command $17)
+|-
+|$074
+|W
+|Seems to specify the Z coordinate of a model (written as 16-bit from FIFO command $17)
 |-
 |$080
 |W
@@ -151,4 +180,83 @@ Examples:
 |Unknown, but written in a loop with master control bit $00000008 cleared
 Possible fast buffer clear? One set of writes stores $7F7F to all entries.
 A second set writes $E00,$25,$E01,$25,...,$E7F,$25. A third set writes $52,$A0000000,...
+|}
+==== Zeus FIFO Commands ====
+Commands are written through the FIFO register ($0E0). There is a whole mechanism in the chip for overflowing the FIFO, returning status in the status register ($0F2) and signalling an interrupt when there is space freed up to continue pumping data. But so far we don't need to emulate that, since we are being simplistic and pretending the whole chip runs infinitely fast.
+
+FIFO commands are a stream of 32-bit data. The top 8 bits (or is it 7 bits?) of the first 32-bit word indicate the command. Some commands require just a single 32-bit word, while others require multiple words to follow.
+
+Several FIFO commands appear to be able to write back to registers. Most registers are written either directly (via accessing memory $880000-$8803FF) or indirectly (via FIFO commands), but a few are accessed in both ways, and match up reasonably well. From what I can tell, only the low 64 registers (from $000-$07F) can be written via the FIFO. This makes sense as the registers higher up are less frequently accessed and appear to be primarily for control.
+
+{| border="1"
+|-
+!Command
+!Words
+!Format
+!Description
+|-
+|$00/$01
+|2
+|<code>$00aaaaaa<br/>
+$bbbbbbbb</code>
+|Set an internal data pointer. The low 24 bits (a) of the first word specify which internal pointer to set and probably some mode bits. It is not known if these pointers are associated with registers or if they are only accessible internally. The second word (b) specifies the actual pointer. The top 8 bits of the pointer value is the length of the data referenced (minus one). The low 24 bits of the pointer value are the row/column addresses (12 bits each).
+Some known pointer values:
+:$008000: set pointer to model data to render
+:$00C040: set pointer to palette to use for texture lookups
+:$00C0B0: set pointer to texture to use for rendering (I think this is wrong)
+:$80C0A5: set pointer to something (unknown)
+|-
+|$13
+|1
+|<code>$13aaaaaa</code>
+|Render a model which has been previously configured by the internal data pointers. Invasion uses this; MK4 does not appear to do it this way. It is unknown if the data in (a) represents anything useful.
+|-
+|$17
+|1
+|<code>$17aabbbb</code>
+|Write a 16-bit value to a register. The register index (a) is specified in bits 16-22, allowing for references to registers $000-$07F. Odd register numbers write to the top 16 bits. Even register numbers write to the low 16 bits. (Does this make sense for registers $070,$072,$074 which write X,Y,Z coordinates for the rain effect in MK4?) The data to be written is specified in the low 16 bits (b).
+|-
+|$18
+|2
+|<code>$18aabbbb<br/>
+$cccccccc</code>
+|Write a 32-bit value to a register. The register index is (a) specified in bits 16-22, allowing for references to registers $000-$07F. It is unknown if the low bits (b) mean anything. The second word (c) contains the 32-bit value to write. 
+|-
+|$1A
+|1
+|<code>$1A000000</code>
+|Synchronize the pipeline, or something. These are scattered throughout the data.
+|-
+|$1C
+|8
+|<code>$1Caabbbb<br/>
+$ccccdddd<br/>
+$eeeeffff<br/>
+$gggghhhh<br/>
+$iiiijjjj<br/>
+$kkkkkkkk<br/>
+$llllllll<br/>
+$mmmmmmmm</code>
+|Set rotation matrix and translation vector. This command specifies a rotation matrix to be applied to all models rendered, along with a translation vector. The matrix is a set of 9 1.1.14 values packed in an odd order. The top row is (ffff eeee bbbb). The middle row is (hhhh gggg cccc). The bottom row is (jjjj iiii dddd). The translation vector (k l m) is in 1.15.16 format. 
+|-
+|$23
+|2
+|<code>$23aabbbb<br/>
+$ccccdddd</code>
+|Specify some other vector (bbbb cccc dddd). It is unknown what this is.
+|-
+|$25/$30
+|4
+|<code>$25aaaaaa<br/>
+$bbbbbbbb<br/>
+$cccccccc<br/>
+$dddddddd</code>
+|Some sort of display control. Bit 7 of (a) is toggled on each frame. Does this select the page? The other data is completely unknown. It is also strange that MK4 uses $25 and Invasion uses $30, but they both appear to be the same commands.
+|-
+|$67
+|3
+|<code>$67aaaaaa<br/>
+$bbbbbbbb<br/>
+$cccccccc</code>
+|Render a model stored in Wave RAM. It is unknown if (a) means anything. (b) is a pointer to the model data, with the length of the data in the upper 8 bits and the row/column in the lower 24 bits. (c) specifies information about the texture. The address of the texture in Wave RAM seems to come from bits 0-15 and bits 26-31. The texture mode comes from bits 16-25 and controls information such as the texture width and format. Model data is stored in Wave RAM as another sequence of command words that is similar but not identical to the FIFO commands.
 |}
