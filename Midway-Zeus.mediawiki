@@ -14,13 +14,29 @@ As with most external chips, the memory map for the Zeus consists of a number of
 
 The 512 registers on the chip are described by their addresses. So register 0 maps to address $000, while register 1 maps to address $002, etc. This helps keep things straight when referring back to the code.
 
-==== Zeus Wave RAM ====
+==== Wave RAM ====
 
 The Zeus chip provides access to some local RAM called "Wave RAM" in the diagnostic tests. There are two banks of Wave RAM, 8MB each, for a total of 16MB of 3D graphics RAM. Wave RAM holds the frame buffers, textures, model data, palettes, and other tables used by the Zeus.
 
 Most references to Wave RAM are done in terms of what I suspect are row/column addresses. The low 12 bits of an address are the column, and the upper 12 bits of an address are the row (the top 8 bits are used for other purposes). Wave RAM appears to be configured as 512 columns, so really only 9 of the 12 lower bits are used. 11 of the 12 upper bits are used, giving 512 * 2048 (1M) addressable locations.
 
-Direct access to Wave RAM from the CPU is done in 8 byte (64-bit) chunks. This is where the 8MB comes from (512 * 2048 * 8). Data is written/read via two 32-bit registers $0B0 and $0B2. The address of writes is controlled by register $0B4, and writing modes are controlled by register $0B6.
+Direct access to Wave RAM from the CPU is done in 8 byte (64-bit) chunks. This is where the 8MB comes from (512 * 2048 * 8). 
+
+Wave RAM appears to be addressed in several different ways. The most common format for referencing a Wave RAM address is to use a special length/row/column format as follows:
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center" 
+| ||?||?||L||L||L||L||L||L||x||R||R||R||R||R||R||R||R||R||R||R||x||x||x||C||C||C||C||C||C||C||C||C
+|}
+I will call this form "block form", since it is used to reference not only an address but a block of data up to 512 bytes long. I also call it "block form" because everything is specified in terms of 8-byte "blocks". The actual byte address into Wave RAM is given by (8 * (C | (R << 9))). The length 'L' specifies a length of 1-64 blocks (0 means 1 block, 63 means 64 blocks).
+
+When accessing Wave RAM via the direct RAM access registers, a similar form is used but without the length:
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| ||x||x||x||x||x||R||R||R||R||R||R||R||R||R||R||R||x||x||x||x||x||x||x||C||C||C||C||C||C||C||C||C
+|}
+I will call this form "expanded form", since the R and C parts are expanded out to 16 bits each. Data is written/read via two 32-bit registers $0B0 and $0B2. The address of writes is controlled by register $0B4, and writing modes are controlled by register $0B6.
 
 The frame buffer consists of 15-bit RGB pixels. It appears that the frame buffer and depth buffer are interleaved at two-pixel intervals. If Pn represents a pixel value, and Zn represents a depth value, it is ordered as:
 
@@ -31,7 +47,7 @@ The frame buffer consists of 15-bit RGB pixels. It appears that the frame buffer
 
 When initializing buffers, the depth value is often written as $7FFF.
 
-==== Zeus Register Map ====
+==== Register Map ====
 
 {| border="1"
 |-
@@ -93,9 +109,7 @@ When initializing buffers, the depth value is often written as $7FFF.
 |-
 |$0B4
 |W
-|Address for direct RAM access
-:$07FF0100 = mask for Y coordinate
-:$000000FF = mask for X coordinate
+|Address for direct RAM access in expanded form
 |-
 |$0B6
 |W
@@ -181,7 +195,8 @@ Examples:
 Possible fast buffer clear? One set of writes stores $7F7F to all entries.
 A second set writes $E00,$25,$E01,$25,...,$E7F,$25. A third set writes $52,$A0000000,...
 |}
-==== Zeus FIFO Commands ====
+
+==== FIFO Commands ====
 Commands are written through the FIFO register ($0E0). There is a whole mechanism in the chip for overflowing the FIFO, returning status in the status register ($0F2) and signalling an interrupt when there is space freed up to continue pumping data. But so far we don't need to emulate that, since we are being simplistic and pretending the whole chip runs infinitely fast.
 
 FIFO commands are a stream of 32-bit data. The top 8 bits (or is it 7 bits?) of the first 32-bit word indicate the command. Some commands require just a single 32-bit word, while others require multiple words to follow.
@@ -199,8 +214,9 @@ Several FIFO commands appear to be able to write back to registers. Most registe
 |2
 |<code>$00aaaaaa<br/>
 $bbbbbbbb</code>
-|Set an internal data pointer. The low 24 bits (a) of the first word specify which internal pointer to set and probably some mode bits. It is not known if these pointers are associated with registers or if they are only accessible internally. The second word (b) specifies the actual pointer. The top 8 bits of the pointer value is the length of the data referenced (minus one). The low 24 bits of the pointer value are the row/column addresses (12 bits each).
-Some known pointer values:
+|Set an internal data pointer. The low 24 bits (a) of the first word specify which internal pointer to set and probably some mode bits. It is not known if these pointers are associated with registers or if they are only accessible internally. The second word (b) specifies the actual pointer, in block form. The top 8 bits of the pointer value is the length of the data referenced (minus one). The low 24 bits of the pointer value are the row/column addresses (12 bits each).
+
+Some known values of 'a' for pointers:
 :$008000: set pointer to model data to render
 :$00C040: set pointer to palette to use for texture lookups
 :$00C0B0: set pointer to texture to use for rendering (I think this is wrong)
@@ -261,7 +277,7 @@ $cccccccc</code>
 |Render a model stored in Wave RAM. It is unknown if (a) means anything. (b) is a pointer to the model data, with the length of the data in the upper 8 bits and the row/column in the lower 24 bits. (c) specifies information about the texture. The address of the texture in Wave RAM seems to come from bits 0-15 and bits 26-31. The texture mode comes from bits 16-25 and controls information such as the texture width and format. Model data is stored in Wave RAM as another sequence of command words that is similar but not identical to the FIFO commands.
 |}
 
-==== Zeus Model Commands ====
+==== Model Commands ====
 Model commands are stored as a stream of data in Wave RAM. A pointer to the model is specified either through FIFO command $67 or by writing command $00008000 and specifying the pointer to the model data there. The pointer to model data contains a 6-bit length in bits 24-29 and a row/column pointer in bits 0-23. The 6-bit length is the length of the model data in 8 byte chunks, minus 1. Thus, a length of $3F references 64 8-byte chunks.
 
 It is possible that the commands below are related to the FIFO commands (it would make sense). However, there is not a perfect overlap and at least one conflict.
@@ -313,7 +329,7 @@ $zzzzzzzz<br/>
 An interesting note here is that this command intersects the FIFO command $25/$30 perfectly. That is, MK4 uses $25 in the FIFO and $25 in the model data. Invasion uses $30 in the FIFO and $30 in the model data. This bolsters the case that the commands are related.
 |}
 
-==== Zeus Textures ====
+==== Textures ====
 Texture references are a little baffling at the moment. It is clear that a texture is specified by the third word in FIFO command $67 (used by MK4), or in part by a write to register $06 (used by Invasion).
 
 The format of the FIFO command word, based on analyzing the code, appears to be something like this:
