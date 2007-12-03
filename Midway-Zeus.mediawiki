@@ -260,3 +260,55 @@ $bbbbbbbb<br/>
 $cccccccc</code>
 |Render a model stored in Wave RAM. It is unknown if (a) means anything. (b) is a pointer to the model data, with the length of the data in the upper 8 bits and the row/column in the lower 24 bits. (c) specifies information about the texture. The address of the texture in Wave RAM seems to come from bits 0-15 and bits 26-31. The texture mode comes from bits 16-25 and controls information such as the texture width and format. Model data is stored in Wave RAM as another sequence of command words that is similar but not identical to the FIFO commands.
 |}
+
+==== Zeus Model Commands ====
+Model commands are stored as a stream of data in Wave RAM. A pointer to the model is specified either through FIFO command $67 or by writing command $00008000 and specifying the pointer to the model data there. The pointer to model data contains a 6-bit length in bits 24-29 and a row/column pointer in bits 0-23. The 6-bit length is the length of the model data in 8 byte chunks, minus 1. Thus, a length of $3F references 64 8-byte chunks.
+
+It is possible that the commands below are related to the FIFO commands (it would make sense). However, there is not a perfect overlap and at least one conflict.
+
+{| border="1"
+|-
+!Command
+!8-Byte Chunks
+!Format
+!Description
+|-
+|$08
+|2
+|<code>$08000000<br/>
+$00000000</code>
+|Indicate end of model data.
+|-
+|$0C
+|1
+|<code>$0Caaaaaa<br/>
+$bbbbbbbb</code>
+|Set an internal data pointer. This is similar to the $00/$01 FIFO command. Note that for models that require more than 64 8-byte chunks of data, this command can be used to chain to another chunk of data by specifying a=$008000 and b=pointer to the next chunk.
+|-
+|$19
+|1
+|<code>$19aa0000<br/>
+$bbbbbbbb</code>
+|Set a 32-bit register value. This is similar to the $18 FIFO command.
+|-
+|$25/$30
+|7
+|<code>$30aaaaaa<br/>
+$bbbbbbbb<br/>
+$ccccdddd<br/>
+$eeffgggg<br/>
+$hhhhiiii<br/>
+$jjkkllll<br/>
+$mmmmnnnn<br/>
+$ooppqqqq<br/>
+$rrrrssss<br/>
+$ttuuvvvv<br/>
+$wwwwwwww<br/>
+$xxxxxxxx<br/>
+$yyyyyyyy<br/>
+$zzzzzzzz<br/>
+</code>
+|Specify a quad for rendering. It is unknown what (a) is, but it is sometimes written as $808080, which looks like an RGB scale factor of some sort. (b) is completely unknown. (c,d,g) represents the X,Y,Z of the first vertex, in 1.13.2 format. (Note that 1.13.2 &times; 1.1.14 (matrix value) gives 1.14.16 which can be directly added to the 1.15.16 translation vector.) The texture coordinates of the first vertex are specified by (e,f). This pattern is repeated for the remaining 3 vertices. Vertex 2's X,Y,Z come from (h,i,l), and texture coordinates from (j,k). Vertex 3's X,Y,Z come from (m,n,q) and texture coordinates from (o,p). Vertex 4's X,Y,Z come from (r,s,v) and texture coordinates from (t,u). It is unknown what w, x, y, and z represent.
+
+An interesting note here is that this command intersects the FIFO command $25/$30 perfectly. That is, MK4 uses $25 in the FIFO and $25 in the model data. Invasion uses $30 in the FIFO and $30 in the model data. This bolsters the case that the commands are related.
+|}
