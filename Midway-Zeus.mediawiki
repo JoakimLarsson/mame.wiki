@@ -28,7 +28,7 @@ Wave RAM appears to be addressed in several different ways. The most common form
 |- align="center" 
 | ||?||?||L||L||L||L||L||L||x||R||R||R||R||R||R||R||R||R||R||R||x||x||x||C||C||C||C||C||C||C||C||C
 |}
-I will call this form "block form", since it is used to reference not only an address but a block of data up to 512 bytes long. I also call it "block form" because everything is specified in terms of 8-byte "blocks". The actual byte address into Wave RAM is given by (8 * (C | (R << 9))). The length 'L' specifies a length of 1-64 blocks (0 means 1 block, 63 means 64 blocks).
+I will call this form "block form", since it is used to reference not only an address but a block of data up to 512 bytes long. I also call it "block form" because everything is specified in terms of 8-byte "blocks". The actual byte address into Wave RAM is given by (8 * (C + (R * 512))). The length 'L' specifies a length of 1-64 blocks (0 means 1 block, 63 means 64 blocks).
 
 When accessing Wave RAM via the direct RAM access registers, a similar form is used but without the length:
 {| border="1"
@@ -36,7 +36,7 @@ When accessing Wave RAM via the direct RAM access registers, a similar form is u
 |- align="center"
 | ||x||x||x||x||x||R||R||R||R||R||R||R||R||R||R||R||x||x||x||x||x||x||x||C||C||C||C||C||C||C||C||C
 |}
-I will call this form "expanded form", since the R and C parts are expanded out to 16 bits each. Data is written/read via two 32-bit registers $0B0 and $0B2. The address of writes is controlled by register $0B4, and writing modes are controlled by register $0B6.
+I will call this form "expanded form", since the R and C parts are expanded out to 16 bits each. Again, the R and C values reference 8-byte blocks of data, so the byte address is given by (8 * (C + (R * 512))). Data is written/read via two 32-bit registers $0B0 and $0B2. The address of direct accesses is controlled by register $0B4 and is in the expanded form described here. Writing modes are controlled by register $0B6.
 
 The frame buffer consists of 15-bit RGB pixels. It appears that the frame buffer and depth buffer are interleaved at two-pixel intervals. If Pn represents a pixel value, and Zn represents a depth value, it is ordered as:
 
