@@ -220,7 +220,11 @@ Some known values of 'a' for pointers:
 :$008000: set pointer to model data to render
 :$00C040: set pointer to palette to use for texture lookups
 :$00C0B0: set pointer to texture to use for rendering (I think this is wrong)
-:$80C0A5: set pointer to something (unknown)
+:$02C0E7: (unknown)
+:$03C0F0: (unknown)
+:$04C09C: (unknown)
+:$05C0A5: (unknown)
+:$80C0A5: (unknown -- same as $05C0A5?)
 |-
 |$13
 |1
