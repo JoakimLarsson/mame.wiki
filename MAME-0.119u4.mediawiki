@@ -78,7 +78,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Andi]] fixed several out-of-bounds array accesses in the code.
 
-* [[Pierpaolo Prazzoli]] fixed the mask rom test in prmrsocr.
+* [[Pierpaolo Prazzoli]] fixed the mask ROM test in prmrsocr.
 
 * [[Aaron Giles]] fixed a 64-bit DRC bug that broke kinst in the previous release.
 
@@ -90,8 +90,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Aaron Giles]] added a new scalable lock implementation for Windows work functions, that hopefully has better performance characteristics when scaling above 2 CPUs.
 
-* [[Aaron Giles]] for Windows work functions, added statistics gathering code. This is on by default for the moment to help point to problems that might be encountered with this version.
-
+* [[Aaron Giles]] added statistics gathering code for Windows work functions. This is on by default for the moment to help point to problems that might be encountered with this version.
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
