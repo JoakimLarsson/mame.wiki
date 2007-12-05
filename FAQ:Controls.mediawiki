@@ -84,3 +84,10 @@ You can press Tab and choose "Input: This Game" and review its inputs. Additiona
 There are several high-quality control panels available.  The first one, and now the most basic, is the [http://www.hanaho.com/Products/HotRodJoystick.php HotRod].  It's been joined by the [http://www.x-arcade.com/ X-Arcade], which is also relatively basic but can be used with many popular home consoles in addition to computers, and the insanely customizable [http://www.slikstik.com/ SlikStik].
 
 It's also possible to build your own: you can get plans, guidance, and support at [http://www.arcadecontrols.com/ Build Your Own Arcade Controls].
+
+
+==What's the differences between "...analog", "...inc", and "...dec" lines seen when changing inputs?==
+
+When mame emulates an analog input in a game, three lines show up in the change input UI menu, unlike the one line for each digital switch like a button.  The "...analog" line is for analog controllers, such as analog joysticks, mice and lightguns.  The "...inc" and "...dec" lines are so digital controls, such as keyboard or joystick buttons, can be used to control analog input games.  
+
+For best control, map a controller's analog axis at the "...analog" line, and not the "...inc" or "...dec" lines; the [[#When playing Star Wars (or other games) with a mouse, the crosshair moves in the wrong direction.|axis direction]] should be set in the Analog Controls UI menu.
