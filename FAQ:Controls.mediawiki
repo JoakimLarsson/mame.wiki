@@ -1,12 +1,21 @@
 Return to the main [[Frequently Asked Questions]] page.
 ==What control devices does MAME support?==
 MAME supports three basic classes of controllers:
-* standard keyboards
-* Key Encoders
-* mouse-like controllers (this includes most mice and trackballs)
-* any DirectInput-visible control that has digital buttons or analog axes (this includes most joysticks, joypads and steering wheels)
-* Act-Labs USB Light Guns
-* Console Pads via USB Adapters
+# Keyboard type
+#* standard keyboards
+#* key encoders
+#* some joy-to-key software
+# Mouse type 
+#* mice
+#* trackballs
+#* spinners
+#* Act-Labs USB Light Guns
+# Joystick type
+#* joysticks
+#* joypads / gamepads
+#** console pads via most USB adapters
+#* steering wheels
+#* any DirectInput-visible gaming controller that has digital buttons or analog axes
 
 Please note that most of MAME's controls are set up for development purposes, which means that most games will work fine with just some form of keyboard control. If you wish to use fancier control schemes, you will probably need to configure them within MAME to your liking.
 
