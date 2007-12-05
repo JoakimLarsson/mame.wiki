@@ -25,7 +25,7 @@ If you have settings you don't want to lose, you can also try to edit default.cf
 
 ==How can I change what axes the mouse and joystick control?==
 
-Press Tab in-game and select "Input: This Game".  From there, you can assign inputs to the X and Y axes.  Additionally, in the menu, there is an option for analog controls, where you can reverse the Axis.
+Press Tab in-game and select "Input: This Game".  From there, you can assign inputs the same way as [[#How do I configure the keys?|changing keys]].  Additionally, in the menu, there is an option for analog controls, where you can reverse the Axis.
 
 ==Mouse control is too sensitive / not sensitive enough.==
 
