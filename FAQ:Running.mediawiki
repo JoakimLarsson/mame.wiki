@@ -25,7 +25,7 @@ For more flexible control over your configuration, you can create a mame.ini fil
 ==How do I "press OK"?==
 When you run a game, MAME displays important messages (copyright notice, problems with game), then asks you to press OK to proceed. Press the '''O''' key, then the '''K''' key. 
 
-If you are only using a joystick, you can also "type" OK by wiggling the joystick left and then right. Actually, you can use whatever input you have configured for left and right, such as the left and right arrow keys on your keyboard.
+If you are only using a joystick, you can also "type" OK by wiggling the joystick left and then right. Actually, you can use whatever input you have configured for "UI left" and "UI right", which by default is the same as player 1's left and right, eg. the left and right arrow keys on your keyboard, or left and right on joystick 1. To change these defaults, see [[FAQ:Controls#How do I configure the keys?|How do I configure the keys?]]
 
 ==I get through the copyright and info screens, but the game won't start or work at all.==
 There are three possibilities:
