@@ -297,12 +297,12 @@ $ccccdddd</code>
 |Specify some other vector (bbbb cccc dddd). It is unknown what this is.
 |-
 |$25/$30
-|4
+|4 or 10
 |<code>$25aaaaaa<br/>
 $bbbbbbbb<br/>
 $cccccccc<br/>
 $dddddddd</code>
-|Some sort of display control. Bit 7 of (a) is toggled on each frame. Does this select the page? The other data is completely unknown. It is also strange that MK4 uses $25 and Invasion uses $30, but they both appear to be the same commands.
+|Some sort of display control. Bit 7 of (a) is toggled on each frame. Does this select the page? The other data is completely unknown. It is also strange that MK4 uses $25 and Invasion uses $30, but they both appear to be the same commands. With MK4 the first word is usually $25000000, $25000080, $25008000, or $25800000. The latter two cases expect a total of 10 data words, while the former two expect a total of 4 data words.
 |-
 |$67
 |3
