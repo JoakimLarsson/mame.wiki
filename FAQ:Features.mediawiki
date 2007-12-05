@@ -18,7 +18,7 @@ If you'd like to automatically save the state when exiting MAME, and automatical
 Will automatically save the state of the game when you exit, and will pick up where you left off the next time you run.
 
 ==Can I play two-player games over the Internet?==
-Officially, no. Empirical evidence shows that network play tends to attract the wrong kind of people. Network play is also seen as a novelty feature with no development value, so none of the main developers are not interested in implementing it. 
+Officially, no. Empirical evidence shows that network play tends to attract the wrong kind of people. Network play is also seen as a novelty feature with no development value, so none of the main developers are interested in implementing it. 
 
 Do not ask for such a feature to be implemented, and do not ask us for any support using 3rd party programs. Specifically, do not ask about a well-known but license violating build that starts with a 'K'. That such a build exists and openly flaunts their violation of the MAME license only serves to reinforce the assertion that this feature attracts the wrong crowd.
 
