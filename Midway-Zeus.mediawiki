@@ -55,9 +55,35 @@ When initializing buffers, the depth value is often written as $7FFF.
 !R/W
 !Purpose
 |-
+|$000
+|W
+|Controls solid color when a direct command is written to $060. Used in Invasion's test mode for the solid color monitor screens (and for clearing the screen between test mode screens).
+|-
 |$006
 |W
 |Low 16 bits specify texture mode
+|-
+|$008
+|W
+|Specifies Y (in the upper 16 bits) and X (in the lower 16 bits) of the vertex 1 coordinate when a direct command is written to $060.
+|-
+|$00A
+|W
+|Specifies Y (in the upper 16 bits) and X (in the lower 16 bits) of the vertex 2 coordinate when a direct command is written to $060.
+|-
+|$00C
+|W
+|Specifies Y (in the upper 16 bits) and X (in the lower 16 bits) of the vertex 3 coordinate when a direct command is written to $060.
+|-
+|$00E
+|W
+|Specifies Y (in the upper 16 bits) and X (in the lower 16 bits) of the vertex 4 coordinate when a direct command is written to $060.
+|-
+|$04E
+|W
+|Seems to affect blending. Is generally set to $00FFFFFF. However, during screen fades, the system sets this to $000080 (indicating no fade) and ramps it down to $000000 (at full blackness) just before rendering a quad that overlays the area to fade out. Is it alpha blending or modulation of existing pixels?
+
+Also note that when rendering directly via a write to $060, this is set to $00808080.
 |-
 |$058
 |W
@@ -66,6 +92,10 @@ When initializing buffers, the depth value is often written as $7FFF.
 |$05A
 |W
 |Usually written immediately before writing $058
+|-
+|$060
+|W
+|A value of $00000001 is written here immediately after filling the lower registers with what look like parameters for a quad. Before writing a 1 here, the low 24 bits of the master control at $080 are set to $22FCFF.
 |-
 |$068
 |W
@@ -97,7 +127,7 @@ When initializing buffers, the depth value is often written as $7FFF.
 |-
 |$084
 |W
-|$00000080 = select render page? (generally set when $CC is set to $000000 and clear when $CC is set to $800000)
+|$00000xxx = select framebuffer base offset for rendering? (generally set to $080 when $CC is set to $000000 and set to $000 when $CC is set to $800000)
 |-
 |$0B0
 |R/W
@@ -161,7 +191,7 @@ Examples:
 |-
 |$0CC
 |W
-|Written at startup = $00000000 (display start address? switches to $00800000)
+|Written at startup = $00000000 (display framebuffer start address? toggles between $00000000 and $00800000)
 |-
 |$0CE
 |W
@@ -187,6 +217,7 @@ Examples:
 |$0F6
 |R
 |Status register 2
+:$00009600 = these bits must be set on a read in order to pass Zeus system test
 :$00000010 = tested in tight loop after writing 5A/59/58 until set to 0
 |-
 |$200-$3FF
