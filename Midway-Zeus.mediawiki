@@ -104,7 +104,7 @@ Also note that when rendering directly via a write to $060, this is set to $0080
 |$068
 |W
 |MK4 written at startup: $00030000 = toggled on then off at startup
-|invasn writes via FIFO command $17 (both high and low) and via model command $19. Values seen = $40C41370
+invasn writes via FIFO command $17 (both high and low) and via model command $19. Values seen = $40C41370
 |-
 |$070
 |W
