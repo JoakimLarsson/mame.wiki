@@ -59,6 +59,10 @@ When initializing buffers, the depth value is often written as $7FFF.
 |W
 |Controls solid color when a direct command is written to $060. Used in Invasion's test mode for the solid color monitor screens (and for clearing the screen between test mode screens).
 |-
+|$004
+|W
+|invasn writes via model command $19. Values seen = $00001C00
+|-
 |$006
 |W
 |Low 16 bits specify texture mode
@@ -99,8 +103,8 @@ Also note that when rendering directly via a write to $060, this is set to $0080
 |-
 |$068
 |W
-|Written at startup:
-:$00030000 = toggled on then off at startup
+|MK4 written at startup: $00030000 = toggled on then off at startup
+|invasn writes via FIFO command $17 (both high and low) and via model command $19. Values seen = $40C41370
 |-
 |$070
 |W
@@ -113,6 +117,26 @@ Also note that when rendering directly via a write to $060, this is set to $0080
 |$074
 |W
 |Seems to specify the Z coordinate of a model (written as 16-bit from FIFO command $17)
+|-
+|$076
+|W
+|invasn writes to this both directly and via FIFO command $18. Values seen = $F8800000
+|-
+|$078
+|W
+|invasn writes to this via FIFO command $18. Values seen = $000000C7
+|-
+|$07A
+|W
+|invasn writes to this via FIFO command $18. Values seen = $00800000
+|-
+|$07C
+|W
+|invasn writes to this via FIFO command $18. Values seen = $FFFFFFE0
+|-
+|$07E
+|W
+|invasn writes to this via FIFO command $18. Values seen = $0000FFFF, $FF80FFFF
 |-
 |$080
 |W
