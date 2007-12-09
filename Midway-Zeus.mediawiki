@@ -358,6 +358,11 @@ It is possible that the commands below are related to the FIFO commands (it woul
 |<code>$0Caaaaaa&nbsp;$bbbbbbbb</code>
 |Set an internal data pointer. This is similar to the $00/$01 FIFO command. Note that for models that require more than 64 8-byte chunks of data, this command can be used to chain to another chunk of data by specifying a=$008000 and b=pointer to the next chunk.
 |-
+|$17
+|1
+|<code>$19aabbbb&nbsp;$00000000</code>
+|Set a 16-bit register value. This is similar to the $17 FIFO command.
+|-
 |$19
 |1
 |<code>$19aa0000&nbsp;$bbbbbbbb</code>
