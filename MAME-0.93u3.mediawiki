@@ -7,9 +7,8 @@ The known contributors for this version are, in alphabetical order:
 
 * [[Corrado Tomaselli]]
 * [[David Haywood]]
-* [[Mame Italia Forum]]
+* [[Mame Italia]]
 * [[Nicola Salmoria]]
-
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
