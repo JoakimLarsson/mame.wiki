@@ -124,11 +124,11 @@ invasn writes via FIFO command $17 (both high and low) and via model command $19
 |-
 |$078
 |W
-|invasn writes to this via FIFO command $18. Values seen = $000000C7
+|invasn writes to this via FIFO command $18. Values seen = $000000C7. Could be the screen X origin in the low 16 bits.
 |-
 |$07A
 |W
-|invasn writes to this via FIFO command $18. Values seen = $00800000
+|invasn writes to this via FIFO command $18. Values seen = $00800000. Could be the screen Y origin in the high 16 bits.
 |-
 |$07C
 |W
