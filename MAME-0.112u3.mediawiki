@@ -13,7 +13,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Derrick Renaud]]
 * [[Dirk Best]]
 * [[JohnBoy]]
-* [[MAME Italia forum]]
+* [[MAME Italia]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
 * [[Pierpaolo Prazzoli]]
@@ -73,7 +73,7 @@ The known contributions for this version are, in the order specified in the what
 ** added write support to X76F041 emulation
 ** many new games partially supported
 
-* [[MAME Italia forum]] connected brightness support on the CPS1 board (not just CPS2) after verifying that the real board does support it. 
+* [[MAME Italia]] connected brightness support on the CPS1 board (not just CPS2) after verifying that the real board does support it. 
 
 * [[Ville Linde]] improved the K001604 tilemap chip emulation.
 
