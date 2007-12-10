@@ -136,7 +136,7 @@ invasn writes via FIFO command $17 (both high and low) and via model command $19
 |-
 |$07E
 |W
-|invasn writes to this via FIFO command $18. Values seen = $0000FFFF, $FF80FFFF
+|This is almost certainly a Z buffer offset. The computed Z value is added to this 16.16 value before doing Z comparisons and other Z buffering. It is necessary to implement this in order for many objects to show in front of their backgrounds.
 |-
 |$080
 |W
