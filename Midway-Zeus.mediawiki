@@ -378,11 +378,13 @@ $rrrrssss&nbsp;$ttuuvvvv<br/>
 $wwwwwwww&nbsp;$xxxxxxxx<br/>
 $yyyyyyyy&nbsp;$zzzzzzzz<br/>
 </code>
-|Specify a quad for rendering. It is unknown what (a) is, but it is sometimes written as $808080, which looks like an RGB scale factor of some sort. (b) is completely unknown. (c,d,g) represents the X,Y,Z of the first vertex, in 1.13.2 format. (Note that 1.13.2 &times; 1.1.14 (matrix value) gives 1.14.16 which can be directly added to the 1.15.16 translation vector.) The texture coordinates of the first vertex are specified by (e,f). This pattern is repeated for the remaining 3 vertices. Vertex 2's X,Y,Z come from (h,i,l), and texture coordinates from (j,k). Vertex 3's X,Y,Z come from (m,n,q) and texture coordinates from (o,p). Vertex 4's X,Y,Z come from (r,s,v) and texture coordinates from (t,u). It is unknown what w, x, y, and z represent.
+|Specify a quad for rendering. It is unknown what (a) is, but it is sometimes written as $808080, which looks like an RGB scale factor of some sort. 
+
+(b) is a texture V offset. In most quads, the smallest V is normalized to 0 and this is an offset. MK4 uses it as a true offset, specifying a base texture address in the $67 command. Invasion uses this as the full offset, using the $13 command which does not specify a base texture address. In this case, assuming the base == 0 seems to work.
+
+(c,d,g) represents the X,Y,Z of the first vertex, in 1.13.2 format. (Note that 1.13.2 &times; 1.1.14 (matrix value) gives 1.14.16 which can be directly added to the 1.15.16 translation vector.) The texture coordinates of the first vertex are specified by (e,f). This pattern is repeated for the remaining 3 vertices. Vertex 2's X,Y,Z come from (h,i,l), and texture coordinates from (j,k). Vertex 3's X,Y,Z come from (m,n,q) and texture coordinates from (o,p). Vertex 4's X,Y,Z come from (r,s,v) and texture coordinates from (t,u). It is unknown what w, x, y, and z represent.
 
 An interesting note here is that this command intersects the FIFO command $25/$30 perfectly. That is, MK4 uses $25 in the FIFO and $25 in the model data. Invasion uses $30 in the FIFO and $30 in the model data. This bolsters the case that the commands are related.
-
-Some information on (b): the top byte indicates something. If it is $23, then the low 16 bits are the low 16 bits of the texture information, overriding what was set previously (at least in the invasn case where $30 is the command byte).
 |}
 
 ==== Textures ====
