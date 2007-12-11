@@ -10,7 +10,7 @@ The known contributors for this version are, in alphabetical order:
 * [[chaneman]]
 * [[Corrado Tomaselli]]
 * [[David Haywood]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Guru]]
 * [[Luca Elia]]
 * [[Nathan Woods]]
