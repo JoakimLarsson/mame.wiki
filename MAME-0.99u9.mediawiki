@@ -8,7 +8,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Aaron Giles]]
 * [[David Haywood]]
 * [[Derrick Renaud]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Nathan Woods]]
 * [[Pierpaolo Prazzoli]]
 * [[R. Belmont]]
