@@ -11,7 +11,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Brian Troha]]
 * [[Corrado Tomaselli]]
 * [[Derrick Renaud]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Hans Andersson]]
 * [[Hau]]
 * [[Kold666]]
