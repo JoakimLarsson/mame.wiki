@@ -8,7 +8,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Aaron Giles]]
 * [[Angelo Salese]]
 * [[David Haywood]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Frank Palazzolo]]
 * [[MASH]]
 * [[Olivier Galibert]]
