@@ -8,7 +8,7 @@ The known contributors for this version are, in alphabetical order:
 * [[686]]
 * [[Aaron Giles]]
 * [[Andrew Gardner]]
-* [[Arzeno Fabrice]]
+* [[Fabrice Arzeno]]
 * [[Atari Ace]]
 * [[Brian Troha]]
 * [[Corrado Tomaselli]]
