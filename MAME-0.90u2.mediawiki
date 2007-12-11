@@ -7,7 +7,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Angelo Salese]]
 * [[Chad Hurwitz]]
 * [[Derrick Renaud]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Hans de Goede]]
 * [[Lawrence Gold]]
 * [[Nathan Woods]]
