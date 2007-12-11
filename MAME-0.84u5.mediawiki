@@ -13,7 +13,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Curt Coder]]
 * [[David Haywood]]
 * [[f205v]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Jarek Burczynski]]
 * [[Lawrence Gold]]
 * [[Mamesick]]
