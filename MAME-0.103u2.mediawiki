@@ -13,7 +13,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Charles MacDonald]]
 * [[David Haywood]]
 * [[El Condor]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Guru]]
 * [[Hans Andersson]]
 * [[NeoSource Forums]]
