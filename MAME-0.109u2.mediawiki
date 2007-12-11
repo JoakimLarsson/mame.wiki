@@ -7,7 +7,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Aaron Giles]]
 * [[Curt Coder]]
 * [[David Haywood]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Jess Askey]]
 * [[Nathan Woods]]
 * [[Roberto Fresca]]
