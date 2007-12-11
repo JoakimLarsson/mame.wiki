@@ -9,7 +9,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Charles MacDonald]]
 * [[Curt Coder]]
 * [[David Haywood]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Nicola Salmoria]]
 * [[Phil Stroffolino]]
 * [[Pierpaolo Prazzoli]]
