@@ -228,9 +228,13 @@ Examples:
 |W
 |Data FIFO (see FIFO commands, below)
 |-
+|$0F0
+|R
+|Current horizontal video beam position; used by invasn for reading the lightgun (low 11 bits)
+|-
 |$0F2
 |R
-|Looped on until it returns a stable value; must change frequently; PRNG? current video line?
+|Current vertical video beam position; used by invasn for reading the lightgun (low 10 bits)
 |-
 |$0F4
 |R
