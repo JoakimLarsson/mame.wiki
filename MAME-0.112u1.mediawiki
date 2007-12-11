@@ -20,7 +20,7 @@ The known contributors for this version are, in alphabetical order:
 * [[cync]]
 * [[Derrick Renaud]]
 * [[Ernesto Corvi]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Gerald Coy]]
 * [[Guru]]
 * [[hoot development team]]
@@ -58,7 +58,7 @@ The known contributions for this version are, in the order specified in the what
 
 * The [[hoot development team]] and [[Ville Linde]] rewrote much of the RF5C400 sound emulator to support looping, stereo panning, and 8-bit sample support.
 
-* [[Fabrice Arenzo]] removed a patch from mjleague now that it is not needed. 
+* [[Fabrice Arzeno]] removed a patch from mjleague now that it is not needed. 
 
 * [[Canim]] fixed bubbletr crosshairs.
 
