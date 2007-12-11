@@ -5,12 +5,12 @@ MAME 0.119u3 was released on 5 October 2007.
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
 
-* [[Fabrice Arzeno]]
 * [[Atari Ace]]
 * [[Chris Hardy]]
 * [[Christophe Jaillet]]
 * [[David Haywood]]
 * [[Ernesto Corvi]]
+* [[Fabrice Arzeno]]
 * [[Luca Elia]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
