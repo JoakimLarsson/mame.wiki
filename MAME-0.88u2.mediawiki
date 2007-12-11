@@ -10,7 +10,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Bryan McPhail]]
 * [[David Haywood]]
 * [[Derrick Renaud]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Frank Palazzolo]]
 * [[Gerald]]
 * [[Nicola Salmoria]]
