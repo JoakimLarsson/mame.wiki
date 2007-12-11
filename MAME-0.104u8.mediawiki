@@ -10,7 +10,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Chris Law]]
 * [[Corrado Tomaselli]]
 * [[David Haywood]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[HIGHWAYMAN]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
