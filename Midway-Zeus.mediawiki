@@ -312,7 +312,11 @@ $iiiijjjj<br/>
 $kkkkkkkk<br/>
 $llllllll<br/>
 $mmmmmmmm</code>
-|Set rotation matrix and translation vector. This command specifies a rotation matrix to be applied to all models rendered, along with a translation vector. The matrix is a set of 9 1.1.14 values packed in an odd order. The top row is (ffff eeee bbbb). The middle row is (hhhh gggg cccc). The bottom row is (jjjj iiii dddd). The translation vector (k l m) is in 1.15.16 format. 
+|Set rotation matrix and translation vector. This command specifies a rotation matrix to be applied to all models rendered, along with a translation vector. The matrix is a set of 9 1.1.14 values packed in an odd order, as follows:<br/>
+<code>( f e b )<br/>
+( h g c )<br/>
+( j i d )<br/></code>
+The translation vector (k l m) is in 1.15.16 format. 
 |-
 |$1C
 |13
@@ -331,7 +335,15 @@ $uuuuuuuu<br/>
 $vvvvvvvv</code>
 |(Note this is the same as the $1C command, but with $7FFF explicitly specified in the low 16 bits.)
 
-An extended form of the basic $1C command, except that two matrices are specified. The first matrix corresponds to the matrix in the original $1C command, but is encoded with the top row as (???? ???? ????), the middle row as (???? ???? ????), and the bottom row as (???? ???? ????). The second matrix is encoded with the top row as (???? ???? ????), the middle row as (???? ???? ????), and the bottom row as (???? ???? ????). The translation vector is placed at the very end, specified by (t u v).
+An extended form of the basic $1C command, except that two matrices are specified. The first matrix corresponds to the matrix in the original $1C command, but is encoded somewhat differently:<br/>
+<code>( g f o )<br/>
+( k m d )<br/>
+( c b e )<br/></code>
+The second matrix is encoded as:<br/>
+<code>( i h j )<br/>
+( q p l )<br/>
+( s r n )<br/></code>
+The translation vector is placed at the very end, specified by (t u v).
 |-
 |$23
 |2
