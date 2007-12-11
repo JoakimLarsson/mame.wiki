@@ -10,7 +10,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Bryan McPhail]]
 * [[Curt Coder]]
 * [[David Haywood]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Luca Elia]]
 * [[Norbert Kehrer]]
 * [[Olivier Galibert]]
