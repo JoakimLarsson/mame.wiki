@@ -61,7 +61,10 @@ When initializing buffers, the depth value is often written as $7FFF.
 |-
 |$004
 |W
-|invasn writes via model command $19. Values seen = $00001C00
+|This is a bitmask controlling some texture behaviors:
+:$000000C0 = scale factor for V coordinates (V is specified as V / (1 << ((reg[4] >> 6) & 3))) 
+:$00000030 = scale factor for U coordinates (U is specified as U / (1 << ((reg[4] >> 4) & 3)))
+invasn writes via model command $19. Values seen = $00001C00
 |-
 |$006
 |W
