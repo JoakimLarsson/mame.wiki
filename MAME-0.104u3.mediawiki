@@ -11,7 +11,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Buddabing]]
 * [[Charles MacDonald]]
 * [[Chris Hardy]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Guru]]
 * [[Luigi30]]
 * [[Nathan Woods]]
