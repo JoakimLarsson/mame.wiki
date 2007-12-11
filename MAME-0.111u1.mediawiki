@@ -12,7 +12,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Buddabing]]
 * [[David Haywood]]
 * [[Ernesto Corvi]]
-* [[Fabrice Arenzo]]
+* [[Fabrice Arzeno]]
 * [[Giuseppe Gorgoglione]]
 * [[Lord Nightmare]]
 * [[Luca Elia]]
