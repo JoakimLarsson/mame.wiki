@@ -6,7 +6,7 @@ MAME 0.121u1 was released on 22 November 2007.
 The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
-* [[Arzeno Fabrice]]
+* [[Fabrice Arzeno]]
 * [[Atari Ace]]
 * [[Brian Troha]]
 * [[Corrado Tomaselli]]
