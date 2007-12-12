@@ -14,6 +14,8 @@ The following is a list of documents describing the internal workings (core) of 
 
 [http://aarongiles.com/?p=149 Save State Fundamentals]
 
+[[Using MAME's tilemap system]]
+
 [[Using the GFX/TileMap viewer (F4)]]
 
 [http://aarongiles.com/?p=182 How To Use the 'New' Renderer]
