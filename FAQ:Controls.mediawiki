@@ -28,9 +28,9 @@ More fancy key combinations can be made.  To map this key OR that key, set one o
 This will also work for joystick and mouse inputs.
 
 ==Why doesn't the Tab key work anymore?==
-Most likely you have re-configured the normal menu key, Tab to something else. To restore the default settings, you'll have to delete the default.cfg file from the cfg/ subdirectory below the main MAME directory.
+Most likely you have re-configured the "UI Configure" key, normally Tab, to something else. To restore the default settings, the quickest way is to delete the default.cfg file from the cfg/ subdirectory below the main MAME directory.  However this will remove any other general input changes, too.
 
-If you have settings you don't want to lose, you can also try to edit default.cfg with any text editor, since the input configuration files are in XML format. Find the line that says <code>&lt;port type="UI_CONFIGURE"&gt;</code> and delete the adjacent <code>&lt;newseq...</code> line, leaving only the <code>&lt;defseg...</code> line within the <code>&lt;port&gt;</code> tag.
+If you have settings you don't want to lose, you can also edit default.cfg with any text editor, since the input configuration files are in XML format. Open the default.cfg file and find the line that says <code>&lt;port type="UI_CONFIGURE"&gt;</code>.  Delete that line and all the lines down to and including the next <code></port></code> line; this should be five lines.  Save the file.
 
 ==How can I change what axes the mouse and joystick control?==
 
