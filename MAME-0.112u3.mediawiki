@@ -13,7 +13,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Derrick Renaud]]
 * [[Dirk Best]]
 * [[JohnBoy]]
-* [[MAME_Italia]]
+* [[MAME Italia]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
 * [[Pierpaolo Prazzoli]]
