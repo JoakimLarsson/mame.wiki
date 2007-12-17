@@ -13,14 +13,13 @@ The known contributors for this version are, in alphabetical order:
 * [[Derrick Renaud]]
 * [[Dirk Best]]
 * [[JohnBoy]]
-* [[MAME Italia]]
+* [[MAME_Italia]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
 * [[Pierpaolo Prazzoli]]
 * [[smf]]
 * [[stephh]]
 * [[Ville Linde]]
-
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
