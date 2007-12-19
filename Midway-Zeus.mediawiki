@@ -454,12 +454,12 @@ Set rotation matrix and translation vector. This command specifies a rotation ma
 |}
 This is an extended form of the command which accepts two matrices. The low 16 bits of the command word are set to $7FFF to indicate that we are using the extended form. The two matrices contain 16-bit values in 1.0.15 format, and are multiplied together (''MATRIXB'' x ''MATRIXA''), taking the top 16 bits to give a 1.1.14 value just like the single matrix form. The translation vector is the same format as the regular form.
 
-===== Command $23 =====
+===== Command $23/$2E =====
 {| border="1"
 ! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
 |- align="center"
 | '''Word 0'''
-| colspan="8"| $23
+| colspan="8"| $23 or $2E
 | colspan="8"| 0
 | colspan="16"| XVECTOR
 |- align="center"
@@ -491,35 +491,39 @@ Specify a vector. It is unknown what the purpose of this vector is, though it is
 |}
 Some sort of control. Bit 7 of ''VALUE1'' is toggled on each frame. Does this select the page? The other data is completely unknown. It is also strange that MK4 uses $25 and Invasion uses $30, but they both appear to be the same commands. With MK4 the first word is usually $25000000, $25000080, $25008000, or $25800000. The latter two cases expect a total of 10 data words, while the former two expect a total of 4 data words.
 
-
+===== Command $2D/$70 =====
 {| border="1"
-|-
-!Command
-!Words
-!Format
-!Description
-|-
-|$23
-|2
-|<code>$23aabbbb<br/>
-$ccccdddd</code>
-|Specify some other vector (bbbb cccc dddd). It is unknown what this is.
-|-
-|$25/$30
-|4 or 10
-|<code>$25aaaaaa<br/>
-$bbbbbbbb<br/>
-$cccccccc<br/>
-$dddddddd</code>
-|
-|-
-|$67
-|3
-|<code>$67aaaaaa<br/>
-$bbbbbbbb<br/>
-$cccccccc</code>
-|Render a model stored in Wave RAM. It is unknown if (a) means anything. (b) is a pointer to the model data, with the length of the data in the upper 8 bits and the row/column in the lower 24 bits. (c) specifies information about the texture. The address of the texture in Wave RAM seems to come from bits 0-15 and bits 26-31. The texture mode comes from bits 16-25 and controls information such as the texture width and format. Model data is stored in Wave RAM as another sequence of command words that is similar but not identical to the FIFO commands.
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $2D or $70
+| colspan="24"| ''UNKNOWN''
 |}
+This command is rarely used and its purpose is unknown.
+
+===== Command $67 =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $25 or $30
+| colspan="8" | 0
+| colspan="16"| ''UNKNOWN''
+|- align="center"
+| '''Word 1'''
+| x||x
+| colspan="6"| ''MLENGTH''
+| x
+| colspan="11"| ''MROW''
+| x||x||x
+| colspan="9"| ''MCOLUMN''
+|- align="center"
+| '''Word 2'''
+| colspan="6"| ''TEXOFFSHI''
+| colspan="10"| ''TEXMODE''
+| colspan="16"| ''TEXOFFSLO''
+|}
+Render a model stored in Wave RAM. ''UNKNOWN'' may or may not mean anything. The second word specifies a pointer to model data in wave RAM, using the block form. The texture data is specified in the second word. ''TEXMODE'' describes a texture mode, including information on the texture data width and format. ''TEXOFFSHI'' combines with ''TEXOFFSLO'' to produce the texture row for rendering.
 
 ==== Model Commands ====
 Model commands are stored as a stream of data in Wave RAM. A pointer to the model is specified either through FIFO command $67 or by writing command $00008000 and specifying the pointer to the model data there. The pointer to model data contains a 6-bit length in bits 24-29 and a row/column pointer in bits 0-23. The 6-bit length is the length of the model data in 8 byte chunks, minus 1. Thus, a length of $3F references 64 8-byte chunks.
