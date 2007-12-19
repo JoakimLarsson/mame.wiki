@@ -25,18 +25,28 @@ Direct access to Wave RAM from the CPU is done in 8 byte (64-bit) chunks. This i
 Wave RAM appears to be addressed in several different ways. The most common format for referencing a Wave RAM address is to use a special length/row/column format as follows:
 {| border="1"
 ! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
-|- align="center" 
-| ||?||?||L||L||L||L||L||L||x||R||R||R||R||R||R||R||R||R||R||R||x||x||x||C||C||C||C||C||C||C||C||C
+|- align="center"
+|
+| 0||0
+| colspan="6"| ''LENGTH''
+| x
+| colspan="11"| ''ROW''
+| x||x||x
+| colspan="9"| ''COLUMN''
 |}
-I will call this form "block form", since it is used to reference not only an address but a block of data up to 512 bytes long. I also call it "block form" because everything is specified in terms of 8-byte "blocks". The actual byte address into Wave RAM is given by (8 * (C + (R * 512))). The length 'L' specifies a length of 1-64 blocks (0 means 1 block, 63 means 64 blocks).
+I will call this form "block form", since it is used to reference not only an address but a block of data up to 512 bytes long. I also call it "block form" because everything is specified in terms of 8-byte "blocks". The actual byte address into Wave RAM is given by (8 * (''COLUMN'' + (''ROW'' * 512))). The length ''LENGTH'' specifies a length of 1-64 blocks (0 means 1 block, 63 means 64 blocks).
 
 When accessing Wave RAM via the direct RAM access registers, a similar form is used but without the length:
 {| border="1"
 ! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
 |- align="center"
-| ||x||x||x||x||x||R||R||R||R||R||R||R||R||R||R||R||x||x||x||x||x||x||x||C||C||C||C||C||C||C||C||C
+| 
+| x||x||x||x||x
+| colspan="11"| ''ROW''
+| x||x||x||x||x||x||x
+| colspan="9"| ''COLUMN''
 |}
-I will call this form "expanded form", since the R and C parts are expanded out to 16 bits each. Again, the R and C values reference 8-byte blocks of data, so the byte address is given by (8 * (C + (R * 512))). Data is written/read via two 32-bit registers $0B0 and $0B2. The address of direct accesses is controlled by register $0B4 and is in the expanded form described here. Writing modes are controlled by register $0B6.
+I will call this form "expanded form", since the ''ROW'' and ''COLUMN'' parts are expanded out to 16 bits each. Again, the ''ROW'' and ''COLUMN'' values reference 8-byte blocks of data, so the byte address is given by (8 * (''COLUMN'' + (''ROW'' * 512))). Data is written/read via two 32-bit registers $0B0 and $0B2. The address of direct accesses is controlled by register $0B4 and is in the expanded form described here. Writing modes are controlled by register $0B6.
 
 The frame buffer consists of 15-bit RGB pixels. It appears that the frame buffer and depth buffer are interleaved at two-pixel intervals. If Pn represents a pixel value, and Zn represents a depth value, it is ordered as:
 
@@ -265,44 +275,90 @@ FIFO commands are a stream of 32-bit data. The top 8 bits (or is it 7 bits?) of 
 
 Several FIFO commands appear to be able to write back to registers. Most registers are written either directly (via accessing memory $880000-$8803FF) or indirectly (via FIFO commands), but a few are accessed in both ways, and match up reasonably well. From what I can tell, only the low 64 registers (from $000-$07F) can be written via the FIFO. This makes sense as the registers higher up are less frequently accessed and appear to be primarily for control.
 
+===== Command $00 =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $00
+| colspan="24"| ''WHICHPTR''
+|- align="center"
+| '''Word 1'''
+| x||x
+| colspan="6"| ''LENGTH''
+| x
+| colspan="11"| ''ROW''
+| x||x||x
+| colspan="9"| ''COLUMN''
+|}
+
+Set an internal data pointer. The low part of the first word (''WHICHPTR'') specifies which internal pointer to set and probably some mode bits. It is not known if these pointers are associated with registers or if they are only accessible internally. The second word specifies the actual pointer, in block form, providing an explicit ''LENGTH'' of 1-64 blocks, and separate ''ROW'' and ''COLUMN'' addresses.
+
+Some known values ''WHICHPTR'':
+:$008000: set pointer to model data to render
+:$018000: set pointer to model data to render (does the top byte matter?)
+:$00C040: set pointer to palette to use for texture lookups
+
+And some unknown values:
+:$004040: set via FIFO command in mk4 (len=02)
+:$02C0F0: set in model data in mk4 (len=0F)
+:$03C0F0: set via FIFO command in mk4 (len=00)
+:$02C0E7: set via FIFO command in mk4 (len=08)
+:$04C09C: set via FIFO command in mk4 (len=08)
+:$05C0A5: set via FIFO command in mk4 (len=21)
+:$80C0A5: set via FIFO command in mk4 (len=3F)
+:$81C0A5: set via FIFO command in mk4 (len=35)
+:$82C0A5: set via FIFO command in mk4 (len=41)
+
+:$00C0F0: set via FIFO command in invasn (len=0F)
+:$00C0B0: set via FIFO command in invasn (len=3F) -- seems to be the same as C0A5
+:$05C0B0: set via FIFO command in invasn (len=21)
+:$00C09C: set via FIFO command in invasn (len=06)
+:$00C0A3: set via FIFO command in invasn (len=0A)
+
+===== Command $13 =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $13
+| colspan="24"| 0
+|}
+Render a model which has been previously configured by the internal data pointers. Invasion uses this; MK4 does not appear to do it this way. It is unknown if anything other than 0 is valid in the low 24 bits of the command word.
+
+===== Command $17 =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $17
+| ?
+| colspan="7"| ''REGNUM''
+| colspan="16"| ''REGDATA''
+|}
+Write a 16-bit value to a register. The register index ''REGNUM'' is specified in bits 16-22, allowing for references to registers $000-$07F. Odd register numbers write to the top 16 bits. Even register numbers write to the low 16 bits. (Does this make sense for registers $070,$072,$074 which write X,Y,Z coordinates for the rain effect in MK4?) The data to be written is specified in the low 16 bits ''REGDATA''.
+
+===== Command $18 =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $17
+| ?
+| colspan="7"| ''REGNUM''
+| colspan="16"| 0
+|- align="center"
+| '''Word 1'''
+| colspan="32"| ''REGDATA''
+|}
+Write a 32-bit value to a register. The register index ''REGNUM'' specified in bits 16-22, allowing for references to registers $000-$07F. It is unknown if anything other than 0 means anything in the low half of the first word. The second word contains the 32-bit ''REGDATA'' value to write. 
+
 {| border="1"
 |-
 !Command
 !Words
 !Format
 !Description
-|-
-|$00/$01
-|2
-|<code>$00aaaaaa<br/>
-$bbbbbbbb</code>
-|Set an internal data pointer. The low 24 bits (a) of the first word specify which internal pointer to set and probably some mode bits. It is not known if these pointers are associated with registers or if they are only accessible internally. The second word (b) specifies the actual pointer, in block form. The top 8 bits of the pointer value is the length of the data referenced (minus one). The low 24 bits of the pointer value are the row/column addresses (12 bits each).
-
-Some known values of 'a' for pointers:
-:$008000: set pointer to model data to render
-:$00C040: set pointer to palette to use for texture lookups
-:$00C0B0: set pointer to texture to use for rendering (I think this is wrong)
-:$02C0E7: (unknown)
-:$03C0F0: (unknown)
-:$04C09C: (unknown)
-:$05C0A5: (unknown)
-:$80C0A5: (unknown -- same as $05C0A5?)
-|-
-|$13
-|1
-|<code>$13aaaaaa</code>
-|Render a model which has been previously configured by the internal data pointers. Invasion uses this; MK4 does not appear to do it this way. It is unknown if the data in (a) represents anything useful.
-|-
-|$17
-|1
-|<code>$17aabbbb</code>
-|Write a 16-bit value to a register. The register index (a) is specified in bits 16-22, allowing for references to registers $000-$07F. Odd register numbers write to the top 16 bits. Even register numbers write to the low 16 bits. (Does this make sense for registers $070,$072,$074 which write X,Y,Z coordinates for the rain effect in MK4?) The data to be written is specified in the low 16 bits (b).
-|-
-|$18
-|2
-|<code>$18aabbbb<br/>
-$cccccccc</code>
-|Write a 32-bit value to a register. The register index is (a) specified in bits 16-22, allowing for references to registers $000-$07F. It is unknown if the low bits (b) mean anything. The second word (c) contains the 32-bit value to write. 
 |-
 |$1A
 |1
