@@ -343,7 +343,7 @@ Write a 16-bit value to a register. The register index ''REGNUM'' is specified i
 ! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
 |- align="center"
 | '''Word 0'''
-| colspan="8"| $17
+| colspan="8"| $18
 | ?
 | colspan="7"| ''REGNUM''
 | colspan="16"| 0
@@ -353,60 +353,151 @@ Write a 16-bit value to a register. The register index ''REGNUM'' is specified i
 |}
 Write a 32-bit value to a register. The register index ''REGNUM'' specified in bits 16-22, allowing for references to registers $000-$07F. It is unknown if anything other than 0 means anything in the low half of the first word. The second word contains the 32-bit ''REGDATA'' value to write. 
 
+===== Command $1A =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $1A
+| colspan="24"| 0
+|}
+Synchronize the pipeline, or something. These are scattered throughout the data.
+
+===== Command $1C =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $1C
+| colspan="8"| 0
+| colspan="16"| ''MATRIX[0,2]''
+|- align="center"
+| '''Word 1'''
+| colspan="16"| ''MATRIX[1,2]''
+| colspan="16"| ''MATRIX[2,2]''
+|- align="center"
+| '''Word 2'''
+| colspan="16"| ''MATRIX[0,1]''
+| colspan="16"| ''MATRIX[0,0]''
+|- align="center"
+| '''Word 3'''
+| colspan="16"| ''MATRIX[1,1]''
+| colspan="16"| ''MATRIX[1,0]''
+|- align="center"
+| '''Word 4'''
+| colspan="16"| ''MATRIX[2,1]''
+| colspan="16"| ''MATRIX[2,0]''
+|- align="center"
+| '''Word 5'''
+| colspan="32"| ''XOFFSET''
+|- align="center"
+| '''Word 6'''
+| colspan="32"| ''YOFFSET''
+|- align="center"
+| '''Word 7'''
+| colspan="32"| ''ZOFFSET''
+|}
+Set rotation matrix and translation vector. This command specifies a rotation matrix to be applied to all models rendered, along with a translation vector. The 3x3 ''MATRIX'' is a set of 16-bit 1.1.14 values packed two to a word. The translation vector (''XOFFSET'',''YOFFSET'',''ZOFFSET'') is specified as a set of 32-bit values in 1.15.16 format. 
+
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $1C
+| colspan="8"| 0
+| colspan="16"| $7FFF
+|- align="center"
+| '''Word 1'''
+| colspan="16"| ''MATRIXA[1,0]''
+| colspan="16"| ''MATRIXA[0,0]''
+|- align="center"
+| '''Word 2'''
+| colspan="16"| ''MATRIXA[1,1]''
+| colspan="16"| ''MATRIXA[0,1]''
+|- align="center"
+| '''Word 3'''
+| colspan="16"| ''MATRIXA[1,2]''
+| colspan="16"| ''MATRIXA[0,2]''
+|- align="center"
+| '''Word 4'''
+| colspan="16"| ''MATRIXB[0,1]''
+| colspan="16"| ''MATRIXB[0,0]''
+|- align="center"
+| '''Word 5'''
+| colspan="16"| ''MATRIXB[0,2]''
+| colspan="16"| ''MATRIXA[2,0]''
+|- align="center"
+| '''Word 6'''
+| colspan="16"| ''MATRIXB[1,2]''
+| colspan="16"| ''MATRIXA[2,1]''
+|- align="center"
+| '''Word 7'''
+| colspan="16"| ''MATRIXB[2,2]''
+| colspan="16"| ''MATRIXA[2,2]''
+|- align="center"
+| '''Word 8'''
+| colspan="16"| ''MATRIXB[1,1]''
+| colspan="16"| ''MATRIXB[1,0]''
+|- align="center"
+| '''Word 9'''
+| colspan="16"| ''MATRIXB[2,1]''
+| colspan="16"| ''MATRIXB[2,0]''
+|- align="center"
+| '''Word 10'''
+| colspan="32"| ''XOFFSET''
+|- align="center"
+| '''Word 11'''
+| colspan="32"| ''YOFFSET''
+|- align="center"
+| '''Word 12'''
+| colspan="32"| ''ZOFFSET''
+|}
+This is an extended form of the command which accepts two matrices. The low 16 bits of the command word are set to $7FFF to indicate that we are using the extended form. The two matrices contain 16-bit values in 1.0.15 format, and are multiplied together (''MATRIXB'' x ''MATRIXA''), taking the top 16 bits to give a 1.1.14 value just like the single matrix form. The translation vector is the same format as the regular form.
+
+===== Command $23 =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $23
+| colspan="8"| 0
+| colspan="16"| XVECTOR
+|- align="center"
+| '''Word 1'''
+| colspan="16"| YVECTOR
+| colspan="16"| ZVECTOR
+|}
+Specify a vector. It is unknown what the purpose of this vector is, though it is possible that it is a point light source.
+
+===== Command $25/$30 =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $25 or $30
+| colspan="24"| ''VALUE1''
+|- align="center"
+| '''Word 1'''
+| colspan="16"| ''VALUE2''
+| colspan="16"| ''VALUE3''
+|- align="center"
+| '''Word 2'''
+| colspan="16"| ''VALUE4''
+| colspan="16"| ''VALUE5''
+|- align="center"
+| '''Word 3'''
+| colspan="16"| ''VALUE6''
+| colspan="16"| ''VALUE7''
+|}
+Some sort of control. Bit 7 of ''VALUE1'' is toggled on each frame. Does this select the page? The other data is completely unknown. It is also strange that MK4 uses $25 and Invasion uses $30, but they both appear to be the same commands. With MK4 the first word is usually $25000000, $25000080, $25008000, or $25800000. The latter two cases expect a total of 10 data words, while the former two expect a total of 4 data words.
+
+
 {| border="1"
 |-
 !Command
 !Words
 !Format
 !Description
-|-
-|$1A
-|1
-|<code>$1A000000</code>
-|Synchronize the pipeline, or something. These are scattered throughout the data.
-|-
-|$1C
-|8
-|<code>$1Caabbbb<br/>
-$ccccdddd<br/>
-$eeeeffff<br/>
-$gggghhhh<br/>
-$iiiijjjj<br/>
-$kkkkkkkk<br/>
-$llllllll<br/>
-$mmmmmmmm</code>
-|Set rotation matrix and translation vector. This command specifies a rotation matrix to be applied to all models rendered, along with a translation vector. The matrix is a set of 9 1.1.14 values packed in an odd order, as follows:<br/>
-<code>( f e b )<br/>
-( h g c )<br/>
-( j i d )<br/></code>
-The translation vector (k l m) is in 1.15.16 format. 
-|-
-|$1C
-|13
-|<code>$1Caa7FFF<br/>
-$bbbbcccc<br/>
-$ddddeeee<br/>
-$ffffgggg<br/>
-$hhhhiiii<br/>
-$jjjjkkkk<br/>
-$llllmmmm<br/>
-$nnnnoooo<br/>
-$ppppqqqq<br/>
-$rrrrssss<br/>
-$tttttttt<br/>
-$uuuuuuuu<br/>
-$vvvvvvvv</code>
-|(Note this is the same as the $1C command, but with $7FFF explicitly specified in the low 16 bits.)
-
-An extended form of the basic $1C command, except that two matrices are specified. The first matrix corresponds to the matrix in the original $1C command, but is encoded somewhat differently:<br/>
-<code>( g f o )<br/>
-( k m d )<br/>
-( c b e )<br/></code>
-The second matrix is encoded as:<br/>
-<code>( i h j )<br/>
-( q p l )<br/>
-( s r n )<br/></code>
-The translation vector is placed at the very end, specified by (t u v).
 |-
 |$23
 |2
@@ -420,7 +511,7 @@ $ccccdddd</code>
 $bbbbbbbb<br/>
 $cccccccc<br/>
 $dddddddd</code>
-|Some sort of display control. Bit 7 of (a) is toggled on each frame. Does this select the page? The other data is completely unknown. It is also strange that MK4 uses $25 and Invasion uses $30, but they both appear to be the same commands. With MK4 the first word is usually $25000000, $25000080, $25008000, or $25800000. The latter two cases expect a total of 10 data words, while the former two expect a total of 4 data words.
+|
 |-
 |$67
 |3
