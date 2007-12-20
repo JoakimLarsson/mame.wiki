@@ -530,53 +530,150 @@ Model commands are stored as a stream of data in Wave RAM. A pointer to the mode
 
 It is possible that the commands below are related to the FIFO commands (it would make sense). However, there is not a perfect overlap and at least one conflict.
 
+===== Model Command $08 =====
 {| border="1"
-|-
-!Command
-!8-Byte Chunks
-!Format
-!Description
-|-
-|$08
-|1
-|<code>$08000000&nbsp;$00000000</code>
-|Indicates end of model data.
-|-
-|$0C
-|1
-|<code>$0Caaaaaa&nbsp;$bbbbbbbb</code>
-|Set an internal data pointer. This is similar to the $00/$01 FIFO command. Note that for models that require more than 64 8-byte chunks of data, this command can be used to chain to another chunk of data by specifying a=$008000 and b=pointer to the next chunk.
-|-
-|$17
-|1
-|<code>$19aabbbb&nbsp;$00000000</code>
-|Set a 16-bit register value. This is similar to the $17 FIFO command.
-|-
-|$19
-|1
-|<code>$19aa0000&nbsp;$bbbbbbbb</code>
-|Set a 32-bit register value. This is similar to the $18 FIFO command.
-|-
-|$25/$30
-|7
-|<code>$30aabbcc&nbsp;$ddeeffff<br/>
-$gggghhhh&nbsp;$iijjkkkk<br/>
-$llllmmmm&nbsp;$nnoopppp<br/>
-$qqqqrrrr&nbsp;$ssttuuuu<br/>
-$vvvvwwww&nbsp;$xxyyzzzz<br/>
-$AAAAAAAA&nbsp;$BBBBBBBB<br/>
-$CCCCCCCC&nbsp;$DDDDDDDD<br/>
-</code>
-|Specify a quad for rendering. (a b c) is a 1.0.7 unit vector for the polygon normal. Note that in some cases this isn't properly normalized, but I suspect lighting is disabled when this is the case.
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $08
+| colspan="24"| 0
+|- align="center"
+| '''Word 1'''
+| colspan="32"| 0
+|}
+Indicates end of model data.
 
-(d) (e) and (f) control texturing. (d) is usually either $21 or $23; it is unknown what this means. The high bit of (e) is sometimes set to one; its purpose is likewise unknown. The low bit of (e), when set, means that color 0 in the texture data is transparent. The 16 bits in (f) are a texture V offset. In most quads, the smallest V is normalized to 0 and this is an offset. MK4 uses it as a true offset, specifying a base texture address in the $67 command. Invasion uses this as the full offset, using the $13 command which does not specify a base texture address. In this case, assuming the base == 0 seems to work.
+===== Model Command $0C =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $0C
+| colspan="24"| ''WHICHPTR''
+|- align="center"
+| '''Word 1'''
+| x||x
+| colspan="6"| ''LENGTH''
+| x
+| colspan="11"| ''ROW''
+| x||x||x
+| colspan="9"| ''COLUMN''
+|}
+Set an internal data pointer. This is similar to the $00/$01 FIFO command. Note that for models that require more than 64 8-byte chunks of data, this command can be used to chain to another chunk of data by specifying a=$008000 and b=pointer to the next chunk.
 
-(g,h,k) represents the X,Y,Z of the first vertex, in 1.13.2 format. (Note that 1.13.2 &times; 1.1.14 (matrix value) gives 1.14.16 which can be directly added to the 1.15.16 translation vector.) The texture coordinates of the first vertex are specified by (i,j). This pattern is repeated for the remaining 3 vertices. Vertex 2's X,Y,Z come from (l,m,p), and texture coordinates from (n,o). Vertex 3's X,Y,Z come from (q,r,u) and texture coordinates from (s,t). Vertex 4's X,Y,Z come from (v,w,z) and texture coordinates from (x,y). 
+===== Model Command $17 =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $17
+| ?
+| colspan="7"| ''REGNUM''
+| colspan="16"| ''REGDATA''
+|- align="center"
+| '''Word 1'''
+| colspan="32"| 0
+|}
+Set a 16-bit register value. This is similar to the $17 FIFO command.
 
-The final four values (A) (B) (C) and (D) are packed vertex normals for each vertex. Each 32-bit value contains three 10-bit packed values in 1.1.8 format. The top two bits appear to be unused.
+===== Model Command $19 =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $19
+| ?
+| colspan="7"| ''REGNUM''
+| colspan="16"| 0
+|- align="center"
+| '''Word 1'''
+| colspan="32"| ''REGDATA''
+|}
+Set a 32-bit register value. This is similar to the $18 FIFO command.
+
+===== Model Command $25/$30 =====
+{| border="1"
+! Bit||31||30||29||28||27||26||25||24||23||22||21||20||19||18||17||16||15||14||13||12||11||10||09||08||07||06||05||04||03||02||01||00
+|- align="center"
+| '''Word 0'''
+| colspan="8"| $25 or $30
+| colspan="8"| ''ZNORMQ''
+| colspan="8"| ''YNORMQ''
+| colspan="8"| ''XNORMQ''
+|- align="center"
+| '''Word 1'''
+| colspan="16"| ''TEXPARAMS''
+| colspan="16"| ''TEXOFFS''
+|- align="center"
+| '''Word 2'''
+| colspan="16"| ''Y1''
+| colspan="16"| ''X1''
+|- align="center"
+| '''Word 3'''
+| colspan="8"| ''V1''
+| colspan="8"| ''U1''
+| colspan="16"| ''Z1''
+|- align="center"
+| '''Word 4'''
+| colspan="16"| ''Y2''
+| colspan="16"| ''X2''
+|- align="center"
+| '''Word 5'''
+| colspan="8"| ''V2''
+| colspan="8"| ''U2''
+| colspan="16"| ''Z2''
+|- align="center"
+| '''Word 6'''
+| colspan="16"| ''Y3''
+| colspan="16"| ''X3''
+|- align="center"
+| '''Word 7'''
+| colspan="8"| ''V3''
+| colspan="8"| ''U3''
+| colspan="16"| ''Z3''
+|- align="center"
+| '''Word 8'''
+| colspan="16"| ''Y4''
+| colspan="16"| ''X4''
+|- align="center"
+| '''Word 9'''
+| colspan="8"| ''V4''
+| colspan="8"| ''U4''
+| colspan="16"| ''Z4''
+|- align="center"
+| '''Word 10'''
+| colspan="2"| 0
+| colspan="10"| ''ZNORM1''
+| colspan="10"| ''YNORM1''
+| colspan="10"| ''XNORM1''
+|- align="center"
+| '''Word 11'''
+| colspan="2"| 0
+| colspan="10"| ''ZNORM2''
+| colspan="10"| ''YNORM2''
+| colspan="10"| ''XNORM2''
+|- align="center"
+| '''Word 12'''
+| colspan="2"| 0
+| colspan="10"| ''ZNORM3''
+| colspan="10"| ''YNORM3''
+| colspan="10"| ''XNORM3''
+|- align="center"
+| '''Word 13'''
+| colspan="2"| 0
+| colspan="10"| ''ZNORM4''
+| colspan="10"| ''YNORM4''
+| colspan="10"| ''XNORM4''
+|}
+Specify a quad for rendering. ''XNORMQ'', ''YNORMQ'', and ''ZNORMQ'' describe a 1.0.7 unit vector for the polygon normal. Note that in some cases this isn't properly normalized, but I suspect lighting is disabled when this is the case.
+
+''TEXPARAMS'' control texturing. The upper byte is usually either $02, $21, or $23; it is unknown what this means. Bit 7 of ''TEXPARAMS'' is sometimes set to one; its purpose is likewise unknown. Bit 0 of ''TEXPARAMS'', when set, means that color 0 in the texture data is transparent. The 16-bit ''TEXOFFS'' is a texture V offset. In most quads, the smallest V is normalized to 0 and this is an offset. MK4 uses it as a true offset, specifying a base texture address in the $67 command. Invasion uses this as the full offset, using the $13 command which does not specify a base texture address. In this case, assuming the base == 0 seems to work.
+
+(''X1'', ''Y1'', ''Z1'') describe the coordinates of the first vertex, in 1.13.2 format. (Note that 1.13.2 &times; 1.1.14 (matrix value) gives 1.14.16 which can be directly added to the 1.15.16 translation vector.) The texture coordinates of the first vertex are specified by (''U1'', ''V1''). This pattern is repeated for the remaining 3 vertices.
+
+The final four words appear to be packed vertex normals for each vertex. Each 32-bit word contains three 10-bit packed values in 1.1.8 format. The top two bits appear to be unused.
 
 An interesting note here is that this command intersects the FIFO command $25/$30 perfectly. That is, MK4 uses $25 in the FIFO and $25 in the model data. Invasion uses $30 in the FIFO and $30 in the model data. This bolsters the case that the commands are related.
-|}
 
 ==== Textures ====
 Texture references are a little baffling at the moment. It is clear that a texture is specified by the third word in FIFO command $67 (used by MK4), or in part by a write to register $06 (used by Invasion).
