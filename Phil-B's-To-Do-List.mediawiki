@@ -1,5 +1,7 @@
 [[SWP Hardware]]
 
+== Finish Lock-On driver ==
+Soon.
 
 == Add support for Maygay M2 hardware ==
 
@@ -21,9 +23,6 @@ A PIC16C64 appears to handle all I/O.
 * Add support for Cobra II.
 * Improve 6850 ACIA emulation.
 
-
-== Finish Lock-On driver ==
-Eventually.
 
 == Self-reminders ==
 * Use mame_printf_ functions (see mame.h).
