@@ -1,1 +1,1 @@
-* '''Turbo Sub''' is missing the 7 instruction PROMs used by the video processor (AM29116DC). Additionally, there's a PROM on the CPU PCB and 3 PROMs on the video PCB which would be nice to have dumped (zoom tables IIRC).
+* '''Turbo Sub''' is missing the 7 instruction PROMs used by the video processor (AM29116DC).
