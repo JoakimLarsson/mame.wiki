@@ -82,7 +82,51 @@ Set flipping for a tilemap, or for all tilemaps.  ''tmap'' is the tilemap pointe
 
 ===Scrolling===
 
-Sorry, I haven't got to writing this yet.
+Although some games use tilemaps that are the same size as the display area (and therefore fit on the screen neatly), many use tilemaps that are much larger than the screen and scroll them around as necessary.  Lots of games can scroll parts of a tilemap independently, too.  MAME caters for most of the common cases very elegantly.
+
+One thing to note before going further is that MAME considers tilemaps to be circular: if you scroll it so the left edge is off the left edge of the screen, MAME will wrap the right edge of the tilemap around to fill in the space and vice versa (and likewise vertically).  If that isn't the behaviour you want (for example if you want the space to be all transparent), you will need to tell MAME that the tilemap is bigger than it really is when you create it, and write a custom mapper function to make life easier when writing your tile info callback.
+
+Let's start with the simple functions that scroll the whole tilemap.  These functions may be called in the '''VIDEO_START''' handler to set up global scroll offsets, or they may be called in write handlers for control registers that scroll the whole tilemap:
+
+ tilemap_set_scrolldx(''tmap'', ''dx'', ''dx_if_flipped'')
+
+This function scrolls the entire tilemap horizontally, where ''tmap'' is the pointer to the tilemap, ''dx'' is the amount to scroll by when the tilemap is not flipped horizontally, and ''dx_if_flipped'' is the amount to scroll by if the tilemap is flipped horizontally (both in pixels).
+
+Positive ''dx'' moves the tilemap to the right and negative ''dx'' moves the tilemap to the left.  Since ''dx_if_flipped'' applies when the tilemap is flipped horizontally, its behaviour is the inverse: positive values move the tilemap to the left and negative values move the tilemap to the right.  Note that values passed to this function are absolute, in that they are not relative to the current horizontal scroll offset of the tilemap.
+
+ tilemap_set_scrolldy(''tmap'', ''dy'', ''dy_if_flipped'')
+
+This is the equivalent function for scrolling the entire tilemap vertically: ''tmap'' is the pointer to the tilemap, ''dy'' is the amount to scroll by when the tilemap is not flipped vertically, and ''dy_if_flipped'' is the amount to scroll by if the tilemap is flipped vertically (both in pixels).
+
+Positive ''dy'' moves the tilemap down and negative ''dy'' moves the tilemap up.  Since ''dy_if_flipped'' applies when the tilemap is flipped vertically, its behaviour is the inverse: positive values move the tilemap up and negative values move the tilemap down.  Note that values passed to this function are absolute, in that they are not relative to the current vertical scroll offset of the tilemap.
+
+You can also get the current overall scroll offsets for a tilemap:
+
+ tilemap_get_scrolldx(''tmap'')
+ tilemap_get_scrolldy(''tmap'')
+
+These functions return the horizontal and vertical scroll offsets for the tilemap passed in ''tmap'', respectively.  The values returned are appropriate for the current flip state of the tilemap (you can't easily retrieve the values for the opposite flip states).
+
+That's all very well and good if you only want to scroll the whole tilemap at once, which may be all the hardware can do.  But that isn't the always the case: often a machine is capable of independently scrolling parts of the tilemap.  This is often called row/column scroll.  Before you can scroll parts of a tilemap, you need to tell MAME how many independently scrollable rows and/or columns the hardware supports:
+
+ tilemap_set_scroll_rows(''tmap'', ''scroll_rows'')
+ tilemap_set_scroll_cols(''tmap'', ''scroll_cols'')
+
+These functions set the number of independently scrollable rows and columns, respectively, where ''tmap'' is a pointer to the tilemap, ''scroll_rows'' is the number of independently scrollable rows and ''scroll_cols'' is the number of independently scrollable columns.
+
+These functions are usually called in the '''VIDEO_START''' handler, as this is generally a fixed hardware capability.  If you don't call these functions, MAME will assume the tilemap consists of one row and one column: that is, you can only scroll the whole lot at once.
+
+How does MAME know how tall each row is and how wide each column is?  It just divides the height and width by the number of rows and columns, respectively.  If your hardware has uneven or unusual size columns, you'll need to do something fancier.  MAME does a very good job for the common cases.
+
+Now that you've told MAME how many independent rows and columns there are, you can scroll parts of the tilemap.  These functions are usually called from write handlers for the tilemap chip's control registers:
+
+ tilemap_set_scrollx(''tmap'', ''row'', ''value'')
+
+Scrolls one row of the tilemap horizontally, where ''tmap'' is the tilemap pointer, ''row'' is the row number (0 for top row up to ''scroll_rows'' - 1 for bottom row) and ''value'' is the amount to scroll by (in pixels).  Positive ''value'' moves the row to the right, and negative ''value'' moves the row to the left.  Note that ''value'' is absolute (not relative to the current scroll value for the row), and everything is reversed if the tilemap is flipped horizontally.
+
+ tilemap_set_scrolly(''tmap'', ''col'', ''value'')
+
+Scrolls one column of the tilemap vertically, where ''tmap'' is the tilemap pointer, ''col'' is the column number (0 for leftmost column up to ''scroll_cols'' - 1 for rightmost column) and ''value'' is the amount to scroll by (in pixels).  Positive ''value'' moves the column down, and negative ''value'' moves the column up.  Note that ''value'' is absolute (not relative to the current scroll value for the column), and everything is reversed if the tilemap is flipped vertically.
 
 ==When Things Change==
 
