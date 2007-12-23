@@ -122,11 +122,11 @@ Now that you've told MAME how many independent rows and columns there are, you c
 
  tilemap_set_scrollx(''tmap'', ''row'', ''value'')
 
-Scrolls one row of the tilemap horizontally, where ''tmap'' is the tilemap pointer, ''row'' is the row number (0 for top row up to ''scroll_rows'' - 1 for bottom row) and ''value'' is the amount to scroll by (in pixels).  Positive ''value'' moves the row to the right, and negative ''value'' moves the row to the left.  Note that ''value'' is absolute (not relative to the current scroll value for the row), and everything is reversed if the tilemap is flipped horizontally.
+Scrolls one row of the tilemap horizontally, where ''tmap'' is the tilemap pointer, ''row'' is the row number (0 for top row up to ''scroll_rows'' - 1 for bottom row) and ''value'' is the amount to scroll by (in pixels).  Positive ''value'' moves the row to the right, and negative ''value'' moves the row to the left.  Note that ''value'' is absolute (not relative to the current scroll value for the row), and things are reversed if the tilemap is flipped.
 
  tilemap_set_scrolly(''tmap'', ''col'', ''value'')
 
-Scrolls one column of the tilemap vertically, where ''tmap'' is the tilemap pointer, ''col'' is the column number (0 for leftmost column up to ''scroll_cols'' - 1 for rightmost column) and ''value'' is the amount to scroll by (in pixels).  Positive ''value'' moves the column down, and negative ''value'' moves the column up.  Note that ''value'' is absolute (not relative to the current scroll value for the column), and everything is reversed if the tilemap is flipped vertically.
+Scrolls one column of the tilemap vertically, where ''tmap'' is the tilemap pointer, ''col'' is the column number (0 for leftmost column up to ''scroll_cols'' - 1 for rightmost column) and ''value'' is the amount to scroll by (in pixels).  Positive ''value'' moves the column down, and negative ''value'' moves the column up.  Note that ''value'' is absolute (not relative to the current scroll value for the column), and things are reversed if the tilemap is flipped.
 
 ==When Things Change==
 
