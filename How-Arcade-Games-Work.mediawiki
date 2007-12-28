@@ -2,5 +2,5 @@
 None yet. Feel free to add something!
 
 == System-Specific Topics ==
-[[Midway Zeus]]
-[[Midway Zeus 2]]
+* [[Midway Zeus]]
+* [[Midway Zeus 2]]
