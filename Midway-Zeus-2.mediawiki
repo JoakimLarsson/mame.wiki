@@ -373,66 +373,70 @@ Values seen:
 |-
 |}
 
-=== Internal Pointer Registers ===
-(copy/paste from Zeus; needs to be updated)
-
-There appears to be a set of internal registers which hold pointers to data in wave RAM. They don't appear to be directly accessible via the register map, but are written to via special FIFO or model commands. Which pointer register is being accessed is controlled by a parameter ''WHICHPTR''. The value of pointer registers is always a block pointer into wave RAM. Below is a table of the values that have been seen so far, and what they mean:
+=== Sub-Registers ===
+In addition to the direct registers, there is a set of 24-bit "sub-registers" which are written to via direct register $20. When writing here, the sub-register number is specified in the top 8 bits, and the data is provided in the lower 24 bits.
 
 {| border="1"
 |-
-!''WHICHPTR''
+!Address
 !Purpose
 |-
-|$008000
-|pointer to model data to render via FIFO command $13
+|$00
+|Unknown. Always written as $000000, frequently during execution.
 |-
-|$018000
-|pointer to model data to render via FIFO command $13 (does the top byte matter?)
+|$01
+|Unknown. crusnexo writes $0001FF at startup. X min/max clip (in high 12 bits/low 12 bits)?
 |-
-|$00C040
-|pointer to palette to use for texture lookups
+|$02
+|Unknown. crusnexo writes $00018F at startup. Y min/max clip (in high 12 bits/low 12 bits)?
 |-
-|$004040
-|set via FIFO command in mk4 (len=02)
+|$03
+|Unknown. crusnexo writes $000000 at startup.
 |-
-|$02C0F0
-|set in model data in mk4 (len=0F)
+|$04
+|Render base row. crusnexo alternates between $000000 and $000190 each frame. This value is always opposite that written to register $38.
 |-
-|$03C0F0
-|set via FIFO command in mk4 (len=00)
+|$05
+|Texture base address. This is specified as a packed address, with the low 10 bits specifying the column and the upper 14 bits specifying the row.
 |-
-|$02C0E7
-|set via FIFO command in mk4 (len=08)
+|$06
+|Unknown. crusnexo sometimes writes $000000 and sometimes writes $0000B1.
 |-
-|$04C09C
-|set via FIFO command in mk4 (len=08)
+|$07
+|Unknown. crusnexo writes $0000FF at startup.
 |-
-|$05C0A5
-|set via FIFO command in mk4 (len=21)
+|$0C
+|Unknown. crusnexo writes here frequently, specifying values ranging from $000001 to $000141. Alpha blending or fade value?
 |-
-|$80C0A5
-|set via FIFO command in mk4 (len=3F)
+|$0D
+|Unknown. crusnexo writes here frequently, specifying values ranging from $000000 to $0000FF. Alpha blending or fade value?
 |-
-|$81C0A5
-|set via FIFO command in mk4 (len=35)
+|$11
+|Unknown. crusnexo writes $008A53 at startup.
 |-
-|$82C0A5
-|set via FIFO command in mk4 (len=41)
+|$12
+|Unknown. crusnexo writes $006009 at startup.
 |-
-|$00C0F0
-|set via FIFO command in invasn (len=0F)
+|$14
+|Unknown. crusnexo writes here frequently. Values seen:
+:$001000 (crusnexo)
+:$004000 (crusnexo)
+:$004040 (crusnexo)
+:$004062 (crusnexo)
+:$004CA1 (crusnexo)
 |-
-|$00C0B0
-|set via FIFO command in invasn (len=3F) -- seems to be the same as C0A5
+|$15
+|Unknown. crusnexo writes here frequently, specifying either $000000, $0000FF, or $0007FF.
 |-
-|$05C0B0
-|set via FIFO command in invasn (len=21)
+|$40
+|Unknown. crusnexo writes here frequently. Values seen:
+:$000000 (crusnexo)
+:$004000 (crusnexo)
+:$020202 (crusnexo)
+:$020204 (crusnexo)
+:$021E0E (crusnexo)
+:$024004 (crusnexo)
 |-
-|$00C09C
-|set via FIFO command in invasn (len=06)
-|-
-|$00C0A3
-|set via FIFO command in invasn (len=0A)
 |}
 
 === FIFO Commands ===
