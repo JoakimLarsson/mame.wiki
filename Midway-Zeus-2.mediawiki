@@ -45,19 +45,27 @@ Wave RAM is generally addressed in row/column format, in the following format:
 |-
 |$10
 |W
-|Unknown. crusnexo writes $00000601, $00000641, $00000523 at startup, then leaves as $0000062F during gameplay.
+|Unknown. crusnexo writes $00000601, $00000641, $00000523 at startup, then leaves as $0000062F during gameplay. thegrid writes $00000601, $00000623, then leaves as $0000062F during gameplay.
 |-
 |$11
 |W
-|Unknown. crusnexo writes $000007FF at startup.
+|Unknown. crusnexo/thegrid write $000007FF at startup.
 |-
 |$12
 |W
-|Unknown. crusnexo writes $00200100 at startup.
+|Unknown. crusnexo/thegrid write $00200100 at startup.
 |-
 |$13
 |W
-|Unknown. crusnexo writes $00020000, then writes to registers $2F and $11, before writing a $00000028 during startup.
+|Unknown. crusnexo/thegrid write $00020000, then write to registers $2F and $11, before writing a $00000028 during startup.
+|-
+|$18
+|W
+|Unknown. thegrid writes $00000000 at startup.
+|-
+|$19
+|W
+|Unknown. thegrid writes $00000000 at startup.
 |-
 |$20
 |W
@@ -65,88 +73,90 @@ Wave RAM is generally addressed in row/column format, in the following format:
 |-
 |$22
 |W
-|Unknown. crusnexo writes $00BA9807 at startup.
+|Unknown. crusnexo/thegrid write $00BA9807 at startup.
 |-
 |$23
 |W
-|Unknown. crusnexo writes $00654321 at startup.
+|Unknown. crusnexo/thegrid write $00654321 at startup.
 |-
 |$24
 |W
-|Unknown. crusnexo writes $00000601, then a bunch of other registers, before writing $0000000F during startup.
+|Unknown. crusnexo writes $00000601, then a bunch of other registers, before writing $0000000F during startup. thegrid writes $00000601, then a bunch of other registers, before writing $00000001 during startup.
 |-
 |$2A
 |W
-|Unknown. crusnexo writes $00000000 at startup.
+|Unknown. crusnexo/thegrid write $00000000 at startup.
 |-
 |$2B
 |W
-|Unknown. crusnexo writes $00000000 at startup.
+|Unknown. crusnexo/thegrid write $00000000 at startup.
 |-
 |$2C
 |W
-|Unknown. crusnexo writes $00000003 at startup.
+|Unknown. crusnexo/thegrid write $00000003 at startup.
 |-
 |$2D
 |W
-|Unknown. crusnexo writes $00000070 at startup.
+|Unknown. crusnexo/thegrid write $00000070 at startup.
 |-
 |$2F
 |W
-|Unknown. crusnexo writes $0000008C, then writes a bunch of registers, following by writing $0000004C, $0000004C, $0000001C in sequence during startup.
+|Unknown. crusnexo writes $0000008C, then writes a bunch of registers, following by writing $0000004C, $0000004C, $0000001C in sequence during startup. thegrid just writes $0000008C and then $0000001C.
 |-
 |$30
 |W
-|Unknown. crusnexo writes $0000A18F at startup.
+|Unknown. crusnexo/thegrid write $0000A18F at startup.
 |-
 |$31
 |W
-|Unknown. crusnexo writes $000520C4 at startup.
+|Unknown. crusnexo writes $000520C4 at startup. thegrid writes $000523C4 at startup.
 |-
 |$32
 |W
-|Horizontal sync begin (upper 16 bits?). crusnexo writes $002E0015 at startup.
+|Horizontal sync begin (upper 16 bits?). crusnexo writes $002E0015 at startup. thegrid writes $00420015.
 |-
 |$33
 |W
-|Horizontal blank end (upper 16 bits). Horizontal sync end (lower 16 bits?). crusnexo writes $0090004C at startup.
+|Horizontal blank end (upper 16 bits). Horizontal sync end (lower 16 bits?). crusnexo/thegrid write $0090004C at startup.
 |-
 |$34
 |W
-|Horizontal total (upper 16 bits) and horizontal blank begin (lower 16 bits). crusnexo writes $029A0290 at startup.
+|Horizontal total (upper 16 bits) and horizontal blank begin (lower 16 bits). crusnexo/thegrid write $029A0290 at startup.
 |-
 |$35
 |W
-|Vertical sync start (upper 16 bits?) and vertical blank start (lower 16 bits). crusnexo writes $0129018F at startup.
+|Vertical sync start (upper 16 bits?) and vertical blank start (lower 16 bits). crusnexo/thegrid write $0192018F at startup.
 |-
 |$36
 |W
-|Vertical unknown (upper 16 bits?) and vertical sync end (lower 16 bits?). crusnexo writes $01B60195 at startup.
+|Vertical unknown (upper 16 bits?) and vertical sync end (lower 16 bits?). crusnexo/thegrid write $01B60195 at startup.
 |-
 |$37
 |W
-|Vertical total (lower 16 bits). crusnexo writes $000001B6 at startup.
+|Vertical total (lower 16 bits). crusnexo/thegrid write $000001B6 at startup.
 |-
 |$38
 |W
-|Wave RAM address of screen base. crusnexo toggles between $00000000 and $01900000.
+|Wave RAM address of screen base. crusnexo/thegrid toggle between $00000000 and $01900000.
 |-
 |$39
 |W
-|Unknown. crusnexo writes $C0FF3010 at startup.
+|Unknown. crusnexo/thegrid write $C0FF3010 at startup.
 |-
 |$3A
 |W
-|Unknown. crusnexo writes $00000000 at startup.
+|Unknown. crusnexo/thegrid write $00000000 at startup.
 |-
 |$40
 |W
 |Wave RAM bank 0 access control. crusnexo writes $00800000 while setting up for access. It writes $00890000 before performing a write access. It writes $00820000 before performing a read access via a manual latch. It writes $00A20000 before performing a read that doesn't require manual latching. Values seen:
-:$00000000 (crusnexo): reset to this
-:$00510000 (crusnexo)
-:$00800000 (crusnexo): set to this while setting up for direct access
+:$00000000 (crusnexo/thegrid): reset to this
+:$00510000 (crusnexo/thegrid)
+:$005500FF (thegrid)
+:$00800000 (crusnexo/thegrid): set to this while setting up for direct access
+:$00820000 (thegrid): set to this before performing direct reads using the latch
 :$0084003F (crusnexo)
-:$00890000 (crusnexo): set to this before performing direct writes
+:$00890000 (crusnexo/thegrid): set to this before performing direct writes
 :$005500FF (crusnexo)
 :$00A20000 (crusnexo): set to this before performing reads with automatic latching
 :$3855006F (crusnexo)
@@ -154,6 +164,7 @@ Wave RAM is generally addressed in row/column format, in the following format:
 :$38550075 (crusnexo)
 :$38550083 (crusnexo)
 :$38550088 (crusnexo)
+:$38850077 (thegrid)
 :$C085003F (crusnexo)
 |-
 |$41
@@ -162,7 +173,7 @@ Wave RAM is generally addressed in row/column format, in the following format:
 |-
 |$47
 |W
-|Wave RAM bank 0 write control. crusnexo writes $0000000F at startup.
+|Wave RAM bank 0 write control. crusnexo/thegrid write $0000000F at startup.
 |-
 |$48-49
 |R/W
@@ -170,11 +181,11 @@ Wave RAM is generally addressed in row/column format, in the following format:
 |-
 |$4C
 |W
-|Unknown. crusnexo writes $00000000, followed by writes to registers $47 and $4F, followed by $3D530000, $3CC90000, $3CC90000, $3C430000 in sequence, followed by a write to register $4D, followed by $000355E at startup.
+|Unknown. crusnexo/thegrid write $00000000, followed by writes to registers $47 and $4F, followed by $3D530000, $3CC90000, $3CC90000, $3C430000 in sequence, followed by a write to register $4D, followed by $000355E at startup.
 |-
 |$4D
 |W
-|Unknown. crusnexo writes $60990006, then $E0990006 at startup.
+|Unknown. crusnexo/thegrid write $60990006, then $E0990006 at startup.
 |-
 |$4E
 |W
@@ -195,36 +206,41 @@ Based on these sequences, the assumption is that the bits mean:
 :$00000040 = set for autoincrement
 :$FFFF0000 = set to F208 (crusnexo/thegrid) or F20D (thegrid)
 Values seen:
-:$F2080020 (crusnexo): set to this prior to writing address ($41)
+:$F2080020 (crusnexo/thegrid): set to this prior to writing address ($41)
 :$F2080021 (crusnexo): set to this before performing reads with explicit addresses
 :$F2080028 (crusnexo): set to this before performing writes with explicit addresses
-:$F2080030 (crusnexo): set to this after writing address ($41) and mode ($40) but before autoinc accesses
-:$F2080069 (crusnexo): set to this before performing writes with autoincrementing address
+:$F2080030 (crusnexo/thegrid): set to this after writing address ($41) and mode ($40) but before autoinc accesses
+:$F2080061 (thegrid): set to this before performing reads with an autoincrementing address
+:$F2080069 (crusnexo/thegrid): set to this before performing writes with autoincrementing address
 |-
 |$4F
 |W
-|Unknown. crusnexo writes $004F4F00 at startup.
+|Unknown. crusnexo/thegrid write $004F4F00 at startup.
 |-
 |$50
 |W
 |Wave RAM bank 1 access control. Same as register $40, but for Wave RAM bank 1.
 Values seen:
-:$00000000
-:$00510000
-:$00800000
-:$00890000
-:$00A20000
-:$007811FF
-:$0078127F
-:$007812FF
+:$00000000 (crusnexo)
+:$00510000 (crusnexo)
+:$00800000 (crusnexo/thegrid)
+:$00820000 (thegrid)
+:$00890000 (crusnexo/thegrid)
+:$00A20000 (crusnexo)
+:$007811FF (crusnexo)
+:$0078127F (crusnexo)
+:$007812FF (crusnexo)
 :... (inclusive repeating every $80)
-:$007814FF
-:$007818FF
-:$0078197F
-:$007819FF
+:$007814FF (crusnexo)
+:$007818FF (crusnexo)
+:$0078197F (crusnexo)
+:$007819FF (crusnexo)
 :... (inclusive repeating every $80)
-:$00782FFF
-:$007831FF
+:$00782FFF (crusnexo)
+:$007831FF (crusnexo/thegrid)
+:$0079FFFF (thegrid)
+:$008831FF (thegrid)
+:$00E90000 (thegrid)
 |-
 |$51
 |W
@@ -232,7 +248,7 @@ Values seen:
 |-
 |$57
 |W
-|Wave RAM bank 1 write control. Same as register $47, but for Wave RAM bank 1. crusnexo writes $0000003F here.
+|Wave RAM bank 1 write control. Same as register $47, but for Wave RAM bank 1. crusnexo writes $0000003F here. thegrid writes both $00000004 and $00000001 to control which of two individual pixels to write. Is this a write mask of some sort?
 |-
 |$58-5A
 |R/W
@@ -240,98 +256,104 @@ Values seen:
 |-
 |$5C
 |W
-|Unknown. crusnexo writes $00000000, followed by a write to register $5F, followed by $FD530000, $FCC90000, $FCC90000, $FC430000, $00620000, $00620000 in sequence, followed by a write to register $5D, followed by $000355E at startup.
+|Unknown. crusnexo writes $00000000, followed by a write to register $5F, followed by $FD530000, $FCC90000, $FCC90000, $FC430000, $00620000, $00620000 in sequence, followed by a write to register $5D, followed by $000355E at startup. thegrid does the same thing except the final value written is $0062355E.
 |-
 |$5D
 |W
-|Unknown. crusnexo writes $44180006, then $C4180006 at startup.
+|Unknown. crusnexo/thegrid write $44180006, then $C4180006 at startup.
 |-
 |$5E
 |W
 |Wave RAM bank 1 mode control. Same as register $4E, but for Wave RAM bank 1.
 Values seen:
 :$F2080000 (crusnexo)
-:$F2080030 (crusnexo)
-:$F2080068 (crusnexo)
+:$F2080010 (thegrid)
 :$F2080020 (crusnexo)
 :$F2080021 (crusnexo)
 :$F2080028 (crusnexo)
+:$F2080030 (crusnexo)
+:$F2080041 (thegrid)
+:$F2080048 (thegrid)
+:$F208004A (thegrid)
+:$F2080068 (crusnexo)
+:$F20D0000 (thegrid)
+:$F20D004A (thegrid)
 |-
 |$5F
 |W
-|Unknown. crusnexo writes $004F4F4F at startup.
+|Unknown. crusnexo/thegrid write $004F4F4F at startup.
 |-
 |$63
 |W
-|Unknown. crusnexo writes $C47E0000 at startup.
+|Unknown. crusnexo/thegrid write $C47E0000 at startup.
 |-
 |$64
 |W
-|Unknown. crusnexo writes $00000000 at startup.
+|Unknown. crusnexo/thegrid write $00000000 at startup.
 |-
 |$65
 |W
-|Unknown. crusnexo writes $00000000 at startup.
+|Unknown. crusnexo/thegrid write $00000000 at startup.
 |-
 |$66
 |W
-|Unknown. crusnexo writes $0000008E at startup.
+|Unknown. crusnexo writes $0000008E at startup. thegrid writes both $0000008E and $00000085.
 |-
 |$67
 |W
-|Unknown. crusnexo writes $00000000 at startup.
+|Unknown. crusnexo/thegrid write $00000000 at startup.
 |-
 |$68
 |W
-|Unknown. crusnexo writes $0000009D at startup.
+|Unknown. crusnexo/thegrid write $0000009D at startup.
 |-
 |$6A
 |W
-|Unknown. crusnexo writes $43800000 at startup.
+|Unknown. crusnexo writes $43800000 at startup. thegrid writes $43804000 at startup.
 |-
 |$6B
 |W
-|Unknown. crusnexo writes $43480000 at startup.
+|Unknown. crusnexo writes $43480000 at startup. thegrid writes $43488000 at startup.
 |-
 |$6C
 |W
-|Unknown. crusnexo writes $00000009 at startup, later changes to $00000001.
+|Unknown. crusnexo writes $00000009 at startup, later changes to $00000001. thegrid writes $00000009 at startup, later changes to $00000000.
 |-
 |$6F
 |W
-|Unknown. crusnexo writes $00003FC0 at startup.
+|Unknown. crusnexo/thegrid write $00003FC0 at startup.
 |-
 |$76
 |W
-|Unknown. crusnexo writes $44000000 at startup.
+|Unknown. crusnexo/thegrid write $44000000 at startup.
 |-
 |$77
 |W
-|Unknown. crusnexo writes $43C80000 at startup.
+|Unknown. crusnexo/thegrid write $43C80000 at startup.
 |-
 |$78
 |W
-|Unknown. crusnexo writes $00000000 at startup.
+|Unknown. crusnexo/thegrid write $00000000 at startup.
 |-
 |$79
 |W
-|Unknown. crusnexo writes $C47A0000 at startup.
+|Unknown. crusnexo writes $C47A0000 at startup. thegrid writes $C7435000 at startup.
 |-
 |$7A
 |W
-|Unknown. crusnexo writes $000080AA at startup.
+|Unknown. crusnexo/thegrid write $000080AA at startup.
 |-
 |$7C
 |W
-|Unknown. crusnexo writes $003F5F33 at startup.
+|Unknown. crusnexo/thegrid write $003F5F33 at startup.
 |-
 |$7D
 |W
-|Unknown. crusnexo writes $74037808 at startup.
+|Unknown. crusnexo writes $74037808 at startup. thegrid writes $740A7020 at startup.
 |-
 |$7F
 |W
-|Unknown. crusnexo writes $00000060 at startup.
+|Unknown. crusnexo/thegrid write $00000060 at startup.
 |-
 |}
 
