@@ -33,215 +33,88 @@ Wave RAM is generally addressed in row/column format, in the following format:
 
 === Register Map ===
 
-(copy/paste from Zeus; needs to be updated)
-
 {| border="1"
 |-
 !Address
 !R/W
 !Purpose
 |-
-|$000
-|W
-|Controls solid color when a direct command is written to $060. Used in Invasion's test mode for the solid color monitor screens (and for clearing the screen between test mode screens).
-|-
-|$004
-|W
-|This is a bitmask controlling some texture behaviors:
-:$000000C0 = scale factor for V coordinates (V is specified as V / (1 << ((reg[4] >> 6) & 3))) 
-:$00000030 = scale factor for U coordinates (U is specified as U / (1 << ((reg[4] >> 4) & 3)))
-invasn writes via model command $19. Values seen = $00001C00
-|-
-|$006
-|W
-|Low 16 bits specify texture mode
-|-
-|$008
-|W
-|Specifies Y (in the upper 16 bits) and X (in the lower 16 bits) of the vertex 1 coordinate when a direct command is written to $060.
-|-
-|$00A
-|W
-|Specifies Y (in the upper 16 bits) and X (in the lower 16 bits) of the vertex 2 coordinate when a direct command is written to $060.
-|-
-|$00C
-|W
-|Specifies Y (in the upper 16 bits) and X (in the lower 16 bits) of the vertex 3 coordinate when a direct command is written to $060.
-|-
-|$00E
-|W
-|Specifies Y (in the upper 16 bits) and X (in the lower 16 bits) of the vertex 4 coordinate when a direct command is written to $060.
-|-
-|$04E
-|W
-|Seems to affect blending. Is generally set to $00FFFFFF. However, during screen fades, the system sets this to $000080 (indicating no fade) and ramps it down to $000000 (at full blackness) just before rendering a quad that overlays the area to fade out. Is it alpha blending or modulation of existing pixels?
-
-Also note that when rendering directly via a write to $060, this is set to $00808080.
-|-
-|$058
-|W
-|Usually written after $05A; after writing, waits for read from $0F6 to return with bit 4 cleared
-|-
-|$05A
-|W
-|Usually written immediately before writing $058
-|-
-|$060
-|W
-|A value of $00000001 is written here immediately after filling the lower registers with what look like parameters for a quad. Before writing a 1 here, the low 24 bits of the master control at $080 are set to $22FCFF.
-|-
-|$068
-|W
-|MK4 written at startup: $00030000 = toggled on then off at startup
-invasn writes via FIFO command $17 (both high and low) and via model command $19. Values seen = $40C41370
-|-
-|$070
-|W
-|Seems to specify the X coordinate of a model (written as 16-bit from FIFO command $17)
-|-
-|$072
-|W
-|Seems to specify the Y coordinate of a model (written as 16-bit from FIFO command $17)
-|-
-|$074
-|W
-|Seems to specify the Z coordinate of a model (written as 16-bit from FIFO command $17)
-|-
-|$076
-|W
-|invasn writes to this both directly and via FIFO command $18. Values seen = $F8800000
-|-
-|$078
-|W
-|invasn writes to this via FIFO command $18. Values seen = $000000C7. Could be the screen X origin in the low 16 bits.
-|-
-|$07A
-|W
-|invasn writes to this via FIFO command $18. Values seen = $00800000. Could be the screen Y origin in the high 16 bits.
-|-
-|$07C
-|W
-|invasn writes to this via FIFO command $18. Values seen = $FFFFFFE0
-|-
-|$07E
-|W
-|This is almost certainly a Z buffer offset. The computed Z value is added to this 16.16 value before doing Z comparisons and other Z buffering. It is necessary to implement this in order for many objects to show in front of their backgrounds.
-|-
-|$080
-|W
-|Master control; configures some core chip behavior:
-:$40000000 = set along with $02000000 when enabling FIFO empty interrupt
-:$02000000 = enable internal data FIFO empty interrupt
-:$01000000 = cleared along with $02000000 when disabling FIFO empty interrupt
-:$00020000 = 16-bit (0) or 32-bit (1) mode
-:$00000080 = set just before writing direct command to $60
-:$00000040 = set just before writing direct command to $60
-:$00000008 = cleared just before writing to offsets $200-$3FF
-|-
-|$084
-|W
-|$00000xxx = select framebuffer base offset for rendering? (generally set to $080 when $CC is set to $000000 and set to $000 when $CC is set to $800000)
-|-
-|$0B0
-|R/W
-|Data port for direct RAM access
-|-
-|$0B2
-|R/W
-|Data port for direct RAM access
-|-
-|$0B4
-|W
-|Address for direct RAM access in expanded form
-|-
-|$0B6
-|W
-|Direct RAM access control
-:$80000000 = enable writes to wave RAM 0
-:$40000000 = enable writes to wave RAM 1
-:$02000000 = perform access on write to B0(0) or B2(1) ?????
-:$00800000 = enable writes from [$B2] to depth buffer
-:$00400000 = enable writes from [$B0] to depth buffer
-:$00200000 = enable writes from [$B2] to RAM buffer
-:$00100000 = enable writes from [$B0] to RAM buffer
-:$00020000 = auto increment the address
-:$00010000 = perform a read when the address is written
-:$00000001 = enable direct RAM access
-
-Examples:
-:$80A00000 when writing a single pixel (address written each time)
-:$80A20001 when writing the right pixel of a pair (autoinc assumed)
-:$80F60001 when writing the middle pairs of pixels (autoinc assumed)
-:$80520001 when writing the left pixel of a pair (autoinc assumed)
-:$82F00001 when testing wave RAM page 1 (address written each pair)
-:$42F00001 when testing wave RAM page 0 (address written each pair)
-:$82F60001 when uploading to wave RAM page 1 (autoinc assumed)
-:$42F60001 when uploading to wave RAM page 0 (autoinc assumed)
-|-
-|$0C0
-|W
-|Written at startup = $801F2500
-|-
-|$0C2
-|W
-|Written at startup = $0015E591
-|-
-|$0C4
-|W
-|Written at startup = $000C0042 (HSYNC start/HSYNC end?)
-|-
-|$0C6
-|W
-|Written at startup = $0211007F (HTOTAL/HBLANK end?)
-|-
-|$0C8
-|W
-|Written at startup = $010300FF (VSYNC start/VBLANK start?)
-|-
-|$0CA
-|W
-|Written at startup = $01160107 (VTOTAL/VSYNC end?)
-|-
-|$0CC
-|W
-|Written at startup = $00000000 (display framebuffer start address? toggles between $00000000 and $00800000)
-|-
-|$0CE
-|W
-|Written at startup = $00C87620
-|-
-|$0E0
+|$08
 |W
 |Data FIFO (see FIFO commands, below)
 |-
-|$0F0
-|R
-|Current horizontal video beam position; used by invasn for reading the lightgun (low 11 bits)
-|-
-|$0F2
-|R
-|Current vertical video beam position; used by invasn for reading the lightgun (low 10 bits)
-|-
-|$0F4
-|R
-|Status register
-:$00000800 = VBLANK? code waits for it to clear to 0 and then reset to 1
-:$00000140 = tested together in tight loop until both are 0
-:$00000008 = internal data FIFO full
-:$00000004 = tested in tight loop along with $00000002 until at least one is set
-:$00000002 = tested in tight loop after handling FIFO interrupt until set
-|-
-|$0F6
-|R
-|Status register 2
-:$00009600 = these bits must be set on a read in order to pass Zeus system test
-:$00000010 = tested in tight loop after writing 5A/59/58 until set to 0
-|-
-|$200-$3FF
+|$10
 |W
-|Unknown, but written in a loop with master control bit $00000008 cleared
-Possible fast buffer clear? One set of writes stores $7F7F to all entries.
-A second set writes $E00,$25,$E01,$25,...,$E7F,$25. A third set writes $52,$A0000000,...
+|Unknown. crusnexo writes $00000601, $00000641, $00000523 at startup, then leaves as $0000062F during gameplay.
+|-
+|$11
+|W
+|Unknown. crusnexo writes $000007FF at startup.
+|-
+|$12
+|W
+|Unknown. crusnexo writes $00200100 at startup.
+|-
+|$13
+|W
+|Unknown. crusnexo writes $00020000, then writes to registers $2F and $11, before writing a $00000028 during startup.
+|-
+|$20
+|W
+|Write to a 24-bit sub-register. See the Sub-Registers section below for details. The sub-register number is specified in the upper 8 bits, and the data lives in the lower 24 bits.
+|-
+|$22
+|W
+|Unknown. crusnexo writes $00BA9807 at startup.
+|-
+|$23
+|W
+|Unknown. crusnexo writes $00654321 at startup.
+|-
+|$24
+|W
+|Unknown. crusnexo writes $00000601, then a bunch of other registers, before writing $0000000F during startup.
+|-
+|$2A
+|W
+|Unknown. crusnexo writes $00000000 at startup.
+|-
+|$2B
+|W
+|Unknown. crusnexo writes $00000000 at startup.
+|-
+|$2C
+|W
+|Unknown. crusnexo writes $00000003 at startup.
+|-
+|$2D
+|W
+|Unknown. crusnexo writes $00000070 at startup.
+|-
+|$2F
+|W
+|Unknown. crusnexo writes $0000008C, then writes a bunch of registers, following by writing $0000004C, $0000004C, $0000001C in sequence during startup.
+|-
+|$30
+|W
+|Unknown. crusnexo writes $0000A18F at startup.
+|-
+|$31
+|W
+|Unknown. crusnexo writes $000520C4 at startup.
+|-
+|$32
+|W
+|Horizontal sync begin (upper 16 bits?). crusnexo writes $002E0015 at startup.
+|-
+|$33
+|W
+|Horizontal blank end (upper 16 bits). Horizontal sync end (lower 16 bits?). crusnexo writes $0090004C at startup.
+|-
+|$34
+|W
+|Horizontal total (upper 16 bits) and horizontal blank begin (lower 16 bits). crusnexo writes $029A0290 at startup.
+|-
 |}
 
 === Internal Pointer Registers ===
