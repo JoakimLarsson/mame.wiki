@@ -115,6 +115,76 @@ Wave RAM is generally addressed in row/column format, in the following format:
 |W
 |Horizontal total (upper 16 bits) and horizontal blank begin (lower 16 bits). crusnexo writes $029A0290 at startup.
 |-
+|$35
+|W
+|Vertical sync start (upper 16 bits?) and vertical blank start (lower 16 bits). crusnexo writes $0129018F at startup.
+|-
+|$36
+|W
+|Vertical unknown (upper 16 bits?) and vertical sync end (lower 16 bits?). crusnexo writes $01B60195 at startup.
+|-
+|$37
+|W
+|Vertical total (lower 16 bits). crusnexo writes $000001B6 at startup.
+|-
+|$38
+|W
+|Wave RAM row of screen base. crusnexo toggles between $00000000 and $00000190.
+|-
+|$39
+|W
+|Unknown. crusnexo writes $C0FF3010 at startup.
+|-
+|$3A
+|W
+|Unknown. crusnexo writes $00000000 at startup.
+|-
+|$40
+|W
+|Wave RAM bank 0 access control. crusnexo writes $00800000 while setting up for access. It writes $00890000 before performing a write access. It writes $00820000 before performing a read access via a manual latch. It writes $00A20000 before performing a read that doesn't require manual latching.
+|-
+|$41
+|W
+|Wave RAM bank 0 access address and manual latch. Normally, this is the address used for direct accesses to Wave RAM. In some cases (when register $40 is set to $00820000), a write here does not alter the address (the value written is ignored), but rather triggers a read from Wave RAM into the transfer registers at the previously programmed address. When register $40 is set to $00A20000, a write here causes an immediate transfer from Wave RAM into the transfer registers.
+|-
+|$47
+|W
+|Wave RAM bank 0 write control. crusnexo writes $0000000F at startup.
+|-
+|$48-49
+|R/W
+|Wave RAM bank 0 transfer latches. Data that is read from Wave RAM due to an access to register $41 appears here. Data is also written here prior to being pushed out to Wave RAM. Depending on the value of register $4E, writes to this register may actually trigger a flush from the transfer registers to Wave RAM.
+|-
+|$4C
+|W
+|Unknown. crusnexo writes $00000000, followed by writes to registers $47 and $4F, followed by $3D530000, $3CC90000, $3CC90000, $3C430000 in sequence, followed by a write to register $4D, followed by $000355E at startup.
+|-
+|$4D
+|W
+|Unknown. crusnexo writes $60990006, then $E0990006 at startup.
+|-
+|$4E
+|W
+|Wave RAM bank 0 mode control. 
+
+When performing a write with autoincrement, crusnexo writes $F2080020 at the start, then the address to register $41, then the mode to register $40, then $F2080030, then $F2080069, then does the writes to $48,$49. When finished, it resets the state to $F2080020.
+
+Prior to performing writes with explicit address sets before each one, this register is set to $F2080028. Writes are done to $49 then $48.
+
+When performing a read with autoincrement, it writes $F2080020 at the start, then the address to register $41, then the mode to register $40, then $F2080030, then $F2080061, then does the reads by doing a dummy write to $41 followed by reads from $48,$49. When finished, it resets the state to $F2080020.
+
+Prior to performing reads with explicit address sets before each one, this register is set to $F2080021. Reads are done from $48 then $49.
+
+Based on these sequences, the assumption is that the bits mean:
+:$00000003 = mask to select which transfer register, when accessed, triggers (in the write case) a flush from transfer registers to Wave RAM and also which transfer register triggers then autoincrement behavior
+:$00000008 = set for writes, clear for reads
+:$00000010 = set to latch the address from $41 to internal address lines
+:$00000040 = set for autoincrement
+|-
+|$4F
+|W
+|Unknown. crusnexo writes $004F4F00 at startup.
+|-
 |}
 
 === Internal Pointer Registers ===
