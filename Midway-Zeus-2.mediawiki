@@ -39,6 +39,18 @@ Wave RAM is generally addressed in row/column format, in the following format:
 !R/W
 !Purpose
 |-
+|$00
+|R
+|Status register. Bit $00000020 is looped on until set.
+|-
+|$01
+|R
+|Status register. Bits $000C0070 are looped on until clear. Bit $00000004 is looped on as it toggles (VBLANK?)
+|-
+|$07
+|R
+|ID register. Read at startup to verify the chip. Needs to return 1 bits in all of the following: $10451998.
+|-
 |$08
 |W
 |Data FIFO (see FIFO commands, below)
@@ -60,8 +72,8 @@ Wave RAM is generally addressed in row/column format, in the following format:
 |Unknown. crusnexo/thegrid write $00020000, then write to registers $2F and $11, before writing a $00000028 during startup.
 |-
 |$18
-|W
-|Unknown. thegrid writes $00000000 at startup.
+|R/W
+|Unknown. thegrid writes $00000000 at startup. thegrid also reads this register and stores it in memory, though it does not appear to be used anywhere.
 |-
 |$19
 |W
@@ -243,8 +255,12 @@ Values seen:
 :$00E90000 (thegrid)
 |-
 |$51
-|W
-|Wave RAM bank 1 access address and manual latch. Same as register $41, but for Wave RAM bank 1.
+|R/W
+|Wave RAM bank 1 access address and manual latch. Same as register $41, but for Wave RAM bank 1. This register is tested by writing a FIFO command that sets its value and then reading it back.
+|-
+|$54
+|R
+|Video position. Both upper and lower 16 bits are read and treated like vertical beam position.
 |-
 |$57
 |W
