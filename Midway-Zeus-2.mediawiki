@@ -178,12 +178,45 @@ Prior to performing reads with explicit address sets before each one, this regis
 Based on these sequences, the assumption is that the bits mean:
 :$00000003 = mask to select which transfer register, when accessed, triggers (in the write case) a flush from transfer registers to Wave RAM and also which transfer register triggers then autoincrement behavior
 :$00000008 = set for writes, clear for reads
-:$00000010 = set to latch the address from $41 to internal address lines
+:$00000010 = set briefly after writing the address but before setting the final mode (crusnexo only)
 :$00000040 = set for autoincrement
+:$FFFF0000 = set to F208 (crusnexo/thegrid) or F20D (thegrid)
 |-
 |$4F
 |W
 |Unknown. crusnexo writes $004F4F00 at startup.
+|-
+|$50
+|W
+|Wave RAM bank 1 access control. Same as register $40, but for Wave RAM bank 1.
+|-
+|$51
+|W
+|Wave RAM bank 1 access address and manual latch. Same as register $41, but for Wave RAM bank 1.
+|-
+|$57
+|W
+|Wave RAM bank 1 write control. Same as register $47, but for Wave RAM bank 1.
+|-
+|$58-5A
+|R/W
+|Wave RAM bank 1 transfer latches. Same as registers $48-49, but for Wave RAM bank 1. Note that there are 3 latches instead of 2, to account for the 3 words per cell.
+|-
+|$5C
+|W
+|Unknown. crusnexo writes $00000000, followed by a write to register $5F, followed by $FD530000, $FCC90000, $FCC90000, $FC430000, $00620000, $00620000 in sequence, followed by a write to register $5D, followed by $000355E at startup.
+|-
+|$5D
+|W
+|Unknown. crusnexo writes $44180006, then $C4180006 at startup.
+|-
+|$5E
+|W
+|Wave RAM bank 1 mode control. Same as register $4E, but for Wave RAM bank 1.
+|-
+|$5F
+|W
+|Unknown. crusnexo writes $004F4F4F at startup.
 |-
 |}
 
