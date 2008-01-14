@@ -476,5 +476,6 @@ The pages mostly are wiki-ized versions of each version's whatsnew.txt, with hyp
 === 2008 ===
 :* [[MAME 0.122u3]]
 :* [[MAME 0.122u4]]
+:* [[MAME 0.122u5]]
 
 |}
