@@ -14,8 +14,6 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 ** also write canonical "C" interpreted backend, designed to be run in parallel
 ** update MIPS3 DRC to the new backend
 ** look into TMS32031 and/or ADSP support
-* add CPUINFO_INT_CLOCK_MULTIPLIER
-* automatically respect CPUINFO_INT_CLOCK_DIVIDER/MULTIPLIER and fix all drivers
 * investigate and fix TMS32031 calculation bug
 * replace cpuexec.c and timer.c with more generic scheduler
 * add MDRV_SCANLINE interrupt generators
