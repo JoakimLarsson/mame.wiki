@@ -1,0 +1,3 @@
+Nicola Salmoria is the original developer of MAME.
+
+His blog is located at http://mamelife.blogspot.com/.
