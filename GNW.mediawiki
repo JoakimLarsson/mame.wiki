@@ -1,45 +1,55 @@
+__NOTOC__
+This page is designed to allow for a quick look over all the drivers with a GAME_NOT_WORKING flag by giving, as much as possible, an idea on the amount of effort needed to fix them.
 
 == pacman ==
 === woodpeka ===
+Missing and badly dumped program roms, which are tucked into an epoxy block.
 
 == epos ==
-=== catapult ===
-=== dealer ===
-=== revenger ===
+=== catapult, dealer, revenger ===
+Bad dumps.
 
 == galaxian ==
-=== supergx ===
+=== supergx , harem===
+Bad dump.
+
 === dingoe ===
-=== harem ===
+Probable bad dump and encryption.
+
 === trvchlng ===
+No question rom dump.
 
 == scramble ==
-=== conquer ===
-=== skelagon ===
+=== conquer, skelagon, scrpiona ===
+Bad dump.
+
 === monsterz ===
-=== scrpiona ===
+Incomplete protection emulation.
 
 == cop01 ==
 === mightguy ===
+Protection not emulated.
 
 == galivan ==
-=== youmab ===
-=== youmab2 ===
+=== youmab, youmab2 ===
+Weird bootlegs, who knows.
 
 == bigfghtr ==
-=== skyrobo ===
-=== bigfghtr ===
+Undumpable protection MCUs.
 
 == nbmj8688 ==
 === nightlov ===
 
 == nbmj8991 ==
-=== av2mj1bb ===
+=== av2mj1bb, ===
 === av2mj2rg ===
 
 == phoenix ==
 === fenix ===
+Bootleg, to be checked closer.
+
 === survival ===
+Weird protection, see details in sources.
 
 == namcos2 ==
 === finalap2 ===
@@ -72,9 +82,7 @@
 === finfrl2j ===
 
 == superdq ==
-=== superdq ===
-=== superdqs ===
-=== superdqa ===
+Laserdisk games.
 
 == playch10 ==
 === pc_pinbt ===
@@ -84,24 +92,10 @@
 === vsbbaljb ===
 
 == cham24 ==
-=== cham24 ===
 
 == nss ==
-=== nss_ssoc ===
-=== nss_actr ===
-=== nss_con3 ===
-=== nss_adam ===
-=== nss_aten ===
-=== nss_rob3 ===
-=== nss_ncaa ===
-=== nss_skin ===
-=== nss_lwep ===
-=== nss_smw ===
-=== nss_fzer ===
-=== nss_sten ===
 
 == kinstb ==
-=== kinstb ===
 
 == 8080bw ==
 === astropal ===
