@@ -1,0 +1,1364 @@
+
+== pacman ==
+=== woodpeka ===
+
+== epos ==
+=== catapult ===
+=== dealer ===
+=== revenger ===
+
+== galaxian ==
+=== supergx ===
+=== dingoe ===
+=== harem ===
+=== trvchlng ===
+
+== scramble ==
+=== conquer ===
+=== skelagon ===
+=== monsterz ===
+=== scrpiona ===
+
+== cop01 ==
+=== mightguy ===
+
+== galivan ==
+=== youmab ===
+=== youmab2 ===
+
+== bigfghtr ==
+=== skyrobo ===
+=== bigfghtr ===
+
+== nbmj8688 ==
+=== nightlov ===
+
+== nbmj8991 ==
+=== av2mj1bb ===
+=== av2mj2rg ===
+
+== phoenix ==
+=== fenix ===
+=== survival ===
+
+== namcos2 ==
+=== finalap2 ===
+=== finalp2j ===
+=== bubbletr ===
+=== finalap3 ===
+=== finalp3j ===
+
+== namcona1 ==
+=== xday2 ===
+
+== namcos21 ==
+=== winrun ===
+=== winrun91 ===
+=== driveyes ===
+=== aircombj ===
+=== aircombu ===
+
+== namcos22 ==
+=== ridgera2 ===
+=== ridger2a ===
+=== ridger2b ===
+=== airco22b ===
+=== cybrcomm ===
+
+== namcos23 ==
+=== timecrs2 ===
+=== gp500 ===
+=== finfurl2 ===
+=== finfrl2j ===
+
+== superdq ==
+=== superdq ===
+=== superdqs ===
+=== superdqa ===
+
+== playch10 ==
+=== pc_pinbt ===
+
+== vsnes ==
+=== smgolfb ===
+=== vsbbaljb ===
+
+== cham24 ==
+=== cham24 ===
+
+== nss ==
+=== nss_ssoc ===
+=== nss_actr ===
+=== nss_con3 ===
+=== nss_adam ===
+=== nss_aten ===
+=== nss_rob3 ===
+=== nss_ncaa ===
+=== nss_skin ===
+=== nss_lwep ===
+=== nss_smw ===
+=== nss_fzer ===
+=== nss_sten ===
+
+== kinstb ==
+=== kinstb ===
+
+== 8080bw ==
+=== astropal ===
+
+== meadows ==
+=== bowl3d ===
+
+== astrocde ==
+=== tenpindx ===
+
+== mcr ==
+=== nflfoot ===
+
+== skychut ==
+=== andromed ===
+=== greenber ===
+
+== mpatrol ==
+=== alpha1v ===
+
+== m72 ==
+=== lohtb ===
+
+== m90 ==
+=== dynablsb ===
+=== bomblord ===
+=== riskchal ===
+=== gussun ===
+
+== m107 ==
+=== wpksoc ===
+
+== gottlieb ==
+=== mach3 ===
+=== cobram3 ===
+=== usvsthem ===
+
+== lgp ==
+=== lgp ===
+
+== gladiatr ==
+=== ppking ===
+
+== nycaptor ==
+=== cyclshtg ===
+
+== bublbobl ==
+=== tokio ===
+=== tokiou ===
+
+== superqix ==
+=== sqixu ===
+
+== taito_z ==
+=== racingb ===
+
+== taitoair ==
+=== topland ===
+=== ainferno ===
+
+== mlanding ==
+=== mlanding ===
+
+== taitojc ==
+=== landgear ===
+=== dendeg ===
+=== dendegx ===
+=== dendeg2 ===
+=== dendeg2x ===
+=== sidebs ===
+=== dangcurv ===
+
+== taitowlf ==
+=== pf2012 ===
+
+== slapfght ==
+=== tigerh2 ===
+=== slapfigh ===
+=== slapfiga ===
+=== alcon ===
+=== getstar ===
+=== getstarj ===
+
+== toaplan2 ==
+=== fixeight ===
+
+== williams ==
+=== defndjeu ===
+=== tornado2 ===
+
+== cps1 ==
+=== kodb ===
+=== sf2m1 ===
+=== sf2m2 ===
+=== sf2m3 ===
+
+== cps3 ==
+=== redeartn ===
+
+== zn ==
+=== glpracr2 ===
+=== glprac2j ===
+=== glprac2l ===
+=== 1on1gov ===
+=== beastrzb ===
+=== primrag2 ===
+=== nbajamex ===
+=== jdredd ===
+=== jdreddb ===
+=== sfchamp ===
+=== sfchampj ===
+=== mgcldate ===
+=== ftimpact ===
+=== ftimpcta ===
+
+== namcos11 ==
+=== souledge ===
+=== souledga ===
+=== souledgb ===
+=== souledgc ===
+
+== namcos12 ==
+=== soulclbr ===
+=== soulclba ===
+=== soulclbb ===
+=== soulclbc ===
+=== soulclbd ===
+=== kaiunqz ===
+=== mdhorse ===
+=== tektagt ===
+=== tektagta ===
+=== tektagtb ===
+=== tektagtc ===
+=== sws2000 ===
+=== sws2001 ===
+
+== namcos10 ==
+=== mrdrilr2 ===
+=== gjspace ===
+=== mrdrilrg ===
+=== knpuzzle ===
+=== startrgn ===
+=== gamshara ===
+
+== konamigv ==
+=== kdeadeye ===
+=== btchamp ===
+=== tokimosh ===
+=== tokimosp ===
+
+== ksys573 ==
+=== ddrja ===
+=== ddrjb ===
+=== drmn ===
+=== ddr3mk ===
+=== ddr3mka ===
+=== ddr3ma ===
+=== ddr3mj ===
+=== ddrsbm ===
+=== ddrs2k ===
+=== ddrs2kj ===
+=== dsfdct ===
+=== drmn2m ===
+=== dncfrks ===
+=== dmx ===
+=== gtrfrk3m ===
+=== gtfrk3ma ===
+=== gtfrk3mb ===
+=== ddr3mp ===
+=== pcnfrk3m ===
+=== drmn3m ===
+=== gtrfrk4m ===
+=== ddr4m ===
+=== ddr4mj ===
+=== ddr4ms ===
+=== ddr4msj ===
+=== ddrusa ===
+=== ddr4mp ===
+=== ddr4mps ===
+=== dmx2m ===
+=== gtrfrk5m ===
+=== ddr5m ===
+=== dmx2majp ===
+=== gtrfrk6m ===
+=== gtrfrk7m ===
+=== ddrmax ===
+=== ddrmax2 ===
+=== dsem2 ===
+=== ddrextrm ===
+=== gtfrk11m ===
+
+== viper ==
+=== ppp2nd ===
+=== boxingm ===
+=== code1d ===
+=== code1db ===
+=== gticlub2 ===
+=== jpark3 ===
+=== mocapglf ===
+=== mocapb ===
+=== mocapbj ===
+=== p911 ===
+=== p911uc ===
+=== p911e ===
+=== p911j ===
+=== p9112 ===
+=== popn9 ===
+=== sscopex ===
+=== sogeki ===
+=== thrild2 ===
+=== thrild2a ===
+=== tsurugi ===
+=== tsurugij ===
+=== wcombat ===
+=== wcombak ===
+=== wcombaj ===
+=== xtrial ===
+=== mfightc ===
+=== mfightcc ===
+
+== segag80r ==
+=== astrob1 ===
+
+== segald ==
+=== astron ===
+=== astronp ===
+=== galaxyr ===
+=== galaxyrp ===
+=== sblazerp ===
+=== cobraseg ===
+
+== gpworld ==
+=== gpworld ===
+
+== system1 ==
+=== shtngmst ===
+=== shtngms1 ===
+=== shtngmsa ===
+=== chplft ===
+=== gardiab ===
+=== dakkochn ===
+
+== kopunch ==
+=== kopunch ===
+
+== segahang ==
+=== endurob2 ===
+
+== segas16b ==
+=== aceattac ===
+=== altbeaj1 ===
+
+== system16 ==
+=== bayrtbl1 ===
+=== bayrtbl2 ===
+=== goldnabl ===
+=== goldnab2 ===
+=== passht4b ===
+=== tturfbl ===
+
+== segas18 ==
+=== astorm ===
+=== pontoon ===
+
+== segaorun ==
+=== toutrun1 ===
+=== shangon1 ===
+
+== segaxbd ==
+=== gprider ===
+
+== segas24 ==
+=== sspirtfc ===
+=== sgmast ===
+
+== segas32 ==
+=== kokoroj2 ===
+=== f1lap ===
+
+== model1 ==
+=== swa ===
+=== wingwar ===
+=== wingwara ===
+
+== coolridr ==
+=== coolridr ===
+
+== stv ==
+=== decathlt ===
+=== elandore ===
+=== ffreveng ===
+=== findlove ===
+=== myfairld ===
+=== twcup98 ===
+=== stress ===
+=== vfremix ===
+=== sfish2 ===
+=== sfish2j ===
+=== magzun ===
+
+== model2 ==
+=== daytona ===
+=== daytonas ===
+=== daytonat ===
+=== daytonam ===
+=== desert ===
+=== vcop ===
+=== manxtt ===
+=== motoraid ===
+=== srallyc ===
+=== vf2 ===
+=== vf2b ===
+=== vf2o ===
+=== vcop2 ===
+=== dynamcop ===
+=== dyndeka2 ===
+=== doaa ===
+=== zeroguna ===
+=== pltkidsa ===
+=== vstriker ===
+=== vstrikro ===
+=== fvipers ===
+=== gunblade ===
+=== indy500 ===
+=== skytargt ===
+=== dynmcopb ===
+=== schamp ===
+=== lastbrnx ===
+=== lastbrnj ===
+=== doa ===
+=== sgt24h ===
+=== von ===
+=== vonusa ===
+=== dynabb ===
+=== dyndek2b ===
+=== zerogun ===
+=== zerogunj ===
+=== pltkids ===
+=== skisuprg ===
+=== stcc ===
+=== hotd ===
+=== overrev ===
+=== topskatr ===
+=== bel ===
+
+== model3 ==
+=== vf3 ===
+=== vf3tb ===
+=== bass ===
+=== getbass ===
+=== scud ===
+=== scuda ===
+=== scudp ===
+=== lostwsga ===
+=== vs215 ===
+=== lemans24 ===
+=== vs29815 ===
+=== vs2 ===
+=== harley ===
+=== skichamp ===
+=== srally2 ===
+=== sraly2dx ===
+=== von2 ===
+=== von254g ===
+=== fvipers2 ===
+=== vs298 ===
+=== vs2v991 ===
+=== vs299 ===
+=== daytona2 ===
+=== dayto2pe ===
+=== dirtdvls ===
+=== dirtdvla ===
+=== swtrilgy ===
+=== swtrilga ===
+=== spikeout ===
+=== spikeofe ===
+=== eca ===
+
+== segac2 ==
+=== pclubj ===
+=== pclubjv2 ===
+=== pclubjv4 ===
+=== pclubjv5 ===
+
+== topshoot ==
+=== topshoot ===
+
+== megatech ==
+=== mt_beast ===
+=== mt_shar2 ===
+=== mt_stbld ===
+=== mt_ggolf ===
+=== mt_gsocr ===
+=== mt_orun ===
+=== mt_asyn ===
+=== mt_shnbi ===
+=== mt_aftrb ===
+=== mt_tfor2 ===
+=== mt_astro ===
+=== mt_lastb ===
+=== mt_wcsoc ===
+=== mt_tetri ===
+=== mt_gng ===
+=== mt_shang ===
+=== mt_gaxe ===
+=== mt_fwrld ===
+=== mt_mystd ===
+=== mt_revsh ===
+=== mt_parlg ===
+=== mt_tgolf ===
+=== mt_srbb ===
+=== mt_tlbba ===
+=== mt_cols ===
+=== mt_eswat ===
+=== mt_smgp ===
+=== mt_mwalk ===
+=== mt_crack ===
+=== mt_arrow ===
+=== mt_astrm ===
+=== mt_wwar ===
+=== mt_bbros ===
+=== mt_sonic ===
+=== mt_sonia ===
+=== mt_fshrk ===
+=== mt_gaxe2 ===
+=== mt_stf ===
+=== mt_mlh ===
+=== mt_kcham ===
+=== mt_soni2 ===
+
+== naomi ==
+=== naomi ===
+=== csmash ===
+=== vs2_2k ===
+=== vs2_2ka ===
+=== smarinef ===
+=== cspike ===
+=== capsnk ===
+=== derbyoc ===
+=== dybb99 ===
+=== gram2000 ===
+=== ggram2 ===
+=== hmgeo ===
+=== gwing2 ===
+=== suchie3 ===
+=== pjustic ===
+=== pstone ===
+=== pstone2 ===
+=== otrigger ===
+=== samba ===
+=== slasho ===
+=== spawn ===
+=== virnba ===
+=== vtennis ===
+=== zombrvn ===
+=== doa2 ===
+=== doa2m ===
+=== dybbnao ===
+=== naomi2 ===
+=== awbios ===
+
+== hshavoc ==
+=== hshavoc ===
+
+== decocass ==
+=== ctislnd3 ===
+=== cexplore ===
+=== cgraplp2 ===
+
+== progolf ==
+=== progolf ===
+=== progolfa ===
+
+== liberate ==
+=== prosoccr ===
+=== prosport ===
+
+== cntsteer ==
+=== cntsteer ===
+=== zerotrgt ===
+=== gekitsui ===
+
+== dec0 ==
+=== secretab ===
+=== midresb ===
+
+== tumbleb ==
+=== wondl96 ===
+
+== dblewing ==
+=== dblewing ===
+
+== deco32 ==
+=== lockload ===
+=== locklodu ===
+
+== deco_mlc ==
+=== stadhr96 ===
+=== stadh96a ===
+
+== tecmosys ==
+=== deroon ===
+=== tkdensho ===
+
+== ironhors ==
+=== farwest ===
+
+== tmnt ==
+=== sunsetbl ===
+
+== moo ==
+=== moobl ===
+
+== plygonet ==
+=== plygonet ===
+
+== konamigx ==
+=== racinfrc ===
+=== racinfru ===
+=== opengolf ===
+=== opengol2 ===
+=== ggreats2 ===
+=== le2j ===
+=== fantjour ===
+=== soccerss ===
+=== soccersj ===
+=== soccersa ===
+=== vsnetscr ===
+=== vsnetseb ===
+=== vsnetscu ===
+=== vsnetsca ===
+=== vsnetscj ===
+=== rungun2 ===
+=== slamdnk2 ===
+=== rushhero ===
+
+== djmain ==
+=== bmclubmx ===
+=== bm7thmix ===
+
+== firebeat ==
+=== ppp ===
+=== ppd ===
+=== ppp11 ===
+=== kbm ===
+=== kbm2nd ===
+=== kbm3rd ===
+=== popn7 ===
+
+== gticlub ==
+=== thunderh ===
+=== slrasslt ===
+=== gticlub ===
+=== gticlubj ===
+=== hangplt ===
+
+== hornet ==
+=== sscope ===
+=== sscopea ===
+=== sscope2 ===
+
+== nwk-tr ==
+=== racingj ===
+=== racingj2 ===
+=== thrilld ===
+
+== zr107 ==
+=== jetwave ===
+
+== konamim2 ==
+=== polystar ===
+=== totlvice ===
+=== btltryst ===
+=== heatof11 ===
+=== evilngt ===
+
+== tank8 ==
+=== tank8a ===
+=== tank8b ===
+=== tank8c ===
+=== tank8d ===
+
+== missile ==
+=== mcombat ===
+=== mcombata ===
+
+== harddriv ==
+=== harddrv1 ===
+=== racedrv2 ===
+=== racedrv1 ===
+=== racedrb1 ===
+=== racedrg1 ===
+=== steeltap ===
+=== hdrivaip ===
+
+== atarigx2 ==
+=== motofren ===
+=== motofrmd ===
+=== motofrft ===
+=== motomdft ===
+=== spclords ===
+=== spclordb ===
+=== spclorda ===
+=== spclordg ===
+=== rrreveng ===
+=== rrrevenp ===
+
+== mediagx ==
+=== a51site4 ===
+
+== dmndrby ==
+=== dmndrby ===
+=== dmndrbya ===
+
+== neodrvr ==
+=== kog ===
+
+== hng64 ==
+=== hng64 ===
+=== roadedge ===
+=== sams64_2 ===
+=== fatfurwa ===
+=== buriki ===
+
+== champbas ==
+=== champb2a ===
+
+== equites ==
+=== gekisou ===
+
+== alpha68k ==
+=== goldmedb ===
+
+== wwfsstar ==
+=== wwfsstaj ===
+
+== berzerk ==
+=== moonwarp ===
+
+== mazerbla ==
+=== mazerbla ===
+=== mzrblzra ===
+
+== supdrapo ==
+=== supdrapo ===
+
+== cliffhgr ==
+=== cliffhgr ===
+=== cliffhga ===
+=== goaltogo ===
+
+== toratora ==
+=== toratora ===
+
+== galaxia ==
+=== galaxia ===
+
+== laserbat ==
+=== catmousa ===
+
+== jalmah ==
+=== urashima ===
+
+== nmk16 ==
+=== vandykeb ===
+
+== jalmah ==
+=== daireika ===
+
+== ddealer ==
+=== ddealer ===
+
+== acommand ==
+=== acommand ===
+
+== midvunit ==
+=== offroadc ===
+
+== midzeus ==
+=== crusnexo ===
+=== thegrid ===
+=== thegrida ===
+
+== seattle ==
+=== sfrushrk ===
+
+== vegas ==
+=== roadburn ===
+=== sf2049 ===
+=== sf2049se ===
+=== sf2049te ===
+=== warfa ===
+=== nbashowt ===
+=== nbanfl ===
+=== cartfury ===
+
+== tmaster ==
+=== tm ===
+=== tm3k ===
+=== tm4k ===
+
+== cinemat ==
+=== spaceftr ===
+
+== thepit ==
+=== zaryavos ===
+
+== cshooter ==
+=== cshooter ===
+=== cshootre ===
+=== airraid ===
+
+== panicr ==
+=== panicr ===
+
+== raiden2 ==
+=== raiden2 ===
+=== raiden2a ===
+=== raiden2b ===
+=== raiden2c ===
+=== raiden2d ===
+=== raiden2e ===
+=== raidndx ===
+=== raidndxa ===
+=== raidndxj ===
+=== raidndxm ===
+=== zeroteam ===
+=== zeroteaa ===
+=== zeroteab ===
+=== zerotsel ===
+=== nzerotea ===
+=== r2dx_v33 ===
+
+== legionna ==
+=== legionna ===
+=== legionnu ===
+=== heatbrl ===
+=== heatbrlo ===
+=== heatbrlu ===
+=== hetbrlu2 ===
+=== godzilla ===
+=== denjinmk ===
+=== sdgndmrb ===
+=== cupsoc ===
+=== cupsoc2 ===
+=== olysoc92 ===
+=== cupsocbl ===
+
+== argus ==
+=== bombsa ===
+
+== stepstag ==
+=== stepstag ===
+
+== ms32 ==
+=== f1superb ===
+
+== aerofgt ==
+=== pallavol ===
+=== aerfboot ===
+
+== f1gp ==
+=== f1gpb ===
+
+== gstriker ==
+=== vgoalsoc ===
+=== vgoalsca ===
+=== twrldc94 ===
+=== twrdc94a ===
+
+== splash ==
+=== rebus ===
+=== funystrp ===
+=== puckpepl ===
+
+== wrally ==
+=== wrally ===
+=== wrallya ===
+=== wrallyb ===
+
+== gaelco2 ==
+=== touchgo ===
+=== touchgon ===
+=== touchgoe ===
+
+== expro02 ==
+=== galsnew ===
+=== galsnewa ===
+=== galsnewj ===
+
+== galpani2 ==
+=== galpani2 ===
+=== galpan2g ===
+=== galpan2t ===
+=== galpan2j ===
+=== gp2quiz ===
+=== gp2se ===
+
+== jchan ==
+=== jchan ===
+=== jchan2 ===
+
+== galpani3 ==
+=== galpani3 ===
+
+== kaneko16 ==
+=== shogwarr ===
+=== fjbuster ===
+=== brapboys ===
+=== brapboyj ===
+
+== seta ==
+=== inttoote ===
+
+== srmp5 ==
+=== srmp5 ===
+
+== st0016 ==
+=== mayjinsn ===
+
+== aleck64 ==
+=== 11beat ===
+=== mtetrisc ===
+=== srmvs ===
+=== twrshaft ===
+
+== strnskil ==
+=== pettanp ===
+=== banbam ===
+
+== shanghai ==
+=== kothello ===
+
+== suna8 ==
+=== sranger ===
+=== srangerb ===
+=== srangerw ===
+=== sparkman ===
+=== starfigh ===
+=== brickzn ===
+=== brickzn3 ===
+
+== sderby ==
+=== pmroulet ===
+
+== hyprduel ==
+=== magerror ===
+
+== royalmah ==
+=== janoh ===
+=== mjvegas ===
+=== cafedoll ===
+
+== dynax ==
+=== tenkai ===
+=== tenkai2b ===
+=== tenkaicb ===
+=== tenkaid ===
+=== tenkaie ===
+
+== ddenlovr ==
+=== quizchq ===
+=== quizchql ===
+
+== royalmah ==
+=== mjtensin ===
+
+== dynax ==
+=== majrjhdx ===
+=== hjingi ===
+
+== csk ==
+=== stellecu ===
+
+== iqblock ==
+=== cabaret ===
+=== pokerigs ===
+
+== igs_blit ==
+=== dbc ===
+=== xymg ===
+
+== lordgun ==
+=== hfh ===
+
+== tarzan ==
+=== tarzan ===
+
+== igs_180 ==
+=== iqblocka ===
+=== iqblockf ===
+=== tjsb ===
+
+== igs_m68 ==
+=== lhzb2 ===
+=== lhzb2a ===
+=== mgcs ===
+=== slqz2 ===
+=== sdmg2 ===
+
+== igs_m027 ==
+=== bigd2 ===
+=== sdwx ===
+=== sddz ===
+=== lhzb3 ===
+=== lhzb4 ===
+=== klxyj ===
+=== mgfx ===
+
+== ddz ==
+=== ddz ===
+
+== pgm ==
+=== drgw2 ===
+=== drgw2j ===
+=== drgw3 ===
+=== drgw3k ===
+=== kovsh ===
+=== killbld ===
+=== olds ===
+=== olds100 ===
+=== olds100a ===
+=== kov2p ===
+=== ddp2 ===
+=== puzzli2 ===
+=== theglad ===
+=== dmnfrnt ===
+=== dmnfrnta ===
+
+== mermaid ==
+=== mermaid ===
+=== yachtmn ===
+
+== kinst ==
+=== kinst2k ===
+
+== freekick ==
+=== freekick ===
+=== countrun ===
+=== countrb2 ===
+
+== yumefuda ==
+=== yumefuda ===
+
+== homedata ==
+=== mjikaga ===
+
+== tx1 ==
+=== tx1 ===
+=== tx1a ===
+=== buggyboy ===
+
+== lockon ==
+=== lockon ===
+
+== mquake ==
+=== mquake ===
+
+== cubocd32 ==
+=== cndypuzl ===
+=== haremchl ===
+=== lsrquiz ===
+=== lsrquiz2 ===
+=== mgprem11 ===
+=== lasstixx ===
+
+== alg ==
+=== maddoga ===
+=== wsjr ===
+=== wsjr15 ===
+=== maddog ===
+=== maddog2 ===
+=== maddog22 ===
+=== maddog21 ===
+=== spacepir ===
+=== gallgall ===
+=== crimepat ===
+=== crime211 ===
+=== crimep2 ===
+=== lastbh ===
+=== fastdraw ===
+=== aplatoon ===
+=== zortonbr ===
+
+== bfcobra ==
+=== inquiztr ===
+
+== bfm_sc2 ==
+=== quintond ===
+
+== mpu4drvr ==
+=== timemchn ===
+=== crmaze ===
+=== crmazea ===
+=== crmazeb ===
+=== turnover ===
+=== skiltrek ===
+=== mating ===
+=== matinga ===
+=== vgpoker ===
+
+== adp ==
+=== backgamn ===
+=== quickjac ===
+=== skattv ===
+=== skattva ===
+=== fashiong ===
+
+== dlair ==
+=== dlair ===
+=== dlairf ===
+=== dlaire ===
+=== dlaird ===
+=== dlairc ===
+=== dlairb ===
+=== dlaira ===
+=== dleuro ===
+=== dlital ===
+=== spaceace ===
+=== spaceaa2 ===
+=== spaceaa ===
+=== saeuro ===
+
+== getrivia ==
+=== m075 ===
+=== superbwl ===
+=== gepoker1 ===
+
+== oneshot ==
+=== maddonnb ===
+
+== gumbo ==
+=== mspuzzln ===
+
+== statriv2 ==
+=== quaquiz2 ===
+
+== sbugger ==
+=== sbugger ===
+
+== ltcasino ==
+=== ltcasinn ===
+
+== eolith ==
+=== hidctch3 ===
+
+== ghosteo ==
+=== bballoon ===
+
+== rabbit ==
+=== tmmjprd ===
+
+== malzak ==
+=== malzak ===
+=== malzak2 ===
+
+== micro3d ==
+=== f15se ===
+=== f15se21 ===
+=== botss ===
+=== stankatk ===
+
+== tcl ==
+=== tcl ===
+
+== macs ==
+=== macsbios ===
+=== mac2bios ===
+=== kisekaem ===
+=== kisekaeh ===
+=== cultname ===
+
+== merit ==
+=== pitboss ===
+=== casino5 ===
+=== bigappg ===
+=== dodge ===
+
+== couple ==
+=== couple ===
+=== couplep ===
+=== couplei ===
+
+== meritm ==
+=== pitboss2 ===
+=== spitboss ===
+=== pitbossm ===
+=== megat3 ===
+=== megat5 ===
+=== megat6 ===
+
+== suprgolf ==
+=== suprgolf ===
+
+== pntnpuzl ==
+=== pntnpuzl ===
+
+== ertictac ==
+=== poizone ===
+
+== gunpey ==
+=== gunpey ===
+
+== wldarrow ==
+=== mdrawpkr ===
+
+== laserbas ==
+=== laserbas ===
+=== laserbsa ===
+=== futflash ===
+
+== turbosub ==
+=== turbosub ===
+
+== ttchamp ==
+=== ttchamp ===
+=== ttchampa ===
+
+== cybertnk ==
+=== cybertnk ===
+
+== funworld ==
+=== jolycdab ===
+=== royalcdc ===
+=== jokercrd ===
+=== monglfir ===
+=== soccernw ===
+=== snookr10 ===
+=== saloon ===
+
+== cherrym ==
+=== cmv801 ===
+
+== cherrym2 ==
+=== cm2v841 ===
+=== cm2841a ===
+
+== ampoker ==
+=== sigma2k ===
+
+== lucky8 ==
+=== lucky8 ===
+
+== acefruit ==
+=== starspnr ===
+
+== fortecar ==
+=== fortecar ===
+
+== jackpool ==
+=== jackpool ===
+=== suprpool ===
+
+== coinmstr ==
+=== trailblz ===
+=== supnudg2 ===
+
+== magic10 ==
+=== magic102 ===
+
+== wheelfir ==
+=== wheelfir ===
+
+== littlerb ==
+=== littlerb ===
+
+== tattack ==
+=== tattack ===
+
+== rbmk ==
+=== rbmk ===
+
+== go2000 ==
+=== go2000 ===
+
+== mirax ==
+=== mirax ===
+
+== intrscti ==
+=== intrscti ===
+
+== trvmadns ==
+=== trvmadns ===
+
+== rcorsair ==
+=== rcorsair ===
+
+== sangho ==
+=== pzlestar ===
+=== sexyboom ===
+
+== sfkick ==
+=== sfkick ===
+=== spinkick ===
+
+== tetriunk ==
+=== tetriunk ===
+
+== smstrv ==
+=== smstrv ===
+
+== skylncr ==
+=== skylncr ===
+
+== cowrace ==
+=== cowrace ===
+
+== mjsiyoub ==
+=== mjsiyoub ===
+
+== steaser ==
+=== steaser ===
+
+== pangofun ==
+=== pangofun ===
+
+== 2mindril ==
+=== 2mindril ===
+
+== good ==
+=== good ===
+
+== filetto ==
+=== filetto ===
+
+== miniboy7 ==
+=== miniboy7 ===
+
+== 39in1 ==
+=== 39in1 ===
+
+== thayers ==
+=== thayers ===
+=== thayersa ===
+
+== istellar ==
+=== istellar ===
+
+== esh ==
+=== esh ===
+=== esha ===
+=== eshb ===
+
+== comebaby ==
+=== comebaby ===
+
+== mirage ==
+=== mirage ===
+
+== gtipoker ==
+=== gtipoker ===
+
+== gamecstl ==
+=== gamecstl ===
+
+== drw80pkr ==
+=== drw80pkr ===
+
+== paranoia ==
+=== paranoia ===
