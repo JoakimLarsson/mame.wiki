@@ -264,9 +264,7 @@ Laserdisc games.
 
 
 == [http://mamedev.org/source/src/mame/drivers/dmndrby.c.html dmndrby] ==
-''' dmndrby ''' -
-
-''' dmndrbya ''' -
+(electrocoin on snk hardware).  Could be worked on.
 
 
 == [http://mamedev.org/source/src/mame/drivers/drw80pkr.c.html drw80pkr] ==
@@ -761,7 +759,7 @@ Incorrect behavior at time out and they're sms based games which aren't yet full
 
 
 == [http://mamedev.org/source/src/mame/drivers/micro3d.c.html micro3d] ==
-Lacking Am29000 core. Work in progress by Phil B.
+Lacking Am29000 core. Documentation and a software simulator are available, fortunately. Work in progress by Phil B.
 
 
 == [http://mamedev.org/source/src/mame/drivers/midvunit.c.html midvunit] ==
@@ -769,11 +767,7 @@ Lacking Am29000 core. Work in progress by Phil B.
 
 
 == [http://mamedev.org/source/src/mame/drivers/midzeus.c.html midzeus] ==
-''' crusnexo ''' -
-
-''' thegrid ''' -
-
-''' thegrida ''' -
+These Zeus and Zeus II-based games all use a proprietary 3D graphics chip that has no available documentation.
 
 
 == [http://mamedev.org/source/src/mame/drivers/mediagx.c.html mediagx] ==
@@ -1374,6 +1368,8 @@ Cannot progress without a dump of the 7 video processor instruction PROMs (AM291
 
 
 == [http://mamedev.org/source/src/mame/drivers/vegas.c.html vegas] ==
+''' nbashowt, cartfury ''' - These Vegas games used a Voodoo Banshee video card. The current 3dfx voodoo emulation has some basic support for the Banshee, but it is pretty minimal. The tricky bit is that the Banshee (and later, the Voodoo 3) have integrated 2D and 3D capabilities, so we need to emulate at least part of a VGA controller in addition to the 3D. These boards also had some new features that require some addition internal reworking of the Voodoo driver.
+
 ''' roadburn ''' -
 
 ''' sf2049 ''' -
@@ -1384,11 +1380,8 @@ Cannot progress without a dump of the 7 video processor instruction PROMs (AM291
 
 ''' warfa ''' -
 
-''' nbashowt ''' -
-
 ''' nbanfl ''' -
 
-''' cartfury ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/viper.c.html viper] ==
