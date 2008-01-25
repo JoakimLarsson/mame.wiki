@@ -540,10 +540,7 @@ MSM5205 is incorrectly implemented.
 
 
 == [http://mamedev.org/source/src/mame/drivers/kingpin.c.html kingpin] ==
-''' kingpin ''' -
-
-''' kingpinm ''' -
-
+Should be extremely easy to hook this sound hardware up for someone who knows what they're doing.  I don't, so I didn't.  (Andrew)
 
 == [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
 ''' hyperath ''' -
