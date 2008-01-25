@@ -42,9 +42,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 
 == [http://mamedev.org/source/src/mame/drivers/ashnojoe.c.html ashnojoe] ==
-''' ashnojoe ''' -
-
-''' scessjoe ''' -
+MSM5205 is incorrectly implemented.
 
 
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
@@ -842,17 +840,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 
 == [http://mamedev.org/source/src/mame/drivers/namcona1.c.html namcona1] ==
-''' emeralda ''' -
-
-''' knckhead ''' -
-
-''' knckhedj ''' -
-
-''' numanath ''' -
-
-''' numanatj ''' -
-
-''' quiztou ''' -
+The NA-2 games are using an imperfect MCU/sound simulation until the MCU BIOS can be extracted.
 
 
 == [http://mamedev.org/source/src/mame/drivers/namconb1.c.html namconb1] ==
