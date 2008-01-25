@@ -180,11 +180,7 @@ Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap k
 
 
 == [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
-''' cshooter ''' -
-
-''' cshootre ''' -
-
-''' airraid ''' -
+GFX roms in black 'blobs' (Dox working on it)
 
 
 == [http://mamedev.org/source/src/mame/drivers/csk.c.html csk] ==
@@ -1202,7 +1198,7 @@ Incomplete frankendump.
 
 
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
-''' decathlt ''' - Funky DMA/decompression protection.
+''' decathlt ''' - Funky DMA/decompression protection (reads gfx data via protection chip, descramble / decompress? scrambled registers).
 
 ''' elandore ''' - Protection and vdp1 issues.
 
@@ -1212,13 +1208,13 @@ Incomplete frankendump.
 
 ''' myfairld ''' - Sound ram check breaks things, see source.
 
-''' twcup98 ''' - Missing tecmo logo.
+''' twcup98 ''' - Missing tecmo logo.  Protection, player / ball movements etc.
 
 ''' stress ''' - Needs printer handling.
 
 ''' vfremix ''' - Texture upload issues in some cases, see source.
 
-''' sfish2, sfish2j ''' - CD handling broken.
+''' sfish2, sfish2j ''' - CD handling broken.  Needs MPEG decoder.
 
 ''' magzun ''' -
 
@@ -1244,11 +1240,7 @@ Preliminary, may be missing proms.
 
 
 == [http://mamedev.org/source/src/mame/drivers/system1.c.html system1] ==
-''' shtngmst ''' -
-
-''' shtngms1 ''' -
-
-''' shtngmsa ''' -
+''' shtngmst ''' - MCU protection, shares RAM, used in non-obvious ways, some gfx problems, system 1 driver could really do with big clean / rewrite anyway.
 
 ''' chplft ''' -
 
