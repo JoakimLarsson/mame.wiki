@@ -95,7 +95,7 @@ Weird protection, see details in sources.
 
 
 == [http://mamedev.org/source/src/mame/drivers/superdq.c superdq] ==
-Laserdisk games.
+Laserdisc games.
 
 
 == [http://mamedev.org/source/src/mame/drivers/playch10.c playch10] ==
@@ -158,11 +158,11 @@ Laserdisk games.
 
 == [http://mamedev.org/source/src/mame/drivers/gottlieb.c gottlieb] ==
 === mach3, cobram3, usvsthem ===
-Laserdisk games.
+Laserdisc games.
 
 
 == [http://mamedev.org/source/src/mame/drivers/lgp.c lgp] ==
-Laserdisk game.
+Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/gladiatr.c gladiatr] ==
@@ -341,11 +341,11 @@ Work in progress by Ville, PPC+voodoo.
 
 
 == [http://mamedev.org/source/src/mame/drivers/segald.c segald] ==
-Laserdisk hardware.
+Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/gpworld.c gpworld] ==
-Laserdisk hardware.
+Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/system1.c system1] ==
