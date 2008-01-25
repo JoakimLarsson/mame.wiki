@@ -1055,6 +1055,10 @@ Skeleton, Mahjong.
 Undumped program roms in epoxy block.
 
 
+== [http://mamedev.org/source/src/mame/drivers/redalert.c.html redalert] ==
+''' demoneye ''' -
+
+
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 ''' mjtensin ''' -
 
