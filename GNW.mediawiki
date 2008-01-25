@@ -541,7 +541,7 @@ Protection gives out code.
 
 == [http://mamedev.org/source/src/mame/drivers/plygonet.c plygonet] ==
 === plygonet ===
-Dsp56k CPU emulation needs completing.
+Dsp56k CPU emulation needs to be completed.
 Network interface needs to be worked out.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigx.c konamigx] ==
