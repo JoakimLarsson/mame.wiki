@@ -3,8 +3,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 
 == [http://mamedev.org/source/src/mame/drivers/2mindril.c.html 2mindril] ==
-''' 2mindril ''' -
-
+Motion control?
 
 == [http://mamedev.org/source/src/mame/drivers/39in1.c.html 39in1] ==
 The program ROM appears to be encrypted.  Mame on ARM.
