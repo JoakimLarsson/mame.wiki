@@ -1204,6 +1204,10 @@ Missing starfield.
 ''' vipclub ''' -
 
 
+== [http://mamedev.org/source/src/mame/drivers/ninjakd2.c.html ninjakd2] ==
+''' mnight ''' -
+
+
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 ''' hachamf ''' -
 
@@ -1320,12 +1324,6 @@ Missing starfield.
 ''' realbrkj ''' -
 
 ''' realbrkk ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/redalert.c.html redalert] ==
-''' demoneye ''' -
-
-''' redalert ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/redclash.c.html redclash] ==
