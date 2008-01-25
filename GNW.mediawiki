@@ -1,16 +1,18 @@
 __NOTOC__
 This page is designed to allow for a quick look over all the drivers with a GAME_NOT_WORKING flag by giving, as much as possible, an idea on the amount of effort needed to fix them.
 
-== pacman ==
-=== woodpeka ===
+== [http://mamedev.org/source/src/mame/drivers/pacman.c pacman] ==
+===woodpeka===
 Missing and badly dumped program roms, which are tucked into an epoxy block.
 
-== epos ==
+
+== [http://mamedev.org/source/src/mame/drivers/epos.c epos] ==
 === catapult, dealer, revenger ===
 Bad dumps.
 
-== galaxian ==
-=== supergx , harem===
+
+== [http://mamedev.org/source/src/mame/drivers/galaxian.c galaxian] ==
+=== supergx , hare ===
 Bad dump.
 
 === dingoe ===
@@ -19,153 +21,190 @@ Probable bad dump and encryption.
 === trvchlng ===
 No question rom dump.
 
-== scramble ==
+
+== [http://mamedev.org/source/src/mame/drivers/scramble.c scramble] ==
 === conquer, skelagon, scrpiona ===
 Bad dump.
 
 === monsterz ===
 Incomplete protection emulation.
 
-== cop01 ==
+
+== [http://mamedev.org/source/src/mame/drivers/cop01.c cop01] ==
 === mightguy ===
 Protection not emulated.
 
-== galivan ==
+
+== [http://mamedev.org/source/src/mame/drivers/galivan.c galivan] ==
 === youmab, youmab2 ===
 Weird bootlegs, who knows.
 
-== bigfghtr ==
+
+== [http://mamedev.org/source/src/mame/drivers/bigfghtr.c bigfghtr] ==
 Undumpable protection MCUs.
 
-== nbmj8688 ==
-=== nightlov ===
 
-== nbmj8991 ==
+== [http://mamedev.org/source/src/mame/drivers/nbmj8688.c nbmj8688] ==
+=== nightlov === 
+
+== [http://mamedev.org/source/src/mame/drivers/nbmj8991.c nbmj8991] ==
 === av2mj1bb ===
 === av2mj2rg ===
 
-== phoenix ==
-=== fenix ===
+== [http://mamedev.org/source/src/mame/drivers/phoenix.c phoenix] ==
+=== fenix === 
 Bootleg, to be checked closer.
 
-=== survival ===
+=== survival === 
 Weird protection, see details in sources.
 
-== namcos2 ==
+
+== [http://mamedev.org/source/src/mame/drivers/namcos2.c namcos2] ==
 === finalap2 ===
 === finalp2j ===
 === bubbletr ===
 === finalap3 ===
 === finalp3j ===
 
-== namcona1 ==
+
+== [http://mamedev.org/source/src/mame/drivers/namcona1.c namcona1] ==
 === xday2 ===
 
-== namcos21 ==
+
+== [http://mamedev.org/source/src/mame/drivers/namcos21.c namcos21] ==
 === winrun ===
 === winrun91 ===
 === driveyes ===
 === aircombj ===
 === aircombu ===
 
-== namcos22 ==
+
+== [http://mamedev.org/source/src/mame/drivers/namcos22.c namcos22] ==
 === ridgera2 ===
 === ridger2a ===
 === ridger2b ===
 === airco22b ===
 === cybrcomm ===
 
-== namcos23 ==
+
+== [http://mamedev.org/source/src/mame/drivers/namcos23.c namcos23] ==
 === timecrs2 ===
 === gp500 ===
 === finfurl2 ===
 === finfrl2j ===
 
-== superdq ==
+
+== [http://mamedev.org/source/src/mame/drivers/superdq.c superdq] ==
 Laserdisk games.
 
-== playch10 ==
+
+== [http://mamedev.org/source/src/mame/drivers/playch10.c playch10] ==
 === pc_pinbt ===
 
-== vsnes ==
+
+== [http://mamedev.org/source/src/mame/drivers/vsnes.c vsnes] ==
 === smgolfb ===
 === vsbbaljb ===
 
-== cham24 ==
 
-== nss ==
+== [http://mamedev.org/source/src/mame/drivers/cham24.c cham24] ==
 
-== kinstb ==
 
-== 8080bw ==
+== [http://mamedev.org/source/src/mame/drivers/nss.c nss] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/kinstb.c kinstb] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/8080bw.c 8080bw] ==
 === astropal ===
 
-== meadows ==
+
+== [http://mamedev.org/source/src/mame/drivers/meadows.c meadows] ==
 === bowl3d ===
 
-== astrocde ==
+
+== [http://mamedev.org/source/src/mame/drivers/astrocde.c astrocde] ==
 === tenpindx ===
 
-== mcr ==
+
+== [http://mamedev.org/source/src/mame/drivers/mcr.c mcr] ==
 === nflfoot ===
 
-== skychut ==
+
+== [http://mamedev.org/source/src/mame/drivers/skychut.c skychut] ==
 === andromed ===
 === greenber ===
 
-== mpatrol ==
+
+== [http://mamedev.org/source/src/mame/drivers/mpatrol.c mpatrol] ==
 === alpha1v ===
 
-== m72 ==
+
+== [http://mamedev.org/source/src/mame/drivers/m72.c m72] ==
 === lohtb ===
 
-== m90 ==
+
+== [http://mamedev.org/source/src/mame/drivers/m90.c m90] ==
 === dynablsb ===
 === bomblord ===
 === riskchal ===
 === gussun ===
 
-== m107 ==
+
+== [http://mamedev.org/source/src/mame/drivers/m107.c m107] ==
 === wpksoc ===
 
-== gottlieb ==
+
+== [http://mamedev.org/source/src/mame/drivers/gottlieb.c gottlieb] ==
 === mach3, cobram3, usvsthem ===
 Laserdisk games.
 
-== lgp ==
+
+== [http://mamedev.org/source/src/mame/drivers/lgp.c lgp] ==
 Laserdisk game.
 
-== gladiatr ==
+
+== [http://mamedev.org/source/src/mame/drivers/gladiatr.c gladiatr] ==
 === ppking ===
 
-== nycaptor ==
+
+== [http://mamedev.org/source/src/mame/drivers/nycaptor.c nycaptor] ==
 === cyclshtg ===
 Missing (protection?) MCU dump.
 
-== bublbobl ==
+
+== [http://mamedev.org/source/src/mame/drivers/bublbobl.c bublbobl] ==
 === tokio, tokiou ===
 Protection MCU.
 
-== superqix ==
+
+== [http://mamedev.org/source/src/mame/drivers/superqix.c superqix] ==
 === sqixu ===
 Incomplete dump.
 
-== taito_z ==
+
+== [http://mamedev.org/source/src/mame/drivers/taito_z.c taito_z] ==
 === racingb ===
 
-== taitoair ==
+
+== [http://mamedev.org/source/src/mame/drivers/taitoair.c taitoair] ==
 Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c25 is hard to read, probably interesting.
 
-== mlanding ==
+
+== [http://mamedev.org/source/src/mame/drivers/mlanding.c mlanding] ==
 3D needs hooking up, wherever it is in the hardware/memory map.  May have details in common with taitoair, it was advertised as taitoair-without-the-c25 anyway.
 
-== taitojc ==
+
+== [http://mamedev.org/source/src/mame/drivers/taitojc.c taitojc] ==
 Work in progress by Ville, 68040+68hc11+32051+taito own 3D.
 
-== taitowlf ==
+
+== [http://mamedev.org/source/src/mame/drivers/taitowlf.c taitowlf] ==
 Preliminary, PC+voodoo.
 
-== slapfght ==
+
+== [http://mamedev.org/source/src/mame/drivers/slapfght.c slapfght] ==
 === tigerh2 ===
 === slapfigh ===
 === slapfiga ===
@@ -173,24 +212,29 @@ Preliminary, PC+voodoo.
 === getstar ===
 === getstarj ===
 
-== toaplan2 ==
+
+== [http://mamedev.org/source/src/mame/drivers/toaplan2.c toaplan2] ==
 === fixeight ===
 
-== williams ==
+
+== [http://mamedev.org/source/src/mame/drivers/williams.c williams] ==
 === defndjeu, tornado2 ===
 Bad dumps.
 
-== cps1 ==
+
+== [http://mamedev.org/source/src/mame/drivers/cps1.c cps1] ==
 === kodb ===
 === sf2m1 ===
 === sf2m2 ===
 === sf2m3 ===
 
-== cps3 ==
+
+== [http://mamedev.org/source/src/mame/drivers/cps3.c cps3] ==
 === redeartn ===
 Missing nocd bios dump.
 
-== zn ==
+
+== [http://mamedev.org/source/src/mame/drivers/zn.c zn] ==
 === glpracr2 ===
 === glprac2j ===
 === glprac2l ===
@@ -206,13 +250,15 @@ Missing nocd bios dump.
 === ftimpact ===
 === ftimpcta ===
 
-== namcos11 ==
+
+== [http://mamedev.org/source/src/mame/drivers/namcos11.c namcos11] ==
 === souledge, ===
 === souledga ===
 === souledgb ===
 === souledgc ===
 
-== namcos12 ==
+
+== [http://mamedev.org/source/src/mame/drivers/namcos12.c namcos12] ==
 === soulclbr ===
 === soulclba ===
 === soulclbb ===
@@ -227,7 +273,8 @@ Missing nocd bios dump.
 === sws2000 ===
 === sws2001 ===
 
-== namcos10 ==
+
+== [http://mamedev.org/source/src/mame/drivers/namcos10.c namcos10] ==
 === mrdrilr2 ===
 === gjspace ===
 === mrdrilrg ===
@@ -235,13 +282,15 @@ Missing nocd bios dump.
 === startrgn ===
 === gamshara ===
 
-== konamigv ==
+
+== [http://mamedev.org/source/src/mame/drivers/konamigv.c konamigv] ==
 === kdeadeye ===
 === btchamp ===
 === tokimosh ===
 === tokimosp ===
 
-== ksys573 ==
+
+== [http://mamedev.org/source/src/mame/drivers/ksys573.c ksys573] ==
 === ddrja ===
 === ddrjb ===
 === drmn ===
@@ -282,19 +331,24 @@ Missing nocd bios dump.
 === ddrextrm ===
 === gtfrk11m ===
 
-== viper ==
+
+== [http://mamedev.org/source/src/mame/drivers/viper.c viper] ==
 Work in progress by Ville, PPC+voodoo.
 
-== segag80r ==
+
+== [http://mamedev.org/source/src/mame/drivers/segag80r.c segag80r] ==
 === astrob1 ===
 
-== segald ==
+
+== [http://mamedev.org/source/src/mame/drivers/segald.c segald] ==
 Laserdisk hardware.
 
-== gpworld ==
+
+== [http://mamedev.org/source/src/mame/drivers/gpworld.c gpworld] ==
 Laserdisk hardware.
 
-== system1 ==
+
+== [http://mamedev.org/source/src/mame/drivers/system1.c system1] ==
 === shtngmst ===
 === shtngms1 ===
 === shtngmsa ===
@@ -302,17 +356,21 @@ Laserdisk hardware.
 === gardiab ===
 === dakkochn ===
 
-== kopunch ==
 
-== segahang ==
+== [http://mamedev.org/source/src/mame/drivers/kopunch.c kopunch] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/segahang.c segahang] ==
 === endurob2 ===
 Bad dump.
 
-== segas16b ==
+
+== [http://mamedev.org/source/src/mame/drivers/segas16b.c segas16b] ==
 === aceattac, altbeaj1 ===
 Missing decryption key.
 
-== system16 ==
+
+== [http://mamedev.org/source/src/mame/drivers/system16.c system16] ==
 === bayrtbl1 ===
 === bayrtbl2 ===
 === goldnabl ===
@@ -320,44 +378,52 @@ Missing decryption key.
 === passht4b ===
 === tturfbl ===
 
-== segas18 ==
+
+== [http://mamedev.org/source/src/mame/drivers/segas18.c segas18] ==
 === astorm ===
 Missing decryption key.
 
 === pontoon ===
 
-== segaorun ==
+
+== [http://mamedev.org/source/src/mame/drivers/segaorun.c segaorun] ==
 === toutrun1 ===
 Missing decryption key.
 
 === shangon1 ===
 Bad dump.
 
-== segaxbd ==
+
+== [http://mamedev.org/source/src/mame/drivers/segaxbd.c segaxbd] ==
 === gprider ===
 Program roms not dumped.
 
-== segas24 ==
+
+== [http://mamedev.org/source/src/mame/drivers/segas24.c segas24] ==
 === sspirtfc ===
 Missing floppy image.
 
 === sgmast ===
 Missing decryption key.
 
-== segas32 ==
+
+== [http://mamedev.org/source/src/mame/drivers/segas32.c segas32] ==
 === kokoroj2 ===
 Unemulated CD board.
 
 === f1lap ===
 
-== model1 ==
+
+== [http://mamedev.org/source/src/mame/drivers/model1.c model1] ==
 === swa, wingwar, wingwara ===
 Guesswork incomplete on the math copro dsp functions and program impossible to dump.
 
-== coolridr ==
+
+== [http://mamedev.org/source/src/mame/drivers/coolridr.c coolridr] ==
 Skeleton driver.
 
-== stv ==
+
+== [http://mamedev.org/source/src/mame/drivers/stv.c stv] ==
 === decathlt ===
 Funky DMA/decompression protection.
 
@@ -387,75 +453,97 @@ CD handling broken.
 
 === magzun ===
 
-== model2 ==
 
-== model3 ==
+== [http://mamedev.org/source/src/mame/drivers/model2.c model2] ==
 
-== segac2 ==
+
+== [http://mamedev.org/source/src/mame/drivers/model3.c model3] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/segac2.c segac2] ==
 === pclubj, pclubjv2, pclubjv4, pclubjv5 ===
 Need camera and printer handling.
 
-== topshoot ==
 
-== megatech ==
+== [http://mamedev.org/source/src/mame/drivers/topshoot.c topshoot] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/megatech.c megatech] ==
 Incorrect behavior at time out and they're sms based games which aren't yet fully supported.
 
-== naomi ==
+
+== [http://mamedev.org/source/src/mame/drivers/naomi.c naomi] ==
 Lots missing still.  Very early.
 
-== hshavoc ==
 
-== decocass ==
+== [http://mamedev.org/source/src/mame/drivers/hshavoc.c hshavoc] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/decocass.c decocass] ==
 === ctislnd3 ===
 === cexplore ===
 === cgraplp2 ===
 
-== progolf ==
 
-== liberate ==
+== [http://mamedev.org/source/src/mame/drivers/progolf.c progolf] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/liberate.c liberate] ==
 === prosoccr ===
 === prosport ===
 
-== cntsteer ==
+
+== [http://mamedev.org/source/src/mame/drivers/cntsteer.c cntsteer] ==
 === cntsteer ===
 === zerotrgt ===
 === gekitsui ===
 
-== dec0 ==
+
+== [http://mamedev.org/source/src/mame/drivers/dec0.c dec0] ==
 === secretab ===
 === midresb ===
 
-== tumbleb ==
+
+== [http://mamedev.org/source/src/mame/drivers/tumbleb.c tumbleb] ==
 === wondl96 ===
 Undumped protection MCU.
 
-== dblewing ==
+
+== [http://mamedev.org/source/src/mame/drivers/dblewing.c dblewing] ==
 Heavy duty protection.
 
-== deco32 ==
+
+== [http://mamedev.org/source/src/mame/drivers/deco32.c deco32] ==
 === lockload ===
 === locklodu ===
 
-== deco_mlc ==
+
+== [http://mamedev.org/source/src/mame/drivers/deco_mlc.c deco_mlc] ==
 === stadhr96 ===
 === stadh96a ===
 
-== tecmosys ==
+
+== [http://mamedev.org/source/src/mame/drivers/tecmosys.c tecmosys] ==
 Protection gives out code.
 
-== ironhors ==
+
+== [http://mamedev.org/source/src/mame/drivers/ironhors.c ironhors] ==
 === farwest ===
 
-== tmnt ==
+
+== [http://mamedev.org/source/src/mame/drivers/tmnt.c tmnt] ==
 === sunsetbl ===
 
-== moo ==
+
+== [http://mamedev.org/source/src/mame/drivers/moo.c moo] ==
 === moobl ===
 
-== plygonet ==
+
+== [http://mamedev.org/source/src/mame/drivers/plygonet.c plygonet] ==
 === plygonet ===
 
-== konamigx ==
+
+== [http://mamedev.org/source/src/mame/drivers/konamigx.c konamigx] ==
 === racinfrc ===
 === racinfru ===
 === opengolf ===
@@ -475,11 +563,13 @@ Protection gives out code.
 === slamdnk2 ===
 === rushhero ===
 
-== djmain ==
+
+== [http://mamedev.org/source/src/mame/drivers/djmain.c djmain] ==
 === bmclubmx ===
 === bm7thmix ===
 
-== firebeat ==
+
+== [http://mamedev.org/source/src/mame/drivers/firebeat.c firebeat] ==
 === ppp ===
 === ppd ===
 === ppp11 ===
@@ -488,44 +578,52 @@ Protection gives out code.
 === kbm3rd ===
 === popn7 ===
 
-== gticlub ==
+
+== [http://mamedev.org/source/src/mame/drivers/gticlub.c gticlub] ==
 === thunderh ===
 === slrasslt ===
 === gticlub ===
 === gticlubj ===
 === hangplt ===
 
-== hornet ==
+
+== [http://mamedev.org/source/src/mame/drivers/hornet.c hornet] ==
 === sscope ===
 === sscopea ===
 === sscope2 ===
 
-== nwk-tr ==
+
+== [http://mamedev.org/source/src/mame/drivers/nwk-tr.c nwk-tr] ==
 === racingj ===
 === racingj2 ===
 === thrilld ===
 
-== zr107 ==
+
+== [http://mamedev.org/source/src/mame/drivers/zr107.c zr107] ==
 === jetwave ===
 
-== konamim2 ==
+
+== [http://mamedev.org/source/src/mame/drivers/konamim2.c konamim2] ==
 === polystar ===
 === totlvice ===
 === btltryst ===
 === heatof11 ===
 === evilngt ===
 
-== tank8 ==
+
+== [http://mamedev.org/source/src/mame/drivers/tank8.c tank8] ==
 === tank8a ===
 === tank8b ===
 === tank8c ===
 === tank8d ===
 
-== missile ==
+
+== [http://mamedev.org/source/src/mame/drivers/missile.c missile] ==
 === mcombat ===
 === mcombata ===
 
-== harddriv ==
+
+== [http://mamedev.org/source/src/mame/drivers/harddriv.c harddriv] ==
 === harddrv1 ===
 === racedrv2 ===
 === racedrv1 ===
@@ -534,7 +632,8 @@ Protection gives out code.
 === steeltap ===
 === hdrivaip ===
 
-== atarigx2 ==
+
+== [http://mamedev.org/source/src/mame/drivers/atarigx2.c atarigx2] ==
 === motofren ===
 === motofrmd ===
 === motofrft ===
@@ -546,86 +645,110 @@ Protection gives out code.
 === rrreveng ===
 === rrrevenp ===
 
-== mediagx ==
+
+== [http://mamedev.org/source/src/mame/drivers/mediagx.c mediagx] ==
 === a51site4 ===
 
-== dmndrby ==
+
+== [http://mamedev.org/source/src/mame/drivers/dmndrby.c dmndrby] ==
 === dmndrby ===
 === dmndrbya ===
 
-== neodrvr ==
+
+== [http://mamedev.org/source/src/mame/drivers/neodrvr.c neodrvr] ==
 === kog ===
 
-== hng64 ==
+
+== [http://mamedev.org/source/src/mame/drivers/hng64.c hng64] ==
 === hng64 ===
 === roadedge ===
 === sams64_2 ===
 === fatfurwa ===
 === buriki ===
 
-== champbas ==
+
+== [http://mamedev.org/source/src/mame/drivers/champbas.c champbas] ==
 === champb2a ===
 
-== equites ==
+
+== [http://mamedev.org/source/src/mame/drivers/equites.c equites] ==
 === gekisou ===
 
-== alpha68k ==
+
+== [http://mamedev.org/source/src/mame/drivers/alpha68k.c alpha68k] ==
 === goldmedb ===
 
-== wwfsstar ==
+
+== [http://mamedev.org/source/src/mame/drivers/wwfsstar.c wwfsstar] ==
 === wwfsstaj ===
 
-== berzerk ==
+
+== [http://mamedev.org/source/src/mame/drivers/berzerk.c berzerk] ==
 === moonwarp ===
 
-== mazerbla ==
+
+== [http://mamedev.org/source/src/mame/drivers/mazerbla.c mazerbla] ==
 === mazerbla ===
 === mzrblzra ===
 
-== supdrapo ==
+
+== [http://mamedev.org/source/src/mame/drivers/supdrapo.c supdrapo] ==
 === supdrapo ===
 
-== cliffhgr ==
+
+== [http://mamedev.org/source/src/mame/drivers/cliffhgr.c cliffhgr] ==
 === cliffhgr ===
 === cliffhga ===
 === goaltogo ===
 
-== toratora ==
+
+== [http://mamedev.org/source/src/mame/drivers/toratora.c toratora] ==
 === toratora ===
 
-== galaxia ==
+
+== [http://mamedev.org/source/src/mame/drivers/galaxia.c galaxia] ==
 === galaxia ===
 
-== laserbat ==
+
+== [http://mamedev.org/source/src/mame/drivers/laserbat.c laserbat] ==
 === catmousa ===
 
-== jalmah ==
+
+== [http://mamedev.org/source/src/mame/drivers/jalmah.c jalmah] ==
 === urashima ===
 
-== nmk16 ==
+
+== [http://mamedev.org/source/src/mame/drivers/nmk16.c nmk16] ==
 === vandykeb ===
 
-== jalmah ==
+
+== [http://mamedev.org/source/src/mame/drivers/jalmah.c jalmah] ==
 === daireika ===
 
-== ddealer ==
+
+== [http://mamedev.org/source/src/mame/drivers/ddealer.c ddealer] ==
 === ddealer ===
 
-== acommand ==
+
+== [http://mamedev.org/source/src/mame/drivers/acommand.c acommand] ==
 === acommand ===
 
-== midvunit ==
+
+== [http://mamedev.org/source/src/mame/drivers/midvunit.c midvunit] ==
 === offroadc ===
 
-== midzeus ==
+
+== [http://mamedev.org/source/src/mame/drivers/midzeus.c midzeus] ==
 === crusnexo ===
 === thegrid ===
 === thegrida ===
 
-== seattle ==
+
+== [http://mamedev.org/source/src/mame/drivers/seattle.c seattle] ==
 === sfrushrk ===
 
-== vegas ==
+
+== [http://mamedev.org/source/src/mame/drivers/vegas.c vegas] ==
 === roadburn ===
 === sf2049 ===
 === sf2049se ===
@@ -635,26 +758,32 @@ Protection gives out code.
 === nbanfl ===
 === cartfury ===
 
-== tmaster ==
+
+== [http://mamedev.org/source/src/mame/drivers/tmaster.c tmaster] ==
 === tm ===
 === tm3k ===
 === tm4k ===
 
-== cinemat ==
+
+== [http://mamedev.org/source/src/mame/drivers/cinemat.c cinemat] ==
 === spaceftr ===
 
-== thepit ==
+
+== [http://mamedev.org/source/src/mame/drivers/thepit.c thepit] ==
 === zaryavos ===
 
-== cshooter ==
+
+== [http://mamedev.org/source/src/mame/drivers/cshooter.c cshooter] ==
 === cshooter ===
 === cshootre ===
 === airraid ===
 
-== panicr ==
+
+== [http://mamedev.org/source/src/mame/drivers/panicr.c panicr] ==
 === panicr ===
 
-== raiden2 ==
+
+== [http://mamedev.org/source/src/mame/drivers/raiden2.c raiden2] ==
 === raiden2 ===
 === raiden2a ===
 === raiden2b ===
@@ -672,7 +801,8 @@ Protection gives out code.
 === nzerotea ===
 === r2dx_v33 ===
 
-== legionna ==
+
+== [http://mamedev.org/source/src/mame/drivers/legionna.c legionna] ==
 === legionna ===
 === legionnu ===
 === heatbrl ===
@@ -687,49 +817,60 @@ Protection gives out code.
 === olysoc92 ===
 === cupsocbl ===
 
-== argus ==
+
+== [http://mamedev.org/source/src/mame/drivers/argus.c argus] ==
 === bombsa ===
 
-== stepstag ==
+
+== [http://mamedev.org/source/src/mame/drivers/stepstag.c stepstag] ==
 === stepstag ===
 
-== ms32 ==
+
+== [http://mamedev.org/source/src/mame/drivers/ms32.c ms32] ==
 === f1superb ===
 
-== aerofgt ==
+
+== [http://mamedev.org/source/src/mame/drivers/aerofgt.c aerofgt] ==
 === pallavol ===
 === aerfboot ===
 
-== f1gp ==
+
+== [http://mamedev.org/source/src/mame/drivers/f1gp.c f1gp] ==
 === f1gpb ===
 
-== gstriker ==
+
+== [http://mamedev.org/source/src/mame/drivers/gstriker.c gstriker] ==
 === vgoalsoc ===
 === vgoalsca ===
 === twrldc94 ===
 === twrdc94a ===
 
-== splash ==
+
+== [http://mamedev.org/source/src/mame/drivers/splash.c splash] ==
 === rebus ===
 === funystrp ===
 === puckpepl ===
 
-== wrally ==
+
+== [http://mamedev.org/source/src/mame/drivers/wrally.c wrally] ==
 === wrally ===
 === wrallya ===
 === wrallyb ===
 
-== gaelco2 ==
+
+== [http://mamedev.org/source/src/mame/drivers/gaelco2.c gaelco2] ==
 === touchgo ===
 === touchgon ===
 === touchgoe ===
 
-== expro02 ==
+
+== [http://mamedev.org/source/src/mame/drivers/expro02.c expro02] ==
 === galsnew ===
 === galsnewa ===
 === galsnewj ===
 
-== galpani2 ==
+
+== [http://mamedev.org/source/src/mame/drivers/galpani2.c galpani2] ==
 === galpani2 ===
 === galpan2g ===
 === galpan2t ===
@@ -737,42 +878,52 @@ Protection gives out code.
 === gp2quiz ===
 === gp2se ===
 
-== jchan ==
+
+== [http://mamedev.org/source/src/mame/drivers/jchan.c jchan] ==
 === jchan ===
 === jchan2 ===
 
-== galpani3 ==
+
+== [http://mamedev.org/source/src/mame/drivers/galpani3.c galpani3] ==
 === galpani3 ===
 
-== kaneko16 ==
+
+== [http://mamedev.org/source/src/mame/drivers/kaneko16.c kaneko16] ==
 === shogwarr ===
 === fjbuster ===
 === brapboys ===
 === brapboyj ===
 
-== seta ==
+
+== [http://mamedev.org/source/src/mame/drivers/seta.c seta] ==
 === inttoote ===
 
-== srmp5 ==
+
+== [http://mamedev.org/source/src/mame/drivers/srmp5.c srmp5] ==
 === srmp5 ===
 
-== st0016 ==
+
+== [http://mamedev.org/source/src/mame/drivers/st0016.c st0016] ==
 === mayjinsn ===
 
-== aleck64 ==
+
+== [http://mamedev.org/source/src/mame/drivers/aleck64.c aleck64] ==
 === 11beat ===
 === mtetrisc ===
 === srmvs ===
 === twrshaft ===
 
-== strnskil ==
+
+== [http://mamedev.org/source/src/mame/drivers/strnskil.c strnskil] ==
 === pettanp ===
 === banbam ===
 
-== shanghai ==
+
+== [http://mamedev.org/source/src/mame/drivers/shanghai.c shanghai] ==
 === kothello ===
 
-== suna8 ==
+
+== [http://mamedev.org/source/src/mame/drivers/suna8.c suna8] ==
 === sranger ===
 === srangerb ===
 === srangerw ===
@@ -781,65 +932,80 @@ Protection gives out code.
 === brickzn ===
 === brickzn3 ===
 
-== sderby ==
+
+== [http://mamedev.org/source/src/mame/drivers/sderby.c sderby] ==
 === pmroulet ===
 
-== hyprduel ==
+
+== [http://mamedev.org/source/src/mame/drivers/hyprduel.c hyprduel] ==
 === magerror ===
 
-== royalmah ==
+
+== [http://mamedev.org/source/src/mame/drivers/royalmah.c royalmah] ==
 === janoh ===
 === mjvegas ===
 === cafedoll ===
 
-== dynax ==
+
+== [http://mamedev.org/source/src/mame/drivers/dynax.c dynax] ==
 === tenkai ===
 === tenkai2b ===
 === tenkaicb ===
 === tenkaid ===
 === tenkaie ===
 
-== ddenlovr ==
+
+== [http://mamedev.org/source/src/mame/drivers/ddenlovr.c ddenlovr] ==
 === quizchq ===
 === quizchql ===
 
-== royalmah ==
+
+== [http://mamedev.org/source/src/mame/drivers/royalmah.c royalmah] ==
 === mjtensin ===
 
-== dynax ==
+
+== [http://mamedev.org/source/src/mame/drivers/dynax.c dynax] ==
 === majrjhdx ===
 === hjingi ===
 
-== csk ==
+
+== [http://mamedev.org/source/src/mame/drivers/csk.c csk] ==
 === stellecu ===
 
-== iqblock ==
+
+== [http://mamedev.org/source/src/mame/drivers/iqblock.c iqblock] ==
 === cabaret ===
 === pokerigs ===
 
-== igs_blit ==
+
+== [http://mamedev.org/source/src/mame/drivers/igs_blit.c igs_blit] ==
 === dbc ===
 === xymg ===
 
-== lordgun ==
+
+== [http://mamedev.org/source/src/mame/drivers/lordgun.c lordgun] ==
 === hfh ===
 
-== tarzan ==
+
+== [http://mamedev.org/source/src/mame/drivers/tarzan.c tarzan] ==
 === tarzan ===
 
-== igs_180 ==
+
+== [http://mamedev.org/source/src/mame/drivers/igs_180.c igs_180] ==
 === iqblocka ===
 === iqblockf ===
 === tjsb ===
 
-== igs_m68 ==
+
+== [http://mamedev.org/source/src/mame/drivers/igs_m68.c igs_m68] ==
 === lhzb2 ===
 === lhzb2a ===
 === mgcs ===
 === slqz2 ===
 === sdmg2 ===
 
-== igs_m027 ==
+
+== [http://mamedev.org/source/src/mame/drivers/igs_m027.c igs_m027] ==
 === bigd2 ===
 === sdwx ===
 === sddz ===
@@ -848,10 +1014,12 @@ Protection gives out code.
 === klxyj ===
 === mgfx ===
 
-== ddz ==
+
+== [http://mamedev.org/source/src/mame/drivers/ddz.c ddz] ==
 === ddz ===
 
-== pgm ==
+
+== [http://mamedev.org/source/src/mame/drivers/pgm.c pgm] ==
 === drgw2 ===
 === drgw2j ===
 === drgw3 ===
@@ -868,36 +1036,45 @@ Protection gives out code.
 === dmnfrnt ===
 === dmnfrnta ===
 
-== mermaid ==
+
+== [http://mamedev.org/source/src/mame/drivers/mermaid.c mermaid] ==
 === mermaid ===
 === yachtmn ===
 
-== kinst ==
+
+== [http://mamedev.org/source/src/mame/drivers/kinst.c kinst] ==
 === kinst2k ===
 
-== freekick ==
+
+== [http://mamedev.org/source/src/mame/drivers/freekick.c freekick] ==
 === freekick ===
 === countrun ===
 === countrb2 ===
 
-== yumefuda ==
+
+== [http://mamedev.org/source/src/mame/drivers/yumefuda.c yumefuda] ==
 === yumefuda ===
 
-== homedata ==
+
+== [http://mamedev.org/source/src/mame/drivers/homedata.c homedata] ==
 === mjikaga ===
 
-== tx1 ==
-=== tx1a === Work in progress - almost finished.
-=== tx1 === As above but corrupt sprites due to undumped ROMs
-=== buggyboy === dump is incomplete
 
-== lockon ==
-Work in progress - almost finished.
+== [http://mamedev.org/source/src/mame/drivers/tx1.c tx1] ==
+=== tx1 ===
+=== tx1a ===
+=== buggyboy ===
 
-== mquake ==
+
+== [http://mamedev.org/source/src/mame/drivers/lockon.c lockon] ==
+=== lockon ===
+
+
+== [http://mamedev.org/source/src/mame/drivers/mquake.c mquake] ==
 === mquake ===
 
-== cubocd32 ==
+
+== [http://mamedev.org/source/src/mame/drivers/cubocd32.c cubocd32] ==
 === cndypuzl ===
 === haremchl ===
 === lsrquiz ===
@@ -905,7 +1082,8 @@ Work in progress - almost finished.
 === mgprem11 ===
 === lasstixx ===
 
-== alg ==
+
+== [http://mamedev.org/source/src/mame/drivers/alg.c alg] ==
 === maddoga ===
 === wsjr ===
 === wsjr15 ===
@@ -923,13 +1101,16 @@ Work in progress - almost finished.
 === aplatoon ===
 === zortonbr ===
 
-== bfcobra ==
-=== inquiztr === missing disk image and 6809 program ROM.
 
-== bfm_sc2 ==
+== [http://mamedev.org/source/src/mame/drivers/bfcobra.c bfcobra] ==
+=== inquiztr ===
+
+
+== [http://mamedev.org/source/src/mame/drivers/bfm_sc2.c bfm_sc2] ==
 === quintond ===
 
-== mpu4drvr ==
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4drvr.c mpu4drvr] ==
 === timemchn ===
 === crmaze ===
 === crmazea ===
@@ -940,74 +1121,107 @@ Work in progress - almost finished.
 === matinga ===
 === vgpoker ===
 
-== adp ==
+
+== [http://mamedev.org/source/src/mame/drivers/adp.c adp] ==
 === backgamn ===
 === quickjac ===
 === skattv ===
 === skattva ===
 === fashiong ===
 
-== dlair ==
-Laserdisc games
 
-== getrivia ==
+== [http://mamedev.org/source/src/mame/drivers/dlair.c dlair] ==
+=== dlair ===
+=== dlairf ===
+=== dlaire ===
+=== dlaird ===
+=== dlairc ===
+=== dlairb ===
+=== dlaira ===
+=== dleuro ===
+=== dlital ===
+=== spaceace ===
+=== spaceaa2 ===
+=== spaceaa ===
+=== saeuro ===
+
+
+== [http://mamedev.org/source/src/mame/drivers/getrivia.c getrivia] ==
 === m075 ===
 === superbwl ===
 === gepoker1 ===
 
-== oneshot ==
+
+== [http://mamedev.org/source/src/mame/drivers/oneshot.c oneshot] ==
 === maddonnb ===
 
-== gumbo ==
+
+== [http://mamedev.org/source/src/mame/drivers/gumbo.c gumbo] ==
 === mspuzzln ===
 
-== statriv2 ==
+
+== [http://mamedev.org/source/src/mame/drivers/statriv2.c statriv2] ==
 === quaquiz2 ===
 
-== sbugger ==
+
+== [http://mamedev.org/source/src/mame/drivers/sbugger.c sbugger] ==
 === sbugger ===
 
-== ltcasino ==
+
+== [http://mamedev.org/source/src/mame/drivers/ltcasino.c ltcasino] ==
 === ltcasinn ===
 
-== eolith ==
+
+== [http://mamedev.org/source/src/mame/drivers/eolith.c eolith] ==
 === hidctch3 ===
 
-== ghosteo ==
+
+== [http://mamedev.org/source/src/mame/drivers/ghosteo.c ghosteo] ==
 === bballoon ===
 
-== rabbit ==
+
+== [http://mamedev.org/source/src/mame/drivers/rabbit.c rabbit] ==
 === tmmjprd ===
 
-== malzak ==
+
+== [http://mamedev.org/source/src/mame/drivers/malzak.c malzak] ==
 === malzak ===
 === malzak2 ===
 
-== micro3d ==
-Waiting for Phil B to finish an Am29000 core.
 
-== tcl ==
+== [http://mamedev.org/source/src/mame/drivers/micro3d.c micro3d] ==
+=== f15se ===
+=== f15se21 ===
+=== botss ===
+=== stankatk ===
+
+
+== [http://mamedev.org/source/src/mame/drivers/tcl.c tcl] ==
 === tcl ===
 
-== macs ==
+
+== [http://mamedev.org/source/src/mame/drivers/macs.c macs] ==
 === macsbios ===
 === mac2bios ===
 === kisekaem ===
 === kisekaeh ===
 === cultname ===
 
-== merit ==
+
+== [http://mamedev.org/source/src/mame/drivers/merit.c merit] ==
 === pitboss ===
 === casino5 ===
 === bigappg ===
 === dodge ===
 
-== couple ==
+
+== [http://mamedev.org/source/src/mame/drivers/couple.c couple] ==
 === couple ===
 === couplep ===
 === couplei ===
 
-== meritm ==
+
+== [http://mamedev.org/source/src/mame/drivers/meritm.c meritm] ==
 === pitboss2 ===
 === spitboss ===
 === pitbossm ===
@@ -1015,37 +1229,47 @@ Waiting for Phil B to finish an Am29000 core.
 === megat5 ===
 === megat6 ===
 
-== suprgolf ==
+
+== [http://mamedev.org/source/src/mame/drivers/suprgolf.c suprgolf] ==
 === suprgolf ===
 
-== pntnpuzl ==
+
+== [http://mamedev.org/source/src/mame/drivers/pntnpuzl.c pntnpuzl] ==
 === pntnpuzl ===
 
-== ertictac ==
+
+== [http://mamedev.org/source/src/mame/drivers/ertictac.c ertictac] ==
 === poizone ===
 
-== gunpey ==
+
+== [http://mamedev.org/source/src/mame/drivers/gunpey.c gunpey] ==
 === gunpey ===
 
-== wldarrow ==
+
+== [http://mamedev.org/source/src/mame/drivers/wldarrow.c wldarrow] ==
 === mdrawpkr ===
 
-== laserbas ==
+
+== [http://mamedev.org/source/src/mame/drivers/laserbas.c laserbas] ==
 === laserbas ===
 === laserbsa ===
 === futflash ===
 
-== turbosub ==
-Cannot progress without a dump of the video processor instruction PROMs.
 
-== ttchamp ==
+== [http://mamedev.org/source/src/mame/drivers/turbosub.c turbosub] ==
+=== turbosub ===
+
+
+== [http://mamedev.org/source/src/mame/drivers/ttchamp.c ttchamp] ==
 === ttchamp ===
 === ttchampa ===
 
-== cybertnk ==
-Program ROMs (Japanese version) are bad. A dump of the US version is pending.
 
-== funworld ==
+== [http://mamedev.org/source/src/mame/drivers/cybertnk.c cybertnk] ==
+=== cybertnk ===
+
+
+== [http://mamedev.org/source/src/mame/drivers/funworld.c funworld] ==
 === jolycdab ===
 === royalcdc ===
 === jokercrd ===
@@ -1054,130 +1278,174 @@ Program ROMs (Japanese version) are bad. A dump of the US version is pending.
 === snookr10 ===
 === saloon ===
 
-== cherrym ==
+
+== [http://mamedev.org/source/src/mame/drivers/cherrym.c cherrym] ==
 === cmv801 ===
 
-== cherrym2 ==
+
+== [http://mamedev.org/source/src/mame/drivers/cherrym2.c cherrym2] ==
 === cm2v841 ===
 === cm2841a ===
 
-== ampoker ==
+
+== [http://mamedev.org/source/src/mame/drivers/ampoker.c ampoker] ==
 === sigma2k ===
 
-== lucky8 ==
+
+== [http://mamedev.org/source/src/mame/drivers/lucky8.c lucky8] ==
 === lucky8 ===
 
-== acefruit ==
+
+== [http://mamedev.org/source/src/mame/drivers/acefruit.c acefruit] ==
 === starspnr ===
 
-== fortecar ==
+
+== [http://mamedev.org/source/src/mame/drivers/fortecar.c fortecar] ==
 === fortecar ===
 
-== jackpool ==
+
+== [http://mamedev.org/source/src/mame/drivers/jackpool.c jackpool] ==
 === jackpool ===
 === suprpool ===
 
-== coinmstr ==
+
+== [http://mamedev.org/source/src/mame/drivers/coinmstr.c coinmstr] ==
 === trailblz ===
 === supnudg2 ===
 
-== magic10 ==
+
+== [http://mamedev.org/source/src/mame/drivers/magic10.c magic10] ==
 === magic102 ===
 
-== wheelfir ==
+
+== [http://mamedev.org/source/src/mame/drivers/wheelfir.c wheelfir] ==
 === wheelfir ===
 
-== littlerb ==
+
+== [http://mamedev.org/source/src/mame/drivers/littlerb.c littlerb] ==
 === littlerb ===
 
-== tattack ==
+
+== [http://mamedev.org/source/src/mame/drivers/tattack.c tattack] ==
 === tattack ===
 
-== rbmk ==
+
+== [http://mamedev.org/source/src/mame/drivers/rbmk.c rbmk] ==
 === rbmk ===
 
-== go2000 ==
+
+== [http://mamedev.org/source/src/mame/drivers/go2000.c go2000] ==
 === go2000 ===
 
-== mirax ==
+
+== [http://mamedev.org/source/src/mame/drivers/mirax.c mirax] ==
 === mirax ===
 
-== intrscti ==
+
+== [http://mamedev.org/source/src/mame/drivers/intrscti.c intrscti] ==
 === intrscti ===
 
-== trvmadns ==
+
+== [http://mamedev.org/source/src/mame/drivers/trvmadns.c trvmadns] ==
 === trvmadns ===
 
-== rcorsair ==
+
+== [http://mamedev.org/source/src/mame/drivers/rcorsair.c rcorsair] ==
 === rcorsair ===
 
-== sangho ==
+
+== [http://mamedev.org/source/src/mame/drivers/sangho.c sangho] ==
 === pzlestar ===
 === sexyboom ===
 
-== sfkick ==
+
+== [http://mamedev.org/source/src/mame/drivers/sfkick.c sfkick] ==
 === sfkick ===
 === spinkick ===
 
-== tetriunk ==
+
+== [http://mamedev.org/source/src/mame/drivers/tetriunk.c tetriunk] ==
 === tetriunk ===
 
-== smstrv ==
+
+== [http://mamedev.org/source/src/mame/drivers/smstrv.c smstrv] ==
 === smstrv ===
 
-== skylncr ==
+
+== [http://mamedev.org/source/src/mame/drivers/skylncr.c skylncr] ==
 === skylncr ===
 
-== cowrace ==
+
+== [http://mamedev.org/source/src/mame/drivers/cowrace.c cowrace] ==
 === cowrace ===
 
-== mjsiyoub ==
+
+== [http://mamedev.org/source/src/mame/drivers/mjsiyoub.c mjsiyoub] ==
 === mjsiyoub ===
 
-== steaser ==
+
+== [http://mamedev.org/source/src/mame/drivers/steaser.c steaser] ==
 === steaser ===
 
-== pangofun ==
+
+== [http://mamedev.org/source/src/mame/drivers/pangofun.c pangofun] ==
 === pangofun ===
 
-== 2mindril ==
+
+== [http://mamedev.org/source/src/mame/drivers/2mindril.c 2mindril] ==
 === 2mindril ===
 
-== good ==
+
+== [http://mamedev.org/source/src/mame/drivers/good.c good] ==
 === good ===
 
-== filetto ==
+
+== [http://mamedev.org/source/src/mame/drivers/filetto.c filetto] ==
 === filetto ===
 
-== miniboy7 ==
+
+== [http://mamedev.org/source/src/mame/drivers/miniboy7.c miniboy7] ==
 === miniboy7 ===
 
-== 39in1 ==
+
+== [http://mamedev.org/source/src/mame/drivers/39in1.c 39in1] ==
 === 39in1 ===
 
-== thayers ==
-Laserdisc game
 
-== istellar ==
-Laserdisc game
+== [http://mamedev.org/source/src/mame/drivers/thayers.c thayers] ==
+=== thayers ===
+=== thayersa ===
 
-== esh ==
-Laserdisc game
 
-== comebaby ==
+== [http://mamedev.org/source/src/mame/drivers/istellar.c istellar] ==
+=== istellar ===
+
+
+== [http://mamedev.org/source/src/mame/drivers/esh.c esh] ==
+=== esh ===
+=== esha ===
+=== eshb ===
+
+
+== [http://mamedev.org/source/src/mame/drivers/comebaby.c comebaby] ==
 === comebaby ===
 
-== mirage ==
+
+== [http://mamedev.org/source/src/mame/drivers/mirage.c mirage] ==
 === mirage ===
 
-== gtipoker ==
+
+== [http://mamedev.org/source/src/mame/drivers/gtipoker.c gtipoker] ==
 === gtipoker ===
 
-== gamecstl ==
+
+== [http://mamedev.org/source/src/mame/drivers/gamecstl.c gamecstl] ==
 === gamecstl ===
 
-== drw80pkr ==
+
+== [http://mamedev.org/source/src/mame/drivers/drw80pkr.c drw80pkr] ==
 === drw80pkr ===
 
-== paranoia ==
+
+== [http://mamedev.org/source/src/mame/drivers/paranoia.c paranoia] ==
 === paranoia ===
