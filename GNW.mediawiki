@@ -361,11 +361,9 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/freekick.c.html freekick] ==
-''' freekick ''' -
+''' freekick, countrun ''' - Main program inside of custom CPU block.
 
-''' countrun ''' -
-
-''' countrb2 ''' -
+''' countrb2 ''' - Possible bad dump, or encrypted. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
@@ -393,7 +391,7 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/galaxia.c.html galaxia] ==
-''' galaxia ''' -
+''' galaxia ''' - Skeleton driver.  It's a galaxian rip-off on a custom board with CVS-like hardware IIRC (Haze).
 
 
 == [http://mamedev.org/source/src/mame/drivers/galaxian.c.html galaxian] ==
@@ -409,25 +407,15 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/galpani2.c.html galpani2] ==
-''' galpani2 ''' -
-
-''' galpan2g ''' -
-
-''' galpan2t ''' -
-
-''' galpan2j ''' -
-
-''' gp2quiz ''' -
-
-''' gp2se ''' -
+Kaneko protection MCU with internal rom, managing CPU comms.  Decap should possible, should be the same for all games / sets.
 
 
 == [http://mamedev.org/source/src/mame/drivers/galpani3.c.html galpani3] ==
-''' galpani3 ''' -
+Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Decap should be possible.
 
 
 == [http://mamedev.org/source/src/mame/drivers/gamecstl.c.html gamecstl] ==
-''' gamecstl ''' -
+''' gamecstl ''' - 'Modern' PC Hardware running a MAME bootleg.
 
 
 == [http://mamedev.org/source/src/mame/drivers/getrivia.c.html getrivia] ==
@@ -439,7 +427,7 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ghosteo.c.html ghosteo] ==
-''' bballoon ''' -
+''' bballoon ''' - Uses a fairly recent ARM based chip.  Almost a skeleton driver. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/gladiatr.c.html gladiatr] ==
@@ -463,13 +451,7 @@ Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/gstriker.c.html gstriker] ==
-''' vgoalsoc ''' -
-
-''' vgoalsca ''' -
-
-''' twrldc94 ''' -
-
-''' twrdc94a ''' -
+Tecmo MCU providing jump addresses etc.  Has direct access to entire CPU bus, prevents code modification (MCU writes 'ROM ERROR' if you change ROM).
 
 
 == [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
@@ -493,7 +475,7 @@ Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/gunpey.c.html gunpey] ==
-''' gunpey ''' -
+''' gunpey ''' - Complex video chip, supports compressed graphics formats etc. Skeleton driver, work has been done, but no good progress made.
 
 
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
@@ -533,6 +515,7 @@ Samurai Showdown 64 takes a different path through the BIOS, buriki uses the vid
 
 
 == [http://mamedev.org/source/src/mame/drivers/hshavoc.c.html hshavoc] ==
+State based encryption using PIC. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/hyprduel.c.html hyprduel] ==
@@ -566,23 +549,11 @@ Samurai Showdown 64 takes a different path through the BIOS, buriki uses the vid
 
 
 == [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
-''' bigd2 ''' -
-
-''' sdwx ''' -
-
-''' sddz ''' -
-
-''' lhzb3 ''' -
-
-''' lhzb4 ''' -
-
-''' klxyj ''' -
-
-''' mgfx ''' -
+Main program / boot code in (currently undumpable) MCU. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
-''' intrscti ''' -
+''' intrscti ''' - Probably missing code in epoxy block.
 
 
 == [http://mamedev.org/source/src/mame/drivers/iqblock.c.html iqblock] ==
@@ -614,19 +585,11 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/jchan.c.html jchan] ==
-''' jchan ''' -
-
-''' jchan2 ''' -
+Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Decap should be possible.
 
 
 == [http://mamedev.org/source/src/mame/drivers/kaneko16.c.html kaneko16] ==
-''' shogwarr ''' -
-
-''' fjbuster ''' -
-
-''' brapboys ''' -
-
-''' brapboyj ''' -
+Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Awaiting Decap results.
 
 
 == [http://mamedev.org/source/src/mame/drivers/kinst.c.html kinst] ==
@@ -780,11 +743,7 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/laserbas.c.html laserbas] ==
-''' laserbas ''' -
-
-''' laserbsa ''' -
-
-''' futflash ''' -
+Jaleco-like protection device.
 
 
 == [http://mamedev.org/source/src/mame/drivers/laserbat.c.html laserbat] ==
@@ -792,31 +751,7 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/legionna.c.html legionna] ==
-''' legionna ''' -
-
-''' legionnu ''' -
-
-''' heatbrl ''' -
-
-''' heatbrlo ''' -
-
-''' heatbrlu ''' -
-
-''' hetbrlu2 ''' -
-
-''' godzilla ''' -
-
-''' denjinmk ''' -
-
-''' sdgndmrb ''' -
-
-''' cupsoc ''' -
-
-''' cupsoc2 ''' -
-
-''' olysoc92 ''' -
-
-''' cupsocbl ''' -
+Complex Seibu 'COP' protection device. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/lgp.c.html lgp] ==
@@ -830,7 +765,7 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/littlerb.c.html littlerb] ==
-''' littlerb ''' -
+''' littlerb ''' - Annoying VDP-like chip controlling access to video devices.  Commands not fully understood, correct readback of data just as important as writes as addresses etc. are stored and it affects future writes.  Runs through attract mode with bad graphics, but no guarantees are made that the sprite-list it's currently processing is in the right format, or the right place as everything is written through the 'VDP' device.
 
 
 == [http://mamedev.org/source/src/mame/drivers/lockon.c.html lockon] ==
@@ -850,7 +785,9 @@ Work in progress - nearly done.
 
 
 == [http://mamedev.org/source/src/mame/drivers/m72.c.html m72] ==
-''' lohtb ''' -
+''' lohtb ''' - The bootleg hardware is different to the original hardware. 
+
+''' lohtb2 ''' - This set has the MCU dumped, we can use the simulation code from the original, but I (Haze) have chosen not to.  The MCU should be emulated. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/m90.c.html m90] ==
@@ -1027,7 +964,7 @@ Lacking Am29000 core. Work in progress by Phil B.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
-''' f1superb ''' -
+''' f1superb ''' - Extended MS32 board with additional video chips, however, I (Haze) suspect there is a v70 bug affecting game behavior as there are no corners and the camera is always placed at road level.  MS32 cleanups are currently in progress, but haven't helped this so far. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/namcona1.c.html namcona1] ==
@@ -1170,7 +1107,7 @@ Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/oneshot.c.html oneshot] ==
-''' maddonnb ''' -
+''' maddonnb ''' - No program roms on this set.  GFX have misplaced tiles when used with other program roms, so this is a different license / revision. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
@@ -1178,11 +1115,11 @@ Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/pangofun.c.html pangofun] ==
-''' pangofun ''' -
+''' pangofun ''' - PC based hardware, possibly bad / incomplete dump. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/panicr.c.html panicr] ==
-''' panicr ''' -
+''' panicr ''' - Capable of reading back the background layout ROMs for collision, readback method isn't properly understood, so the game doesn't play correctly. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/paranoia.c.html paranoia] ==
@@ -1247,37 +1184,15 @@ Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
-''' raiden2 ''' -
+''' raiden2* ''' - Complex Seibu COP2 protection + banking. 
 
-''' raiden2a ''' -
+''' raidndx* ''' - Complex Seibu COP2 protection + banking. 
 
-''' raiden2b ''' -
+''' zeroteam* ''' - Complex Seibu COP2 protection + banking. 
 
-''' raiden2c ''' -
+''' nzerotea ''' - Complex Seibu COP2 protection + banking. 
 
-''' raiden2d ''' -
-
-''' raiden2e ''' -
-
-''' raidndx ''' -
-
-''' raidndxa ''' -
-
-''' raidndxj ''' -
-
-''' raidndxm ''' -
-
-''' zeroteam ''' -
-
-''' zeroteaa ''' -
-
-''' zeroteab ''' -
-
-''' zerotsel ''' -
-
-''' nzerotea ''' -
-
-''' r2dx_v33 ''' -
+''' r2dx_v33 ''' - Complex Seibu COP3 protection + banking.
 
 
 == [http://mamedev.org/source/src/mame/drivers/rbmk.c.html rbmk] ==
@@ -1285,7 +1200,7 @@ Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
-''' rcorsair ''' -
+''' rcorsair ''' - Undumped program roms in epoxy block.
 
 
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
@@ -1307,7 +1222,7 @@ Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/sbugger.c.html sbugger] ==
-''' sbugger ''' -
+''' sbugger ''' - Bad dump, different revision to working set. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/scramble.c.html scramble] ==
@@ -1317,7 +1232,7 @@ Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/sderby.c.html sderby] ==
-''' pmroulet ''' -
+''' pmroulet ''' - Protection MCU handles win rates etc.  Correct win behavior is critical to this gambling game functioning as expected, so simulation probably doesn't make sense.
 
 
 == [http://mamedev.org/source/src/mame/drivers/seattle.c.html seattle] ==
@@ -1365,7 +1280,7 @@ Laserdisc hardware.
 == [http://mamedev.org/source/src/mame/drivers/segas32.c.html segas32] ==
 ''' kokoroj2 ''' - Unemulated CD board.
 
-''' f1lap ''' -
+''' f1lap ''' - Protection + Needs a minimum of 2 boards. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/segaxbd.c.html segaxbd] ==
@@ -1377,9 +1292,8 @@ Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/sfkick.c.html sfkick] ==
-''' sfkick ''' -
+''' sfkick, spinkick ''' - Hacked MSX hardware, lots of strings blanked out in the BIOS etc.  Boards contain large epoxy block, content unknown, but it might just be the MSX video hardware.  Correct memory mapping not understood.
 
-''' spinkick ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/shanghai.c.html shanghai] ==
@@ -1387,9 +1301,9 @@ Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/skychut.c.html skychut] ==
-''' andromed ''' -
+''' andromed ''' - Bad dump (missing rom).
 
-''' greenber ''' -
+''' greenber ''' - Bad dump (missing rom).  Note this is not the same game as Konami's Green Beret. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/skylncr.c.html skylncr] ==
@@ -1397,17 +1311,7 @@ Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/slapfght.c.html slapfght] ==
-''' tigerh2 ''' -
-
-''' slapfigh ''' -
-
-''' slapfiga ''' -
-
-''' alcon ''' -
-
-''' getstar ''' -
-
-''' getstarj ''' -
+Undumped 68705 protection MCU.
 
 
 == [http://mamedev.org/source/src/mame/drivers/smstrv.c.html smstrv] ==
@@ -1415,11 +1319,7 @@ Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
-''' rebus ''' -
-
-''' funystrp ''' -
-
-''' puckpepl ''' -
+Protection MCUs.
 
 
 == [http://mamedev.org/source/src/mame/drivers/srmp5.c.html srmp5] ==
@@ -1435,7 +1335,7 @@ Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/steaser.c.html steaser] ==
-''' steaser ''' -
+''' steaser ''' - Skeleton driver.  Board has 2x M68705s for protection. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
@@ -1471,19 +1371,7 @@ Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/suna8.c.html suna8] ==
-''' sranger ''' -
-
-''' srangerb ''' -
-
-''' srangerw ''' -
-
-''' sparkman ''' -
-
-''' starfigh ''' -
-
-''' brickzn ''' -
-
-''' brickzn3 ''' -
+Protection / encryption (custom CPU modules containing Z80 + encryption logic).
 
 
 == [http://mamedev.org/source/src/mame/drivers/supdrapo.c.html supdrapo] ==
@@ -1597,10 +1485,11 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/toaplan2.c.html toaplan2] ==
-''' fixeight ''' -
+''' fixeight ''' - Protection MCU supplies background data. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/topshoot.c.html topshoot] ==
+Protection MCU handles inputs (and winning odds?).
 
 
 == [http://mamedev.org/source/src/mame/drivers/toratora.c.html toratora] ==
@@ -1660,7 +1549,7 @@ Work in progress by Ville, PPC+voodoo.
 
 
 == [http://mamedev.org/source/src/mame/drivers/wheelfir.c.html wheelfir] ==
-''' wheelfir ''' -
+''' wheelfir ''' - Complex video blitter + raster effects for road. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/williams.c.html williams] ==
@@ -1672,15 +1561,11 @@ Work in progress by Ville, PPC+voodoo.
 
 
 == [http://mamedev.org/source/src/mame/drivers/wrally.c.html wrally] ==
-''' wrally ''' -
-
-''' wrallya ''' -
-
-''' wrallyb ''' -
+Encrypted video RAM (like Splash / Thunder Hoop) not figured out.  Also has Dallas MCU / Coprocessor for protection.
 
 
 == [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
-''' wwfsstaj ''' -
+''' wwfsstaj ''' - Bad dump.
 
 
 == [http://mamedev.org/source/src/mame/drivers/yumefuda.c.html yumefuda] ==
