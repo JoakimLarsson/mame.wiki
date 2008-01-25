@@ -36,8 +36,7 @@ Undumpable protection MCUs.
 
 
 == [http://mamedev.org/source/src/mame/drivers/nbmj8688.c.html nbmj8688] ==
-''' nightlov =''' -
-
+''' nightlov ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/nbmj8991.c.html nbmj8991] ==
 ''' av2mj1bb ''' -
