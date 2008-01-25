@@ -15,5 +15,3 @@
 * '''MegaPlay . Mazin Wars''' - would work if converted to use the HazeMD code.  Game is very fussy about interrupt timing etc.  (some MegaTech would benefit from this too - on Haze's todo list)
 
 * '''SystemE . Hang On JR''' - gfx corruption on hi-score table.  Working better in HazeMD.  David will port HazeMD over to MAME at some point.
-
-* '''Cool Riders''' - uses SH2 + SH1, 68k etc.  Dual screen game, plays like a cheap korean rip-off of Outrunners (suspected to be recompiled from the same code ;p).  CPU comms don't make sense, interrupts don't make sense.. somebody mentioned that the SH1 has 'extra' features, but according to dox it's plain sh1, and the sh2 core should be 100% backwards compatible.  it SHOULD be possible to get this working, or at least doing something more and would be a good / interesting project for somebody..
