@@ -6,8 +6,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 Missing starfield.
 
 == [http://mamedev.org/source/src/mame/drivers/40love.c.html 40love] ==
-''' 40love ''' -
-
+''' 40love ''' - Possible bad rom.
 
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' ballbomb ''' -
