@@ -887,12 +887,12 @@ Protection gives out code.
 === mjikaga ===
 
 == tx1 ==
-=== tx1 ===
-=== tx1a ===
-=== buggyboy ===
+=== tx1a === Work in progress - almost finished.
+=== tx1 === As above but corrupt sprites due to undumped ROMs
+=== buggyboy === dump is incomplete
 
 == lockon ==
-=== lockon ===
+Work in progress - almost finished.
 
 == mquake ==
 === mquake ===
@@ -924,7 +924,7 @@ Protection gives out code.
 === zortonbr ===
 
 == bfcobra ==
-=== inquiztr ===
+=== inquiztr === missing disk image and 6809 program ROM.
 
 == bfm_sc2 ==
 === quintond ===
@@ -948,19 +948,7 @@ Protection gives out code.
 === fashiong ===
 
 == dlair ==
-=== dlair ===
-=== dlairf ===
-=== dlaire ===
-=== dlaird ===
-=== dlairc ===
-=== dlairb ===
-=== dlaira ===
-=== dleuro ===
-=== dlital ===
-=== spaceace ===
-=== spaceaa2 ===
-=== spaceaa ===
-=== saeuro ===
+Laserdisc games
 
 == getrivia ==
 === m075 ===
@@ -996,10 +984,7 @@ Protection gives out code.
 === malzak2 ===
 
 == micro3d ==
-=== f15se ===
-=== f15se21 ===
-=== botss ===
-=== stankatk ===
+Waiting for Phil B to finish an Am29000 core.
 
 == tcl ==
 === tcl ===
@@ -1051,14 +1036,14 @@ Protection gives out code.
 === futflash ===
 
 == turbosub ==
-=== turbosub ===
+Cannot progress without a dump of the video processor instruction PROMs.
 
 == ttchamp ==
 === ttchamp ===
 === ttchampa ===
 
 == cybertnk ==
-=== cybertnk ===
+Program ROMs (Japanese version) are bad. A dump of the US version is pending.
 
 == funworld ==
 === jolycdab ===
@@ -1171,16 +1156,13 @@ Protection gives out code.
 === 39in1 ===
 
 == thayers ==
-=== thayers ===
-=== thayersa ===
+Laserdisc game
 
 == istellar ==
-=== istellar ===
+Laserdisc game
 
 == esh ==
-=== esh ===
-=== esha ===
-=== eshb ===
+Laserdisc game
 
 == comebaby ==
 === comebaby ===
