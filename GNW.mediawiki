@@ -1063,11 +1063,14 @@ Protection gives out code.
 == [http://mamedev.org/source/src/mame/drivers/tx1.c tx1] ==
 === tx1 ===
 === tx1a ===
+Work in progress - almost complete (tx1 has corrupt sprites due to undumped ROMs).
+
 === buggyboy ===
+ROM dump is incomplete.
 
 
 == [http://mamedev.org/source/src/mame/drivers/lockon.c lockon] ==
-=== lockon ===
+Work in progress - nearly done.
 
 
 == [http://mamedev.org/source/src/mame/drivers/mquake.c mquake] ==
@@ -1084,26 +1087,12 @@ Protection gives out code.
 
 
 == [http://mamedev.org/source/src/mame/drivers/alg.c alg] ==
-=== maddoga ===
-=== wsjr ===
-=== wsjr15 ===
-=== maddog ===
-=== maddog2 ===
-=== maddog22 ===
-=== maddog21 ===
-=== spacepir ===
-=== gallgall ===
-=== crimepat ===
-=== crime211 ===
-=== crimep2 ===
-=== lastbh ===
-=== fastdraw ===
-=== aplatoon ===
-=== zortonbr ===
+Laserdisc games.
 
 
 == [http://mamedev.org/source/src/mame/drivers/bfcobra.c bfcobra] ==
 === inquiztr ===
+Missing floppy disk image and 6809 program ROM.
 
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc2.c bfm_sc2] ==
@@ -1131,19 +1120,7 @@ Protection gives out code.
 
 
 == [http://mamedev.org/source/src/mame/drivers/dlair.c dlair] ==
-=== dlair ===
-=== dlairf ===
-=== dlaire ===
-=== dlaird ===
-=== dlairc ===
-=== dlairb ===
-=== dlaira ===
-=== dleuro ===
-=== dlital ===
-=== spaceace ===
-=== spaceaa2 ===
-=== spaceaa ===
-=== saeuro ===
+Laserdisc games.
 
 
 == [http://mamedev.org/source/src/mame/drivers/getrivia.c getrivia] ==
@@ -1190,11 +1167,7 @@ Protection gives out code.
 
 
 == [http://mamedev.org/source/src/mame/drivers/micro3d.c micro3d] ==
-=== f15se ===
-=== f15se21 ===
-=== botss ===
-=== stankatk ===
-
+Lacking Am29000 core. Work in progress by Phil B.
 
 == [http://mamedev.org/source/src/mame/drivers/tcl.c tcl] ==
 === tcl ===
@@ -1257,7 +1230,7 @@ Protection gives out code.
 
 
 == [http://mamedev.org/source/src/mame/drivers/turbosub.c turbosub] ==
-=== turbosub ===
+Cannot progress without a dump of the video processor instruction PROMs.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ttchamp.c ttchamp] ==
@@ -1266,7 +1239,7 @@ Protection gives out code.
 
 
 == [http://mamedev.org/source/src/mame/drivers/cybertnk.c cybertnk] ==
-=== cybertnk ===
+Program ROMs (Japanese version) are bad. A dump of the US version is pending.
 
 
 == [http://mamedev.org/source/src/mame/drivers/funworld.c funworld] ==
@@ -1413,22 +1386,19 @@ Protection gives out code.
 
 
 == [http://mamedev.org/source/src/mame/drivers/thayers.c thayers] ==
-=== thayers ===
-=== thayersa ===
+Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/istellar.c istellar] ==
-=== istellar ===
+Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/esh.c esh] ==
-=== esh ===
-=== esha ===
-=== eshb ===
+Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/comebaby.c comebaby] ==
-=== comebaby ===
+Game runs on a Pentium (I/II/III?) class machine running Windows 98!
 
 
 == [http://mamedev.org/source/src/mame/drivers/mirage.c mirage] ==
