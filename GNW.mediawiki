@@ -63,7 +63,7 @@ Laserdisc games.
 
 
 == [http://mamedev.org/source/src/mame/drivers/argus.c.html argus] ==
-''' bombsa ''' -
+''' bombsa ''' - Banking problems, Data roms won't pass ROM check.  Probably needs some checks done on the real hw (Guru has the PCB).
 
 
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
@@ -71,25 +71,14 @@ Laserdisc games.
 
 
 == [http://mamedev.org/source/src/mame/drivers/atarigx2.c.html atarigx2] ==
-''' motofren ''' -
+All of these games suffer from some advanced protection that affects them in different ways. Through some magic accesses in memory, data can be decrypted using some special key sequences that are not entirely understood. It might be possible to find all possible data sources, run them through the decryption process on the real PCB, and then encode that information in the driver, but it is tedious work at best. Below is the status of each game:
 
-''' motofrmd ''' -
+''' motofren ''' - Has some obvious gameplay glitches. Not much work has been done to understand the protection on this one.
 
-''' motofrft ''' -
-
-''' motomdft ''' -
-
-''' spclords ''' -
-
-''' spclordb ''' -
-
-''' spclorda ''' -
-
-''' spclordg ''' -
+''' spclords ''' - Has had some of its data decrypted, which is why the palette during attract mode looks ok. But in game there are many problems lurking.
 
 ''' rrreveng ''' -
 
-''' rrrevenp ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/berzerk.c.html berzerk] ==
@@ -142,9 +131,7 @@ Undumpable protection MCUs.
 
 
 == [http://mamedev.org/source/src/mame/drivers/cntsteer.c.html cntsteer] ==
-''' cntsteer ''' -
-
-''' zerotrgt ''' -
+''' cntsteer, zerotrgt ''' - Very old ROZ style hardware. Haze looked at it a few times, doesn't really make sense to him.
 
 ''' gekitsui ''' -
 
@@ -224,7 +211,7 @@ Program ROMs (Japanese version) are bad. A dump of the US version is pending.
 
 
 == [http://mamedev.org/source/src/mame/drivers/dblewing.c.html dblewing] ==
-Heavy duty protection.
+Heavy duty protection supplies jump addresses.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ddealer.c.html ddealer] ==
@@ -384,11 +371,14 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/gaelco2.c.html gaelco2] ==
+''' aligator ''' - We have an unprotected version of Alligator hunt to attempt to simulate the protection in the protected version, but it isn't easy, looks like MCU may provide ROM patches.
+
 ''' touchgo ''' -
 
 ''' touchgon ''' -
 
 ''' touchgoe ''' -
+
 
 
 == [http://mamedev.org/source/src/mame/drivers/galaxia.c.html galaxia] ==
@@ -516,7 +506,7 @@ Samurai Showdown 64 takes a different path through the BIOS, buriki uses the vid
 
 
 == [http://mamedev.org/source/src/mame/drivers/hshavoc.c.html hshavoc] ==
-State based encryption using PIC. 
+Genesis hardware, but uses a PIC to control state based encryption.  All the code that matches the Megadrive version has been decrypted, but the extra code (startup code, coins etc.) appears to have some annoying extra encryption.
 
 
 == [http://mamedev.org/source/src/mame/drivers/hyprduel.c.html hyprduel] ==
@@ -590,8 +580,7 @@ Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Decap shoul
 
 
 == [http://mamedev.org/source/src/mame/drivers/kaneko16.c.html kaneko16] ==
-Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Awaiting Decap results.
-
+Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Awaiting Decap results.  Afaik (Haze), SebV made some progress on it for the Kaneko 16-bit ones. No relationship has been found between the (encrypted?) data in the data rom, and the data obtained by trojans. See Bonk's Adventure protection simulation in the source for more info.
 
 == [http://mamedev.org/source/src/mame/drivers/kinst.c.html kinst] ==
 ''' kinst2k ''' -
@@ -1479,7 +1468,7 @@ Skeleton-ish.
 
 
 == [http://mamedev.org/source/src/mame/drivers/turbosub.c.html turbosub] ==
-Cannot progress without a dump of the video processor instruction PROMs.
+Cannot progress without a dump of the 7 video processor instruction PROMs (AM29116DC).
 
 
 == [http://mamedev.org/source/src/mame/drivers/tx1.c.html tx1] ==
