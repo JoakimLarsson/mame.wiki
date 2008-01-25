@@ -662,11 +662,12 @@ Network interface needs to be worked out.
 
 == [http://mamedev.org/source/src/mame/drivers/hng64.c hng64] ==
 === hng64 ===
-=== roadedge ===
-=== sams64_2 ===
-=== fatfurwa ===
-=== buriki ===
+The I/O CPU is a protected MCU.  There is some thought that the game uses this as a protection device.
 
+=== fatfurwa, buriki, roadedge, sams64_2 ===
+Fatal Fury Wild Ambition is the only game working well enough to derive video hardware behavior from.  The ground ROZ layer and animating tilemaps have yet to be implemented, and can be implemented using only this game, but more games will need to be playable to completely figure out the video.
+
+Samurai Showdown 64 takes a different path through the BIOS, buriki uses the video hardware in weird ways, etc.  Making these boot and load the palette would be a great start.
 
 == [http://mamedev.org/source/src/mame/drivers/champbas.c champbas] ==
 === champb2a ===
