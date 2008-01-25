@@ -706,9 +706,7 @@ Work in progress - nearly done.
 
 
 == [http://mamedev.org/source/src/mame/drivers/mazerbla.c.html mazerbla] ==
-''' mazerbla ''' -
-
-''' mzrblzra ''' -
+Uses a custom video controller which isn't fully understood.  Mazer Blazer appears to use an MM54104 'Digitalker' speech IC, however, the two speech ROMs are undumped.
 
 
 == [http://mamedev.org/source/src/mame/drivers/meadows.c.html meadows] ==
@@ -1301,7 +1299,7 @@ Skeleton, decryption incomplete.
 
 
 == [http://mamedev.org/source/src/mame/drivers/tecmosys.c.html tecmosys] ==
-Protection gives out code.
+MCU Protection gives out code.  Need to run tests on Deroon Dero Dero.  It would be good to test Touki Denshou -Angel Eyes- as well, but we don't have a board.
 
 
 == [http://mamedev.org/source/src/mame/drivers/tetriunk.c.html tetriunk] ==
