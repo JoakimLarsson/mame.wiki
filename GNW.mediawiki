@@ -765,7 +765,7 @@ Laserdisc game.
 
 
 == [http://mamedev.org/source/src/mame/drivers/littlerb.c.html littlerb] ==
-''' littlerb ''' - Annoying VDP-like chip controlling access to video devices.  Commands not fully understood, correct readback of data just as important as writes as addresses etc. are stored and it affects future writes.  Runs through attract mode with bad graphics, but no guarantees are made that the sprite-list it's currently processing is in the right format, or the right place as everything is written through the 'VDP' device.
+Annoying VDP-like chip controlling access to video devices.  Commands not fully understood, correct readback of data just as important as writes as addresses etc. are stored and it affects future writes.  Runs through attract mode with bad graphics, but no guarantees are made that the sprite-list it's currently processing is in the right format, or the right place as everything is written through the 'VDP' device.
 
 
 == [http://mamedev.org/source/src/mame/drivers/lockon.c.html lockon] ==
@@ -895,25 +895,21 @@ Lacking Am29000 core. Work in progress by Phil B.
 
 
 == [http://mamedev.org/source/src/mame/drivers/miniboy7.c.html miniboy7] ==
-''' miniboy7 ''' -
-
+Bad dumps, pretty much no information available other than the dump, missing color prom.
 
 == [http://mamedev.org/source/src/mame/drivers/mirage.c.html mirage] ==
-''' mirage ''' -
-
+Preliminary, almost skeleton, may be deco156-ish.
 
 == [http://mamedev.org/source/src/mame/drivers/mirax.c.html mirax] ==
-''' mirax ''' -
+Skeleton driver.
 
 
 == [http://mamedev.org/source/src/mame/drivers/missile.c.html missile] ==
-''' mcombat ''' -
-
-''' mcombata ''' -
+''' mcombat, mcombata ''' - Bootlegs on different hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/mjsiyoub.c.html mjsiyoub] ==
-''' mjsiyoub ''' -
+Skeleton driver, maybe slight encryption, Mahjong.
 
 
 == [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
@@ -940,27 +936,11 @@ Lacking Am29000 core. Work in progress by Phil B.
 
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4drvr.c.html mpu4drvr] ==
-''' timemchn ''' -
-
-''' crmaze ''' -
-
-''' crmazea ''' -
-
-''' crmazeb ''' -
-
-''' turnover ''' -
-
-''' skiltrek ''' -
-
-''' mating ''' -
-
-''' matinga ''' -
-
-''' vgpoker ''' -
+Very cranky hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
-''' mquake ''' -
+Preliminary driver.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
@@ -1159,9 +1139,9 @@ Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
-''' fenix =''' - Bootleg, to be checked closer.
+''' fenix ''' - Bootleg, to be checked closer.
 
-''' survival =''' - Weird protection, see details in sources.
+''' survival ''' - Weird protection, see details in sources.
 
 
 == [http://mamedev.org/source/src/mame/drivers/playch10.c.html playch10] ==
@@ -1169,12 +1149,11 @@ Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/plygonet.c.html plygonet] ==
-''' plygonet ''' - Dsp56k CPU emulation needs to be completed.  Network interface needs to be worked out.
+Dsp56k CPU emulation needs to be completed.  Network interface needs to be worked out.
 
 
 == [http://mamedev.org/source/src/mame/drivers/pntnpuzl.c.html pntnpuzl] ==
-''' pntnpuzl ''' -
-
+Skeleton-ish.
 
 == [http://mamedev.org/source/src/mame/drivers/progolf.c.html progolf] ==
 
@@ -1184,30 +1163,22 @@ Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
-''' raiden2* ''' - Complex Seibu COP2 protection + banking. 
+''' raiden2*, raidndx*, zeroteam*, nzerotea ''' - Complex Seibu COP2 protection + banking (probably linked to the protection) + sprites incompletely decrypted.
 
-''' raidndx* ''' - Complex Seibu COP2 protection + banking. 
-
-''' zeroteam* ''' - Complex Seibu COP2 protection + banking. 
-
-''' nzerotea ''' - Complex Seibu COP2 protection + banking. 
-
-''' r2dx_v33 ''' - Complex Seibu COP3 protection + banking.
+''' r2dx_v33 ''' - Complex Seibu COP3 protection + banking probably linked to the protection) + sprites incompletely decrypted.
 
 
 == [http://mamedev.org/source/src/mame/drivers/rbmk.c.html rbmk] ==
-''' rbmk ''' -
+Skeleton, Mahjong.
 
 
 == [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
-''' rcorsair ''' - Undumped program roms in epoxy block.
+Undumped program roms in epoxy block.
 
 
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 ''' mjtensin ''' -
 
-
-== [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 ''' janoh ''' -
 
 ''' mjvegas ''' -
@@ -1315,7 +1286,7 @@ Undumped 68705 protection MCU.
 
 
 == [http://mamedev.org/source/src/mame/drivers/smstrv.c.html smstrv] ==
-''' smstrv ''' -
+Skeleton driver.
 
 
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
@@ -1323,7 +1294,7 @@ Protection MCUs.
 
 
 == [http://mamedev.org/source/src/mame/drivers/srmp5.c.html srmp5] ==
-''' srmp5 ''' -
+Preliminary, Mahjong.
 
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
@@ -1339,7 +1310,7 @@ Protection MCUs.
 
 
 == [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
-''' stepstag ''' -
+Incomplete frankendump.
 
 
 == [http://mamedev.org/source/src/mame/drivers/strnskil.c.html strnskil] ==
@@ -1375,7 +1346,7 @@ Protection / encryption (custom CPU modules containing Z80 + encryption logic).
 
 
 == [http://mamedev.org/source/src/mame/drivers/supdrapo.c.html supdrapo] ==
-''' supdrapo ''' -
+Preliminary.
 
 
 == [http://mamedev.org/source/src/mame/drivers/superdq.c.html superdq] ==
@@ -1387,7 +1358,7 @@ Laserdisc games.
 
 
 == [http://mamedev.org/source/src/mame/drivers/suprgolf.c.html suprgolf] ==
-''' suprgolf ''' -
+Preliminary, may be missing proms.
 
 
 == [http://mamedev.org/source/src/mame/drivers/system1.c.html system1] ==
@@ -1431,7 +1402,7 @@ Preliminary, PC+voodoo.
 
 
 == [http://mamedev.org/source/src/mame/drivers/taitoair.c.html taitoair] ==
-Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c25 is hard to read, probably interesting.
+Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c25 code is hard to read, probably interesting.
 
 
 == [http://mamedev.org/source/src/mame/drivers/tank8.c.html tank8] ==
@@ -1445,15 +1416,15 @@ Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c2
 
 
 == [http://mamedev.org/source/src/mame/drivers/tarzan.c.html tarzan] ==
-''' tarzan ''' -
+Skeleton, even the CPU is unsure.
 
 
 == [http://mamedev.org/source/src/mame/drivers/tattack.c.html tattack] ==
-''' tattack ''' -
+Preliminary, maybe protection.
 
 
 == [http://mamedev.org/source/src/mame/drivers/tcl.c.html tcl] ==
-''' tcl ''' -
+Skeleton, decryption incomplete.
 
 
 == [http://mamedev.org/source/src/mame/drivers/tecmosys.c.html tecmosys] ==
@@ -1461,7 +1432,7 @@ Protection gives out code.
 
 
 == [http://mamedev.org/source/src/mame/drivers/tetriunk.c.html tetriunk] ==
-''' tetriunk ''' -
+PC hardware, preliminary.
 
 
 == [http://mamedev.org/source/src/mame/drivers/thayers.c.html thayers] ==
@@ -1493,17 +1464,14 @@ Protection MCU handles inputs (and winning odds?).
 
 
 == [http://mamedev.org/source/src/mame/drivers/toratora.c.html toratora] ==
-''' toratora ''' -
+Very strange, may be missing a rom, schematics available.
 
 
 == [http://mamedev.org/source/src/mame/drivers/trvmadns.c.html trvmadns] ==
-''' trvmadns ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/ttchamp.c.html ttchamp] ==
-''' ttchamp ''' -
-
-''' ttchampa ''' -
+Skeleton-ish.
 
 
 == [http://mamedev.org/source/src/mame/drivers/tumbleb.c.html tumbleb] ==
@@ -1569,7 +1537,6 @@ Encrypted video RAM (like Splash / Thunder Hoop) not figured out.  Also has Dall
 
 
 == [http://mamedev.org/source/src/mame/drivers/yumefuda.c.html yumefuda] ==
-''' yumefuda ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
