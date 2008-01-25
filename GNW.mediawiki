@@ -129,47 +129,41 @@ Laserdisk games.
 === wpksoc ===
 
 == gottlieb ==
-=== mach3 ===
-=== cobram3 ===
-=== usvsthem ===
+=== mach3, cobram3, usvsthem ===
+Laserdisk games.
 
 == lgp ==
-=== lgp ===
+Laserdisk game.
 
 == gladiatr ==
 === ppking ===
 
 == nycaptor ==
 === cyclshtg ===
+Missing (protection?) MCU dump.
 
 == bublbobl ==
-=== tokio ===
-=== tokiou ===
+=== tokio, tokiou ===
+Protection MCU.
 
 == superqix ==
 === sqixu ===
+Incomplete dump.
 
 == taito_z ==
 === racingb ===
 
 == taitoair ==
-=== topland ===
-=== ainferno ===
+Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c25 is hard to read, probably interesting.
 
 == mlanding ==
-=== mlanding ===
+3D needs hooking up, wherever it is in the hardware/memory map.  May have details in common with taitoair, it was advertised as taitoair-without-the-c25 anyway.
 
 == taitojc ==
-=== landgear ===
-=== dendeg ===
-=== dendegx ===
-=== dendeg2 ===
-=== dendeg2x ===
-=== sidebs ===
-=== dangcurv ===
+Work in progress by Ville, 68040+68hc11+32051+taito own 3D.
 
 == taitowlf ==
-=== pf2012 ===
+Preliminary, PC+voodoo.
 
 == slapfght ==
 === tigerh2 ===
@@ -183,8 +177,8 @@ Laserdisk games.
 === fixeight ===
 
 == williams ==
-=== defndjeu ===
-=== tornado2 ===
+=== defndjeu, tornado2 ===
+Bad dumps.
 
 == cps1 ==
 === kodb ===
@@ -194,6 +188,7 @@ Laserdisk games.
 
 == cps3 ==
 === redeartn ===
+Missing nocd bios dump.
 
 == zn ==
 === glpracr2 ===
@@ -212,7 +207,7 @@ Laserdisk games.
 === ftimpcta ===
 
 == namcos11 ==
-=== souledge ===
+=== souledge, ===
 === souledga ===
 === souledgb ===
 === souledgc ===
@@ -288,47 +283,16 @@ Laserdisk games.
 === gtfrk11m ===
 
 == viper ==
-=== ppp2nd ===
-=== boxingm ===
-=== code1d ===
-=== code1db ===
-=== gticlub2 ===
-=== jpark3 ===
-=== mocapglf ===
-=== mocapb ===
-=== mocapbj ===
-=== p911 ===
-=== p911uc ===
-=== p911e ===
-=== p911j ===
-=== p9112 ===
-=== popn9 ===
-=== sscopex ===
-=== sogeki ===
-=== thrild2 ===
-=== thrild2a ===
-=== tsurugi ===
-=== tsurugij ===
-=== wcombat ===
-=== wcombak ===
-=== wcombaj ===
-=== xtrial ===
-=== mfightc ===
-=== mfightcc ===
+Work in progress by Ville, PPC+voodoo.
 
 == segag80r ==
 === astrob1 ===
 
 == segald ==
-=== astron ===
-=== astronp ===
-=== galaxyr ===
-=== galaxyrp ===
-=== sblazerp ===
-=== cobraseg ===
+Laserdisk hardware.
 
 == gpworld ==
-=== gpworld ===
+Laserdisk hardware.
 
 == system1 ==
 === shtngmst ===
@@ -339,14 +303,14 @@ Laserdisk games.
 === dakkochn ===
 
 == kopunch ==
-=== kopunch ===
 
 == segahang ==
 === endurob2 ===
+Bad dump.
 
 == segas16b ==
-=== aceattac ===
-=== altbeaj1 ===
+=== aceattac, altbeaj1 ===
+Missing decryption key.
 
 == system16 ==
 === bayrtbl1 ===
@@ -358,207 +322,88 @@ Laserdisk games.
 
 == segas18 ==
 === astorm ===
+Missing decryption key.
+
 === pontoon ===
 
 == segaorun ==
 === toutrun1 ===
+Missing decryption key.
+
 === shangon1 ===
+Bad dump.
 
 == segaxbd ==
 === gprider ===
+Program roms not dumped.
 
 == segas24 ==
 === sspirtfc ===
+Missing floppy image.
+
 === sgmast ===
+Missing decryption key.
 
 == segas32 ==
 === kokoroj2 ===
+Unemulated CD board.
+
 === f1lap ===
 
 == model1 ==
-=== swa ===
-=== wingwar ===
-=== wingwara ===
+=== swa, wingwar, wingwara ===
+Guesswork incomplete on the math copro dsp functions and program impossible to dump.
 
 == coolridr ==
-=== coolridr ===
+Skeleton driver.
 
 == stv ==
 === decathlt ===
+Funky DMA/decompression protection.
+
 === elandore ===
+Protection and vdp1 issues.
+
 === ffreveng ===
+Black screen somehow.
+
 === findlove ===
+Controls broken.
+
 === myfairld ===
+Sound ram check breaks things, see source.
+
 === twcup98 ===
+Missing tecmo logo.
+
 === stress ===
+Needs printer handling.
+
 === vfremix ===
-=== sfish2 ===
-=== sfish2j ===
+Texture upload issues in some cases, see source.
+
+=== sfish2, sfish2j ===
+CD handling broken.
+
 === magzun ===
 
 == model2 ==
-=== daytona ===
-=== daytonas ===
-=== daytonat ===
-=== daytonam ===
-=== desert ===
-=== vcop ===
-=== manxtt ===
-=== motoraid ===
-=== srallyc ===
-=== vf2 ===
-=== vf2b ===
-=== vf2o ===
-=== vcop2 ===
-=== dynamcop ===
-=== dyndeka2 ===
-=== doaa ===
-=== zeroguna ===
-=== pltkidsa ===
-=== vstriker ===
-=== vstrikro ===
-=== fvipers ===
-=== gunblade ===
-=== indy500 ===
-=== skytargt ===
-=== dynmcopb ===
-=== schamp ===
-=== lastbrnx ===
-=== lastbrnj ===
-=== doa ===
-=== sgt24h ===
-=== von ===
-=== vonusa ===
-=== dynabb ===
-=== dyndek2b ===
-=== zerogun ===
-=== zerogunj ===
-=== pltkids ===
-=== skisuprg ===
-=== stcc ===
-=== hotd ===
-=== overrev ===
-=== topskatr ===
-=== bel ===
 
 == model3 ==
-=== vf3 ===
-=== vf3tb ===
-=== bass ===
-=== getbass ===
-=== scud ===
-=== scuda ===
-=== scudp ===
-=== lostwsga ===
-=== vs215 ===
-=== lemans24 ===
-=== vs29815 ===
-=== vs2 ===
-=== harley ===
-=== skichamp ===
-=== srally2 ===
-=== sraly2dx ===
-=== von2 ===
-=== von254g ===
-=== fvipers2 ===
-=== vs298 ===
-=== vs2v991 ===
-=== vs299 ===
-=== daytona2 ===
-=== dayto2pe ===
-=== dirtdvls ===
-=== dirtdvla ===
-=== swtrilgy ===
-=== swtrilga ===
-=== spikeout ===
-=== spikeofe ===
-=== eca ===
 
 == segac2 ==
-=== pclubj ===
-=== pclubjv2 ===
-=== pclubjv4 ===
-=== pclubjv5 ===
+=== pclubj, pclubjv2, pclubjv4, pclubjv5 ===
+Need camera and printer handling.
 
 == topshoot ==
-=== topshoot ===
 
 == megatech ==
-=== mt_beast ===
-=== mt_shar2 ===
-=== mt_stbld ===
-=== mt_ggolf ===
-=== mt_gsocr ===
-=== mt_orun ===
-=== mt_asyn ===
-=== mt_shnbi ===
-=== mt_aftrb ===
-=== mt_tfor2 ===
-=== mt_astro ===
-=== mt_lastb ===
-=== mt_wcsoc ===
-=== mt_tetri ===
-=== mt_gng ===
-=== mt_shang ===
-=== mt_gaxe ===
-=== mt_fwrld ===
-=== mt_mystd ===
-=== mt_revsh ===
-=== mt_parlg ===
-=== mt_tgolf ===
-=== mt_srbb ===
-=== mt_tlbba ===
-=== mt_cols ===
-=== mt_eswat ===
-=== mt_smgp ===
-=== mt_mwalk ===
-=== mt_crack ===
-=== mt_arrow ===
-=== mt_astrm ===
-=== mt_wwar ===
-=== mt_bbros ===
-=== mt_sonic ===
-=== mt_sonia ===
-=== mt_fshrk ===
-=== mt_gaxe2 ===
-=== mt_stf ===
-=== mt_mlh ===
-=== mt_kcham ===
-=== mt_soni2 ===
+Incorrect behavior at time out and they're sms based games which aren't yet fully supported.
 
 == naomi ==
-=== naomi ===
-=== csmash ===
-=== vs2_2k ===
-=== vs2_2ka ===
-=== smarinef ===
-=== cspike ===
-=== capsnk ===
-=== derbyoc ===
-=== dybb99 ===
-=== gram2000 ===
-=== ggram2 ===
-=== hmgeo ===
-=== gwing2 ===
-=== suchie3 ===
-=== pjustic ===
-=== pstone ===
-=== pstone2 ===
-=== otrigger ===
-=== samba ===
-=== slasho ===
-=== spawn ===
-=== virnba ===
-=== vtennis ===
-=== zombrvn ===
-=== doa2 ===
-=== doa2m ===
-=== dybbnao ===
-=== naomi2 ===
-=== awbios ===
+Lots missing still.  Very early.
 
 == hshavoc ==
-=== hshavoc ===
 
 == decocass ==
 === ctislnd3 ===
@@ -566,8 +411,6 @@ Laserdisk games.
 === cgraplp2 ===
 
 == progolf ==
-=== progolf ===
-=== progolfa ===
 
 == liberate ==
 === prosoccr ===
@@ -584,9 +427,10 @@ Laserdisk games.
 
 == tumbleb ==
 === wondl96 ===
+Undumped protection MCU.
 
 == dblewing ==
-=== dblewing ===
+Heavy duty protection.
 
 == deco32 ==
 === lockload ===
@@ -597,8 +441,7 @@ Laserdisk games.
 === stadh96a ===
 
 == tecmosys ==
-=== deroon ===
-=== tkdensho ===
+Protection gives out code.
 
 == ironhors ==
 === farwest ===
