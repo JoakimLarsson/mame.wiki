@@ -8,7 +8,7 @@ This is the home page of the MAME developer wiki. It is intended to be a source 
 
 * [[Developer WIPs]]. Here you will find links to various developers' WIP (work in progress) pages. In addition, several developers have set up to-do lists here, which can give an indication of what is one their minds or in their plans.
 
-* [[Frequently Asked Questions]]. The existing MAME FAQ is seriously out of date in many respects. These pages are an attempt to freshen up the content and make its management more easily managed by a larger group of people.
+* [[Frequently Asked Questions]]. The existing MAME FAQ is seriously out of date in many respects. These pages are an attempt to freshen up the content and make it easier to manage by a larger group of people.
 
 * [[Previous MAME Versions]]. This is an interesting historical section that takes the whatsnew.txt files from previous MAME releases and creates new wiki-fied and hyperlinked versions of them for easier browsing and identification of contributors. Thanks to MooglyGuy for starting this effort.
 
