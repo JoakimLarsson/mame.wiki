@@ -1,0 +1,1940 @@
+This page is designed to allow for a quick look over all the drivers with a GAME_NO_SOUND or GAME_IMPERFECT_SOUND flag by giving, as much as possible, an idea on the amount of effort needed to fix them.
+
+
+
+== [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
+''' ballbomb ''' -
+
+''' cosmo ''' -
+
+''' darthvdr ''' -
+
+''' invrvnga ''' -
+
+''' invrvnge ''' -
+
+''' lupin3 ''' -
+
+''' schaser ''' -
+
+''' schasrcv ''' -
+
+''' sflush ''' -
+
+''' yosakdoa ''' -
+
+''' yosakdon ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ace.c.html ace] ==
+''' ace ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/acefruit.c.html acefruit] ==
+''' sidewndr ''' -
+
+''' spellbnd ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/aerofgt.c.html aerofgt] ==
+''' pspikesc ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ashnojoe.c.html ashnojoe] ==
+''' ashnojoe ''' -
+
+''' scessjoe ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
+''' demndrgn ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/astrof.c.html astrof] ==
+''' spfghmk2 ''' -
+
+''' spfgmk22 ''' -
+
+''' tomahaw1 ''' -
+
+''' tomahawk ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/battlera.c.html battlera] ==
+''' battlera ''' -
+
+''' bldwolf ''' -
+
+''' bldwolfj ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/beaminv.c.html beaminv] ==
+''' beaminv ''' -
+
+''' beaminva ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/beezer.c.html beezer] ==
+''' beezer ''' -
+
+''' beezer1 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/bfm_sc2.c.html bfm_sc2] ==
+''' quintono ''' -
+
+''' quintoon ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/bigstrkb.c.html bigstrkb] ==
+''' bigstrkb ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/bishjan.c.html bishjan] ==
+''' bishjan ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/blockade.c.html blockade] ==
+''' blasto ''' -
+
+''' blockade ''' -
+
+''' comotion ''' -
+
+''' hustle ''' -
+
+''' minesw4p ''' -
+
+''' mineswpr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/bloodbro.c.html bloodbro] ==
+''' weststry ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/bmcbowl.c.html bmcbowl] ==
+''' bmcbowl ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/bnstars.c.html bnstars] ==
+''' bnstars1 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/boxer.c.html boxer] ==
+''' boxer ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/buggychl.c.html buggychl] ==
+''' buggychl ''' -
+
+''' buggycht ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/cabal.c.html cabal] ==
+''' cabalbl ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/carpolo.c.html carpolo] ==
+''' carpolo ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/cave.c.html cave] ==
+''' gaia ''' -
+
+''' theroes ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/cball.c.html cball] ==
+''' cball ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/cheekyms.c.html cheekyms] ==
+''' cheekyms ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/chinagat.c.html chinagat] ==
+''' saiyugb1 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/chinsan.c.html chinsan] ==
+''' chinsan ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/chqflag.c.html chqflag] ==
+''' chqflag ''' -
+
+''' chqflagj ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/cidelsa.c.html cidelsa] ==
+''' altair ''' -
+
+''' destryea ''' -
+
+''' destryer ''' -
+
+''' draco ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/cinemat.c.html cinemat] ==
+''' speedfrk ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/circus.c.html circus] ==
+''' crash ''' -
+
+''' ripcord ''' -
+
+''' robotbwl ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/clayshoo.c.html clayshoo] ==
+''' clayshoo ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/coolpool.c.html coolpool] ==
+''' amerdar2 ''' -
+
+''' amerdart ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/copsnrob.c.html copsnrob] ==
+''' copsnrob ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/cosmic.c.html cosmic] ==
+''' cosmica ''' -
+
+''' cosmica2 ''' -
+
+''' devzone ''' -
+
+''' devzone2 ''' -
+
+''' magspot ''' -
+
+''' magspot2 ''' -
+
+''' nomnlnd ''' -
+
+''' nomnlndg ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/crbaloon.c.html crbaloon] ==
+''' crbalon2 ''' -
+
+''' crbaloon ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/csk.c.html csk] ==
+''' csk227it ''' -
+
+''' csk234it ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/dacholer.c.html dacholer] ==
+''' dacholer ''' -
+
+''' kickboy ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ddayjlc.c.html ddayjlc] ==
+''' ddayjlc ''' -
+
+''' ddayjlca ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
+''' animaljr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/decocass.c.html decocass] ==
+''' cflyball ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/deniam.c.html deniam] ==
+''' logicpr2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/destroyr.c.html destroyr] ==
+''' destroyr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/dgpix.c.html dgpix] ==
+''' fmaniac3 ''' -
+
+''' kdynastg ''' -
+
+''' xfiles ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/dkong.c.html dkong] ==
+''' pestplce ''' -
+
+''' shootgal ''' -
+
+''' spcfrcii ''' -
+
+''' spclforc ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/dooyong.c.html dooyong] ==
+''' gulfstr2 ''' -
+
+''' gulfstrm ''' -
+
+''' pollux ''' -
+
+''' polluxa ''' -
+
+''' polluxa2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/dorachan.c.html dorachan] ==
+''' dorachan ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/dotrikun.c.html dotrikun] ==
+''' dotriku2 ''' -
+
+''' dotrikun ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/dribling.c.html dribling] ==
+''' dribling ''' -
+
+''' driblino ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/embargo.c.html embargo] ==
+''' embargo ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/eolith.c.html eolith] ==
+''' fort2b ''' -
+
+''' fort2ba ''' -
+
+''' hidctch2 ''' -
+
+''' hidnctch ''' -
+
+''' landbrk ''' -
+
+''' landbrka ''' -
+
+''' nhidctch ''' -
+
+''' puzzlekg ''' -
+
+''' raccoon ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ertictac.c.html ertictac] ==
+''' ertictac ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/fcrash.c.html fcrash] ==
+''' fcrash ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/fgoal.c.html fgoal] ==
+''' fgoal ''' -
+
+''' fgoala ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/finalizr.c.html finalizr] ==
+''' finalizb ''' -
+
+''' finalizr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/findout.c.html findout] ==
+''' findout ''' -
+
+''' gt103 ''' -
+
+''' gt103a ''' -
+
+''' gt103a1 ''' -
+
+''' gt103a2 ''' -
+
+''' gt103a3 ''' -
+
+''' gt103a4 ''' -
+
+''' gt103aa ''' -
+
+''' gt103ab ''' -
+
+''' gt103asx ''' -
+
+''' gt5 ''' -
+
+''' gt507uk ''' -
+
+''' quiz ''' -
+
+''' quiz211 ''' -
+
+''' reelfun ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/fitfight.c.html fitfight] ==
+''' bbprot ''' -
+
+''' fitfight ''' -
+
+''' histryma ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/flower.c.html flower] ==
+''' flower ''' -
+
+''' flowerbl ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/flstory.c.html flstory] ==
+''' flstory ''' -
+
+''' flstoryj ''' -
+
+''' onna34ra ''' -
+
+''' onna34ro ''' -
+
+''' victnine ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/flyball.c.html flyball] ==
+''' flyball ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
+''' magiccrd ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/fuukifg3.c.html fuukifg3] ==
+''' asurabus ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/galaga.c.html galaga] ==
+''' gallag ''' -
+
+''' gatsbee ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/galaxian.c.html galaxian] ==
+''' 4in1 ''' -
+
+''' dkongjrm ''' -
+
+''' kkgalax ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/galpanic.c.html galpanic] ==
+''' zipzap ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/gcpinbal.c.html gcpinbal] ==
+''' gcpinbal ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/getrivia.c.html getrivia] ==
+''' gepoker ''' -
+
+''' gepoker2 ''' -
+
+''' gepoker3 ''' -
+
+''' gs4002 ''' -
+
+''' gs4002a ''' -
+
+''' gt101c ''' -
+
+''' gt101c1 ''' -
+
+''' gt102b ''' -
+
+''' gt102c ''' -
+
+''' gt102c1 ''' -
+
+''' gt102c2 ''' -
+
+''' gt102c3 ''' -
+
+''' sextriv1 ''' -
+
+''' sextriv2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/goal92.c.html goal92] ==
+''' goal92 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/gottlieb.c.html gottlieb] ==
+''' kngtmare ''' -
+
+''' tylz ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/grchamp.c.html grchamp] ==
+''' grchamp ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/gridlee.c.html gridlee] ==
+''' gridlee ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/gstream.c.html gstream] ==
+''' gstream ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
+''' josvolly ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
+''' hdrivair ''' -
+
+''' strtdriv ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/hitme.c.html hitme] ==
+''' barricad ''' -
+
+''' brickyrd ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/homerun.c.html homerun] ==
+''' dynashot ''' -
+
+''' homerun ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/hornet.c.html hornet] ==
+''' gradius4 ''' -
+
+''' nbapbp ''' -
+
+''' terabrst ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/igs_blit.c.html igs_blit] ==
+''' vbowl ''' -
+
+''' vbowlj ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/jack.c.html jack] ==
+''' striv ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/kickgoal.c.html kickgoal] ==
+''' actionhw ''' -
+
+''' kickgoal ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/kingpin.c.html kingpin] ==
+''' kingpin ''' -
+
+''' kingpinm ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
+''' hyperath ''' -
+
+''' nagano98 ''' -
+
+''' pbball96 ''' -
+
+''' simpbowl ''' -
+
+''' susume ''' -
+
+''' weddingr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ksayakyu.c.html ksayakyu] ==
+''' ksayakyu ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
+''' bassangl ''' -
+
+''' cr589fw ''' -
+
+''' cr589fwa ''' -
+
+''' darkhleg ''' -
+
+''' ddr2m ''' -
+
+''' ddr2mc ''' -
+
+''' ddr2mc2 ''' -
+
+''' ddr2ml ''' -
+
+''' ddra ''' -
+
+''' ddrbocd ''' -
+
+''' ddrj ''' -
+
+''' ddru ''' -
+
+''' dsfdcta ''' -
+
+''' dsftkd ''' -
+
+''' dstage ''' -
+
+''' fbait2bc ''' -
+
+''' fbaitbc ''' -
+
+''' fbaitmc ''' -
+
+''' fbaitmca ''' -
+
+''' fbaitmcj ''' -
+
+''' fbaitmcu ''' -
+
+''' gtrfrk2m ''' -
+
+''' gtrfrks ''' -
+
+''' gtrfrksa ''' -
+
+''' gtrfrksj ''' -
+
+''' gtrfrksu ''' -
+
+''' konam80a ''' -
+
+''' konam80j ''' -
+
+''' konam80k ''' -
+
+''' konam80s ''' -
+
+''' konam80u ''' -
+
+''' pbballex ''' -
+
+''' salarymc ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/laserbat.c.html laserbat] ==
+''' catnmous ''' -
+
+''' laserbat ''' -
+
+''' lazarian ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/lastfght.c.html lastfght] ==
+''' lastfght ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/lazercmd.c.html lazercmd] ==
+''' medlanes ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/limenko.c.html limenko] ==
+''' dynabomb ''' -
+
+''' legendoh ''' -
+
+''' sb2003 ''' -
+
+''' sb2003a ''' -
+
+''' spotty ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/looping.c.html looping] ==
+''' looping ''' -
+
+''' loopinga ''' -
+
+''' skybump ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
+''' firebarr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/m62.c.html m62] ==
+''' horizon ''' -
+
+''' kidniki ''' -
+
+''' kidnikiu ''' -
+
+''' lithero ''' -
+
+''' spelunk2 ''' -
+
+''' yanchamr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/m79amb.c.html m79amb] ==
+''' m79amb ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/m90.c.html m90] ==
+''' bbmanw ''' -
+
+''' newapunk ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/m92.c.html m92] ==
+''' psoldier ''' -
+
+''' ssoldier ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/madalien.c.html madalien] ==
+''' madalien ''' -
+
+''' madalina ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/magicfly.c.html magicfly] ==
+''' 7mezzo ''' -
+
+''' magicfly ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/marinedt.c.html marinedt] ==
+''' marinedt ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/mcr.c.html mcr] ==
+''' twotiger ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/meadows.c.html meadows] ==
+''' minferno ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/mgolf.c.html mgolf] ==
+''' mgolf ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/missb2.c.html missb2] ==
+''' missb2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/mitchell.c.html mitchell] ==
+''' pangba ''' -
+
+''' spangbl ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
+''' 47pie2 ''' -
+
+''' 47pie2o ''' -
+
+''' akiss ''' -
+
+''' bbbxing ''' -
+
+''' desertwr ''' -
+
+''' gametngk ''' -
+
+''' gratia ''' -
+
+''' gratiaa ''' -
+
+''' hayaosi2 ''' -
+
+''' hayaosi3 ''' -
+
+''' kirarast ''' -
+
+''' p47aces ''' -
+
+''' tetrisp ''' -
+
+''' tp2m32 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/munchmo.c.html munchmo] ==
+''' joyfulr ''' -
+
+''' mnchmobl ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/murogem.c.html murogem] ==
+''' lasvegas ''' -
+
+''' murogem ''' -
+
+''' murogema ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/mw8080bw.c.html mw8080bw] ==
+''' 280zzzap ''' -
+
+''' blueshrk ''' -
+
+''' bowler ''' -
+
+''' checkmat ''' -
+
+''' clowns ''' -
+
+''' clowns1 ''' -
+
+''' desertgu ''' -
+
+''' dogpatch ''' -
+
+''' gmissile ''' -
+
+''' gunfight ''' -
+
+''' invad2ct ''' -
+
+''' lagunar ''' -
+
+''' m4 ''' -
+
+''' phantom2 ''' -
+
+''' roadrunm ''' -
+
+''' seawolf ''' -
+
+''' shuffle ''' -
+
+''' spcenctr ''' -
+
+''' tornbase ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/n8080.c.html n8080] ==
+''' helifira ''' -
+
+''' helifire ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/namcofl.c.html namcofl] ==
+''' finalapb ''' -
+
+''' finalapo ''' -
+
+''' finalapr ''' -
+
+''' speedrcr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/namcona1.c.html namcona1] ==
+''' emeralda ''' -
+
+''' knckhead ''' -
+
+''' knckhedj ''' -
+
+''' numanath ''' -
+
+''' numanatj ''' -
+
+''' quiztou ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/namconb1.c.html namconb1] ==
+''' gslgr94u ''' -
+
+''' gslugrsj ''' -
+
+''' gunbulet ''' -
+
+''' machbrkr ''' -
+
+''' nebulray ''' -
+
+''' nebulryj ''' -
+
+''' outfxesj ''' -
+
+''' outfxies ''' -
+
+''' ptblank ''' -
+
+''' sws95 ''' -
+
+''' sws96 ''' -
+
+''' sws97 ''' -
+
+''' vshoot ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
+''' ncv1 ''' -
+
+''' ncv1j ''' -
+
+''' ncv1j2 ''' -
+
+''' ncv2 ''' -
+
+''' ncv2j ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/namcos11.c.html namcos11] ==
+''' danceyes ''' -
+
+''' dunkmnia ''' -
+
+''' dunkmnic ''' -
+
+''' myangel3 ''' -
+
+''' pocketrc ''' -
+
+''' primglex ''' -
+
+''' ptblnk2a ''' -
+
+''' starswep ''' -
+
+''' tekken ''' -
+
+''' tekken2 ''' -
+
+''' tekken2a ''' -
+
+''' tekken2b ''' -
+
+''' tekkena ''' -
+
+''' tekkenb ''' -
+
+''' tekkenc ''' -
+
+''' xevi3dg ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/namcos12.c.html namcos12] ==
+''' aquarush ''' -
+
+''' ehrgeiz ''' -
+
+''' ehrgeiza ''' -
+
+''' fgtlayer ''' -
+
+''' g13knd ''' -
+
+''' ghlpanic ''' -
+
+''' golgo13 ''' -
+
+''' lbgrande ''' -
+
+''' mrdrillr ''' -
+
+''' pacapp ''' -
+
+''' pacapp2 ''' -
+
+''' pacappsp ''' -
+
+''' ptblank2 ''' -
+
+''' sws98 ''' -
+
+''' sws99 ''' -
+
+''' tekken3 ''' -
+
+''' tekken3a ''' -
+
+''' tekken3b ''' -
+
+''' tekken3c ''' -
+
+''' tenkomoj ''' -
+
+''' tenkomor ''' -
+
+''' toukon3 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
+''' acedrvrw ''' -
+
+''' alpinerc ''' -
+
+''' alpinerd ''' -
+
+''' alpinesa ''' -
+
+''' alpinr2b ''' -
+
+''' cybrcycc ''' -
+
+''' propcycl ''' -
+
+''' raveracj ''' -
+
+''' raveracw ''' -
+
+''' raveraja ''' -
+
+''' ridgerac ''' -
+
+''' ridgeraj ''' -
+
+''' timecris ''' -
+
+''' timecrsa ''' -
+
+''' victlapw ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/nitedrvr.c.html nitedrvr] ==
+''' nitedrvr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
+''' acrobatm ''' -
+
+''' bioship ''' -
+
+''' blkhearj ''' -
+
+''' blkheart ''' -
+
+''' gunnail ''' -
+
+''' hachamf ''' -
+
+''' macross ''' -
+
+''' manybloc ''' -
+
+''' mustang ''' -
+
+''' mustangs ''' -
+
+''' raphero ''' -
+
+''' sbsgomo ''' -
+
+''' strahl ''' -
+
+''' strahla ''' -
+
+''' tdragon ''' -
+
+''' vandyja2 ''' -
+
+''' vandyjal ''' -
+
+''' vandyke ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/nycaptor.c.html nycaptor] ==
+''' bronx ''' -
+
+''' colt ''' -
+
+''' nycaptor ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/nyny.c.html nyny] ==
+''' arcadia ''' -
+
+''' nyny ''' -
+
+''' nynyg ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/olibochu.c.html olibochu] ==
+''' olibochu ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/opwolf.c.html opwolf] ==
+''' opwolf ''' -
+
+''' opwolfa ''' -
+
+''' opwolfb ''' -
+
+''' opwolfu ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
+''' eggor ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/pasha2.c.html pasha2] ==
+''' pasha2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
+''' drgw2c ''' -
+
+''' killbldt ''' -
+
+''' kov ''' -
+
+''' kov115 ''' -
+
+''' kov2 ''' -
+
+''' kov2106 ''' -
+
+''' kovj ''' -
+
+''' kovplus ''' -
+
+''' kovplusa ''' -
+
+''' martmast ''' -
+
+''' orld105k ''' -
+
+''' orld111c ''' -
+
+''' orlegend ''' -
+
+''' orlegndc ''' -
+
+''' orlegnde ''' -
+
+''' photoy2k ''' -
+
+''' puzlstar ''' -
+
+''' raf102j ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/pipeline.c.html pipeline] ==
+''' pipeline ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/pitnrun.c.html pitnrun] ==
+''' pitnrun ''' -
+
+''' pitnruna ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/pktgaldx.c.html pktgaldx] ==
+''' pktgaldb ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/playmark.c.html playmark] ==
+''' hrdtimea ''' -
+
+''' hrdtimes ''' -
+
+''' wbeachv2 ''' -
+
+''' wbeachvl ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/pmpoker.c.html pmpoker] ==
+''' goldnpkb ''' -
+
+''' goldnpkc ''' -
+
+''' goldnpkr ''' -
+
+''' jokerpkr ''' -
+
+''' pmpoker ''' -
+
+''' pottnpkb ''' -
+
+''' pottnpkr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/pokechmp.c.html pokechmp] ==
+''' pokechmp ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/portrait.c.html portrait] ==
+''' portrait ''' -
+
+''' portrata ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ppmast93.c.html ppmast93] ==
+''' ppmast93 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/psikyosh.c.html psikyosh] ==
+''' soldivid ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/quasar.c.html quasar] ==
+''' quasar ''' -
+
+''' quasara ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/rabbit.c.html rabbit] ==
+''' rabbit ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/rallyx.c.html rallyx] ==
+''' commsega ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/realbrk.c.html realbrk] ==
+''' dai2kaku ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/redalert.c.html redalert] ==
+''' demoneye ''' -
+
+''' redalert ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/redclash.c.html redclash] ==
+''' redclash ''' -
+
+''' redclask ''' -
+
+''' redclsha ''' -
+
+''' zerohour ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/rockola.c.html rockola] ==
+''' satansaa ''' -
+
+''' satansat ''' -
+
+''' zarzon ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/rollrace.c.html rollrace] ==
+''' fightrol ''' -
+
+''' rollace ''' -
+
+''' rollace2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/rotaryf.c.html rotaryf] ==
+''' rotaryf ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/rungun.c.html rungun] ==
+''' rungun ''' -
+
+''' runguna ''' -
+
+''' rungunu ''' -
+
+''' rungunua ''' -
+
+''' slmdunkj ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/safarir.c.html safarir] ==
+''' safarir ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/sbowling.c.html sbowling] ==
+''' sbowling ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/scramble.c.html scramble] ==
+''' ad2083 ''' -
+
+''' mariner ''' -
+
+''' scorpion ''' -
+
+''' scrpionb ''' -
+
+''' turpins ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/segag80r.c.html segag80r] ==
+''' 005 ''' -
+
+''' pignewt ''' -
+
+''' pignewta ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/segag80v.c.html segag80v] ==
+''' startrek ''' -
+
+''' tacscan ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/segas24.c.html segas24] ==
+''' hotroda ''' -
+
+''' hotrodj ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/seibuspi.c.html seibuspi] ==
+''' batlbala ''' -
+
+''' batlball ''' -
+
+''' batlbalu ''' -
+
+''' ejanhs ''' -
+
+''' rdft ''' -
+
+''' rdft2 ''' -
+
+''' rdft2a ''' -
+
+''' rdft2a2 ''' -
+
+''' rdft2j ''' -
+
+''' rdft2us ''' -
+
+''' rdftau ''' -
+
+''' rdftdi ''' -
+
+''' rdftit ''' -
+
+''' rdftj ''' -
+
+''' rdftu ''' -
+
+''' rfjet ''' -
+
+''' rfjeta ''' -
+
+''' rfjetj ''' -
+
+''' rfjetu ''' -
+
+''' rfjetus ''' -
+
+''' senkyu ''' -
+
+''' senkyua ''' -
+
+''' viprp1 ''' -
+
+''' viprp1hk ''' -
+
+''' viprp1j ''' -
+
+''' viprp1o ''' -
+
+''' viprp1ot ''' -
+
+''' viprp1s ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
+''' crazyfgt ''' -
+
+''' sokonuke ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/skychut.c.html skychut] ==
+''' headoni ''' -
+
+''' skychut ''' -
+
+''' spacbeam ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/skyraid.c.html skyraid] ==
+''' skyraid ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/snowbros.c.html snowbros] ==
+''' snowbro3 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/spacefb.c.html spacefb] ==
+''' spacebrd ''' -
+
+''' spacedem ''' -
+
+''' spacefb ''' -
+
+''' spacefbb ''' -
+
+''' spacefbg ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/spaceg.c.html spaceg] ==
+''' spaceg ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
+''' roldfrga ''' -
+
+''' roldfrog ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/sprint8.c.html sprint8] ==
+''' sprint8 ''' -
+
+''' sprint8a ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/srmp6.c.html srmp6] ==
+''' srmp6 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ssfindo.c.html ssfindo] ==
+''' ppcar ''' -
+
+''' ssfindo ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/sshangha.c.html sshangha] ==
+''' sshangha ''' -
+
+''' sshanghb ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ssingles.c.html ssingles] ==
+''' ssingles ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/sspeedr.c.html sspeedr] ==
+''' sspeedr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/sstrangr.c.html sstrangr] ==
+''' sstrangr ''' -
+
+''' sstrngr2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ssv.c.html ssv] ==
+''' srmp7 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/stactics.c.html stactics] ==
+''' stactics ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/starfire.c.html starfire] ==
+''' fireone ''' -
+
+''' starfir2 ''' -
+
+''' starfira ''' -
+
+''' starfire ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/starshp1.c.html starshp1] ==
+''' starshp1 ''' -
+
+''' starshpp ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/starwars.c.html starwars] ==
+''' tomcatsw ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
+''' astrass ''' -
+
+''' bakubaku ''' -
+
+''' batmanfr ''' -
+
+''' colmns97 ''' -
+
+''' cotton2 ''' -
+
+''' cottonbm ''' -
+
+''' critcrsh ''' -
+
+''' danchih ''' -
+
+''' diehard ''' -
+
+''' dnmtdeka ''' -
+
+''' ejihon ''' -
+
+''' fhboxers ''' -
+
+''' finlarch ''' -
+
+''' gaxeduel ''' -
+
+''' grdforce ''' -
+
+''' groovef ''' -
+
+''' hanagumi ''' -
+
+''' introdon ''' -
+
+''' kiwames ''' -
+
+''' maruchan ''' -
+
+''' mausuke ''' -
+
+''' nclubv3 ''' -
+
+''' othellos ''' -
+
+''' pblbeach ''' -
+
+''' prikura ''' -
+
+''' puyosun ''' -
+
+''' rsgun ''' -
+
+''' sandor ''' -
+
+''' sanjeon ''' -
+
+''' sasissu ''' -
+
+''' seabass ''' -
+
+''' shanhigw ''' -
+
+''' shienryu ''' -
+
+''' smleague ''' -
+
+''' sokyugrt ''' -
+
+''' sss ''' -
+
+''' suikoenb ''' -
+
+''' thunt ''' -
+
+''' thuntk ''' -
+
+''' vfkids ''' -
+
+''' vmahjong ''' -
+
+''' winterht ''' -
+
+''' znpwfv ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/subs.c.html subs] ==
+''' subs ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/suna8.c.html suna8] ==
+''' rranger ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/suprridr.c.html suprridr] ==
+''' suprridr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
+''' eswatbl ''' -
+
+''' passshtb ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/system18.c.html system18] ==
+''' astormb2 ''' -
+
+''' astormbl ''' -
+
+''' mwalkbl ''' -
+
+''' shdancbl ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/taito_f3.c.html taito_f3] ==
+''' ridefgtj ''' -
+
+''' ridefgtu ''' -
+
+''' ridingf ''' -
+
+''' ringrage ''' -
+
+''' ringragj ''' -
+
+''' ringragu ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/taito_l.c.html taito_l] ==
+''' champwr ''' -
+
+''' champwrj ''' -
+
+''' champwru ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/tmnt.c.html tmnt] ==
+''' glfgreat ''' -
+
+''' glfgretj ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/toaplan1.c.html toaplan1] ==
+''' fireshrk ''' -
+
+''' samesam2 ''' -
+
+''' samesame ''' -
+
+''' vimana ''' -
+
+''' vimana1 ''' -
+
+''' vimanan ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/toaplan2.c.html toaplan2] ==
+''' batsugna ''' -
+
+''' batsugun ''' -
+
+''' batugnsp ''' -
+
+''' dogyuun ''' -
+
+''' ghox ''' -
+
+''' grindsta ''' -
+
+''' grindstm ''' -
+
+''' kbash ''' -
+
+''' tekipaki ''' -
+
+''' vfive ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/toki.c.html toki] ==
+''' jujub ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/trackfld.c.html trackfld] ==
+''' hyprolyb ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/truco.c.html truco] ==
+''' truco ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/trucocl.c.html trucocl] ==
+''' trucocl ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/tumbleb.c.html tumbleb] ==
+''' pangpang ''' -
+
+''' tumbleb ''' -
+
+''' tumbleb2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/uapce.c.html uapce] ==
+''' blazlaz ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ultrsprt.c.html ultrsprt] ==
+''' fiveside ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/upscope.c.html upscope] ==
+''' upscope ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/vamphalf.c.html vamphalf] ==
+''' misncrft ''' -
+
+''' wyvernwg ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/vegaeo.c.html vegaeo] ==
+''' crazywar ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/vegas.c.html vegas] ==
+''' gauntl12 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/vicdual.c.html vicdual] ==
+''' alphaho ''' -
+
+''' brdrlinb ''' -
+
+''' brdrline ''' -
+
+''' brdrlins ''' -
+
+''' car2 ''' -
+
+''' digger ''' -
+
+''' headon ''' -
+
+''' headon2 ''' -
+
+''' headonb ''' -
+
+''' headons ''' -
+
+''' heiankyo ''' -
+
+''' invds ''' -
+
+''' invho2 ''' -
+
+''' nsub ''' -
+
+''' safari ''' -
+
+''' samurai ''' -
+
+''' spacetrk ''' -
+
+''' sptrekct ''' -
+
+''' sspacaho ''' -
+
+''' sspacat2 ''' -
+
+''' sspacat3 ''' -
+
+''' sspacatc ''' -
+
+''' sspaceat ''' -
+
+''' supcrash ''' -
+
+''' tranqgun ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/vmetal.c.html vmetal] ==
+''' vmetal ''' -
+
+''' vmetaln ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/warpwarp.c.html warpwarp] ==
+''' navarone ''' -
+
+''' sos ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/wc90.c.html wc90] ==
+''' wc90 ''' -
+
+''' wc90a ''' -
+
+''' wc90t ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/wc90b.c.html wc90b] ==
+''' wc90b ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/wilytowr.c.html wilytowr] ==
+''' atomboy ''' -
+
+''' fghtbskt ''' -
+
+''' wilytowr ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/wink.c.html wink] ==
+''' wink ''' -
+
+''' winka ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/wiz.c.html wiz] ==
+''' scion ''' -
+
+''' scionc ''' -
+
+''' stinger ''' -
+
+''' stinger2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/wldarrow.c.html wldarrow] ==
+''' wldarrow ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/wolfpack.c.html wolfpack] ==
+''' wolfpack ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/yunsung8.c.html yunsung8] ==
+''' cannball ''' -
+
+''' magix ''' -
+
+''' rocktris ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/zac2650.c.html zac2650] ==
+''' dodgem ''' -
+
+''' sia2650 ''' -
+
+''' tinv2650 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/zaccaria.c.html zaccaria] ==
+''' jackrab2 ''' -
+
+''' jackrabs ''' -
+
+''' jackrabt ''' -
+
+''' monymony ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/zaxxon.c.html zaxxon] ==
+''' ixion ''' -
+
+''' razmataz ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
+''' beastrzr ''' -
+
+''' bldyror2 ''' -
+
+''' brvblade ''' -
+
+''' cbaj ''' -
+
+''' doapp ''' -
+
+''' flameguj ''' -
+
+''' flamegun ''' -
+
+''' gdarius ''' -
+
+''' gdarius2 ''' -
+
+''' gdariusb ''' -
+
+''' glpracr ''' -
+
+''' glpracr3 ''' -
+
+''' hvnsgate ''' -
+
+''' jgakuen ''' -
+
+''' kikaioh ''' -
+
+''' mfjump ''' -
+
+''' mgcldtex ''' -
+
+''' plsmaswd ''' -
+
+''' plsmswda ''' -
+
+''' psyforce ''' -
+
+''' psyforcj ''' -
+
+''' psyfrcex ''' -
+
+''' raystorj ''' -
+
+''' raystorm ''' -
+
+''' rvschola ''' -
+
+''' rvschool ''' -
+
+''' sfex ''' -
+
+''' sfex2 ''' -
+
+''' sfex2a ''' -
+
+''' sfex2j ''' -
+
+''' sfex2p ''' -
+
+''' sfex2pa ''' -
+
+''' sfex2pj ''' -
+
+''' sfexa ''' -
+
+''' sfexj ''' -
+
+''' sfexp ''' -
+
+''' sfexpj ''' -
+
+''' sfexpu1 ''' -
+
+''' sfexu ''' -
+
+''' shiryu2 ''' -
+
+''' shngmtkb ''' -
+
+''' sncwgltd ''' -
+
+''' starglad ''' -
+
+''' stargld2 ''' -
+
+''' strider2 ''' -
+
+''' stridr2a ''' -
+
+''' tblkkuzu ''' -
+
+''' techromn ''' -
+
+''' techromu ''' -
+
+''' tecmowcm ''' -
+
+''' tgmj ''' -
+
+''' tondemo ''' -
+
+''' ts2 ''' -
+
+''' ts2j ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/zr107.c.html zr107] ==
+''' midnrun ''' -
+
+''' windheat ''' -
