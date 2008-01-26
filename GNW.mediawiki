@@ -821,8 +821,7 @@ Preliminary driver.
 
 
 == [http://mamedev.org/source/src/mame/drivers/namcona1.c.html namcona1] ==
-''' xday2 ''' -
-
+''' xday2 ''' - Incomplete graphics emulation - game text is often missing/corrupt.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos2.c.html namcos2] ==
 ''' finalap2 ''' -
