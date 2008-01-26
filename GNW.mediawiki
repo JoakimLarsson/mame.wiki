@@ -66,8 +66,7 @@ Laserdisc games. They all work in theory, but are waiting for a good quality las
 
 
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
-''' tenpindx ''' -
-
+''' tenpindx ''' - This game used a physical hockey puck which the player slid down the bowling alley. Sensors on the other end picked up the location and velocity of the puck and simulated the pin behavior. Requires simulation of this input interface in order to be considered working,.
 
 == [http://mamedev.org/source/src/mame/drivers/atarigx2.c.html atarigx2] ==
 All of these games suffer from some advanced protection that affects them in different ways. Through some magic accesses in memory, data can be decrypted using some special key sequences that are not entirely understood. It might be possible to find all possible data sources, run them through the decryption process on the real PCB, and then encode that information in the driver, but it is tedious work at best. Below is the status of each game:
