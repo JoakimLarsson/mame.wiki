@@ -293,8 +293,7 @@ Skeleton driver. I8039 based CPU with CRTC6845 video and AY8910 sound.
 
 
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
-Laserdisc game.
-
+Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/expro02.c.html expro02] ==
 ''' galsnew ''' -
