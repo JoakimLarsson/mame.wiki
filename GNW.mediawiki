@@ -249,8 +249,7 @@ NMK protection, like jalmah.c, MCU shares ram, supplies random numbers, code etc
 
 
 == [http://mamedev.org/source/src/mame/drivers/dlair.c.html dlair] ==
-Laserdisc games.
-
+Laserdisc games. Work in theory, but are waiting for a good quality laserdisc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/dmndrby.c.html dmndrby] ==
 (electrocoin on snk hardware).  Could be worked on.
