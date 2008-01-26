@@ -787,8 +787,7 @@ Skeleton driver, maybe slight encryption, Mahjong.
 
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4drvr.c.html mpu4drvr] ==
-Very cranky hardware.
-
+Very cranky hardware - 2 PCB comms system and a particularly bizarre GFX hardware setup.
 
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
 A complete mystery. The existing dumps are 100% confirmed. Test mode works. All remaining code is heavily encrypted. Even the original author the game doesn't recall any encryption, but it is definitely there. It is not done in software; all unencrypted code has been accounted for.
