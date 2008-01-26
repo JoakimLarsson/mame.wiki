@@ -88,8 +88,7 @@ All of these games suffer from some advanced protection that affects them in dif
 
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc2.c.html bfm_sc2] ==
-''' quintond ''' -
-
+''' quintond ''' - missing emulation of RS232 data  link device (see BACTA Datapak specs for more info)
 
 == [http://mamedev.org/source/src/mame/drivers/bigfghtr.c.html bigfghtr] ==
 Undumpable protection MCUs.
