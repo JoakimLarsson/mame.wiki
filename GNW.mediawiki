@@ -1203,8 +1203,7 @@ Preliminary.
 
 
 == [http://mamedev.org/source/src/mame/drivers/superdq.c.html superdq] ==
-Laserdisc games.
-
+Laserdisc games. Works in theory, but is waiting for a good quality laserdisc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/superqix.c.html superqix] ==
 ''' sqixu ''' - Incomplete dump.
