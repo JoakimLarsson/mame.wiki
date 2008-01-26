@@ -15,8 +15,7 @@ The program ROM appears to be encrypted.  Mame on ARM.
 
 
 == [http://mamedev.org/source/src/mame/drivers/acefruit.c.html acefruit] ==
-''' starspnr ''' -
-
+''' starspnr ''' - Most likely needs a redump of the program ROMs.
 
 == [http://mamedev.org/source/src/mame/drivers/acommand.c.html acommand] ==
 ''' acommand ''' -
