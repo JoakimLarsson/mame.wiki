@@ -745,8 +745,7 @@ These Zeus and Zeus II-based games all use a proprietary 3D graphics chip that h
 
 
 == [http://mamedev.org/source/src/mame/drivers/mediagx.c.html mediagx] ==
-''' a51site4 ''' -
-
+''' a51site4 ''' - mainly just need the inputs hooked up, which are mapped to the parallel port via a JAMMA interface
 
 == [http://mamedev.org/source/src/mame/drivers/miniboy7.c.html miniboy7] ==
 Bad dumps, pretty much no information available other than the dump, missing color prom.
