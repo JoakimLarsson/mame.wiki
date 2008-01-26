@@ -417,8 +417,7 @@ Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Decap shoul
 
 
 == [http://mamedev.org/source/src/mame/drivers/gottlieb.c.html gottlieb] ==
-''' mach3, cobram3, usvsthem ''' - Laserdisc games.
-
+''' mach3, cobram3, usvsthem ''' - Laserdisc games. Works in theory, but are waiting for a good quality laserdisc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/gpworld.c.html gpworld] ==
 Laserdisc hardware.
