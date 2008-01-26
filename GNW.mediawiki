@@ -291,7 +291,7 @@ Skeleton driver. I8039 based CPU with CRTC6845 video and AY8910 sound.
 
 
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
-Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.
+Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/expro02.c.html expro02] ==
 ''' galsnew ''' -
@@ -417,8 +417,10 @@ Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Decap shoul
 == [http://mamedev.org/source/src/mame/drivers/gottlieb.c.html gottlieb] ==
 ''' mach3, cobram3, usvsthem ''' - Laserdisc games. Works in theory, but are waiting for a good quality laserdisc dump.
 
+
 == [http://mamedev.org/source/src/mame/drivers/gpworld.c.html gpworld] ==
-Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc dump.
+Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
+
 
 == [http://mamedev.org/source/src/mame/drivers/gstriker.c.html gstriker] ==
 Tecmo MCU providing jump addresses etc.  Has direct access to entire CPU bus, prevents code modification (MCU writes 'ROM ERROR' if you change ROM).  ROZ pitch difficult to understand.
@@ -537,7 +539,7 @@ Main program / boot code in (currently undumpable) MCU.
 
 
 == [http://mamedev.org/source/src/mame/drivers/istellar.c.html istellar] ==
-Laserdisc game.
+Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
 
 == [http://mamedev.org/source/src/mame/drivers/jackpool.c.html jackpool] ==
@@ -621,7 +623,7 @@ Complex Seibu 'COP' protection device.
 
 
 == [http://mamedev.org/source/src/mame/drivers/lgp.c.html lgp] ==
-Laserdisc game.
+Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
 
 == [http://mamedev.org/source/src/mame/drivers/liberate.c.html liberate] ==
@@ -1073,7 +1075,7 @@ Undumped program roms in epoxy block.
 
 
 == [http://mamedev.org/source/src/mame/drivers/segald.c.html segald] ==
-Laserdisc hardware.
+Laserdisc hardware.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
 
 == [http://mamedev.org/source/src/mame/drivers/segaorun.c.html segaorun] ==
@@ -1202,6 +1204,7 @@ Preliminary.
 == [http://mamedev.org/source/src/mame/drivers/superdq.c.html superdq] ==
 Laserdisc games. Works in theory, but is waiting for a good quality laserdisc dump.
 
+
 == [http://mamedev.org/source/src/mame/drivers/superqix.c.html superqix] ==
 ''' sqixu ''' - Incomplete dump.
 
@@ -1281,7 +1284,8 @@ PC hardware, preliminary.
 
 
 == [http://mamedev.org/source/src/mame/drivers/thayers.c.html thayers] ==
-Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.
+Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
+
 
 == [http://mamedev.org/source/src/mame/drivers/thepit.c.html thepit] ==
 ''' zaryavos ''' -
