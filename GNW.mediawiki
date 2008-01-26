@@ -1061,8 +1061,7 @@ Undumped program roms in epoxy block.
 
 
 == [http://mamedev.org/source/src/mame/drivers/seattle.c.html seattle] ==
-''' sfrushrk ''' -
-
+''' sfrushrk ''' - Won't go in-game. Don't know why. Hangs after selecting your car.
 
 == [http://mamedev.org/source/src/mame/drivers/segac2.c.html segac2] ==
 ''' pclubj, pclubjv2, pclubjv4, pclubjv5 ''' - Need camera and printer handling.
