@@ -738,8 +738,7 @@ Lacking Am29000 core. Documentation and a software simulator are available, fort
 
 
 == [http://mamedev.org/source/src/mame/drivers/midvunit.c.html midvunit] ==
-''' offroadc ''' -
-
+''' offroadc ''' - some calculation bug in the TMS32031 (I suspect) causes the clip plane to clip out a number of close polygons, most importantly your truck. As-is, the game is sort of playable, if you like some extra challenge.
 
 == [http://mamedev.org/source/src/mame/drivers/midzeus.c.html midzeus] ==
 These Zeus and Zeus II-based games all use a proprietary 3D graphics chip that has no available documentation.
