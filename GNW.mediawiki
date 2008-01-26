@@ -1292,11 +1292,7 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 
 
 == [http://mamedev.org/source/src/mame/drivers/tmaster.c.html tmaster] ==
-''' tm ''' -
-
-''' tm3k ''' -
-
-''' tm4k ''' -
+Some kind of blitter for video?
 
 
 == [http://mamedev.org/source/src/mame/drivers/tmnt.c.html tmnt] ==
@@ -1319,7 +1315,7 @@ Very strange, may be missing a rom, schematics available.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ttchamp.c.html ttchamp] ==
-Skeleton-ish.
+Skeleton-ish.  V30 based, Banking issues, PIC for protection? or sound?
 
 
 == [http://mamedev.org/source/src/mame/drivers/tumbleb.c.html tumbleb] ==
