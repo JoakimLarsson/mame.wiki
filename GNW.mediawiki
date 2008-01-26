@@ -210,7 +210,7 @@ Heavy duty protection supplies jump addresses.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ddealer.c.html ddealer] ==
-''' ddealer ''' -
+NMK protection, like jalmah.c, MCU shares ram, supplies random numbers, code etc.  Dox has PCB.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
@@ -293,11 +293,11 @@ Skeleton driver. I8039 based CPU with CRTC6845 video and AY8910 sound.
 
 
 == [http://mamedev.org/source/src/mame/drivers/equites.c.html equites] ==
-''' gekisou ''' -
+''' gekisou ''' - Hangs on some cpu comms at the moment, but if you skip past that it hangs on MCU check.  It uses an alpha MCU, and uploads code for it (as do all equites.c games) it MIGHT be possible to emulate the MCU, as was done for some alpha games with an earlier MCU.  Currently MCU is simulated for equites.c games, but not this one.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ertictac.c.html ertictac] ==
-''' poizone ''' -
+''' poizone ''' - GFX problems, uses ARM7 CPU, port of Acorn Archimedes game.  Not sure what the actual problem is.
 
 
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
@@ -434,7 +434,7 @@ Laserdisc hardware.
 
 
 == [http://mamedev.org/source/src/mame/drivers/gstriker.c.html gstriker] ==
-Tecmo MCU providing jump addresses etc.  Has direct access to entire CPU bus, prevents code modification (MCU writes 'ROM ERROR' if you change ROM).
+Tecmo MCU providing jump addresses etc.  Has direct access to entire CPU bus, prevents code modification (MCU writes 'ROM ERROR' if you change ROM).  ROZ pitch difficult to understand.
 
 
 == [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
@@ -502,7 +502,7 @@ Genesis hardware, but uses a PIC to control state based encryption.  All the cod
 
 
 == [http://mamedev.org/source/src/mame/drivers/hyprduel.c.html hyprduel] ==
-''' magerror ''' -
+''' magerror ''' - Mostly 'playable' but CPU comms issues means it takes forever between some scenes.
 
 
 == [http://mamedev.org/source/src/mame/drivers/igs_180.c.html igs_180] ==
@@ -670,13 +670,7 @@ Work in progress - nearly done.
 
 
 == [http://mamedev.org/source/src/mame/drivers/m90.c.html m90] ==
-''' dynablsb ''' -
-
-''' bomblord ''' -
-
-''' riskchal ''' -
-
-''' gussun ''' -
+''' dynablsb, bomblord, riskchal, gussun ''' - Decryption or CPU bugs.
 
 
 == [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
@@ -939,10 +933,11 @@ Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
-''' vandykeb ''' -
+NMK Protection.  There was a closed source hack build that ran Task Force Harrier, but without source it wasn't very useful.
 
 
 == [http://mamedev.org/source/src/mame/drivers/nss.c.html nss] ==
+Menu system difficult to make sense of.
 
 
 == [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
@@ -1030,7 +1025,7 @@ Skeleton-ish.
 
 
 == [http://mamedev.org/source/src/mame/drivers/rabbit.c.html rabbit] ==
-''' tmmjprd ''' -
+Missing Sound, said to be some kind of ADPCM built into the imagetek chip.. also needs raster effects?  Video hardware for tmmjprd may be low-hanging fruit.
 
 
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
@@ -1188,10 +1183,10 @@ Incomplete frankendump.
 
 
 == [http://mamedev.org/source/src/mame/drivers/strnskil.c.html strnskil] ==
+''' banbam ''' - protection MCU.. seems to be a data (or code?) ROM for it tho.
+
 ''' pettanp ''' -
-
-''' banbam ''' -
-
+ 
 
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 ''' decathlt ''' - Funky DMA/decompression protection (reads gfx data via protection chip, descramble / decompress? scrambled registers).
