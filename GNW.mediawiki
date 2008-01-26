@@ -731,8 +731,7 @@ Incorrect behavior at time out and they're sms based games which aren't yet full
 
 
 == [http://mamedev.org/source/src/mame/drivers/mcr.c.html mcr] ==
-''' nflfoot ''' -
-
+''' nflfoot ''' - CED-based disk game. Has gory Z80-based serial I/O interface that is not understood. The CED player interface is undocumented. A poor quality rip exists of the video (probably the best we will get). There is a second CED disk with different teams playing which we do not have access to.
 
 == [http://mamedev.org/source/src/mame/drivers/micro3d.c.html micro3d] ==
 Lacking Am29000 core. Documentation and a software simulator are available, fortunately. Work in progress by Phil B.
