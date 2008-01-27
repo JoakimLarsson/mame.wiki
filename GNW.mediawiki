@@ -366,6 +366,10 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 ''' trvchlng ''' - No question rom dump.
 
 
+== [http://mamedev.org/source/src/mame/drivers/galgames.c.html galgames] ==
+''' galgbios ''' - Pure skeleton driver.  Needs everything!
+
+
 == [http://mamedev.org/source/src/mame/drivers/galivan.c.html galivan] ==
 ''' youmab, youmab2 ''' - Weird bootlegs, who knows.
 
