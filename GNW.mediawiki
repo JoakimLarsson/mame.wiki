@@ -22,15 +22,7 @@ The program ROM appears to be encrypted.  Mame on ARM.
 
 
 == [http://mamedev.org/source/src/mame/drivers/adp.c.html adp] ==
-''' backgamn ''' -
-
-''' quickjac ''' -
-
-''' skattv ''' -
-
-''' skattva ''' -
-
-''' fashiong ''' -
+Skeleton driver.  Todo: "Almost everything."
 
 
 == [http://mamedev.org/source/src/mame/drivers/aerofgt.c.html aerofgt] ==
