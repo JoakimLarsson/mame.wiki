@@ -34,7 +34,7 @@ If you have settings you don't want to lose, you can also edit default.cfg with 
 
 ==How can I change what axes the mouse and joystick control?==
 
-Press Tab in-game and select "Input: This Game".  From there, you can assign inputs much the same way as [[#How do I configure the keys?|changing keys]].  Additionally, in the menu, there is the option Analog Controls, where you can [[#When playing Star Wars (or other games) with a mouse, the crosshair moves in the wrong direction.|reverse the Axis]].  Also see [[What's the differences between "...analog", "...inc", and "...dec" lines seen when changing inputs?]] if changing analog inputs.
+Press Tab in-game and select "Input: This Game".  From there, you can assign inputs much the same way as [[#How do I configure the keys?|changing keys]].  Additionally, in the menu, there is the option Analog Controls, where you can [[#When playing Star Wars (or other games) with a mouse, the crosshair moves in the wrong direction.|reverse the Axis]].  Also see [[#What's the differences between "...analog", "...inc", and "...dec" lines seen when changing inputs?|What's the differences between "...analog", "...inc", and "...dec" lines seen when changing inputs?]] if changing analog inputs.
 
 ==Mouse control is too sensitive / not sensitive enough.==
 
