@@ -5,7 +5,10 @@
 * <s>Demux and rework inputs in [http://www.mameworld.net/maws/romset/magicfly Magic Fly] and [http://www.mameworld.net/maws/romset/7mezzo 7 e Mezzo].</s>
 * <s>Rewrite the ampoker2 driver.</s>
 * Re-rewrite the gdrawpkr (ex vp906iii) driver.
+* Fix graphics and other issues of Magic Card.
 * Rewrite the ltcasino driver.
+* Emulate the Royal Vegas Joker Card series.
+* Add support to 3-deal version of Jolly Card.
 
 
 == Details / Status ==
@@ -121,7 +124,26 @@
 
 A new rewrite is needed to add support for systems 903, 904, 905 & 906. These systems hold dozens of unknown/undumped games. Also the driver need a lot of changes.
 
+(in progress...)
+
+
+'''Fix graphics and other issues of Magic Card:'''
+
+Self explanatory. 
+
+(in progress...)
+
 
 '''Rewrite the ltcasino driver:'''
 
 Analyze the ltcasino & ltcasin2 program ROMs to fix all wrong aspects of emulation.
+
+
+'''Emulate the Royal Vegas Joker Card series:'''
+
+They come in two flavors: Fast and Slow draw. Add support for both of them.
+
+
+'''Add support to 3-deal version of Jolly Card:'''
+
+Self explanatory.
