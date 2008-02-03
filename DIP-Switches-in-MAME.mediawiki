@@ -34,7 +34,7 @@ Where ''position'' is in the value (usually in hex), and ''name'' is a descripti
 
  PORT_DIPLOCATION( "''switch'':''[''!'']x['',''[switch'':''][''!'']y['',''...]]''" )
 
-Where ''switch'' is the name of the DIP switch bank on the PCB, and ''x'', ''y'', etc. are the numbers of the switches used.  The switches are listed from least significant to most significant bit.  It turning the switch on produces a logic 1 (as in early Nintendo games), prefix the number with a '''!''' (you don't need a prefix if turning the switch on produces a logic 0).  If all the switches are in a single bank, you only need to specify the bank name once and the beginning.
+Where ''switch'' is the name of the DIP switch bank on the PCB, and ''x'', ''y'', etc. are the numbers of the switches used.  The switches are listed from least significant to most significant bit.  If turning the switch on produces a logic 1 (as in early Nintendo games), prefix the number with a '''!''' (you don't need a prefix if turning the switch on produces a logic 0).  If all the switches are in a single bank, you only need to specify the bank name once at the beginning.
 
 PORT_DIPLOCATION was recently added to MAME and most drivers still need someone to add the dip locations 
 
