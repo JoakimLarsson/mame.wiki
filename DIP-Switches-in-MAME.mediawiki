@@ -4,7 +4,7 @@ A large number of DIP switch settings are not documented, and thus marked as Unk
 
 ==How DIP Switches work==
 
-(a picture a of DIP switch package would help here) http://en.wikipedia.org/wiki/Image:Dipswitch.JPG
+Here's a picture of a DIP switch package.... http://en.wikipedia.org/wiki/Image:Dipswitch.JPG
 
 DIP switches (Dual Inline Package switches) are small banks of switches, with the same pin spacing as integrated circuits.  This makes them convenient for use with automated PCB assembly system.  They generally come in packages of four to twelve switches.  When you're looking at the DIP switches "right-way up", the switches will be numbered from left to right, starting at number 1.  In almost all cases, pushing a switch up switches it on (i.e. closes the contacts).
 
