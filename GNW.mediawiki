@@ -797,6 +797,8 @@ Skeleton driver, maybe slight encryption, Mahjong.
 == [http://mamedev.org/source/src/mame/drivers/mpu4drvr.c.html mpu4drvr] ==
 Very cranky hardware - 2 PCB comms system and a particularly bizarre GFX hardware setup.
 
+8-bit CPU board, ton of timers, what looks like a discrete audio alarm tone, 6850 serial io etc. driving a 68k based expansion board with a video chip straight from a Wyse 60 terminal. It's VERY VERY fussy about everything, serial checks, timer checks, interrupt checks, protection chips
+
 Cursory glance at the self tests suggest we at least need a 6850 core that doesn't use hardcoded RX/TX clock frequencies, and an accurate to the point of ridiculous 6840 core, before these'll even look like booting up, let alone having correct video etc.
 
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
