@@ -470,6 +470,14 @@ Tecmo MCU providing jump addresses etc.  Has direct access to entire CPU bus, pr
 Samurai Showdown 64 takes a different path through the BIOS, buriki uses the video hardware in weird ways, etc.  Making these boot and load the palette would be a great start.
 
 
+The following may or may not be current...
+
+Samurai Shodown 64 2 - Doesn't set palette, locks up in attract mode, COULD be a bad dump.  
+Roads Edge / Round Trip - Doesn't pass network test, probably needs different IO emulated too.  
+Fatal Fury Wild Ambition - mostly playable, missing some 3d, missing 2d features etc.  
+Buriki One - makes conflicting use of the HNG64 video hardware.  
+General - needs IO and sound cpus emulated (advanced versions of v30 (v53) and Z80 ( KL5C80A12CFP ) )
+
 == [http://mamedev.org/source/src/mame/drivers/homedata.c.html homedata] ==
 ''' mjikaga ''' -
 
