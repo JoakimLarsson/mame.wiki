@@ -11,7 +11,6 @@ These are grouped in several categories based on the game flags in the drivers:
 
 The old list is below. All of this should already have been merged into the above lists and will eventually be removed.
 
-* [[Capcom]]
 * [[Data East]]
 * [[Entertainment Sciences]]
 * [[Gaelco]]
