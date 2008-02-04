@@ -1,1 +1,1 @@
-* '''F-15 Strike Eagle, B.O.T.S.S. and Super Tank Attack''' use an (unemulated) AMD Am29000  CPU to drive the 3D engine. Documentation and a software simulator are available, fortunately.
+
