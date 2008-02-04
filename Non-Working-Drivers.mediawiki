@@ -18,7 +18,6 @@ The old list is below. All of this should already have been merged into the abov
 * [[Midway]]
 * [[Other]]
 * [[Psikyo]]
-* [[SNK]]
 * [[Sega]]
 * [[Seibu]]
 * [[Stern]]
