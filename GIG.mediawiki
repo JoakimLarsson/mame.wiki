@@ -118,10 +118,6 @@ Missing starfield.
 ''' sbishi ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/bking2.c.html bking2] ==
-''' bking3 ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/blockout.c.html blockout] ==
 ''' agress ''' -
 
