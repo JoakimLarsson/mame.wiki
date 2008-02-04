@@ -4,7 +4,7 @@ These are grouped in several categories based on the game flags in the drivers:
 
 * [[GNW]] - GAME_NOT_WORKING
 * [[GUP]] - GAME_UNEMULATED_PROTECTION
-* [[GNS]] - GAME_NO_SOUND
+* [[GNS]] - GAME_NO_SOUND and GAME_IMPERFECT_SOUND
 * [[GIG]] - GAME_IMPERFECT_GRAPHICS. Also covers GAME_IMPERFECT_COLORS and GAME_WRONG_COLORS
 
 
