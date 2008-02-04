@@ -17,7 +17,6 @@ The old list is below. All of this should already have been merged into the abov
 * [[Kaneko]]
 * [[Konami]]
 * [[Microhard]]
-* [[Microprose]]
 * [[Midway]]
 * [[Other]]
 * [[Psikyo]]
