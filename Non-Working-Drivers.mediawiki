@@ -9,7 +9,7 @@ These are grouped in several categories based on the game flags in the drivers:
 
 
 
-The old list is below. All of this should already have been merged into the above lists and will eventually be removed.
+The old list is below (well, what's left of it anyway). All of this should already have been merged into the above lists and will eventually be removed as it is cross-checked.
 
 * [[Kaneko]]
 * [[Konami]]
