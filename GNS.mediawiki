@@ -1240,16 +1240,13 @@ The NA-2 games are using an imperfect MCU/sound simulation until the MCU BIOS ca
 
 
 == [http://mamedev.org/source/src/mame/drivers/scramble.c.html scramble] ==
-''' ad2083 ''' -
+''' ad2083 ''' - Bad dump of the tms5110 roms.
 
-''' mariner ''' -
+''' mariner ''' - Discrete sound in addition to the 8910.
 
-''' scorpion ''' -
+''' scorpion ''', ''' scrpionb ''' - Uses a natsemi digitalker.  Being worked on.
 
-''' scrpionb ''' -
-
-''' turpins ''' -
-
+''' turpins ''' - Sound CPU to be added.
 
 == [http://mamedev.org/source/src/mame/drivers/segag80r.c.html segag80r] ==
 ''' 005 ''' -
