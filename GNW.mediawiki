@@ -1345,6 +1345,10 @@ Cannot progress without a dump of the 7 video processor instruction PROMs (AM291
 ''' buggyboy ''' - ROM dump is incomplete.
 
 
+== [http://mamedev.org/source/src/mame/drivers/vcombat.c.html vcombat] ==
+This purely a skeleton driver.  Also missing CPU core for Intel i860 CPU.
+
+
 == [http://mamedev.org/source/src/mame/drivers/vegas.c.html vegas] ==
 ''' warfa ''' - Something is wrong with the on-board ethernet chip emulation. If the chip is hacked out, the game boots, but that's not accurate. There were many rendering issues last time I checked.
 
