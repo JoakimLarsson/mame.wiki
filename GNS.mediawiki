@@ -1134,20 +1134,19 @@ The NA-2 games are using an imperfect MCU/sound simulation until the MCU BIOS ca
 
 
 == [http://mamedev.org/source/src/mame/drivers/pmpoker.c.html pmpoker] ==
-''' goldnpkb ''' -
+''' goldnpkb ''' - Sound is discrete and need to be implemented.
 
-''' goldnpkc ''' -
+''' goldnpkc ''' - Sound is discrete and need to be implemented.
 
-''' goldnpkr ''' -
+''' goldnpkr ''' - Sound is discrete and need to be implemented.
 
-''' jokerpkr ''' -
+''' jokerpkr ''' - Sound is discrete and need to be implemented.
 
-''' pmpoker ''' -
+''' pmpoker ''' - Sound is discrete and need to be implemented.
 
-''' pottnpkb ''' -
+''' pottnpkb ''' - Sound is discrete and need to be implemented.
 
-''' pottnpkr ''' -
-
+''' pottnpkr ''' - Sound is discrete and need to be implemented.
 
 == [http://mamedev.org/source/src/mame/drivers/pokechmp.c.html pokechmp] ==
 ''' pokechmp ''' -
