@@ -48,8 +48,8 @@ Laserdisc games. They all work in theory, but are waiting for a good quality las
 ''' goldmedb ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/ampoker.c.html ampoker] ==
-''' sigma2k ''' -
+== [http://mamedev.org/source/src/mame/drivers/ampoker2.c.html ampoker2] ==
+''' sigma2k ''' - The game is properly emulated. Maybe need an input mask, or a kind of sequence to get ride of the error message.
 
 
 == [http://mamedev.org/source/src/mame/drivers/argus.c.html argus] ==
@@ -328,19 +328,19 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 
 
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
-''' jolycdab ''' -
+''' jolycdab ''' - Unknown reason. Need to investigate more deeply.
 
-''' royalcdc ''' -
+''' royalcdc ''' - Encrypted. Seems to use an epoxy block with CPU + extras (ICs, TTL, etc) to manage the encryption.
 
-''' jokercrd ''' -
+''' jokercrd ''' - Totaly encrypted. This game use a Funworld custom CPU.
 
-''' monglfir ''' -
+''' monglfir ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly. 
 
-''' soccernw ''' -
+''' soccernw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly.
 
-''' snookr10 ''' -
+''' snookr10 ''' - Code jumps like crazy due to inputs problems that need to be understood.
 
-''' saloon ''' -
+''' saloon ''' - This game is totally encrypted. No PIAs to drive I/O.
 
 
 == [http://mamedev.org/source/src/mame/drivers/gaelco2.c.html gaelco2] ==
