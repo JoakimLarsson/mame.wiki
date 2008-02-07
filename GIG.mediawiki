@@ -938,10 +938,9 @@ Missing starfield.
 
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4drvr.c.html mpu4drvr] ==
-''' connect4 ''' -
+''' connect4 ''' - uses incandescent lamps to make a display grid, need better timing to make this work
 
-''' dealem ''' -
-
+''' dealem ''' - occasional black tiles seem odd compared to video (http://youtube.com/watch?v=p0bJYxaCBao)
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 ''' 47pie2 ''' -
