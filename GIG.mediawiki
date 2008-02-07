@@ -393,14 +393,13 @@ Missing starfield.
 
 
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
-''' bigdeal ''' -
+''' bigdeal ''' - Need its own bipolar PROM dump.
 
-''' bigdealb ''' -
+''' bigdealb ''' - Need its own bipolar PROM dump.
 
-''' jolycdat ''' -
+''' jolycdat ''' - Need its own bipolar PROM dump.
 
-''' magiccrd ''' -
-
+''' magiccrd ''' - Fixed. Soon will be submitted.
 
 == [http://mamedev.org/source/src/mame/drivers/fuukifg3.c.html fuukifg3] ==
 ''' asurabld ''' -
