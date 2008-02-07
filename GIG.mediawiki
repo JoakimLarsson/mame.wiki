@@ -826,9 +826,9 @@ Missing starfield.
 
 
 == [http://mamedev.org/source/src/mame/drivers/magicfly.c.html magicfly] ==
-''' 7mezzo ''' - Need to understand the palette system.
+''' 7mezzo ''' - The palette system need to be understood.
 
-''' magicfly ''' - Need to understand the palette system.
+''' magicfly ''' - The palette system need to be understood.
 
 == [http://mamedev.org/source/src/mame/drivers/mainsnk.c.html mainsnk] ==
 ''' canvas ''' -
