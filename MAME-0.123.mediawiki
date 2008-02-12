@@ -1,0 +1,40 @@
+== Release Date ==
+MAME 0.123 was released on 5 February 2008.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andrew Gardner]]
+* [[Atari Ace]]
+* [[David Haywood]]
+* [[R. Belmont]]
+* [[Pierpaolo Prazzoli]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Andrew Gardner]] fixed a crash in debugcmt with starting with no game on the command-line.
+
+* [[R. Belmont]] fixed PSR transfers in the ARM7 core.
+
+* [[Aaron Giles]] fixed a regression in cpu_spinuntil* calls that broke a number of games.
+
+* [[Aaron Giles]] fixed ADPCM in m62 games. Did some additional cleanup.
+
+* [[Pierpaolo Prazzoli]] fixed palette gradient for promutrv.
+
+* [[Aaron Giles]] fixed watchdog behavior when not explicitly specified.
+
+* [[Aaron Giles]] fixed sprite placement again in chinagat driver.
+
+* [[Aaron Giles]] fixed incorrect default screen size in midyunit games.
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/bnstars Vs. Janshi Brandnew Stars (MegaSystem32 Version)]
+
+[[Category:Releases 2008]]
