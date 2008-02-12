@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.122u8 was released on 2 February January 2008.
-
+MAME 0.122u8 was released on 2 February 2008.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
