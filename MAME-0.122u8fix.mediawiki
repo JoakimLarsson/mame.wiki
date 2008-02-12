@@ -1,0 +1,16 @@
+== Release Date ==
+MAME 0.122u8fix was released on 4 February 2008.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] fixed a typo introduced in the original release of [[MAME 0.122u8]].
+
+[[Category:Releases 2008]]
