@@ -1,3 +1,4 @@
 Nicola Salmoria is the original developer of MAME.
+He was also the project coordinator until May 15, 2003, when [[David Haywood]] took over the leading role. Nicola handed over his duties for a short period of time in 1997, when [[Mirko Buffoni]] coordinated the project.
 
 His blog is located at http://mamelife.blogspot.com/.
