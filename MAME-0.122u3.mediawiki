@@ -7,10 +7,10 @@ The known contributors for this version are, in alphabetical order:
 
 * [[Aaron Giles]]
 * [[Andreas Naive]]
-* [[Arzeno Fabrice]]
 * [[Brian Troha]]
 * [[couriersud]]
 * [[David Haywood]]
+* [[Fabrice Arzeno]]
 * [[Guru]]
 * [[Lord Nightmare]]
 * [[Oliver Stoneberg]]
