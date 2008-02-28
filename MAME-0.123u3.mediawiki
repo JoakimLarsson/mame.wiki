@@ -1,0 +1,195 @@
+== Release Date ==
+MAME 0.123u3 was released on 27 February 2008.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[couriersud]]
+* [[Creamymami]]
+* [[David Haywood]]
+* [[icronnya77]]
+* [[James Wallace]]
+* [[Mamesick]]
+* [[Mathis Rosenhauer]]
+* [[Mr. Do]]
+* [[Nathan Woods]]
+* [[R. Belmont]]
+* [[RansAckeR]]
+* [[Razoola]]
+* [[Robert]]
+* [[Roberto Fresca]]
+* [[robiza]]
+* [[Wilbert Pol]]
+* [[Zsolt Vasvari]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Brian Troha]] corrected clock speeds for the megasys1.c boards. Yes, the games actually ran _THAT_ slow!
+
+* [[couriersud]] made a makefile & build system update:
+** verinfo: New syntax. verinfo now uses the following syntax: verinfo.exe -b windows|winui|mess. Does not depend on compile time defines any longer.
+** makefile will include src/osd/$(CROSS_BUILD_OSD)/build.mak if it exists. This was necessary to enable cross builds for winui.
+
+* [[Zsolt Vasvari]] cleaned up the Cloak & Dagger video code:
+** resnet conversion - colors are now signficantly less saturated because of the 1K pull-ups. This is noticable in the agent's coat and the sky color, for example.
+** Added bitmap palette selection based on the 128H line. Not sure where this is actually used in the game.
+
+* [[Zsolt Vasvari]] removed unnecessary machine->pens[] lookups in a large number of drivers.
+
+* [[Mr. Do]] and [[Zsolt Vasvari]] added a built-in layout to Space Tactics. Cleaned up and reorganized the driver.
+
+* [[Roberto Fresca]] switched the funworld color decoding routines to use resnet code.
+
+* [[couriersud]] fixed namcos2, namcos21 crashes due to nvram allocation in MACHINE_RESET. Created MACHINE_START and move allocation there.
+
+* [[couriersud]] updated info.c to output raw video parameters (pixclock, htotal, hbend, hbstart, vtotal, vbend, vbstart) via -listxml if they have been given.
+
+* [[couriersud]] removed some deprecat.h includes from osd layer:
+** add machine as parameter to osd_update and osd_update_audio_stream
+** change Machine to machine and remove include deprecat.h
+
+* [[Aaron Giles]] added a rule in vconv.c to make VS2008 compile seamlessly.
+
+* [[couriersud]] changed bionicc.c:
+** Added cpu clocks from schematics
+** Comment about z80 nmi generation
+
+* [[Zsolt Vasvari]] and [[Mamesick]] fixed the DAC sound in X The Ball.
+
+* [[Brian Troha]] removed the confirmed bad dump of Virtua striker 2 2000.
+
+* [[Zsolt Vasvari]] and [[David Haywood]] fixed a crash in Raiga.
+
+* [[Zsolt Vasvari]] improved drawgfx.c:
+** Added some asserts to drawgfx and drawgfxzoom
+** Moved some variable declarations so that they are only visible where they are actually used
+
+* [[Zsolt Vasvari]] removed 8bpp bitmap support from drawgfx.
+
+* [[couriersud]] removed MDRV_PALETTE_LENGTH from vector games, which would trigger an assert in emupal.c (debug build)
+
+* [[Aaron Giles]] added new module: tokenize.h. This centralizes the behavior of tokenizing data structures, as currently used by the input port system. Redid the input port tokenization to be more compact and make use of the new macros. Added support for designated initializers in C99 and GCC builds to enforce type safety.
+
+* [[R. Belmont]] removed bogus DIPs from the NSS driver.
+
+* [[couriersud]] improved the global "flip_screen" macros and variables:
+** fix issues related to flip_screen being a define
+** add "int flip_screen_get(void)"
+** clean up drivers with collisions 
+** remove flip_screen macro
+** flip_screen_x and flip_screen_y made static
+** add flip_screen_x_get() and flip_screen_y_get()
+** change writes to flip_screen_x to flip_screen_set_no_update()
+** added save state calls for flip_screen_x and flip_screen_y
+
+* [[Aaron Giles]] converted MACHINE_DRIVER definitions from function constructors to tokenized lists. For the most part this is a non-invasive change, except for those drivers using MDRV_WATCHDOG_TIME_INIT. In order to allow for tokenization of attotimes, a set of new macros is provided called UINT64_ATTOTIME_IN_x() which follows the same pattern as ATTOTIME_IN_x() but packs the attotime down into a single 64-bit value for easier tokenization. Fixed several errors in the machine drivers which were caught by the additional checks now done in the machine config detokenization code.
+
+* [[Aaron Giles]] separated MDRV_DEVICE_CONFIG_DATA into 32-bit and 64-bit versions. Added floating-point versions with configurable resolutions.
+
+* [[Aaron Giles]] converted speakers into devices. Machine->config no longer houses an array of speakers; instead they are iterated through using the new macros (defined in sound.h) speaker_output_first() and speaker_output_next(). Updated all relevant code to do this.
+
+* [[Aaron Giles]] added typedefs for all the machine config callback functions at the top of driver.h.
+
+* [[Roberto Fresca]] made big changes to the Cal Omega driver:
+** Renamed the driver to calomega.c.
+** Extended the driver to support all the other Cal Omega systems.
+** Switched to XTAL def.
+** Fixed CPU & sound clocks based on official diagrams.
+** Replaced the AY-8910 with AY-8912 to match the real hardware.
+** Unified some memory maps.
+** Splitted machine in sys903 and sys905.
+** Fixed memory map offsets for sys905.
+** Added a list of official/unofficial games, and their states.
+** Fixed a bug introduced when extended the color PROM region to eliminate colortable length.
+** Updated technical notes.
+
+* [[Aaron Giles]] merged memory maps for a number of drivers beginning with a digit or the letter 'a'.
+
+* [[Zsolt Vasvari]] cleaned up the Crazy Climber video driver, mainly via tilemap conversion. This fixes the ape sprite positioning in Crazy Kong - no more gap between feet and platform. Merged Yamato driver with Crazy Climber.
+
+* [[Zsolt Vasvari]] converted XX Mission to tilemaps.
+
+* [[Zsolt Vasvari]] removed VIDEO_START(generic) - no longer used.
+
+* [[Creamymami]] added PGM.c EEPROM/hiscore saving.
+
+* [[Mathis Rosenhauer]] added support for original Omega Race state PROM.
+
+* [[Zsolt Vasvari]] added support in the MC6845 emulation for cursors. All 4 blinking modes are supported.
+
+* [[Nathan Woods]] added a stub implementation of the Rockwell 6545.
+
+* [[Wilbert Pol]] added basic support for the NEC uPD7801, uPD78C05, and uPD78C06 CPUs to the uPD7810 cpu core.
+
+* [[James Wallace]] made some improvements to the 6850 ACIA CTS pin checking logic and the MPU4 ACIA clock logic.
+
+* [[robiza]] added another Risky Challenge opcode to fix a sprite bug and a general clean up of the remarks in the driver.
+
+* [[RansAckeR]] added dip locations to astinvad, bonzeadv, cadash, asuka, mofflott, galmedes, atarifb, atarifb4, abaseb, soccer. Added DIP locations and improved DIP switches in seawolf2, wow, gorf, robby, profpac.
+
+* [[Robert]] made a one-line fix for the z80pio. At the moment when the interrupt control word is sent (with interrupts enabled), an interrupt occurs. In reality, interrupts are disabled until the interrupt mask byte is sent.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/sercharu Jolly Joker]
+* [http://www.mameworld.net/maws/romset/sercharu Cal Omega - Game 7.6 (Arcade Poker)]
+* [http://www.mameworld.net/maws/romset/sercharu Cal Omega - Game 7.9 (Arcade Poker)]
+* [http://www.mameworld.net/maws/romset/sercharu Cal Omega - Game 12.8 (Arcade Game)]
+* [http://www.mameworld.net/maws/romset/sercharu Cal Omega - Game 17.51 (Gaming Draw Poker)]
+* [http://www.mameworld.net/maws/romset/sercharu Cal Omega - Game 23.9 (Gaming Draw Poker)]
+* [http://www.mameworld.net/maws/romset/sercharu El Grande - 5 Card Draw (New)]
+* [http://www.mameworld.net/maws/romset/sercharu Jackpot Joker Poker (5 sets)]
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/sercharu Cosmic Smash (JPN, USA, EXP, KOR, AUS) (original)]
+* [http://www.mameworld.net/maws/romset/sercharu Jolly Card (Evona Electronic)]
+* [http://www.mameworld.net/maws/romset/sercharu Jolly Card (croatian, set 2)]
+* [http://www.mameworld.net/maws/romset/sercharu Super Joly 2000 - 3x]
+* [http://www.mameworld.net/maws/romset/sercharu Royal Vegas Joker Card (fast deal, english gfx)]
+* [http://www.mameworld.net/maws/romset/sercharu Dungeons and Dragons Tower of Doom (Japan 940412)]
+* [http://www.mameworld.net/maws/romset/sercharu Real Bout Fatal Fury (bug fix revision)]
+* [http://www.mameworld.net/maws/romset/sercharu Metal Slug 5 (AES Cart)]
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.mameworld.net/maws/romset/comg094 Cal Omega - Game 9.4 (Keno)]
+* [http://www.mameworld.net/maws/romset/comg107 Cal Omega - Game 10.7 (Big Game)]
+* [http://www.mameworld.net/maws/romset/comg125 Cal Omega - Game 12.5 (Bingo)]
+* [http://www.mameworld.net/maws/romset/comg127 Cal Omega - Game 12.7 (Keno)]
+* [http://www.mameworld.net/maws/romset/comg128 Cal Omega - Game 12.8 (Arcade Game)]
+* [http://www.mameworld.net/maws/romset/comg134 Cal Omega - Game 13.4 (Nudge Bingo)]
+* [http://www.mameworld.net/maws/romset/comg145 Cal Omega - Game 14.5 (Pixels)]
+* [http://www.mameworld.net/maws/romset/comg157 Cal Omega - Game 15.7 (Double-Draw Poker)]
+* [http://www.mameworld.net/maws/romset/comg159 Cal Omega - Game 15.9 (Wild Double-Up)]
+* [http://www.mameworld.net/maws/romset/comg164 Cal Omega - Game 16.4 (Keno)]
+* [http://www.mameworld.net/maws/romset/comg168 Cal Omega - Game 16.8 (Keno)]
+* [http://www.mameworld.net/maws/romset/comg172 Cal Omega - Game 17.2 (Double Double Poker)]
+* [http://www.mameworld.net/maws/romset/comg175 Cal Omega - Game 17.51 (Gaming Draw Poker)]
+* [http://www.mameworld.net/maws/romset/comg176 Cal Omega - Game 17.6 (Nudge Bingo)]
+* [http://www.mameworld.net/maws/romset/comg181 Cal Omega - Game 18.1 (Nudge Bingo)]
+* [http://www.mameworld.net/maws/romset/comg183 Cal Omega - Game 18.3 (Pixels)]
+* [http://www.mameworld.net/maws/romset/comg185 Cal Omega - Game 18.5 (Pixels)]
+* [http://www.mameworld.net/maws/romset/comg186 Cal Omega - Game 18.6 (Pixels)]
+* [http://www.mameworld.net/maws/romset/comg204 Cal Omega - Game 20.4 (Super Blackjack)]
+* [http://www.mameworld.net/maws/romset/comg208 Cal Omega - Game 20.8 (Winner's Choice)]
+* [http://www.mameworld.net/maws/romset/comg227 Cal Omega - Game 22.7 (Amusement Poker, d/d)]
+* [http://www.mameworld.net/maws/romset/comg236 Cal Omega - Game 23.6 (Hotline)]
+* [http://www.mameworld.net/maws/romset/comg239 Cal Omega - Game 23.9 (Gaming Draw Poker)]
+* [http://www.mameworld.net/maws/romset/comg246 Cal Omega - Game 24.6 (Hotline)]
+* [http://www.mameworld.net/maws/romset/comg272a Cal Omega - Game 27.2 (Keno, amusement)]
+* [http://www.mameworld.net/maws/romset/comg272b Cal Omega - Game 27.2 (Keno, gaming)]
+* [http://www.mameworld.net/maws/romset/comg903d Cal Omega - System 903 Diag.PROM]
+* [http://www.mameworld.net/maws/romset/comg905d Cal Omega - System 905 Diag.PROM]
+* [http://www.mameworld.net/maws/romset/elgrande "El Grande - 5 Card Draw (New)]
+* [http://www.mameworld.net/maws/romset/jjpoker Jackpot Joker Poker (set 1)]
+* [http://www.mameworld.net/maws/romset/jjpokerb Jackpot Joker Poker (set 2)]
+* [http://www.mameworld.net/maws/romset/ssipkr24 SSI Poker (v2.4)]
+* [http://www.mameworld.net/maws/romset/ssipkr30 SSI Poker (v3.0)]
+* [http://www.mameworld.net/maws/romset/ssipkr40 SSI Poker (v4.0)]
+
+[[Category:Releases 2008]]
