@@ -22,3 +22,19 @@ Try the Following:
 * Not all games have sound support in MAME.  Make sure the game you are playing has sound emulation
 
 * Some games in MAME have options for disabling some sound, or reducing the volume.  Try pressing Tab and choose "Dip Switches" or press F2 for service mode and see if there are options for sound.
+
+== Why is the sound skipping or being choppy? How do I fix it? ==
+
+There are two different groups of causes: video-audio sync problems, and not enough CPU speed.
+
+The video-audio sync problems most often occur on systems with LCD monitors, but can happen on all systems.  The usual cause is the original game ran video at something other than 60 Hz, while the LCD is.  With Mame's default settings, this can lead to skipping or choppy sound.  There are a few solutions:
+*Enable -refreshspeed.  This causes mame to run not quite the correct speed for most games, though.
+*Set the correct -speed value.  This will vary game to game, and enabling -refreshspeed should set this correctly.  If it does not, you can hand set it instead with this option.
+*Disable -waitvsync, -syncrefresh, and -triplebuffer.  (This is the default settings.)
+*Get a monitor that can switch resolutions, and a video card + driver that can display at the original games' refresh rates, and enable -switchres.
+
+The not enough CPU speed is due to the computer not having enough computing power to emulate the game at full speed, and bad sound can be one of the first symptoms.  
+*The best answer it to get a faster CPU.  However, since this is the most expensive, you might want to check if the other solutions help or not before doing this.
+*Increase -audio_latency.
+*Decrease -samplerate.
+*Any of the other [[FAQ:Performance|Performance]] hints.
