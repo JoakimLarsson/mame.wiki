@@ -75,6 +75,61 @@ Similarly, a write handler is a function which accepts an address, a value, and 
 
 Below is a comprehensive list of the supported macros and what they mean.
 
+=== AM_RANGE ===
+ AM_RANGE(start, end) 
+The primary purpose of this macro is to declare a memory range. Any AM_* macros which follow implicitly apply to the most recently declared range. The AM_RANGE macro takes two parameters which specify an inclusive range of consecutive addresses beginning with ''start'' and ending with ''end'' (that is, an address hits in this bucket if the address >= ''start'' and address <= ''end'').
+
+=== AM_READ, AM_WRITE, AM_READWRITE ===
+ AM_READ(readhandler)
+ AM_WRITE(writehandler)
+ AM_READWRITE(readhandler, writehandler)
+These macros provide pointers to functions that will be called whenever a read or write within the current range is detected. The actual prototypes and behaviors of the ''readhandler'' and ''writehandler'' functions will be described later. However, it is important to note that there is strict typechecking on the function pointers, especially in terms of data bus width, to prevent you from specifying a 16-bit ''readhandler'' in an 8-bit address map (recall that the data bus width of the address map was specified in the '''ADDRESS_MAP_START''' macro).
+
+Instead of passing the raw address to the read/write handlers, the memory system actually passes an offset relative to the ''start'' address provided in the '''AM_RANGE''' macro. This allows for common handlers regardless of where the component is actually mapped in the address space.
+
+In addition to regular function pointers, a small number of static identifiers are also permitted. For example, in an 8-bit address map, you can specify a ''readhandler'' of MRA8_RAM to specify a dynamically allocated region of RAM, or a ''writehandler'' of MWA8_UNMAP to specify that the current address range is unmapped for writes. More information on the supported static handler types is provided later.
+
+The '''AM_READWRITE''' macro is really just a shortcut for '''AM_READ''' followed by '''AM_WRITE'''.
+
+=== AM_MASK ===
+ AM_MASK(mask)
+Specifies a bitmask which applies to the offset that is passed to the read/write handlers. By default, there is no mask, and the read/write handlers are passed in the raw address minus the start address of the current address range. If a ''mask'' is provided, this bitmask is applied in an AND operation after subtracting the start address. Thus, the value passed to the read/write handlers is really ((address - ''start'') & ''mask'').
+
+=== AM_MIRROR ===
+ AM_MIRROR(mirror)
+This macro specifies the "mirror mask" for the current address range. There are two ways to understand a mirror mask; hopefully at least one of them makes sense!
+
+* A hardware-centric interpretation would describe a mirror mask as essentially a bitmask consisting of all bits that are ignored when the address is decoded by the hardware. Most arcade hardware does not fully decode each address; rather, in order to save on chip counts, the hardware is set up to do the minimum necessary work to separate accesses to different components in the system, and many bits are ignored. For example, in Pac-Man, bits 13 and 15 are not used at all when deciding whether an access should be directed to spriteram. Thus, the mirror mask is set as $A000.
+
+* A software-centric interpretation would be that each bit in the mirror mask describes a "mirror" of the address range at a different address in the system. Looking again at the Pac-Man example, spriteram is traditionally thought of as existing at address $4FF0. But it turns out that you can also access it at $6FF0, $CFF0, and $EFF0, due to the fact that the hardware does not care whether bits 13 and 15 are 0 or 1. So the mirror mask of $A000 means that the memory system will replicate this address range to automatically create these mirrors by going through each bit of the mirror mask and mapping the range with that bit set to 0 and then to 1.
+
+Note that the mirroring is by default completely hidden to the read/write handlers. This is done by making the default '''AM_MASK''' value for a mirrored range equal to the logic NOT of the mirror. In the case of Pac-Man above, for example, the mask would be ~$A000 = $5FFF. Looking at an example access to $CFF7, we would subtract the base address of $4FF0, giving an offset of $8007. Then we apply the mask of $5FFF to get the final offset of $0007.
+
+If you want your read/write handler to see the full address with no masking, you can provide an explicit '''AM_MASK''' which will override the default value and enable you to specify which bits you wish to see.
+
+=== AM_REGION ===
+ AM_REGION(region, offs)
+Only useful if AM_READ/WRITE point to RAM, ROM, or BANK memory. By
+default, memory is allocated to back each bucket. By specifying
+AM_REGION, you can tell the memory system to point the base of the
+memory backing this bucket to a given memory 'region' at the
+specified 'offs'.
+
+=== AM_SHARE ===
+ AM_SHARE(index)
+Similar to AM_REGION, this specifies that the memory backing the
+current bucket is shared with other buckets. The first bucket to
+specify the share 'index' will use its memory as backing for all
+future buckets that specify AM_SHARE with the same 'index'.
+
+=== AM_BASE ===
+ AM_BASE(base)
+Specifies a pointer to a pointer to the base of the memory backing the current bucket.
+
+=== AM_SIZE ===
+ AM_SIZE(size)
+Specifies a pointer to a size_t variable which will be filled in with the size, in bytes, of the current bucket.
+
 == Runtime Modifications ==
 
 == Debugging Helpers ==
