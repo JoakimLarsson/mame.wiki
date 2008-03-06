@@ -30,7 +30,7 @@ Also note that each address space can have different properties, even within the
 
 == Address Map Structure ==
 
-A typical address map looks like this (this example is taken from the [http://mamedev.org/source/src/mame/drivers/qix.c qix.c driver]):
+A typical address map looks like this (this example is taken from the [http://mamedev.org/source/src/mame/drivers/qix.c.html qix.c driver]):
 
  static ADDRESS_MAP_START( main_map, ADDRESS_SPACE_PROGRAM, 8 )
      AM_RANGE(0x8000, 0x83ff) AM_RAM AM_SHARE(1)
@@ -47,17 +47,17 @@ A typical address map looks like this (this example is taken from the [http://ma
 
 As you can see, it relies heavily on macros to do the heavy lifting. In the current implementation (as of March, 2008), the macros expand into a small "constructor" function. In the future, they may just boil down to a simple data-driven tokenization. Regardless, don't worry about the actual behavior of the macros, just what they mean.
 
-Each address map starts with an ADDRESS_MAP_START declaration. This declaration takes 3 parameters. The first parameter ('''main_map''') is the name of the variable you are defining. Each memory map is associated with a variable name so that you can reference it in your machine configuration. The second parameter ('''ADDRESS_SPACE_PROGRAM''') simply specifies which address space the memory map is intended for. This helps MAME ensure that you don't mix memory maps inappropriately. The final parameter ('''8''') is the data bus width, which again is used as a cross-check against the CPU's defined data bus width for the address space you are working with.
+Each address map starts with an '''ADDRESS_MAP_START''' declaration. This declaration takes 3 parameters. The first parameter (''main_map'') is the name of the variable you are defining. Each memory map is associated with a variable name so that you can reference it in your machine configuration. The second parameter (''ADDRESS_SPACE_PROGRAM'') simply specifies which address space the memory map is intended for. This helps MAME ensure that you don't mix memory maps inappropriately. The final parameter (''8'') is the data bus width, which again is used as a cross-check against the CPU's defined data bus width for the address space you are working with.
 
-Following the ADDRESS_MAP_START declaration is a list of address ranges. Each range starts with a begin/end address pair (note that these addresses are fully inclusive, so both the beginning and ending addresses are considered part of the range), followed by a series of macros that describe how to handle memory accesses within that range. The details of each macro will be described in detail below.
+Following the '''ADDRESS_MAP_START''' declaration is a list of address ranges. Each range starts with a begin/end address pair wrapped in an '''AM_RANGE''' macro, followed by a series of macros that describe how to handle memory accesses within that range. The details of each macro will be described in detail below.
 
-Finally, there is an ADDRESS_MAP_END macro which ties everything up.
+Finally, there is an '''ADDRESS_MAP_END''' macro which ties everything up.
 
 A few general comments about the address map above:
 
-First, note that this address map has everything listed in nice ascending order. This is not required, though it is usually recommended for readability. 
+* First, note that this address map has everything listed in nice ascending order. This is not required, though it is usually recommended for readability. 
 
-Second, note that there are no overlapping ranges. This is also not a requirement. Entries in the address map are always processed in reverse order, starting from the bottom and working up to the top. So any overlapping ranges which appear earlier in the list will take precedence over ranges which appear later.
+* Second, note that there are no overlapping ranges. This is also not a requirement. Entries in the address map are always processed in reverse order, starting from the bottom and working up to the top. So any overlapping ranges which appear earlier in the list will take precedence over ranges which appear later.
 
 == Read/Write Handlers ==
 
