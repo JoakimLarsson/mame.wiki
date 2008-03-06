@@ -28,6 +28,26 @@ MAME today supports any address bus width from 1-32 bits, and it supports data b
 
 Also note that each address space can have different properties, even within the same CPU. For example, the Intel 80386 has a program address space with a 32-bit address bus width, but it has an I/O address space with a 16-bit address bus width.
 
+== Memory Layout in MAME ==
+
+Endian issues and data bus width
+
+== Special Memory Types ==
+
+RAM, ROM, and banks, and unmap
+
+== Read/Write Handlers ==
+
+Before diving into the details of the address map macros, let's talk about read/write handlers. The purpose of an address map is to describe what MAME should do when memory within a certain range is accessed. In its most simplistic sense, it specifies a set of functions which should be called in response to memory accesses. These are the read/write handlers.
+
+A read handler is a function which accepts an address and perhaps a mask, and returns the value obtained by "reading" memory at that address. Here is a prototype for an 8-bit read handler:
+
+ UINT8 my_read_handler(offs_t offset);
+
+Notice a couple of things about this definition. First, I specifically said an "8-bit" read handler, and you can see that the function returns a UINT8. This means that yes, there are 4 different handler function types, one each for 8, 16, 32, and 64-bit memory accesses. Regardless of the size of data returned, however, all the functions take an offset of type "offs_t", which today is 32 bits (though in the future we may expand it to 64). Also note that it is called an "offset", not an "address". This is because the memory system in MAME always subtracts the beginning address of a memory range from the raw address before passing it into the read/write handlers. This means that the '''offset''' parameter is always the offset relative to the starting address of the range.
+
+Similarly, a write handler is a function which accepts an address, a value, and perhaps a mask, and "writes" memory at that address.
+
 == Address Map Structure ==
 
 A typical address map looks like this (this example is taken from the [http://mamedev.org/source/src/mame/drivers/qix.c.html qix.c driver]):
@@ -58,18 +78,6 @@ A few general comments about the address map above:
 * First, note that this address map has everything listed in nice ascending order. This is not required, though it is usually recommended for readability. 
 
 * Second, note that there are no overlapping ranges. This is also not a requirement. Entries in the address map are always processed in reverse order, starting from the bottom and working up to the top. So any overlapping ranges which appear earlier in the list will take precedence over ranges which appear later.
-
-== Read/Write Handlers ==
-
-Before diving into the details of the address map macros, let's talk about read/write handlers. The purpose of an address map is to describe what MAME should do when memory within a certain range is accessed. In its most simplistic sense, it specifies a set of functions which should be called in response to memory accesses. These are the read/write handlers.
-
-A read handler is a function which accepts an address and perhaps a mask, and returns the value obtained by "reading" memory at that address. Here is a prototype for an 8-bit read handler:
-
- UINT8 my_read_handler(offs_t offset);
-
-Notice a couple of things about this definition. First, I specifically said an "8-bit" read handler, and you can see that the function returns a UINT8. This means that yes, there are 4 different handler function types, one each for 8, 16, 32, and 64-bit memory accesses. Regardless of the size of data returned, however, all the functions take an offset of type "offs_t", which today is 32 bits (though in the future we may expand it to 64). Also note that it is called an "offset", not an "address". This is because the memory system in MAME always subtracts the beginning address of a memory range from the raw address before passing it into the read/write handlers. This means that the '''offset''' parameter is always the offset relative to the starting address of the range.
-
-Similarly, a write handler is a function which accepts an address, a value, and perhaps a mask, and "writes" memory at that address.
 
 == Address Map Macros ==
 
@@ -140,6 +148,19 @@ These macros are a convenience for driver writers. Since the memory system will 
  AM_BASE_MEMBER(struct, member)
  AM_SIZE_MEMBER(struct, member)
 These two macros are variants of the standard '''AM_BASE''' and '''AM_SIZE''' macros which are designed to work in a newer more object-oriented style. Drivers now have a pointer in the running_machine object which contains driver-specific data. But since the memory for this data is allocated dynamically, you cannot use the regular '''AM_BASE''' and '''AM_SIZE''' macros to point to an address where the pointer or size should be stored. To make this work, you instead use the '''AM_BASE_MEMBER''' macro to specify the type of ''struct'' that will be allocated and the name of the struct ''member'' where you want the data to be stored.
+
+== Address Map Shortcuts ==
+
+=== AM_UNMAP ===
+=== AM_RAM ===
+=== AM_ROM, AM_WRITEONLY ===
+=== AM_RAMBANK, AM_ROMBANK ===
+=== AM_NOP, AM_READNOP, AM_WRITENOP ===
+
+== Address Map Flags ==
+
+=== AMEF_ABITS ===
+=== AMEF_UNMAP ===
 
 == Runtime Modifications ==
 
