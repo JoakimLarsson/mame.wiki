@@ -91,6 +91,18 @@ In addition to regular function pointers, a small number of static identifiers a
 
 The '''AM_READWRITE''' macro is really just a shortcut for '''AM_READ''' followed by '''AM_WRITE'''.
 
+=== AM_READ_PORT ===
+ AM_READ_PORT(tag)
+This macro is an alternate way of specifying a read handler for an input port. Since it is preferred that input ports are referenced by tag, you can use this macro to have MAME automatically look up the tagged port and substitute the correct input port handler.
+
+=== AM_DEVREAD, AM_DEVWRITE, AM_DEVREADWRITE ===
+ AM_DEVREAD(type, tag, readhandler)
+ AM_DEVWRITE(type, tag, writehandler)
+ AM_DEVREADWRITE(type, tag, readhandler, writehandler)
+These three macros follow the same pattern as the previous set of macros, except that they are used for device-specific read/write handlers. The only difference between a regular read/write handler and a device read/write handler is that the former is passed a pointer to the currently live running_machine, while the latter is passed a pointer to a specific device. The intention here is that if you have allocated a device in your machine's configuration (via MDRV_DEVICE_ADD), then the read/write handlers appropriate for that device should be invoked with a reference to that devices rather than a global pointer to the machine.
+
+To specify which device you wish to pass to the read/write handler, you provide the device's ''type'' and ''tag'', which is used to look up the device.
+
 === AM_MASK ===
  AM_MASK(mask)
 Specifies a bitmask which applies to the offset that is passed to the read/write handlers. By default, there is no mask, and the read/write handlers are passed in the raw address minus the start address of the current address range. If a ''mask'' is provided, this bitmask is applied in an AND operation after subtracting the start address. Thus, the value passed to the read/write handlers is really ((address - ''start'') & ''mask'').
@@ -108,27 +120,26 @@ Note that the mirroring is by default completely hidden to the read/write handle
 If you want your read/write handler to see the full address with no masking, you can provide an explicit '''AM_MASK''' which will override the default value and enable you to specify which bits you wish to see.
 
 === AM_REGION ===
- AM_REGION(region, offs)
-Only useful if AM_READ/WRITE point to RAM, ROM, or BANK memory. By
-default, memory is allocated to back each bucket. By specifying
-AM_REGION, you can tell the memory system to point the base of the
-memory backing this bucket to a given memory 'region' at the
-specified 'offs'.
+ AM_REGION(region, offset)
+This macro is only useful if you used '''AM_READ''' or '''AM_WRITE''' and specified a reference to RAM, ROM, or a BANK. By default, in these cases memory is either allocated (RAM and BANK) or assumed to point to the memory region corresponding to the relevant CPU (ROM). When you use the '''AM_REGION''' macro, you are overriding this default behavior, specifying instead a particular memory ''region'' and an ''offset'' within that region which corresponds to the ''start'' address of the memory range.
 
 === AM_SHARE ===
  AM_SHARE(index)
-Similar to AM_REGION, this specifies that the memory backing the
-current bucket is shared with other buckets. The first bucket to
-specify the share 'index' will use its memory as backing for all
-future buckets that specify AM_SHARE with the same 'index'.
+This macro has limitations similar to '''AM_REGION''', in that it only makes sense when used with RAM, ROM, or a BANK. However, instead of specifying an explicit memory region and offset, you instead specify a non-zero ''index''. The first memory range that is encountered with an '''AM_SHARE''' allocates its memory in the default fashion. However, subsequent ranges which also use '''AM_SHARE''' and which reference the same ''index'' override this default behavior and point to the exact same memory that the first instance referenced.
 
-=== AM_BASE ===
+This is primarily used to map shared memory between multiple CPUs. For example, if CPU #1 has RAM in the region $4000-$4fff, and CPU #2 has that same RAM mapped in the region $8000-$8fff, you can specify AM_SHARE(1) next to each one. When building up the memory system, AM_SHARE(1) is seen first for CPU #1, and it is allocated as normal RAM. Shortly afterwards, AM_SHARE(1) is see a second time for CPU #2, but instead of allocating memory, we simply point back to the same RAM that was allocated for CPU #1.
+
+Note that multiple independent shared regions can be managed this way, by using a different value for ''index''. Also note that this sharing technique only works between CPUs with the same data bus width (e.g., 8-bit to 8-bit, or 16-bit to 16-bit). If there is shared RAM between, say, an 8-bit CPU and a 16-bit CPU, then you need to write your own handlers to manage that RAM.
+
+=== AM_BASE, AM_SIZE ===
  AM_BASE(base)
-Specifies a pointer to a pointer to the base of the memory backing the current bucket.
-
-=== AM_SIZE ===
  AM_SIZE(size)
-Specifies a pointer to a size_t variable which will be filled in with the size, in bytes, of the current bucket.
+These macros are a convenience for driver writers. Since the memory system will allocate memory automatically for certain types of address ranges, you need a way to get ahold of a pointer to that memory so you can examine it. The '''AM_BASE''' macro takes a pointer to an appropriately-sized pointer (e.g., a pointer to a UINT8 * for 8-bit data bus), and fills it in after the memory system is initialized with the address of the memory that was allocated. In a similar fashion, the '''AM_SIZE''' macro takes a pointer to a size_t and returns in it the size (''end'' + 1 - ''start'') of the range referenced.
+
+=== AM_BASE_MEMBER, AM_SIZE_MEMBER ===
+ AM_BASE_MEMBER(struct, member)
+ AM_SIZE_MEMBER(struct, member)
+These two macros are variants of the standard '''AM_BASE''' and '''AM_SIZE''' macros which are designed to work in a newer more object-oriented style. Drivers now have a pointer in the running_machine object which contains driver-specific data. But since the memory for this data is allocated dynamically, you cannot use the regular '''AM_BASE''' and '''AM_SIZE''' macros to point to an address where the pointer or size should be stored. To make this work, you instead use the '''AM_BASE_MEMBER''' macro to specify the type of ''struct'' that will be allocated and the name of the struct ''member'' where you want the data to be stored.
 
 == Runtime Modifications ==
 
