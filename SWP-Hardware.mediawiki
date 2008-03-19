@@ -2,7 +2,7 @@
 
 = Barcrest =
 ===MPU4 + Video===
-CPU: 6809, 68000-10<br>
+CPU: 6809 (1MHz), 68000-10 (10MHz)<br>
 Video: SCN2674<br>
 Sound: Video Card SAA1099, OKI?(Later MOD), Main Board: AY8913 (MOD 2 or below), YM2413 or MSM6376 (MOD4 and above)<br>
 Medium: ROM<br>
@@ -11,7 +11,7 @@ Medium: ROM<br>
 * The Mating Game
 * Turnover
 
-Preliminary support in MAME.
+Preliminary support in MAME, but needs serial link trickery.
 
 = Bell-Fruit =
 ===Adder===
