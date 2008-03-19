@@ -85,7 +85,7 @@ CPU: 68000-8 (Clocked at 5MHz)<br>
 Video: TMS34061<br>
 Sound: SN76489<br>
 Medium: 3.5" disk (WD1770 Controller)<br>
-Has a generic ROMset for loading<br>
+Runs most of the code from the disk, boardsets require ROM, disk and PAL swap<br>
 * Give us a Break
 * Pac Quiz
 * Suit Pursuit
