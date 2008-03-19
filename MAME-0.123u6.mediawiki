@@ -8,7 +8,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Aaron Giles]]
 * [[Corrado Tomaselli]]
 * [[James Wallace]]
-* [[Mr. Do!]]
+* [[Mr. Do]]
 * [[Nathan Woods]]
 * [[Nicola Salmoria]]
 * [[Oliver Stoenberg]]
@@ -42,7 +42,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Zsolt Vasvari]] fixed the top screen in the megatech games.
 
-* [[Mr. Do!]] added internal artwork for Gorf.
+* [[Mr. Do]] added internal artwork for Gorf.
 
 * [[Zsolt Vasvari]] fixed a memory leak in clifront.c.
 
