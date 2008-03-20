@@ -117,7 +117,7 @@ Note that by default the entire address space is considered unmapped, so the abi
 
 === AM_RAM ===
 
-AM_RAM is short for AM_READWRITE(SMH_RAM, SMH_RAM), specifying that the given range should be treated as RAM. It is vital to understand that SMH_RAM and SMH_ROM are special static memory handlers which only have meaning when specified in an address map structure. They cannot be used to dynamically install RAM or ROM; see the section on Runtime Modifications below for more details.
+AM_RAM is short for AM_READWRITE(SMH_RAM, SMH_RAM), specifying that the given range should be treated as RAM. It is vital to understand that SMH_RAM and SMH_ROM are special static memory handlers which only have meaning when specified in an address map structure. They cannot be used to dynamically install RAM or ROM; see the section on [[#Runtime Modifications|Runtime Modifications]] below for more details.
 
 === AM_ROM ===
 
