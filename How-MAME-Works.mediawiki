@@ -4,6 +4,9 @@ The following is a list of documents describing the internal workings (core) of 
 * [[Building MAME using Microsoft Visual Studio compilers]]
 * [http://aarongiles.com/?p=199 Building under Windows Vista]
 
+== Writing for MAME ==
+* [[MAME Coding Conventions]]
+
 == For Driver Writers ==
 * [[Resource Management in MAME]]
 * [[DIP Switches in MAME]]
