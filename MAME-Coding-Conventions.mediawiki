@@ -1,0 +1,56 @@
+This page is WIP. Please don't edit it until this notice is removed.
+
+MAME is a project that has had many contributors from many different backgrounds. Throughout its history, there have never really been any kind of formal coding conventions defined, although thanks to imitation, there is at least a glimmer of consistency.
+
+In general, a codebase with consistent conventions is easier to understand than one with varying conventions. However, trying to impose a strict order on a project of this magnitude is certainly taking things too far.
+
+If you categorize the MAME codebase, you can look at it like this:
+* OS-specific code (OSD)
+* MAME "core" code
+* CPU cores
+* Sound engines
+* Game drivers
+
+The first two pieces (the core and OSD) are in general only handled by a small group of developers, while the remaining pieces (drivers and CPU/sound cores) come from a much broader audience. Furthermore, the drivers and CPU/sound cores all interact to some degree with core and OSD pieces below them, so the most benefit from code clarity and consistency comes from making the core and OSD pieces consistent.
+
+With that in mind, below is an outline some of the key coding conventions currently in use in the core and OSD layers. If you are modifying code in theses layers and wish to have it accepted upon submission, you would do well to keep to these guidelines. (In fact, if you are modifying any file in any project, you should adopt the conventions of that file/project, rather than just stuffing your own inconsistent style in the middle of something else. I can't believe how many people just ignore the existing styles and jam their own style in the middle.)
+
+One more thing. Keep in mind that coding conventions are like religion: they are often strongly-held beliefs with little factual justification to back them up. You may disagree with them. Heck, even I disagree with a few of them. But they are the conventions that are used. Deal with it.
+
+== Naming ==
+* function and variable names are named using the <code>lower_under_convention</code>
+* macros are named using the <code>ALL_CAPS_UNDER_CONVENTION</code>
+* prefer descriptive variable names (<code>sampnum</code>, <code>memoffset</code>) over single-letter names (<code>i</code>, <code>j</code>)
+
+== Comments ==
+* comments in the non-OSD parts of the code should all be <code>/* C-style comments */</code>
+* comments in the OSD-specific parts of the code may be <code>// C++-style comments</code> (and are in the Windows code)
+* each function should have a comment preceding it that briefly describes what that function does
+
+== Spacing ==
+* a space should be used between binary and trinary operators &mdash; example: <code>a + b / 2</code>
+* spaces should '''not''' be used around parentheses in expressions &mdash; example: <code>(((i + j) * k) >> m)</code>
+* spaces should '''not''' be used between a function and its parameters &mdash; example: <code>function(param1, param2)</code>
+* a space should be used between keywords (if, while, for) and their arguments &mdash; example: <code>for (x = 0; x < 10; x++)</code>
+* opening/closing braces should be on their own line, and should be indented to align with the start of the statement that introduces them
+* two blank lines should separate the end of a function from the start of the next function
+
+== Expressions ==
+* do not use parentheses with '''return''', it is not a function &mdash; example: <code>return 0;</code>
+* do not overuse parentheses except to clarify a statement &mdash; example: <code>if (a >= 10 && a < 20)</code>
+* make comparisons against NULL explicit: <code>if (ptr != NULL)</code>
+* make comparisons against 0 explicit: <code>if (strcmp(string1, string2) == 0)</code>
+* ''don't'' make comparisons against boolean values explicit: <code>val = (a == b); if (val)...</code>
+
+== Language conventions ==
+* use '''static''' and '''const''' keywords aggressively where appropriate
+* make calls through function pointers explicit &mdash; example: <code>(*funcptr)(a, b)</code>
+* wherever possible, use '''INLINE''' functions instead of macros
+* macros that look like functions should be wrapped with <code>do { &lt;macrobody&gt; } while (0)</code>
+
+== Variables ==
+* avoid declaring static variables inside a function scope &mdash; these are really global variables and belong at the top of the module
+* declare all global variables at the top of the file
+* use the MAME-defined types: <code>INT8</code>, <code>UINT8</code>, <code>INT16</code>, <code>UINT16</code>, <code>INT32</code>, <code>UINT32</code>, <code>INT64</code>, <code>UINT64</code>
+
+order of stuff in code: header, includes, constants, typedefs, macros, globals, inlines, code
