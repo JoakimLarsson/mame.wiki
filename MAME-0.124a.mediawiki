@@ -1,0 +1,24 @@
+== Release Date ==
+MAME 0.124a was released on 24 March 2008.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[David Haywood]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] fixed a major regression in [[MAME 0.124]] which caused many sound routes to be applied incorrectly.
+
+* [[David Haywood]] reverted gnga back to its previous state.
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/gngbl Ghosts'n Goblins (bootleg with Cross)]
+
+[[Category:Releases 2008]]
