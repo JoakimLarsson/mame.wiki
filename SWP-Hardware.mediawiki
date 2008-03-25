@@ -42,13 +42,14 @@ Video: Slipstream<br>
 Sound: AY-8910 + uPD7759 sound card<br>
 Medium: ROM or 3.5" disk (WD37C65 controller)<br>
 * A Question of Sport
+* Beeline
 * Brain Box
 * Brain Box 2
 * Every Second Counts
 * Quizvaders
 * Treble Top
 
-Preliminary support in MAME.
+Working in MAME with some gfx issues.
 
 ===Cobra 2/Cyclone===
 CPU: Z180<br>
@@ -87,9 +88,12 @@ Sound: SN76489<br>
 Medium: 3.5" disk (WD1770 Controller)<br>
 Runs most of the code from the disk, boardsets require ROM, disk and PAL swap<br>
 * Give us a Break
+* Numbers Game
 * Pac Quiz
 * Suit Pursuit
 * Ten Up
+
+Appearing in a forthcoming MAME release.
 
 ===System 5 + Video===
 CPU: 68000-8?<br>
