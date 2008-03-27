@@ -82,8 +82,8 @@ Audio components and 4x2KB RAMs are not installed in later PCB revisions. It's h
 
 = JPM =
 ==="Give us a Break" hardware===
-CPU: 68000-8 (Clocked at 5MHz)<br>
-Video: TMS34061<br>
+CPU: 68000-8 (Clocked at 5MHz?)<br>
+Video: TMS34061, EF9369<br>
 Sound: SN76489<br>
 Medium: 3.5" disk (WD1770 Controller)<br>
 Runs most of the code from the disk, boardsets require ROM, disk and PAL swap<br>
@@ -92,6 +92,7 @@ Runs most of the code from the disk, boardsets require ROM, disk and PAL swap<br
 * Pac Quiz
 * Suit Pursuit
 * Ten Up
+* Treasure Trail?
 
 Appearing in a forthcoming MAME release.
 
