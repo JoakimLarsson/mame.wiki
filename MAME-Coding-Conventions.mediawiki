@@ -19,8 +19,17 @@ One more thing. Keep in mind that coding conventions are like religion: they are
 
 == Naming ==
 * function and variable names are named using the <code>lower_under_convention</code>
-* macros are named using the <code>ALL_CAPS_UNDER_CONVENTION</code>
+* macros and constants are named using the <code>ALL_CAPS_UNDER_CONVENTION</code>
+* constants which are part of a group should have a common prefix; example: <code>enum { ADDRESS_SPACE_PROGRAM, ADDRESS_SPACE_DATA, ADDRESS_SPACE_IO };</code>
 * prefer descriptive variable names (<code>sampnum</code>, <code>memoffset</code>) over single-letter names (<code>i</code>, <code>j</code>)
+* union and struct names should begin with a leading underscore, and should all be typed to an unprefixed name before their definition:
+ typedef struct _mystruct mystruct;
+ struct _mystruct { };
+ typedef union _myunion myunion;
+ union _myunion { };
+* named enum names should also begin with a leading underscore, but should be typed to an unprefixed name ''after'' their definition:
+ enum _myenum { };
+ typedef enum _myenum myenum;
 
 == Comments ==
 * comments in the non-OSD parts of the code should all be <code>/* C-style comments */</code>
@@ -38,13 +47,16 @@ One more thing. Keep in mind that coding conventions are like religion: they are
 == Expressions ==
 * do not use parentheses with '''return''', it is not a function &mdash; example: <code>return 0;</code>
 * do not overuse parentheses except to clarify a statement &mdash; example: <code>if (a >= 10 && a < 20)</code>
+* always use NULL (not 0) when working with pointers
 * make comparisons against NULL explicit: <code>if (ptr != NULL)</code>
 * make comparisons against 0 explicit: <code>if (strcmp(string1, string2) == 0)</code>
 * ''don't'' make comparisons against boolean values explicit: <code>val = (a == b); if (val)...</code>
 
 == Language conventions ==
 * use '''static''' and '''const''' keywords aggressively where appropriate
+* create typedefs for function pointers; example: <code>typedef void (*my_callback_func)(UINT32 param);</code>
 * make calls through function pointers explicit &mdash; example: <code>(*funcptr)(a, b)</code>
+* wherever possible, use '''enum''' instead of a macro
 * wherever possible, use '''INLINE''' functions instead of macros
 * macros that look like functions should be wrapped with <code>do { &lt;macrobody&gt; } while (0)</code>
 
@@ -53,4 +65,38 @@ One more thing. Keep in mind that coding conventions are like religion: they are
 * declare all global variables at the top of the file
 * use the MAME-defined types: <code>INT8</code>, <code>UINT8</code>, <code>INT16</code>, <code>UINT16</code>, <code>INT32</code>, <code>UINT32</code>, <code>INT64</code>, <code>UINT64</code>
 
-order of stuff in code: header, includes, constants, typedefs, macros, globals, inlines, code
+== Header Files ==
+* the preferred order of definitions in a header file is:
+** standard header
+** reinclusion protection (see below)
+** includes
+** debugging flags
+** constants
+** type definitions
+** macros
+** global variables
+** function prototypes
+** and inline functions
+* function prototypes in header files generally do not use an '''extern''' qualifier
+* all header files should support reinclusion; this is done by adding the following to the top of each header
+ #pragma once
+ 
+ #ifndef __FILENAME_H__
+ #define __FILENAME_H__
+and adding
+ #endif /* __FILENAME__H__ */
+to the end. Note that <code>#pragma once</code> is provided because it is generally faster when supported. Since not all compilers do support it, the <code>#ifndef/#define</code> methods are retained as a fallback.
+
+== Source Files ==
+* the preferred order of code in a source file is:
+** standard header
+** includes
+** debugging flags
+** constants
+** type definitions
+** macros
+** global variables (both static and global)
+** internal function prototypes
+** inline functions
+** externally referenced functions
+** internal functions (in same order as prototyped)
