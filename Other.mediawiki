@@ -27,8 +27,6 @@
 
 * '''Some Toaplan shooters (batsugun etc.)''' -  Need proper v25+ / v35+ cores, as they use the extra features..
 
-* '''IREM . Match It 2''' - Decryption or CPU bugs.. gameplay logic is broken (sometimes tiles don't appear, if you undo too often it crashes)
-
 * '''Suna8.c''' - Brick Zone, Spark Man, Star Fighter - Decryption / protection / banking errors...
 
 * '''Pettan Pyuu (Japan) / Bam Bam''' - protection MCU..  seems to be a data (or code?) ROM for it tho.
