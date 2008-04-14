@@ -1,7 +1,5 @@
 Address maps define how the address space of a CPU is layed out. This article aims to explain how address maps are declared and modified. Before reading this article, you might also want to check out [[CPUs and Address Spaces]].
 
-This article is WIP.
-
 == Address Map Structure ==
 
 A typical address map looks like this (this example is taken from the [http://mamedev.org/source/src/mame/drivers/qix.c.html qix.c driver]):
@@ -51,9 +49,26 @@ These macros provide pointers to functions that will be called whenever a read o
 
 Instead of passing the raw address to the read/write handlers, the memory system actually passes an offset relative to the ''start'' address provided in the '''AM_RANGE''' macro. This allows for common handlers regardless of where the component is actually mapped in the address space.
 
-In addition to regular function pointers, a small number of static identifiers are also permitted. For example, in an 8-bit address map, you can specify a ''readhandler'' of MRA8_RAM to specify a dynamically allocated region of RAM, or a ''writehandler'' of MWA8_UNMAP to specify that the current address range is unmapped for writes. More information on the supported static handler types is provided later.
+In addition to regular function pointers, a small number of static identifiers are also permitted. For example, in an 8-bit address map, you can specify a ''readhandler'' of SMH_RAM to specify a dynamically allocated region of RAM, or a ''writehandler'' of SMH_UNMAP to specify that the current address range is unmapped for writes. More information on the supported static handler types is provided later.
 
 The '''AM_READWRITE''' macro is really just a shortcut for '''AM_READ''' followed by '''AM_WRITE'''.
+
+=== AM_READn, AM_WRITEn, AM_READWRITEn ===
+ AM_READ8(readhandler, shift)
+ AM_WRITE8(writehandler, shift)
+ AM_READWRITE8(readhandler, writehandler, shift)
+ AM_READ16(readhandler, shift)
+ AM_WRITE16(writehandler, shift)
+ AM_READWRITE16(readhandler, writehandler, shift)
+ AM_READ32(readhandler, shift)
+ AM_WRITE32(writehandler, shift)
+ AM_READWRITE32(readhandler, writehandler, shift)
+
+These variants of the standard '''AM_READ''' and '''AM_WRITE''' macros allow you to specify a read or write handler for a data bus width smaller than the data bus width of the current address space. By default, read and write handlers must be sized equal to the data bus width; for example, on a 32-bit wide data bus, you must specify a READ32_HANDLER function. However, it is common to use peripheral devices with smaller data bus widths on systems that have a wide data bus. In general, when this is done, one of two approaches is used. 
+
+The simpler approach is simply to map only a subset of the bits to that peripheral. This is most commonly done on arcade hardware where backwards compatibility is not important. So if you had, for example, an 8-bit device on a 32-bit data bus, the hardware designer could choose any of four possible byte lanes to position those 8 bits on, shifted either 0, 8, 16, or 24 bits. Whenever a read or write to that address occurs, only 8 of the 32 bits are provided by the device and all other bits are effectively unmapped. In this case, you would use the '''AM_READ8''' macro and provide an ''shift'' value, indiciating how much to shift the 8-bit value to locate it in the right bits.
+
+The second approach is more complicated, and involves "packing" the address space of the device into the data bus width. This is far more common on computers where backwards compatbility is important. In the example above, instead of each 32-bit access only generating a single 8-bit access to the device, it could be packed such that a single 32-bit read actually generates 4 separate 8-bit accesses and packs the results into a single 32-bit result. To describe this situation, you could use the '''AM_READ8''' macro with a special ''shift'' value of SHIFT_PACKED.
 
 === AM_READ_PORT ===
  AM_READ_PORT(tag)
@@ -66,6 +81,19 @@ This macro is an alternate way of specifying a read handler for an input port. S
 These three macros follow the same pattern as the previous set of macros, except that they are used for device-specific read/write handlers. The only difference between a regular read/write handler and a device read/write handler is that the former is passed a pointer to the currently live running_machine, while the latter is passed a pointer to a specific device. The intention here is that if you have allocated a device in your machine's configuration (via MDRV_DEVICE_ADD), then the read/write handlers appropriate for that device should be invoked with a reference to that devices rather than a global pointer to the machine.
 
 To specify which device you wish to pass to the read/write handler, you provide the device's ''type'' and ''tag'', which is used to look up the device.
+
+=== AM_DEVREADn, AM_DEVWRITEn, AM_DEVREADWRITEn ===
+ AM_DEVREAD8(type, tag, readhandler, shift)
+ AM_DEVWRITE8(type, tag, writehandler, shift)
+ AM_DEVREADWRITE8(type, tag, readhandler, writehandler, shift)
+ AM_DEVREAD16(type, tag, readhandler, shift)
+ AM_DEVWRITE16(type, tag, writehandler, shift)
+ AM_DEVREADWRITE16(type, tag, readhandler, writehandler, shift)
+ AM_DEVREAD32(type, tag, readhandler, shift)
+ AM_DEVWRITE32(type, tag, writehandler, shift)
+ AM_DEVREADWRITE32(type, tag, readhandler, writehandler, shift)
+
+These macros are perfectly analagous to the '''AM_READn''', '''AM_WRITEn''' and '''AM_READWRITEn''' macros, except that they allow you to specify a device.
 
 === AM_MASK ===
  AM_MASK(mask)
