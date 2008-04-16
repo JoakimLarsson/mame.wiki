@@ -54,21 +54,21 @@ In addition to regular function pointers, a small number of static identifiers a
 The '''AM_READWRITE''' macro is really just a shortcut for '''AM_READ''' followed by '''AM_WRITE'''.
 
 === AM_READn, AM_WRITEn, AM_READWRITEn ===
- AM_READ8(readhandler, shift)
- AM_WRITE8(writehandler, shift)
- AM_READWRITE8(readhandler, writehandler, shift)
- AM_READ16(readhandler, shift)
- AM_WRITE16(writehandler, shift)
- AM_READWRITE16(readhandler, writehandler, shift)
- AM_READ32(readhandler, shift)
- AM_WRITE32(writehandler, shift)
- AM_READWRITE32(readhandler, writehandler, shift)
+ AM_READ8(readhandler, mask)
+ AM_WRITE8(writehandler, mask)
+ AM_READWRITE8(readhandler, writehandler, mask)
+ AM_READ16(readhandler, mask)
+ AM_WRITE16(writehandler, mask)
+ AM_READWRITE16(readhandler, writehandler, mask)
+ AM_READ32(readhandler, mask)
+ AM_WRITE32(writehandler, mask)
+ AM_READWRITE32(readhandler, writehandler, mask)
 
 These variants of the standard '''AM_READ''' and '''AM_WRITE''' macros allow you to specify a read or write handler for a data bus width smaller than the data bus width of the current address space. By default, read and write handlers must be sized equal to the data bus width; for example, on a 32-bit wide data bus, you must specify a READ32_HANDLER function. However, it is common to use peripheral devices with smaller data bus widths on systems that have a wide data bus. In general, when this is done, one of two approaches is used. 
 
-The simpler approach is simply to map only a subset of the bits to that peripheral. This is most commonly done on arcade hardware where backwards compatibility is not important. So if you had, for example, an 8-bit device on a 32-bit data bus, the hardware designer could choose any of four possible byte lanes to position those 8 bits on, shifted either 0, 8, 16, or 24 bits. Whenever a read or write to that address occurs, only 8 of the 32 bits are provided by the device and all other bits are effectively unmapped. In this case, you would use the '''AM_READ8''' macro and provide a ''shift'' value, indiciating how much to shift the 8-bit value to locate it in the right bits.
+The simpler approach is simply to map only a subset of the bits to that peripheral. This is most commonly done on arcade hardware where backwards compatibility is not important. So if you had, for example, an 8-bit device on a 32-bit data bus, the hardware designer could choose any of four possible byte lanes to position those 8 bits on, shifted either 0, 8, 16, or 24 bits. Whenever a read or write to that address occurs, only 8 of the 32 bits are provided by the device and all other bits are effectively unmapped. In this case, you would use the '''AM_READ8''' macro and provide a ''mask'' value indicating which of the 8 bits were controlled by the device (for example, if the device is connected to bits 8-15, you would use a mask of 0xff00).
 
-The second approach is more complicated, and involves "packing" the address space of the device into the data bus width. This is far more common on computers where backwards compatbility is important. In the example above, instead of each 32-bit access only generating a single 8-bit access to the device, it could be packed such that a single 32-bit read actually generates 4 separate 8-bit accesses and packs the results into a single 32-bit result. To describe this situation, you could use the '''AM_READ8''' macro with a special ''shift'' value of SHIFT_PACKED.
+The second approach is more complicated, and involves "packing" the address space of the device into the data bus width. This is far more common on computers where backwards compatbility is important. In the example above, instead of each 32-bit access only generating a single 8-bit access to the device, it could be packed such that a single 32-bit read actually generates 4 separate 8-bit accesses and packs the results into a single 32-bit result. To describe this situation, you could use the '''AM_READ8''' macro with a ''mask'' value indicating that all bits are mapped to the device (for a 32-bit bus, that would be a mask of 0xffffffff).
 
 === AM_READ_PORT ===
  AM_READ_PORT(tag)
@@ -83,15 +83,15 @@ These three macros follow the same pattern as the previous set of macros, except
 To specify which device you wish to pass to the read/write handler, you provide the device's ''type'' and ''tag'', which is used to look up the device.
 
 === AM_DEVREADn, AM_DEVWRITEn, AM_DEVREADWRITEn ===
- AM_DEVREAD8(type, tag, readhandler, shift)
- AM_DEVWRITE8(type, tag, writehandler, shift)
- AM_DEVREADWRITE8(type, tag, readhandler, writehandler, shift)
- AM_DEVREAD16(type, tag, readhandler, shift)
- AM_DEVWRITE16(type, tag, writehandler, shift)
- AM_DEVREADWRITE16(type, tag, readhandler, writehandler, shift)
- AM_DEVREAD32(type, tag, readhandler, shift)
- AM_DEVWRITE32(type, tag, writehandler, shift)
- AM_DEVREADWRITE32(type, tag, readhandler, writehandler, shift)
+ AM_DEVREAD8(type, tag, readhandler, mask)
+ AM_DEVWRITE8(type, tag, writehandler, mask)
+ AM_DEVREADWRITE8(type, tag, readhandler, writehandler, mask)
+ AM_DEVREAD16(type, tag, readhandler, mask)
+ AM_DEVWRITE16(type, tag, writehandler, mask)
+ AM_DEVREADWRITE16(type, tag, readhandler, writehandler, mask)
+ AM_DEVREAD32(type, tag, readhandler, mask)
+ AM_DEVWRITE32(type, tag, writehandler, mask)
+ AM_DEVREADWRITE32(type, tag, readhandler, writehandler, mask)
 
 These macros are perfectly analagous to the '''AM_READn''', '''AM_WRITEn''' and '''AM_READWRITEn''' macros, except that they allow you to specify a device.
 
@@ -146,6 +146,10 @@ Note that by default the entire address space is considered unmapped, so the abi
 === AM_RAM ===
 
 AM_RAM is short for AM_READWRITE(SMH_RAM, SMH_RAM), specifying that the given range should be treated as RAM. It is vital to understand that SMH_RAM and SMH_ROM are special static memory handlers which only have meaning when specified in an address map structure. They cannot be used to dynamically install RAM or ROM; see the section on [[#Runtime Modifications|Runtime Modifications]] below for more details.
+
+=== AM_RAM_WRITE ===
+
+AM_RAM_WRITE(handler) is short for AM_READWRITE(SMH_RAM, handler), specifying that the given range should be treated as RAM for reads but should call the provided ''handler'' for writes. This is commonly used for memory ranges that are backed by RAM but which require some processing whenever a write occurs. A typical example is the memory backing a tilemap; reads need no special processing but a write needs to mark the tilemap dirty at the appropriate location.
 
 === AM_ROM ===
 
