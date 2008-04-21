@@ -182,5 +182,20 @@ A famous example of this is the Z80 I/O address space. In reality, this is a 16-
 These two macros specify explicitly how unmapped (and "nop") reads from the address space are handled. By default, an unmapped read returns 0 (this is actually usually not the case, though the default is left this way for historical reasons). However, on many systems, an unmapped read should return all 1 bits (for example, $FF on an 8-bit data bus). To enable this, simply include an ADDRESS_MAP_UNMAP_HIGH in your address map and the static unmapped memory handler will return all 1's instead of all 0's (which is what you get by default, or if you specify ADDRESS_MAP_UNMAP_LOW).
 
 == Runtime Modifications ==
+Address maps as described above are hooked up to a CPU by specifying them in a machine configuration. It is common for several game drivers to reference the same machine configuration because many games run on common hardware platforms. However, if even one change needs to be made to the address map for a game, you would need to replicate the machine configuration and the address map just to specify that one alteration.
+
+To address this and other more complex addressing schemes at runtime, it is possible to dynamically alter an address map after it has been constructed. Generally, game-specific tweaks to an address map are handled in the DRIVER_INIT callback. However, changes can actually be made at any time during execution, so if you have a system that can radically alter its memory map or dynamically configure where peripherals are mapped, you can accomplish this by rewriting portions of the address map "live".
+
+The key functions for performing these changes are:
+ memory_install_read8_handler(machine, cpu, space, start, end, mask, mirror, rhandler)
+ memory_install_write8_handler(machine, cpu, space, start, end, mask, mirror, rhandler)
+ memory_install_readwrite8_handler(machine, cpu, space, start, end, mask, mirror, rhandler, whandler)
+(Note the '8' in the function names &mdash; that specifies the data bus width of the handler you are installing. To install a 16-bit handler, replace the '8' with '16'; repeat for 32-bit and 64-bit handlers.)
+
+As you can see, the parameters to these functions replicate most of the parameters you can control via the address map. ''machine'' is a pointer to the current running_machine. ''cpu'' gives the CPU index (CPU 0 is the first CPU). ''space'' specifies which address space you wish to modify. ''start'', ''end'', ''mirror'', and ''mask'' correspond directly to the values specified in the address map, described above. And ''rhandler'' and ''whandler'' represent pointers to the read and write callback functions, respectively.
+
+Note that there is no corresponding function to "uninstall" a memory handler &mdash; you can't do that, as the memory system does not keep track of the ordering of handlers or their original parameters. If you want to unmap something, you can install read/write handlers of '''SMH_UNMAP'''. In fact, you can wipe the entire address space clean by installing '''SMH_UNMAP''' handlers across the entire space, and then rebuilding the address map from there.
+
+Also note that you cannot install '''SMH_RAM''' or '''SMH_ROM''' dynamically. This is because RAM and ROM are treated specially at initialization time and are dynamically converted into memory banks. If you need to dynamically install RAM or ROM space, you can use '''SMH_BANK(n)''' instead and explicitly set the bank base via a call to <code>memory_set_bankptr</code>.
 
 == Debugging Helpers ==
