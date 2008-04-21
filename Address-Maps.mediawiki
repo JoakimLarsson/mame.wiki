@@ -199,3 +199,9 @@ Note that there is no corresponding function to "uninstall" a memory handler &md
 Also note that you cannot install '''SMH_RAM''' or '''SMH_ROM''' dynamically. This is because RAM and ROM are treated specially at initialization time and are dynamically converted into memory banks. If you need to dynamically install RAM or ROM space, you can use '''SMH_BANK(n)''' instead and explicitly set the bank base via a call to <code>memory_set_bankptr</code>.
 
 == Debugging Helpers ==
+When using the debugger, there are a few useful commands that can help you figure out what is going on with the address mapping.
+
+The first command is the map command:
+ map <address>
+
+This command has two purposes. First, if you are running on a CPU that supports address translation, the debugger will look up the translation and tell you which physical address the ''address'' parameter is referring to. And second, the debugger will look up the read and write handlers associated with that address and print them out.
