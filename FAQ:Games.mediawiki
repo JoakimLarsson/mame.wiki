@@ -111,3 +111,48 @@ To start the game, do the following:
 # Press '''-''' to "Enter" the game. 
 # Press '''1''' to select Options. 
 # Press '''2''' to Start Game.
+
+==I can't start any Funworld game. I got a legend telling "ELEKTRONIK DEFEKT" or just a blank screen.==
+All Funworld games need to initialize the NVRAM on the first boot.
+
+To proper init the NVRAM, do the following steps:
+# Start the game.
+# Keep pressed both service buttons (keys '''9''' and '''0''').
+# Press RESET ('''F3''').
+# Release the service buttons (keys '''9''' and '''0''').
+# Press RESET ('''F3''') again.
+
+This applies to the following games:
+
+ - Jolly Card.
+ - Big Deal.
+ - Cuore 1.
+ - Elephant Family.
+ - Pool 10.
+ - Tortuga Family.
+ - Pot Game.
+ - Royal Card.
+ - Lucky Lady.
+ - Magic Card II.
+ - Royal Vegas Joker Card.
+ - Jolly Joker.
+
+==I'm trying to run Big Deal. I did the steps to init NVRAM, but I got the game freezed.==
+
+Wait... Wait... Wait...
+The game need more than 40 seconds to start.
+
+==I can't start Snooker 10, Apple 10 and Ten Balls. Are they working?.==
+Same as Funworld games. All Sandii' games need to initialize the NVRAM on the first boot.
+
+To proper init the NVRAM, do the following steps:
+# Start the game.
+# Keep pressed both service buttons (keys '''9''' and '''0''').
+# Press RESET ('''F3''').
+# Release the service buttons (keys '''9''' and '''0''').
+
+This applies to the following games:
+
+ - Snooker 10.
+ - Apple 10.
+ - Ten Balls.
