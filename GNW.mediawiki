@@ -334,11 +334,13 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 
 ''' jokercrd ''' - Totaly encrypted. This game use a Funworld custom CPU.
 
-''' monglfir ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly. 
+''' magiccda ''' - CPU issues. This game use a slightly modified instructions set.
+
+''' magiccdb ''' - CPU issues. This game use a slightly modified instructions set.
+
+''' mongolnw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly. 
 
 ''' soccernw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly.
-
-''' snookr10 ''' - Code jumps like crazy due to inputs problems that need to be understood.
 
 ''' saloon ''' - This game is totally encrypted. No PIAs to drive I/O.
 
