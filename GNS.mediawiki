@@ -705,9 +705,10 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 == [http://mamedev.org/source/src/mame/drivers/magicfly.c.html magicfly] ==
 ''' 7mezzo ''' -
+No remaining writes, so no idea how is triggered.
 
 ''' magicfly ''' -
-
+No remaining writes, so no idea how is triggered.
 
 == [http://mamedev.org/source/src/mame/drivers/marinedt.c.html marinedt] ==
 ''' marinedt ''' -
