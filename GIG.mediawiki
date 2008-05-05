@@ -399,8 +399,6 @@ Missing starfield.
 
 ''' jolycdat ''' - Need its own bipolar PROM dump.
 
-''' magiccrd ''' - Fixed. Soon will be submitted.
-
 == [http://mamedev.org/source/src/mame/drivers/fuukifg3.c.html fuukifg3] ==
 ''' asurabld ''' -
 
