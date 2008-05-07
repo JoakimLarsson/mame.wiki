@@ -1,0 +1,54 @@
+== Release Date ==
+MAME 0.125 was released on 5 May 2008.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[Corrado Tomaselli]]
+* [[couriersud]]
+* [[David Haywood]]
+* [[Duke]]
+* [[Hugh McLenaghan]]
+* [[kingshriek]]
+* [[Mariusz Wojcieszek]]
+* [[Nathan Woods]]
+* [[Phil Stroffolino]]
+* [[robiza]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[robiza]] added a video enable/disable feature in m90 driver.
+
+* [[Phil Stroffolino]] fixed ROZ centering in the namcona1 driver.
+
+* [[David Haywood]] added extra tile banking and layer enable for denjinmk.
+
+* [[kingshriek]] fixed an envelope corner case in the SCSP and AICA.
+
+* [[Nathan Woods]] removed a bogus assertion in device code - DEVICE_TYPE_WILDCARD is NULL.
+
+* [[Aaron Giles]] added xchg and a few other missing opcodes to x86emit.h.
+
+* [[Aaron Giles]] added -watchdog to runtest.cmd.
+
+* [[Corrado Tomaselli]] verified clocks on Bomberman pcb which runs on M90 hardware.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.mameworld.net/maws/romset/paprazzi Paparazzi]
+
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/tm7k Touchmaster 7000 V8.04]
+* [http://www.mameworld.net/maws/romset/megat3 Megatouch III Tournament Edition]
+* [http://www.mameworld.net/maws/romset/megat3te Megatouch III]
+* [http://www.mameworld.net/maws/romset/heatbrlHeated Barrel (World version 3)]
+* [http://www.mameworld.net/maws/romset/raiden2f Raiden 2 (set 7)]
+
+[[Category:Releases 2008]]
