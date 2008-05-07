@@ -19,7 +19,7 @@ The known contributors for this version (including library authors) are, in firs
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
-* [[Allard van der Bas]] founded the Arcade Emulation Programming Repository, providing the emulation for [[Nicola Salmoria]] to write emulators.
+* [[Allard van der Bas]] founded the Arcade Emulation Programming Repository, providing the information for [[Nicola Salmoria]] to write emulators.
 
 * [[Marcel de Kogel]] provided the initial Zilog Z80 core.
 
@@ -28,7 +28,6 @@ The known contributions for this version are, in the order specified in the what
 * [[Paul Swan]] provided information on the Lady Bug sound hardware.
 
 * [[Gary Walton]] provided best-guess colors for Crush Roller.
-
 
 == Game Support ==
 '''Working Games'''
