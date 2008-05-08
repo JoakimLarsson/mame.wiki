@@ -7,6 +7,8 @@
 * <s>Fix graphics and other issues of Magic Card.</s>
 * <s>Emulate the Royal Vegas Joker Card series.</s>
 * <s>Add support to 3-deal version of Jolly Card.</s>
+* <s>Write a new driver for SANDII' games.</s>
+* Write a new driver for GAME-A-TRON games.
 * Re-rewrite the gdrawpkr (ex vp906iii) driver.
 * Rewrite the ltcasino driver.
 
@@ -133,6 +135,16 @@
 '''<s>Add support to 3-deal version of Jolly Card:</s>'''
 
 * Done.
+
+
+'''<s>Write a new driver for SANDII' games:</s>'''
+
+* Done. All games are working properly with sound.
+
+
+'''Write a new driver for GAME-A-TRON games:'''
+
+* Currently working on it.
 
 
 '''Re-rewrite the gdrawpkr (ex vp906iii) driver:'''
