@@ -25,7 +25,9 @@ The following is a list of documents describing the internal workings (core) of 
 
 == Universal Machine Language ==
 * [[Core Concepts]]
-* [[Language Description]]
+* [[UML Architecture]]
+* [[Dynamic Recompiler Author's Guide]]
+* [[Back-End Author's Guide]]
 
 == Tips & Tricks ==
 * [[Executing Code Out of a Memory Region With a Read Handler]]
