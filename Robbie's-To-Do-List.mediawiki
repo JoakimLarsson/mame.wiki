@@ -142,9 +142,9 @@
 * Done. All games are working properly with sound.
 
 
-'''Write a new driver for GAME-A-TRON gambling games:'''
+'''<s>Write a new driver for GAME-A-TRON gambling games:</s>'''
 
-* Currently working on it.
+* Done. Both games are working properly, but without sound due to unidentified sound device. 
 
 
 '''Re-rewrite the gdrawpkr (ex vp906iii) driver:'''
