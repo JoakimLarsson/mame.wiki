@@ -8,7 +8,7 @@
 * <s>Emulate the Royal Vegas Joker Card series.</s>
 * <s>Add support to 3-deal version of Jolly Card.</s>
 * <s>Write a new driver for SANDII' games.</s>
-* Write a new driver for GAME-A-TRON gambling games.
+* <s>Write a new driver for GAME-A-TRON gambling games.</s>
 * Re-rewrite the gdrawpkr (ex vp906iii) driver.
 * Rewrite the ltcasino driver.
 
