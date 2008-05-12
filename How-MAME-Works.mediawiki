@@ -23,6 +23,10 @@ The following is a list of documents describing the internal workings (core) of 
 * [http://aarongiles.com/?p=182 How To Use the 'New' Renderer]
 * [http://aarongiles.com/?p=161 Layouts and Rendering for MAME Artwork System]
 
+== Universal Machine Language ==
+* [[Core Concepts]]
+* [[Language Description]]
+
 == Tips & Tricks ==
 * [[Executing Code Out of a Memory Region With a Read Handler]]
 * [http://aarongiles.com/?p=195 Checklist for Cleaning Up Drivers]
