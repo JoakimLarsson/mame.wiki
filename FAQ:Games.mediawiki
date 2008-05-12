@@ -156,3 +156,11 @@ This applies to the following games:
  - Snooker 10.
  - Apple 10.
  - Ten Balls.
+
+==I wanna play the Game-A-Tron gambling games but they only show a blank screen with an error message.==
+All games need to initialize the NVRAM on the first boot. Just press RESET (F3) to do it.
+
+This applies to the following games:
+
+ - Card Games?.
+ - Slots Game?.
