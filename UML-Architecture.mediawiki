@@ -38,6 +38,10 @@ Although it could be argued that there might be value in keeping some frequently
 
 == Code Generation ==
 
-UML code is generated in '''blocks'''. A block of UML code is defined to be self-contained. That is, all local jumps within the code are resolved, and all calls or jumps to code outside of the block are performed via either '''handles''' or '''hashes'''. This implies that the first instruction of a block must be either a '''HANDLE''' or a '''HASH''' opcode, and also implies that the final instruction of a block should be either a '''RET''' or a '''HASHJMP''' opcode. The specific behaviors of the opcodes are described later.
+UML code is generated in '''blocks'''. A block of UML code is defined to be self-contained. That is, all local jumps within the code are resolved, and all calls or jumps to code outside of the block are performed via either '''handles''' or '''hashes'''. 
 
-A code '''handle''' is a globally accessible reference to a block of code. In practice, a handle is allocated from the near cache and contains
+A code '''handle''' is a globally accessible reference to a block of code. In practice, a handle is allocated from the near cache by the dynamic recompiler and contains a pointer to the generated code provided by the back-end. When first allocated, a handle is empty, since the back-end hasn't had a chance to generate the final code yet. Similarly, when the cache is flushed, all handles are automatically reset to their empty state, since any code they referenced has been jettisoned. During back-end code generation, when a '''HANDLE''' opcode is encountered, the back-end will fill in the handle's code pointer with the current cache top, which is where subsequent code will be generated.
+
+A code '''hash''' is a more indirect way to create a global reference to a block of code, ... more later
+
+This implies that the first instruction of a block must be either a '''HANDLE''' or a '''HASH''' opcode, and also implies that the final instruction of a block should be either a '''RET''' or a '''HASHJMP''' opcode. The specific behaviors of the opcodes are described later.
