@@ -1378,10 +1378,6 @@ Work in progress by Ville, PPC+voodoo.
 ''' mdrawpkr ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/wrally.c.html wrally] ==
-Encrypted video RAM (like Splash / Thunder Hoop) not figured out.  Also has Dallas MCU / Coprocessor for protection.
-
-
 == [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
 ''' wwfsstaj ''' - Bad dump.
 
