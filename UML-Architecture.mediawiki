@@ -57,3 +57,40 @@ The only way to execute code referenced in the hash table is via the UML opcode 
 A '''code label''' is a mechanism to handle branches within a block. Code labels can be seen as analagous to labels in a typical assembly language. The primary difference is that the label itself is the UML opcode '''LABEL''' with a 32-bit integer identifier that must be unique within the block. Because the label itself is an opcode, it is easy for the back-end to determine whether a given instruction can be blended with neighboring instructions, since branches can only occur to the label opcodes. Labels are not resolved until back-end code generation, so if you make a mistake and reference an invalid label or forget to define a label, it won't be caught until the block is ended.
 
 Code labels can be branched to via the '''JMP''' instruction, either unconditionally or via one of 16 conditions.
+
+== Opcodes ==
+
+Below is an exhaustive list of opcodes and their defined behaviors. Before diving into the details, however, there are some general principles and conventions which must be understood:
+
+=== Integer Registers ===
+
+There are 10 integer registers, each 64-bits wide. The same registers are used for both 32-bit and 64-bit opcodes; however, unlike many real computer architectures, the upper 32 bits are fully undefined when a 32-bit operation is performed. This means you cannot load a 64-bit value, perform a 32-bit operation, and expect the upper 32 bits to be anything in particular when you are finished.
+
+Most back-ends are expected to assign as many integer registers to native integer registers as possible; however, some architectures do not support mapping all 10 registers in this way. Because of this, dynamic recompilers should try to use the first few registers aggressively, only resorting to the later registers where necessary.
+
+The contents of the integer registers are lost whenever an '''EXIT''' opcode is encountered.
+
+=== Floating Point Registers ===
+
+As with the integer registers, there are 10 floating point registers, each 64-bits wide. The same registers are again used for both 32-bit and 64-bit opcodes, and the upper 32 bits are fully undefined when a 32-bit operation is performed.
+
+Back-end support for floating point registers is often even more limited than support for integer registers, so dynamic recompilers should focus on using the first few registers as much as possible.
+
+The contents of the integer registers are lost whenever an '''EXIT''' opcode is encountered.
+
+=== Immediates ===
+
+Immediate values can be up to 64-bits wide. Of course, it only makes sense to use immediate values that fit in the size of the opcode.
+
+=== Map Variables ===
+
+Map variables are constant values that are encoded into the instruction stream. They are used to recover values when a subroutine or exception occurs, based on the caller's address. Map variables are only 32-bits wide and when used in code always translate into immediate values.
+
+=== Flags ===
+
+There are 5 flags defined by the architecture:
+* C (bit 0) is the carry flag, and indicates an unsigned carry in arithmetic operations or the shift-out value in rotate/shift operations
+* V (bit 1) is the overflow flag, and indicates a signed overflow in arithmetic operations
+* Z (bit 2) is the zero flag, and indicates a zero result
+* S (bit 3) is the sign flag, and indicates a negative result
+* U (bit 4) is the unordered flag, and indicates that a floating point compare had at least one NaN parameter
