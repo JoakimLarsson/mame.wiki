@@ -62,35 +62,310 @@ Code labels can be branched to via the '''JMP''' instruction, either uncondition
 
 Below is an exhaustive list of opcodes and their defined behaviors. Before diving into the details, however, there are some general principles and conventions which must be understood:
 
-=== Integer Registers ===
-
-There are 10 integer registers, each 64-bits wide. The same registers are used for both 32-bit and 64-bit opcodes; however, unlike many real computer architectures, the upper 32 bits are fully undefined when a 32-bit operation is performed. This means you cannot load a 64-bit value, perform a 32-bit operation, and expect the upper 32 bits to be anything in particular when you are finished.
+'''Integer Registers'''. There are 10 integer registers, each 64-bits wide. The same registers are used for both 32-bit and 64-bit opcodes; however, unlike many real computer architectures, the upper 32 bits are fully undefined when a 32-bit operation is performed. This means you cannot load a 64-bit value, perform a 32-bit operation, and expect the upper 32 bits to be anything in particular when you are finished.
 
 Most back-ends are expected to assign as many integer registers to native integer registers as possible; however, some architectures do not support mapping all 10 registers in this way. Because of this, dynamic recompilers should try to use the first few registers aggressively, only resorting to the later registers where necessary.
 
 The contents of the integer registers are lost whenever an '''EXIT''' opcode is encountered.
 
-=== Floating Point Registers ===
-
-As with the integer registers, there are 10 floating point registers, each 64-bits wide. The same registers are again used for both 32-bit and 64-bit opcodes, and the upper 32 bits are fully undefined when a 32-bit operation is performed.
+'''Floating Point Registers'''. As with the integer registers, there are 10 floating point registers, each 64-bits wide. The same registers are again used for both 32-bit and 64-bit opcodes, and the upper 32 bits are fully undefined when a 32-bit operation is performed.
 
 Back-end support for floating point registers is often even more limited than support for integer registers, so dynamic recompilers should focus on using the first few registers as much as possible.
 
 The contents of the integer registers are lost whenever an '''EXIT''' opcode is encountered.
 
-=== Immediates ===
+'''Immediates'''. Immediate values can be up to 64-bits wide. Of course, it only makes sense to use immediate values that fit in the size of the opcode.
 
-Immediate values can be up to 64-bits wide. Of course, it only makes sense to use immediate values that fit in the size of the opcode.
+'''Memory Parameters'''. Memory parameters can be used in most of the places where register parameters are permitted. The memory parameter size is implicitly determined by the opcode. Most importantly, for the majority of instructions, any memory parameters must reside in the near cache. This is to ensure that they can be efficiently accessed on all architectures. The lone exceptions to this rule are the '''LOAD''' and '''STORE''' opcodes, which can be used to access memory anywhere.
 
-=== Map Variables ===
+'''Map Variables'''. Map variables are constant values that are encoded into the instruction stream. They are used to recover values when a subroutine or exception occurs, based on the caller's address. Map variables are only 32-bits wide and when used in code always translate into immediate values.
 
-Map variables are constant values that are encoded into the instruction stream. They are used to recover values when a subroutine or exception occurs, based on the caller's address. Map variables are only 32-bits wide and when used in code always translate into immediate values.
-
-=== Flags ===
-
-There are 5 flags defined by the architecture:
+'''Flags'''. There are 5 flags defined by the architecture:
 * C (bit 0) is the carry flag, and indicates an unsigned carry in arithmetic operations or the shift-out value in rotate/shift operations
 * V (bit 1) is the overflow flag, and indicates a signed overflow in arithmetic operations
 * Z (bit 2) is the zero flag, and indicates a zero result
 * S (bit 3) is the sign flag, and indicates a negative result
 * U (bit 4) is the unordered flag, and indicates that a floating point compare had at least one NaN parameter
+Opcodes which can affect the flags must specify which flags they care about. Flags that are not explicitly requested are undefined.
+
+'''Conditions'''. Control flow instructions and simple data move instructions support an optional condition, which allows behavior to occur based on the state of the flags. Each flag can be checked for on/off independently. In addition, the usual collection of G/GE/L/LE/A/AE/B/BE conditions are available.
+
+== Control Flow Opcodes ==
+
+=== CALLC ===
+
+'''Usage:''' 
+ CALLC   ''function'',''param''[,''cond'']
+
+'''Parameters:'''
+* ''function'' &mdash;
+* ''param'' &mdash;
+* ''cond'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:'''
+
+----
+
+=== CALLH ===
+
+'''Usage:''' 
+ CALLH   ''handle''[,''cond'']
+
+'''Parameters:'''
+* ''handle'' &mdash;
+* ''cond'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:'''
+
+----
+
+=== COMMENT ===
+
+'''Usage:'''
+ COMMENT  ''string''
+
+'''Parameters:'''
+* ''string'' &mdash; memory pointer to character string
+
+'''Flags:'''
+* C &mdash; maintained
+* V &mdash; maintained
+* Z &mdash; maintained
+* S &mdash; maintained
+* U &mdash; maintained
+
+'''Description:'''
+
+----
+
+=== DEBUG ===
+
+'''Usage:''' 
+ DEBUG   ''pc''
+
+'''Parameters:'''
+* ''pc'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:'''
+
+----
+
+=== EXH ===
+
+'''Usage:''' 
+ EXH     ''handle'',''param''[,''cond'']
+
+'''Parameters:'''
+* ''handle'' &mdash;
+* ''param'' &mdash;
+* ''cond'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:'''
+
+----
+
+=== EXIT ===
+
+'''Usage:''' 
+ EXIT    ''return''[,''cond'']
+
+'''Parameters:'''
+* ''return'' &mdash;
+* ''cond'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:'''
+
+----
+
+=== HANDLE ===
+
+'''Usage:'''
+ HANDLE  ''handle''
+
+'''Parameters:'''
+* ''handle'' &mdash; memory pointer to allocated handle
+
+'''Flags:'''
+* C &mdash; maintained
+* V &mdash; maintained
+* Z &mdash; maintained
+* S &mdash; maintained
+* U &mdash; maintained
+
+'''Description:''' The '''HANDLE''' opcode connects the current code position to the specified ''handle''. The ''handle'' must have been previously explicitly allocated. By definition only one piece of code can connect itself to a handle; attempts to attach a new piece of code to an existing handle will assert in debug builds.
+
+----
+
+=== HASH ===
+
+'''Usage:'''
+ HASH    ''mode'', ''pc''
+
+'''Parameters:'''
+* ''mode'' &mdash; 32-bit register, memory, map variable, or immediate
+* ''pc'' &mdash; 32-bit register, memory, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; maintained
+* V &mdash; maintained
+* Z &mdash; maintained
+* S &mdash; maintained
+* U &mdash; maintained
+
+'''Description:''' The '''HASH''' opcode connects the current code position to the back-end's hash table. The back-end is free to implement whatever code lookup mechanism it desires, though a standard one is provided by the back-end utilities module. The available number of modes is specified at dynamic recompiler initialization time; it is an error to specify ''mode'' value beyond the number of modes requested at that time.
+
+----
+
+=== HASHJMP ===
+
+'''Usage:''' 
+ HASHJMP ''mode'',''pc'',''handle''
+
+'''Parameters:'''
+* ''mode'' &mdash;
+* ''pc'' &mdash;
+* ''handle'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:'''
+
+----
+
+=== JMP ===
+
+'''Usage:''' 
+ JMP     ''label''[,''cond'']
+
+'''Parameters:'''
+* ''label'' &mdash;
+* ''cond'' &mdash;
+
+'''Flags:'''
+* C &mdash; maintained
+* V &mdash; maintained
+* Z &mdash; maintained
+* S &mdash; maintained
+* U &mdash; maintained
+
+'''Description:'''
+
+----
+
+=== LABEL ===
+
+'''Usage:'''
+ LABEL   ''imm''
+
+'''Parameters:'''
+* ''imm'' &mdash; 32-bit immediate value
+
+'''Flags:'''
+* C &mdash; maintained
+* V &mdash; maintained
+* Z &mdash; maintained
+* S &mdash; maintained
+* U &mdash; maintained
+
+'''Description:''' The '''LABEL''' opcode connects the current code position to a block-local label with the value of ''imm''. Only one label per block of UML can claim the same ''imm'' value, so the dynamic recompiler must set up some conventions to ensure that each label has a unique 32-bit identifier.
+
+----
+
+=== MAPVAR ===
+
+'''Usage:'''
+ MAPVAR  ''mapvar'',''value''
+
+'''Parameters:'''
+* ''mapvar'' &mdash;
+* ''value'' &mdash;
+
+'''Flags:'''
+* C &mdash; maintained
+* V &mdash; maintained
+* Z &mdash; maintained
+* S &mdash; maintained
+* U &mdash; maintained
+
+'''Description:'''
+
+----
+
+=== RECOVER ===
+
+'''Usage:''' 
+ RECOVER ''dest'',''mapvar''
+
+'''Parameters:'''
+* ''dest'' &mdash;
+* ''mapvar'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:'''
+
+----
+
+=== RET ===
+
+'''Usage:''' 
+ RET     [''cond'']
+
+'''Parameters:'''
+* ''cond'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:'''
+
+----
