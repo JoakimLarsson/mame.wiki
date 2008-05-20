@@ -205,7 +205,7 @@ Like most control flow opcodes, '''EXH''' can be used either unconditionally or 
 
 '''Parameters:'''
 * ''parameter'' &mdash; a 32-bit register, memory, map variable, or immediate
-* ''condition'' &mdash; an optional condition which is used to determine whether or not to generate the exception
+* ''condition'' &mdash; an optional condition which is used to determine whether or not to exit
 
 '''Flags:'''
 * C &mdash; undefined
