@@ -9,6 +9,9 @@
 * <s>Add support to 3-deal version of Jolly Card.</s>
 * <s>Write a new driver for SANDII' games.</s>
 * <s>Write a new driver for GAME-A-TRON gambling games.</s>
+* <s>Find the algorithm to proper decrypt TAB blue PCBs.</s>
+* Write a new driver for Lucky 74 (Wing) hardware.
+* Write a new driver for Joker's Wild (Sigma) hardware.
 * Re-rewrite the gdrawpkr (ex vp906iii) driver.
 * Rewrite the ltcasino driver.
 
@@ -145,6 +148,21 @@
 '''<s>Write a new driver for GAME-A-TRON gambling games:</s>'''
 
 * Done. Both games are working properly, but without sound due to unidentified sound device. 
+
+
+'''<s>Find the algorithm to proper decrypt TAB blue PCBs:</s>'''
+
+* Done. Decryption tables were replaced with the proper algorithm.
+
+
+'''Write a new driver for Lucky 74 (Wing) hardware:'''
+
+Starting...
+
+
+'''Write a new driver for Joker's Wild (Sigma) hardware:'''
+
+Starting...
 
 
 '''Re-rewrite the gdrawpkr (ex vp906iii) driver:'''
