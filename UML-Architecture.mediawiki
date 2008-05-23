@@ -371,7 +371,7 @@ Note that because the '''RECOVER''' opcode always operates on the outermost retu
  RET     [''cond'']
 
 '''Parameters:'''
-* ''condition'' &mdash; an optional condition which is used to determine whether or not to jump
+* ''condition'' &mdash; an optional condition which is used to determine whether or not to return
 
 '''Flags:'''
 * C &mdash; undefined
