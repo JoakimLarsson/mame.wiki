@@ -384,4 +384,255 @@ Note that because the '''RECOVER''' opcode always operates on the outermost retu
 
 Like most control flow opcodes, '''RET''' can be used either unconditionally or flagged with a condition that controls whether or not the return occurs.
 
+== Internal Register Opcodes ==
+
+=== SETFMOD ===
+
+'''Usage:''' 
+ SETFMOD ''mode''
+
+'''Parameters:'''
+* ''mode'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' 
+
+----
+
+=== GETFMOD ===
+
+'''Usage:''' 
+ GETFMOD ''dest''
+
+'''Parameters:'''
+* ''dest'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' 
+
+----
+
+=== GETEXP ===
+
+'''Usage:''' 
+ GETEXP  ''dest''
+
+'''Parameters:'''
+* ''dest'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' 
+
+----
+
+=== SAVE ===
+
+'''Usage:''' 
+ SAVE    ''dest''
+
+'''Parameters:'''
+* ''dest'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' 
+
+----
+
+=== RESTORE ===
+
+'''Usage:''' 
+ RESTORE ''source''
+
+'''Parameters:'''
+* ''source'' &mdash;
+
+'''Flags:'''
+* C &mdash; set to the value provided in ''source''
+* V &mdash; set to the value provided in ''source''
+* Z &mdash; set to the value provided in ''source''
+* S &mdash; set to the value provided in ''source''
+* U &mdash; set to the value provided in ''source''
+
+'''Description:''' 
+
+== Integer Operations ==
+
+=== LOAD ===
+
+'''Usage (32-bit):''' 
+ LOAD1U  ''dest'',''base'',''index''
+ LOAD1S  ''dest'',''base'',''index''
+ LOAD2U  ''dest'',''base'',''index''
+ LOAD2S  ''dest'',''base'',''index''
+ LOAD4   ''dest'',''base'',''index''
+
+'''Usage (64-bit):''' 
+ DLOAD1U ''dest'',''base'',''index''
+ DLOAD1S ''dest'',''base'',''index''
+ DLOAD2U ''dest'',''base'',''index''
+ DLOAD2S ''dest'',''base'',''index''
+ DLOAD4U ''dest'',''base'',''index''
+ DLOAD4S ''dest'',''base'',''index''
+ DLOAD8  ''dest'',''base'',''index''
+
+'''Parameters:'''
+* ''dest'' &mdash;
+* ''base'' &mdash;
+* ''index'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' 
+
+----
+
+=== STORE ===
+
+'''Usage (32-bit):''' 
+ STORE1  ''base'',''index'',''source''
+ STORE2  ''base'',''index'',''source''
+ STORE4  ''base'',''index'',''source''
+
+'''Usage (64-bit):''' 
+ DSTORE1 ''base'',''index'',''source''
+ DSTORE2 ''base'',''index'',''source''
+ DSTORE4 ''base'',''index'',''source''
+ DSTORE8 ''base'',''index'',''source''
+
+'''Parameters:'''
+* ''base'' &mdash;
+* ''index'' &mdash;
+* ''source'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' 
+
+----
+
+=== READ ===
+
+'''Usage (32-bit):''' 
+ READ1U  ''dest'',''space'',''address''
+ READ1S  ''dest'',''space'',''address''
+ READ2U  ''dest'',''space'',''address''
+ READ2S  ''dest'',''space'',''address''
+ READ2M  ''dest'',''space'',''address'',''mask''
+ READ4   ''dest'',''space'',''address''
+ READ4M  ''dest'',''space'',''address'',''mask''
+
+'''Usage (32-bit):''' 
+ DREAD1U  ''dest'',''space'',''address''
+ DREAD1S  ''dest'',''space'',''address''
+ DREAD2U  ''dest'',''space'',''address''
+ DREAD2S  ''dest'',''space'',''address''
+ DREAD2M  ''dest'',''space'',''address'',''mask''
+ DREAD4U  ''dest'',''space'',''address''
+ DREAD4S  ''dest'',''space'',''address''
+ DREAD4M  ''dest'',''space'',''address'',''mask''
+ DREAD8   ''dest'',''space'',''address''
+ DREAD8M  ''dest'',''space'',''address'',''mask''
+
+'''Parameters:'''
+* ''dest'' &mdash;
+* ''space'' &mdash;
+* ''address'' &mdash;
+* ''mask'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' 
+
+----
+
+=== WRITE ===
+
+'''Usage (32-bit):''' 
+ WRITE1  ''space'',''address'',''source''
+ WRITE2  ''space'',''address'',''source''
+ WRIT2M  ''space'',''address'',''mask'',''source''
+ WRITE4  ''space'',''address'',''source''
+ WRIT4M  ''space'',''address'',''mask'',''source''
+
+'''Usage (64-bit):''' 
+ DWRITE1 ''space'',''address'',''source''
+ DWRITE2 ''space'',''address'',''source''
+ DWRIT2M ''space'',''address'',''mask'',''source''
+ DWRITE4 ''space'',''address'',''source''
+ DWRIT4M ''space'',''address'',''mask'',''source''
+ DWRITE8 ''space'',''address'',''source''
+ DWRIT8M ''space'',''address'',''mask'',''source''
+
+'''Parameters:'''
+* ''param0'' &mdash;
+* ''param1'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' 
+
+----
+
+=== Template ===
+
+'''Usage:''' 
+ OPCODE  ''param0''[,''param1'']
+
+'''Parameters:'''
+* ''param0'' &mdash;
+* ''param1'' &mdash;
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' 
+
 ----
