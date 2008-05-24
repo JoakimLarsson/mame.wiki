@@ -906,6 +906,7 @@ A complete mystery. The existing dumps are 100% confirmed. Test mode works. All 
 
 ''' finfrl2j ''' -
 
+''' rapriver ''' - Runs on slightly different hardware.  May need its own driver someday.
 
 == [http://mamedev.org/source/src/mame/drivers/naomi.c.html naomi] ==
 Lots missing still.  Very early.
