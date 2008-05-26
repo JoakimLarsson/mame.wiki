@@ -122,7 +122,7 @@ NOTE: This hardware is not to be confused with Proteus, which also ran some of t
 = Maygay =
 === Maygay Video ===
 CPU: 68000-12 <br>
-Video: Unknown MHS IC <br>
+Video: MHS S-82716-4 <br>
 Sound: 8032, uPD7759C <br>
 Medium: ROM <br>
 * Believe it or Not
