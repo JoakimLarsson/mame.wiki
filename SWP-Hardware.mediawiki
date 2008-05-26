@@ -94,7 +94,7 @@ Runs most of the code from the disk, boardsets require ROM, disk and PAL swap<br
 * Ten Up
 * Treasure Trail?
 
-Appearing in a forthcoming MAME release.
+Supported by MAME, but with coin-up issues.
 
 ===System 5 + Video===
 CPU: 68000-8?<br>
