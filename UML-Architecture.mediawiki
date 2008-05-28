@@ -102,12 +102,7 @@ Opcodes which can affect the flags must specify which flags they care about. Fla
 * ''parameter'' &mdash; a memory pointer that is passed as the argument to the C function
 * ''condition'' &mdash; an optional condition which is used to determine whether or not to execute the call
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
 '''Description:''' The '''CALLC''' opcode is used to execute a C ''function'' from within the generated code. A single ''parameter'' may be passed to the function. More data can be effectively passed by using the parameter to point to a communication block. Upon return from the C function, all registers retain their original values; however, all flags are left in an undefined state.
 
@@ -124,12 +119,7 @@ Like most control flow opcodes, '''CALLC''' can be used either unconditionally o
 * ''handle'' &mdash; a memory pointer to a previously-allocated code handle
 * ''condition'' &mdash; an optional condition which is used to determine whether or not to execute the call
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
 '''Description:''' The '''CALLH''' function makes a subroutine call to the code referenced by the given ''handle''. Note that although the handle must have already been allocated, it is permitted to pass a handle which has not yet been populated by code. The back-end code generator must support both cases, though it will generally output less efficient code if the handle is not yet populated (since it must fetch the address at runtime from the handle).
 
@@ -145,12 +135,7 @@ Like most control flow opcodes, '''CALLH''' can be used either unconditionally o
 '''Parameters:'''
 * ''string'' &mdash; a memory pointer to character string
 
-'''Flags:'''
-* C &mdash; maintained
-* V &mdash; maintained
-* Z &mdash; maintained
-* S &mdash; maintained
-* U &mdash; maintained
+'''Flags:''' unaffected
 
 '''Description:''' The '''COMMENT''' opcode exists to provide a means of documenting the UML code. Comments are generally ignored completely by the back-end and typically generate no code. However, they do show up in the disassembly of UML code, and may optionally propogate to disassembly of generated code as well.
 
@@ -164,12 +149,7 @@ Like most control flow opcodes, '''CALLH''' can be used either unconditionally o
 '''Parameters:'''
 * ''pc'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
 '''Description:''' The '''DEBUG''' opcode indicates that, if the debugger is present, it should be updated with the provided ''pc'' as the current instruction. To properly support the built-in debugger, this opcode should be present before the execution of each instruction. Before issuing a '''DEBUG''' opcode, be sure to flush any cached state (including the PC) to its target memory location so that the debugger can properly examine it or modify it. Upon completion of this opcode, all registers retain their original values; however, all flags are left in an undefined state.
 
@@ -185,12 +165,7 @@ Like most control flow opcodes, '''CALLH''' can be used either unconditionally o
 * ''parameter'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
 * ''condition'' &mdash; an optional condition which is used to determine whether or not to generate the exception
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
 '''Description:''' The '''EXH''' function generates an exception, which is effectively a subroutine call with a special parameter. The code to call is referenced by the given ''handle''. As with the '''CALLH''' opcode, the handle must have already been allocated, though again it is permitted to pass a handle which has not yet been populated by code. The back-end code generator must support both cases, though it will generally output less efficient code if the handle is not yet populated (since it must fetch the address at runtime from the handle). The ''parameter'' is stored in a special internal register called EXP and can be retrieved via the '''GETEXP''' opcode.
 
@@ -207,12 +182,7 @@ Like most control flow opcodes, '''EXH''' can be used either unconditionally or 
 * ''parameter'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
 * ''condition'' &mdash; an optional condition which is used to determine whether or not to exit
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
 '''Description:''' The '''EXIT''' opcode immediately exits from the generated code and returns control back to the back-end, which ultimately returns control to the dynamic recompiler. The exit can be performed even from within a subroutine or exception handler. The ''parameter'' is surfaced as the return value of the execute function.
 
@@ -228,12 +198,7 @@ Like most control flow opcodes, '''EXIT''' can be used either unconditionally or
 '''Parameters:'''
 * ''handle'' &mdash; a memory pointer to previously-allocated handle
 
-'''Flags:'''
-* C &mdash; maintained
-* V &mdash; maintained
-* Z &mdash; maintained
-* S &mdash; maintained
-* U &mdash; maintained
+'''Flags:''' unaffected
 
 '''Description:''' The '''HANDLE''' opcode connects the current code position to the specified ''handle''. The ''handle'' must have been previously explicitly allocated. By definition only one piece of code can connect itself to a handle; attempts to attach a new piece of code to an existing handle are considered errors and will assert in debug builds.
 
@@ -248,12 +213,7 @@ Like most control flow opcodes, '''EXIT''' can be used either unconditionally or
 * ''mode'' &mdash; a 32-bit immediate value
 * ''pc'' &mdash; a 32-bit immediate value
 
-'''Flags:'''
-* C &mdash; maintained
-* V &mdash; maintained
-* Z &mdash; maintained
-* S &mdash; maintained
-* U &mdash; maintained
+'''Flags:''' unaffected
 
 '''Description:''' The '''HASH''' opcode connects the current code position to the back-end's hash table. The back-end is free to implement whatever code lookup mechanism it desires, though a standard one is provided by the back-end utilities module. The available number of modes is specified at dynamic recompiler initialization time; it is an error to specify ''mode'' value beyond the number of modes requested at that time.
 
@@ -271,12 +231,7 @@ Note that unlike a handle, a hash for a given ''mode''/''pc'' combination can be
 * ''pc'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
 * ''handle'' &mdash; memory pointer to allocated handle
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
 '''Description:''' The '''HASHJMP''' opcode transfers control to a block of code that has previously been connected to the provided ''mode''/''pc'' pair. If no code has been registered, an exception is generated by setting the exception parameter EXP to ''pc'' and calling the given ''handle''. The expected response to this is to return to the dynamic recompiler and request that it generate new code for the provided ''mode''/''pc'' pair.
 
@@ -291,12 +246,7 @@ Note that unlike a handle, a hash for a given ''mode''/''pc'' combination can be
 * ''label'' &mdash; - a 32-bit immediate value
 * ''condition'' &mdash; an optional condition which is used to determine whether or not to jump
 
-'''Flags:'''
-* C &mdash; maintained
-* V &mdash; maintained
-* Z &mdash; maintained
-* S &mdash; maintained
-* U &mdash; maintained
+'''Flags:''' unaffected
 
 '''Description:''' The '''JMP''' opcode transfers control to another location within the current block. The ''label'' parameter specifies a 32-bit integer label that serves as the jump target. Within the block, a '''LABEL''' opcode must be present to signify what code the ''label'' refers to. In debug builds, attempts to jump to a non-existent label will assert at back-end code generation time (when all the labels are resolved).
 
@@ -312,12 +262,7 @@ Like most control flow opcodes, '''JMP''' can be used either unconditionally or 
 '''Parameters:'''
 * ''label'' &mdash; 32-bit immediate value
 
-'''Flags:'''
-* C &mdash; maintained
-* V &mdash; maintained
-* Z &mdash; maintained
-* S &mdash; maintained
-* U &mdash; maintained
+'''Flags:''' unaffected
 
 '''Description:''' The '''LABEL''' opcode connects the current code position to a block-local label with the value of ''label''. Only one label per block of UML can claim the same ''label'' value, so the dynamic recompiler must set up some conventions to ensure that each label has a unique 32-bit identifier.
 
@@ -332,12 +277,7 @@ Like most control flow opcodes, '''JMP''' can be used either unconditionally or 
 * ''mapvar'' &mdash; a map variable
 * ''value'' &mdash; a 32-bit immediate value
 
-'''Flags:'''
-* C &mdash; maintained
-* V &mdash; maintained
-* Z &mdash; maintained
-* S &mdash; maintained
-* U &mdash; maintained
+'''Flags:''' unaffected
 
 '''Description:''' The '''MAPVAR''' opcode sets the specified map variable ''mapvar'' to a new value ''value'' starting at the current position within the code. Map variables are encoded into the instruction stream and can be retrieved from within a subroutine or exception handler via the '''RECOVER''' opcode. At the start of a block, all map variables default to 0, and hold that value until a '''MAPVAR''' opcode overrides it, at which point all subsequent code will take on the new ''value''.
 
@@ -354,12 +294,7 @@ Note that because the '''RECOVER''' opcode always operates on the outermost retu
 * ''dest'' &mdash; a 32-bit integer register or memory location
 * ''mapvar'' &mdash; a map variable
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
 '''Description:''' The '''RECOVER''' opcode retrieves the value of the given ''mapvar'' and stores it in ''dest''. It does this by fetching the outermost return address from the stack and using that value to find the value specified by the most recent '''MAPVAR''' opcode that preceded the point where the subroutine call or exception generation happened. Because of this behavior, it only makes sense to use '''RECOVER''' from within a subroutine or exception handler; using it outside of this context will produce undefined results.
 
@@ -373,12 +308,7 @@ Note that because the '''RECOVER''' opcode always operates on the outermost retu
 '''Parameters:'''
 * ''condition'' &mdash; an optional condition which is used to determine whether or not to return
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
 '''Description:''' Returns control from a subroutine call or exception handler to the instruction following the CALLH or EXH opcode.
 
