@@ -418,18 +418,15 @@ Only the two least significant bits of the ''mode'' parameter are considered; al
  DLOAD8  ''dest'',''base'',''index''
 
 '''Parameters:'''
-* ''dest'' &mdash;
-* ''base'' &mdash;
-* ''index'' &mdash;
+* ''dest'' &mdash; a 32/64-bit integer register or memory location 
+* ''base'' &mdash; a memory pointer to the base of the table to read from
+* ''index'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
-'''Description:''' 
+'''Description:''' The '''LOAD''' family of opcodes performs a table-lookup memory read to a 32-bit destination; the '''DLOAD''' opcodes do the same to a 64-bit destination. Separate opcodes are provided for reading 1-byte, 2-byte, 4-byte, and 8-byte values from memory. In addition, when reading values that are smaller than the destination size, separate signed and unsigned forms are provided which describe how to populate the remaining bits. For example, the '''LOAD2U''' performs a 2-byte read from memory and zero-extends the result to 32 bits. Another example is the '''DLOAD4S''' opcode, which performs a 4-byte read from memory and sign-extends the result to 64 bits.
+
+Unlike a standard memory location parameter (which must reside in the near cache), the ''base'' parameter may point anywhere in memory. Furthermore, the ''index'' parameter is truly an index and not a byte offset; thus the final address read will be ''base'' + (''size'' x ''index'').
 
 ----
 
@@ -446,18 +443,15 @@ Only the two least significant bits of the ''mode'' parameter are considered; al
  DSTORE8 ''base'',''index'',''source''
 
 '''Parameters:'''
-* ''base'' &mdash;
-* ''index'' &mdash;
-* ''source'' &mdash;
+* ''base'' &mdash; a memory pointer to the base of the table to store to
+* ''index'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
-'''Description:''' 
+'''Description:''' The '''STORE''' family of opcodes performs a table-lookup memory write from a 32-bit source; the '''DSTORE''' opcodes do the same from a 64-bit source. Separate opcodes are provided for writing 1-byte, 2-byte, 4-byte, and 8-byte values to memory. For example, the '''STORE2''' performs a 2-byte write to memory from a 32 bit source.
+
+Unlike a standard memory location parameter (which must reside in the near cache), the ''base'' parameter may point anywhere in memory. Furthermore, the ''index'' parameter is truly an index and not a byte offset; thus the final address read will be ''base'' + (''size'' x ''index'').
 
 ----
 
@@ -468,35 +462,53 @@ Only the two least significant bits of the ''mode'' parameter are considered; al
  READ1S  ''dest'',''space'',''address''
  READ2U  ''dest'',''space'',''address''
  READ2S  ''dest'',''space'',''address''
- READ2M  ''dest'',''space'',''address'',''mask''
  READ4   ''dest'',''space'',''address''
- READ4M  ''dest'',''space'',''address'',''mask''
  
  DREAD1U  ''dest'',''space'',''address''
  DREAD1S  ''dest'',''space'',''address''
  DREAD2U  ''dest'',''space'',''address''
  DREAD2S  ''dest'',''space'',''address''
- DREAD2M  ''dest'',''space'',''address'',''mask''
  DREAD4U  ''dest'',''space'',''address''
  DREAD4S  ''dest'',''space'',''address''
- DREAD4M  ''dest'',''space'',''address'',''mask''
  DREAD8   ''dest'',''space'',''address''
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location 
+* ''space'' &mdash; an immediate describing which address space to read from
+* ''address'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
+
+'''Flags:''' undefined
+
+'''Description:''' The '''READ''' family of opcodes performs a read from the emulated CPU's memory system to a 32-bit destination; the '''DREAD''' opcodes do the same to a 64-bit destination. Separate opcodes are provided for reading 1-byte, 2-byte, 4-byte, and 8-byte values. In addition, when reading values that are smaller than the destination size, separate signed and unsigned forms are provided which describe how to populate the remaining bits. For example, the '''READ2U''' performs a 2-byte read from memory and zero-extends the result to 32 bits. Another example is the '''DREAD4S''' opcode, which performs a 4-byte read from memory and sign-extends the result to 64 bits.
+
+The ''space'' parameter specifies one of three address spaces:
+* ADDRESS_SPACE_PROGRAM &mdash; the address space where code resides
+* ADDRESS_SPACE_DATA &mdash; the address space where data resides for Harvard architecture CPUs
+* ADDRESS_SPACE_IO &mdash; a third peripheral address space generally used for I/O access
+
+Note that even in its 64-bit form, the ''DREAD'' opcodes still take a fixed 32-bit size parameter for the ''address''.
+
+----
+
+=== READM ===
+
+'''Usage:''' 
+ READ2M  ''dest'',''space'',''address'',''mask''
+ READ4M  ''dest'',''space'',''address'',''mask''
+ 
+ DREAD2M  ''dest'',''space'',''address'',''mask''
+ DREAD4M  ''dest'',''space'',''address'',''mask''
  DREAD8M  ''dest'',''space'',''address'',''mask''
 
 '''Parameters:'''
-* ''dest'' &mdash;
-* ''space'' &mdash;
-* ''address'' &mdash;
-* ''mask'' &mdash;
+* ''dest'' &mdash; a 32/64-bit integer register or memory location 
+* ''space'' &mdash; an immediate describing which address space to read from
+* ''address'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
+* ''mask'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
-'''Description:''' 
+'''Description:''' The '''READM''' family of opcodes performs a masked read from the emulated CPU's memory system to a 32-bit destination; the '''DREADM''' opcodes do the same to a 64-bit destination. These opcodes are similar to the '''READ''' and '''DREAD''' opcodes described above, but with two primary differences. First, the additional parameter ''mask'' specifies which bytes within the larger access should be referenced. Second, all masked reads zero-extend their results to the destination.
 
 ----
 
@@ -505,30 +517,50 @@ Only the two least significant bits of the ''mode'' parameter are considered; al
 '''Usage:''' 
  WRITE1  ''space'',''address'',''source''
  WRITE2  ''space'',''address'',''source''
- WRIT2M  ''space'',''address'',''mask'',''source''
  WRITE4  ''space'',''address'',''source''
- WRIT4M  ''space'',''address'',''mask'',''source''
  
  DWRITE1 ''space'',''address'',''source''
  DWRITE2 ''space'',''address'',''source''
- DWRIT2M ''space'',''address'',''mask'',''source''
  DWRITE4 ''space'',''address'',''source''
- DWRIT4M ''space'',''address'',''mask'',''source''
  DWRITE8 ''space'',''address'',''source''
+
+'''Parameters:'''
+* ''space'' &mdash; an immediate describing which address space to read from
+* ''address'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:''' undefined
+
+'''Description:''' The '''WRITE''' family of opcodes performs a write to the emulated CPU's memory system from a 32-bit source; the '''DWRITE''' opcodes do the same from a 64-bit source. Separate opcodes are provided for writing1-byte, 2-byte, 4-byte, and 8-byte values. For example, the '''WRITE2''' performs a 2-byte write to memory.
+
+The ''space'' parameter specifies one of three address spaces:
+* ADDRESS_SPACE_PROGRAM &mdash; the address space where code resides
+* ADDRESS_SPACE_DATA &mdash; the address space where data resides for Harvard architecture CPUs
+* ADDRESS_SPACE_IO &mdash; a third peripheral address space generally used for I/O access
+
+Note that even in its 64-bit form, the ''DREAD'' opcodes still take a fixed 32-bit size parameter for the ''address''.
+
+----
+
+=== WRITM ===
+
+'''Usage:''' 
+ WRIT2M  ''space'',''address'',''mask'',''source''
+ WRIT4M  ''space'',''address'',''mask'',''source''
+ 
+ DWRIT2M ''space'',''address'',''mask'',''source''
+ DWRIT4M ''space'',''address'',''mask'',''source''
  DWRIT8M ''space'',''address'',''mask'',''source''
 
 '''Parameters:'''
-* ''param0'' &mdash;
-* ''param1'' &mdash;
+* ''space'' &mdash; an immediate describing which address space to read from
+* ''address'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''mask'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
-'''Description:''' 
+'''Description:''' The '''WRITM''' family of opcodes performs a masked write to the emulated CPU's memory system from a 32-bit source; the '''DWRITM''' opcodes do the same from a 64-bit source. These opcodes are similar to the '''WRITE''' and '''DWRITE''' opcodes described above, but with one primary differences: the additional parameter ''mask'' specifies which bytes within the larger access should be written.
 
 ----
 
