@@ -392,16 +392,16 @@ Like most control flow opcodes, '''RET''' can be used either unconditionally or 
  SETFMOD ''mode''
 
 '''Parameters:'''
-* ''mode'' &mdash;
+* ''mode'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
-'''Description:''' 
+'''Description:''' The '''SETFMOD''' opcode sets the currently active floating point rounding mode, which is implicitly used when performing most floating point operations (apart from those which explicitly specify a mode). The mode can be one of four values:
+* DRCUML_FMOD_TRUNC (0) means truncate, or round toward zero
+* DRCUML_FMOD_ROUND (1) means round to nearest
+* DRCUML_FMOD_CEIL (2) means round toward positive infinity
+* DRCUML_FMOD_FLOOR (3) means round toward negative infinity
+Only the two least significant bits of the ''mode'' parameter are considered; all other bits are ignored.
 
 ----
 
@@ -411,16 +411,15 @@ Like most control flow opcodes, '''RET''' can be used either unconditionally or 
  GETFMOD ''dest''
 
 '''Parameters:'''
-* ''dest'' &mdash;
+* ''dest'' &mdash; a 32-bit integer register or memory location 
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
-'''Description:''' 
+'''Description:''' The '''GETFMOD''' opcode retrieves the current floating point rounding mode. It will produce one of the following values:
+* DRCUML_FMOD_TRUNC (0) means truncate, or round toward zero
+* DRCUML_FMOD_ROUND (1) means round to nearest
+* DRCUML_FMOD_CEIL (2) means round toward positive infinity
+* DRCUML_FMOD_FLOOR (3) means round toward negative infinity
 
 ----
 
@@ -430,16 +429,11 @@ Like most control flow opcodes, '''RET''' can be used either unconditionally or 
  GETEXP  ''dest''
 
 '''Parameters:'''
-* ''dest'' &mdash;
+* ''dest'' &mdash; a 32-bit integer register or memory location 
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
-'''Description:''' 
+'''Description:''' The '''GETEXP''' opcode fetches the current value of the internal EXP (exception parameter) register. The EXP is set equal to the parameter value that was specified by the most recently executed '''EXH''' opcode, or is set equal to the ''pc'' parameter from a '''HASHJMP''' opcode that failed to find any associated code.
 
 ----
 
@@ -449,16 +443,11 @@ Like most control flow opcodes, '''RET''' can be used either unconditionally or 
  SAVE    ''dest''
 
 '''Parameters:'''
-* ''dest'' &mdash;
+* ''dest'' &mdash; a memory pointer to a <code>drcuml_machine_state</code> structure
 
-'''Flags:'''
-* C &mdash; undefined
-* V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
-* U &mdash; undefined
+'''Flags:''' undefined
 
-'''Description:''' 
+'''Description:''' The '''SAVE''' opcode dumps the current UML machine state to the provided <code>drcuml_machine_state</code> structure. This state may be used for debugging or compliance analysis.
 
 ----
 
@@ -468,16 +457,16 @@ Like most control flow opcodes, '''RET''' can be used either unconditionally or 
  RESTORE ''source''
 
 '''Parameters:'''
-* ''source'' &mdash;
+* ''source'' &mdash; a memory pointer to a <code>drcuml_machine_state</code> structure
 
-'''Flags:'''
+'''Flags:''' 
 * C &mdash; set to the value provided in ''source''
 * V &mdash; set to the value provided in ''source''
 * Z &mdash; set to the value provided in ''source''
 * S &mdash; set to the value provided in ''source''
 * U &mdash; set to the value provided in ''source''
 
-'''Description:''' 
+'''Description:''' The '''RESTORE''' opcode copies the provided <code>drcuml_machine_state</code> structure into the live UML machine state.
 
 == Integer Operations ==
 
