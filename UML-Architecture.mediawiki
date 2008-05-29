@@ -402,7 +402,7 @@ Like most control flow opcodes, '''JMP''' can be used either unconditionally or 
  {
      drcuml_codelabel curlabel = 1;
      drcuml_codelabel skip;
-
+ 
      UML_JMPc(block, IF_NZ, skip = curlabel++);
      ''<other code here>''
      UML_LABEL(skip);
