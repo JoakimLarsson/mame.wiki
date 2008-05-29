@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.125 was released on 15 May 2008.
-
+MAME 0.125u1 was released on 15 May 2008.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
