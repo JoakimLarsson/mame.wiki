@@ -517,6 +517,9 @@ Like most control flow opcodes, '''RET''' can be used either unconditionally or 
 '''Usage:''' 
  SETFMOD ''mode''
 
+'''Codegen Shorthand:''' 
+ UML_SETFMOD(block, PTYPE(''mode''));
+
 '''Parameters:'''
 * ''mode'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
 
@@ -529,12 +532,21 @@ Like most control flow opcodes, '''RET''' can be used either unconditionally or 
 * DRCUML_FMOD_FLOOR (3) means round toward negative infinity
 Only the two least significant bits of the ''mode'' parameter are considered; all other bits are ignored.
 
+'''Example:''' 
+ void generate_set_fixed_rounding_mode(drcuml_block *block, int mode)
+ {
+     UML_SETFMOD(block, IMM(mode));
+ }
+
 ----
 
 === GETFMOD ===
 
 '''Usage:''' 
  GETFMOD ''dest''
+
+'''Codegen Shorthand:''' 
+ UML_GETFMOD(block, PTYPE(''mode''));
 
 '''Parameters:'''
 * ''dest'' &mdash; a 32-bit integer register or memory location 
@@ -547,12 +559,23 @@ Only the two least significant bits of the ''mode'' parameter are considered; al
 * DRCUML_FMOD_CEIL (2) means round toward positive infinity
 * DRCUML_FMOD_FLOOR (3) means round toward negative infinity
 
+'''Example:''' 
+ UINT32 saved_mode;
+ 
+ void generate_save_rounding_mode(drcuml_block *block)
+ {
+     UML_GETFMOD(block, MEM(&saved_mode));
+ }
+
 ----
 
 === GETEXP ===
 
 '''Usage:''' 
  GETEXP  ''dest''
+
+'''Codegen Shorthand:''' 
+ UML_GETEXP(block, PTYPE(''dest''));
 
 '''Parameters:'''
 * ''dest'' &mdash; a 32-bit integer register or memory location 
@@ -561,19 +584,11 @@ Only the two least significant bits of the ''mode'' parameter are considered; al
 
 '''Description:''' The '''GETEXP''' opcode fetches the current value of the internal EXP (exception parameter) register. The EXP is set equal to the parameter value that was specified by the most recently executed '''EXH''' opcode, or is set equal to the ''pc'' parameter from a '''HASHJMP''' opcode that failed to find any associated code.
 
-----
-
-=== SAVE ===
-
-'''Usage:''' 
- SAVE    ''dest''
-
-'''Parameters:'''
-* ''dest'' &mdash; a memory pointer to a <code>drcuml_machine_state</code> structure
-
-'''Flags:''' undefined
-
-'''Description:''' The '''SAVE''' opcode dumps the current UML machine state to the provided <code>drcuml_machine_state</code> structure. This state may be used for debugging or compliance analysis.
+'''Example:''' 
+ void generate_get_exception_parameter_in_i7(drcuml_block *block)
+ {
+     UML_GETEXP(block, IREG(7));
+ }
 
 ----
 
@@ -581,6 +596,9 @@ Only the two least significant bits of the ''mode'' parameter are considered; al
 
 '''Usage:''' 
  RESTORE ''source''
+
+'''Codegen Shorthand:''' 
+ UML_RESTORE(block, ''source'');
 
 '''Parameters:'''
 * ''source'' &mdash; a memory pointer to a <code>drcuml_machine_state</code> structure
@@ -593,6 +611,37 @@ Only the two least significant bits of the ''mode'' parameter are considered; al
 * U &mdash; set to the value provided in ''source''
 
 '''Description:''' The '''RESTORE''' opcode copies the provided <code>drcuml_machine_state</code> structure into the live UML machine state.
+
+'''Example:''' 
+ void generate_restore_machine_state(drcuml_block *block, drcuml_machine_state *state)
+ {
+     UML_RESTORE(block, state);
+ }
+
+----
+
+=== SAVE ===
+
+'''Usage:''' 
+ SAVE    ''dest''
+
+'''Codegen Shorthand:''' 
+ UML_SAVE(block, ''dest'');
+
+'''Parameters:'''
+* ''dest'' &mdash; a memory pointer to a <code>drcuml_machine_state</code> structure
+
+'''Flags:''' undefined
+
+'''Description:''' The '''SAVE''' opcode dumps the current UML machine state to the provided <code>drcuml_machine_state</code> structure. This state may be used for debugging or compliance analysis.
+
+'''Example:''' 
+ static drcuml_machine_state state;
+ 
+ void generate_save_machine_state(drcuml_block *block)
+ {
+     UML_SAVE(block, &state);
+ }
 
 == Integer Operations ==
 
