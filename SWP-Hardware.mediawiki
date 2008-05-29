@@ -42,9 +42,9 @@ Video: Slipstream<br>
 Sound: AY-8910 + uPD7759 sound card<br>
 Medium: ROM or 3.5" disk (WD37C65 controller)<br>
 * A Question of Sport
-* Beeline
-* Brain Box
-* Brain Box 2
+* '''Beeline'''
+* '''Brain Box'''
+* '''Brain Box 2'''
 * Every Second Counts
 * Quizvaders
 * Treble Top
@@ -66,15 +66,15 @@ Sound: TMS320AV110 (MPEG), YMZ280B-F<br>
 Medium: CD/HDD (SCSI)<br>
 * Radio Times
 * Telly Addicts
-* The Phraze that Pays
-* Top of the Pops
+* '''The Phraze that Pays'''
+* '''Top of the Pops'''
 
 ===Viper===
 CPU: Z80<br>
 Video: Slipstream<br>
 Audio: Slipstream DSP/DAC<br>
 Medium: 3.5" disk (WD1772 controller)<br>
-* Inquizitor
+* '''Inquizitor'''
 
 This PCB is partnered with something else; Scorpion I perhaps?
 
@@ -88,11 +88,11 @@ Sound: SN76489<br>
 Medium: 3.5" disk (WD1770 Controller)<br>
 Runs most of the code from the disk, boardsets require ROM, disk and PAL swap<br>
 * Give us a Break
-* Numbers Game
-* Pac Quiz
-* Suit Pursuit
+* '''Numbers Game'''
+* '''Pac Quiz'''
+* '''Suit Pursuit'''
 * Ten Up
-* Treasure Trail?
+* '''Treasure Trail?'''
 
 Supported by MAME, but with coin-up issues.
 
@@ -112,7 +112,7 @@ Medium: ROM<br>
 * Coronation Street
 * Hangman
 * Scrabble
-* Snakes and Ladders
+* '''Snakes and Ladders'''
 * Trivial Pursuit
 
 Supported as of MAME 0.115u1.
@@ -125,11 +125,11 @@ CPU: 68000-12 <br>
 Video: MHS S-82716-4 <br>
 Sound: 8032, uPD7759C <br>
 Medium: ROM <br>
-* Believe it or Not
-* Crossword Puzzle
-* Give us a Clue
+* '''Believe it or Not'''
+* '''Crossword Puzzle'''
+* '''Give us a Clue'''
 * Screenplay
-* The Krypton Factor (CD-based with MPEG decoding)
+* '''The Krypton Factor''' (CD-based with MPEG decoding)
 
 === M2 ===
 CPU: MC68306FC16 <br>
@@ -137,8 +137,8 @@ Video: CL-GD5429 <br>
 Sound: M6650 <br>
 Medium: ROM<br>
 * Aladdin's Cave
-* Big Break
+* '''Big Break'''
 * London Underground
 * Risk
-* Super Clue
+* '''Super Clue'''
 * The Guinness Book of Records
