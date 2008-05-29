@@ -14,6 +14,8 @@
 * Write a new driver for Joker's Wild (Sigma) hardware.
 * Re-rewrite the gdrawpkr (ex vp906iii) driver.
 * Rewrite the ltcasino driver.
+* Switch the Sandii' games color system to RESNET calculations.
+* Demultiplex the lamps matrix and add lamps support for all Sandii' games.
 
 
 == Details / Status ==
@@ -175,3 +177,13 @@ A new rewrite is needed to add support for systems 903, 904, 905 & 906. These sy
 '''Rewrite the ltcasino driver:'''
 
 Analyze the ltcasino & ltcasin2 program ROMs to fix all wrong aspects of emulation.
+
+
+'''Switch the Sandii' games color system to RESNET calculations:'''
+
+Self-explanatory...
+
+
+'''Demultiplex the lamps matrix and add lamps support for all Sandii' games:'''
+
+Self-explanatory...
