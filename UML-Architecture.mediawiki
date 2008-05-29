@@ -535,34 +535,6 @@ Like most control flow opcodes, '''RET''' can be used either unconditionally or 
 
 ----
 
-=== SETFMOD ===
-
-'''Usage:''' 
- SETFMOD ''mode''
-
-'''Codegen Shorthand:''' 
- UML_SETFMOD(block, PTYPE(''mode''));
-
-'''Parameters:'''
-* ''mode'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
-
-'''Flags:''' undefined
-
-'''Description:''' The '''SETFMOD''' opcode sets the currently active floating point rounding mode, which is implicitly used when performing most floating point operations (apart from those which explicitly specify a mode). The mode can be one of four values:
-* DRCUML_FMOD_TRUNC (0) means truncate, or round toward zero
-* DRCUML_FMOD_ROUND (1) means round to nearest
-* DRCUML_FMOD_CEIL (2) means round toward positive infinity
-* DRCUML_FMOD_FLOOR (3) means round toward negative infinity
-Only the two least significant bits of the ''mode'' parameter are considered; all other bits are ignored.
-
-'''Example:''' 
- void generate_set_fixed_rounding_mode(drcuml_block *block, int mode)
- {
-     UML_SETFMOD(block, IMM(mode));
- }
-
-----
-
 === GETFMOD ===
 
 '''Usage:''' 
@@ -641,6 +613,34 @@ Only the two least significant bits of the ''mode'' parameter are considered; al
  void generate_save_machine_state(drcuml_block *block)
  {
      UML_SAVE(block, &state);
+ }
+
+----
+
+=== SETFMOD ===
+
+'''Usage:''' 
+ SETFMOD ''mode''
+
+'''Codegen Shorthand:''' 
+ UML_SETFMOD(block, PTYPE(''mode''));
+
+'''Parameters:'''
+* ''mode'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
+
+'''Flags:''' undefined
+
+'''Description:''' The '''SETFMOD''' opcode sets the currently active floating point rounding mode, which is implicitly used when performing most floating point operations (apart from those which explicitly specify a mode). The mode can be one of four values:
+* DRCUML_FMOD_TRUNC (0) means truncate, or round toward zero
+* DRCUML_FMOD_ROUND (1) means round to nearest
+* DRCUML_FMOD_CEIL (2) means round toward positive infinity
+* DRCUML_FMOD_FLOOR (3) means round toward negative infinity
+Only the two least significant bits of the ''mode'' parameter are considered; all other bits are ignored.
+
+'''Example:''' 
+ void generate_set_fixed_rounding_mode(drcuml_block *block, int mode)
+ {
+     UML_SETFMOD(block, IMM(mode));
  }
 
 == Integer Operations ==
