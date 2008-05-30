@@ -12,7 +12,7 @@ This got worse when color was introduced: suddenly that 9600 bytes becomes 19200
 
 === An unlikely source ===
 
-The fix came from text-only display terminals.  These devices split the screen up into character cells of a fixed number of horizontal and vertical pixels, such as 7x9 or 8x8.  In this way, the CPU can cause an instant change of all the pixels in a cell to a different letter pattern by changing a single byte in memory.  Game hardware designers realized that if the "font" was changed to include the building blocks of pictures in addition to letters and numbers that this system would allow large-scale animation quickly at a low cost in CPU cycles.
+The fix came from text-only display terminals.  These devices split the screen up into rectangles of pixels formed from a fixed number of horizontal and vertical pixels, such as 7x9 or 8x8.  In this way, the CPU can cause an instant change to all the pixels in a cell to a different letter pattern by changing a single byte in memory.  Game hardware designers realized that if the "font" was changed to include the building blocks of pictures in addition to letters and numbers that this system would allow large-scale animation quickly at a low cost in CPU cycles.
 
 Returning to our example of a 320x240 screen, tilemaps typically used 8x8 pixel cells (called "tiles"), so video RAM in this case would be only 1200 bytes.  The same math as before reveals that you can change the entire screen at 60 frames per second in only 144,000 CPU cycles, or about 10% of a typical 1 MHz microprocessor.  This is far more manageable.  If you use 2 bytes per cell to get a far greater available graphical variety (65,536 pieces instead of 256), it's still only 20% of the CPU time.
 
