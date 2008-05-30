@@ -1286,8 +1286,7 @@ Skeleton, decryption incomplete.
 
 
 == [http://mamedev.org/source/src/mame/drivers/tecmosys.c.html tecmosys] ==
-MCU Protection gives out code.  Need to run tests on Deroon Dero Dero.  It would be good to test Touki Denshou -Angel Eyes- as well, but we don't have a board.
-
+MCU identified as a Motorola 68HC11A8. MCU Protection gives out code.  Need to run tests on Deroon Dero Dero.  It would be good to test Touki Denshou -Angel Eyes- as well, but we don't have a board.
 
 == [http://mamedev.org/source/src/mame/drivers/tetriunk.c.html tetriunk] ==
 PC hardware, preliminary.
