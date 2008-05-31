@@ -92,7 +92,7 @@ Runs most of the code from the disk, boardsets require ROM, disk and PAL swap<br
 * '''Pac Quiz'''
 * '''Suit Pursuit'''
 * Ten Up
-* '''Treasure Trail?'''
+* '''The Treasure Trail'''
 
 Supported by MAME, but with coin-up issues.
 
