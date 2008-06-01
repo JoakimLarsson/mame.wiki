@@ -8,7 +8,6 @@ Every game in MAME utilizes at least one internal layout file.
 
 All external artwork files utilize layout files to tell MAME where to put all of the different artwork pieces in relation to the game screen(s).  
 
-<p>
 
 <h3>ELEMENTS</h3>
 
