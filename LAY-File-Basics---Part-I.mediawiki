@@ -76,7 +76,7 @@ Each object within a view must either be a <i>screen</i>, or can be an element d
 <li>Overlay
 <ul>
 <li>Again, in the early days, some games that used black and white monitors had color gel overlays placed on top of the monitor to give the game some color.  An element defined as an overlay will blend in with the game screen to change the color of the screen.
-</ul></ul></ul>
+</ul></ul>
 
 For each object in a view, you need to define the "bounds" of the element, which tells MAME what coordinates to use to place each element.  If you think back to geometry in school, think about when you did graphing.  The x-axis is horizontal, the width, left to right; the y-axis is vertical, the height, top to bottom.  Where x and y cross is (0, 0).  As you go to the right, numbers get bigger (like geometry); as you go down, numbers get bigger (the opposite of geometry).
 <p>
@@ -87,8 +87,7 @@ There are two ways that you can define the "bounds" for an element:
 <li>&lt;bounds left="*" top="*" right="*" bottom="*"&gt;
 <ul><li>"left" and "top" are the coordinates of the top left corner of the object; "right" and "bottom" are the coordinates of the bottom right corner of the object.</ul>
 </ul>
-Either way works; it's just a matter of personal preference.  I use the first way, as I already know the size of each element I'm using.  In addition, it's easier to make adjustments to move things around; you just change "x and y," leaving the width and height the same. 
-
+Either way works; it's just a matter of personal preference.  I use the first way, as I already know the size of each element I'm using.  In addition, it's easier to make adjustments to move things around; you just change "x and y," leaving the width and height the same.
 
 <h3>YOUR FIRST LAYOUT FILE</h3>
 
