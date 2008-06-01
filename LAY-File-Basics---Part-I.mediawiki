@@ -40,7 +40,7 @@ MAME can utilize any of the following different types of "elements" in a layout 
 <li>You can even display text as an element, using MAME's internal font.  This is typically only used for internal layout files to add to the MAME documentation.
 </ul>
 </ul>
-<p>For all internally rendered elements, you must define the RGB (red, green, blue) value of the element, using a "percentage of 255" value for each color.  So for example, where the RGB value of orange is "255, 127, 0", this would be represented in the layout file as "1.0, 0.5, 0.0"
+For all internally rendered elements, you must define the RGB (red, green, blue) value of the element, using a "percentage of 255" value for each color.  So for example, where the RGB value of orange is "255, 127, 0", this would be represented in the layout file as "1.0, 0.5, 0.0"
 </ul>
 
 <h3>VIEWS</h3>
