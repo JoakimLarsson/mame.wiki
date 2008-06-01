@@ -121,7 +121,7 @@ We'll start out by doing a simple layout file for an artwork bezel.  First, here
 <hr>
 
 
-<p>Now let's look at each section:
+Now let's look at each section:
 <ol>
 <li>Comment Line
 <ul>
