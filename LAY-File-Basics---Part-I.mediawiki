@@ -87,9 +87,8 @@ There are two ways that you can define the "bounds" for an element:
 <ul><li>"x" and "y" are the coordinates of the top left corner of the object; "width" and "height" are the actual width and height of the object.</ul>
 <li>&lt;bounds left="*" top="*" right="*" bottom="*"&gt;
 <ul><li>"left" and "top" are the coordinates of the top left corner of the object; "right" and "bottom" are the coordinates of the bottom right corner of the object.</ul>
-</ul>
-Either way works; it's just a matter of personal preference.  I use the first way, as I already know the size of each element I'm using.  In addition, it's easier to make adjustments to move things around; you just change "x and y," leaving the width and height the same. 
 
+Either way works; it's just a matter of personal preference.  I use the first way, as I already know the size of each element I'm using.  In addition, it's easier to make adjustments to move things around; you just change "x and y," leaving the width and height the same.
 
 <h3>YOUR FIRST LAYOUT FILE</h3>
 
