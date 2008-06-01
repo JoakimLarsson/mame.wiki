@@ -40,7 +40,7 @@ MAME can utilize any of the following different types of "elements" in a layout 
 <li>You can even display text as an element, using MAME's internal font.  This is typically only used for internal layout files to add to the MAME documentation.
 </ul>
 </ul>
-For all internally rendered elements, you must define the RGB (red, green, blue) value of the element, using a "percentage of 255" value for each color.  So for example, where the RGB value of orange is "255, 127, 0", this would be represented in the layout file as "1.0, 0.5, 0.0"
+<p>For all internally rendered elements, you must define the RGB (red, green, blue) value of the element, using a "percentage of 255" value for each color.  So for example, where the RGB value of orange is "255, 127, 0", this would be represented in the layout file as "1.0, 0.5, 0.0"
 </ul>
 
 <h3>VIEWS</h3>
@@ -87,8 +87,9 @@ There are two ways that you can define the "bounds" for an element:
 <ul><li>"x" and "y" are the coordinates of the top left corner of the object; "width" and "height" are the actual width and height of the object.</ul>
 <li>&lt;bounds left="*" top="*" right="*" bottom="*"&gt;
 <ul><li>"left" and "top" are the coordinates of the top left corner of the object; "right" and "bottom" are the coordinates of the bottom right corner of the object.</ul>
+</ul>
+Either way works; it's just a matter of personal preference.  I use the first way, as I already know the size of each element I'm using.  In addition, it's easier to make adjustments to move things around; you just change "x and y," leaving the width and height the same. 
 
-Either way works; it's just a matter of personal preference.  I use the first way, as I already know the size of each element I'm using.  In addition, it's easier to make adjustments to move things around; you just change "x and y," leaving the width and height the same.
 
 <h3>YOUR FIRST LAYOUT FILE</h3>
 
@@ -121,7 +122,7 @@ We'll start out by doing a simple layout file for an artwork bezel.  First, here
 <hr>
 
 
-Now let's look at each section:
+<p>Now let's look at each section:
 <ol>
 <li>Comment Line
 <ul>
@@ -166,4 +167,4 @@ The other note I'd like to make is that on 99% of arcade games, the borders of t
 <li>Who wrote up the layout file
 </ol>
 
-<p>Those are the basics for now.  There will later be a Part II for some more advanced examples.
+Those are the basics for now.  There will later be a Part II for some more advanced examples.
