@@ -1,10 +1,6 @@
 A layout file (LAY file) is simply code in an XML format to tell MAME how to layout different objects for a particular game.
 
-<p>
-
 Every game in MAME utilizes at least one internal layout file.
-
-<p>
 
 All external artwork files utilize layout files to tell MAME where to put all of the different artwork pieces in relation to the game screen(s).  
 
