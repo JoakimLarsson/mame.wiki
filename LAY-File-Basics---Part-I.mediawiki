@@ -164,6 +164,6 @@ The other note I'd like to make is that on 99% of arcade games, the borders of t
 <li>Who converted the original source to use in MAME, and if it was vectored or not.
 <li>Any other additional credits
 <li>Who wrote up the layout file
-</ol>
+</ul></ol>
 
 <p>Those are the basics for now.  There will later be a Part II for some more advanced examples.
