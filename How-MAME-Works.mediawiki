@@ -22,6 +22,7 @@ The following is a list of documents describing the internal workings (core) of 
 * [[Using the GFX/TileMap viewer (F4)]]
 * [http://aarongiles.com/?p=182 How To Use the 'New' Renderer]
 * [http://aarongiles.com/?p=161 Layouts and Rendering for MAME Artwork System]
+* [[LAY File Basics - Part I]]
 
 == Universal Machine Language ==
 * [[Core Concepts]]
