@@ -166,4 +166,6 @@ The other note I'd like to make is that on 99% of arcade games, the borders of t
 <li>Who wrote up the layout file
 </ul></ol>
 
+<p>
+
 Those are the basics for now.  There will later be a Part II for some more advanced examples.
