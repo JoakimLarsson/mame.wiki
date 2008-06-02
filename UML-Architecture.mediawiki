@@ -552,7 +552,7 @@ Like most control flow opcodes, '''RET''' can be used either unconditionally or 
 '''Description:''' The '''GETFLGS''' opcode retrieves the current value of the UML flags and stores them in the target destination. Although all of the flags are available, it is rare that all flags are required, and often more efficient if the back-end only needs to fetch a subset of the flags. The ''mask'' parameter makes it possible to specify exactly which flags are needed. Bits in ''dest'' representing unrequested flags will be set to zero.
 
 '''Example:''' 
- void generate_get_sign_and_zero_flags_in_i0drcuml_block *block)
+ void generate_get_sign_and_zero_flags_in_i0(drcuml_block *block)
  {
      UML_GETFLGS(block, IREG(0), DRCUML_FLAG_S | DRCUML_FLAG_Z);
  }
