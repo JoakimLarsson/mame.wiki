@@ -125,9 +125,9 @@ CPU: 68000-12 <br>
 Video: MHS S-82716-4 <br>
 Sound: 8032, uPD7759C <br>
 Medium: ROM <br>
-* '''Believe it or Not'''
-* '''Crossword Puzzle'''
-* '''Give us a Clue'''
+* '''Believe it or Not?'''
+* '''Crossword Quiz'''
+* '''Give us a Clue?'''
 * Screenplay
 * '''The Krypton Factor''' (CD-based with MPEG decoding)
 
