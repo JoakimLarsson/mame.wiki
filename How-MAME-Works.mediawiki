@@ -24,7 +24,7 @@ The following is a list of documents describing the internal workings (core) of 
 * [http://aarongiles.com/?p=161 Layouts and Rendering for MAME Artwork System]
 * [[LAY File Basics - Part I]]
 
-== Universal Machine Language ==
+== Universal Dynamic Recompiler ==
 * [[Core Concepts]]
 * [[UML Architecture]]
 * [[Dynamic Recompiler Author's Guide]]
