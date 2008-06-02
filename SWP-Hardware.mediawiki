@@ -126,10 +126,10 @@ Video: MHS S-82716-4 <br>
 Sound: 8032, uPD7759C <br>
 Medium: ROM <br>
 * '''Believe it or Not?'''
+* '''Caesar's Palace''' (video/fruit hybrid)
 * '''Crossword Quiz'''
 * '''Give us a Clue?'''
-* Screenplay
-* '''The Krypton Factor''' (CD-based with MPEG decoding)
+* Screenplay (video/fruit hybrid)
 
 === M2 ===
 CPU: MC68306FC16 <br>
