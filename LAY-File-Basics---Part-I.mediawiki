@@ -88,33 +88,30 @@ Either way works; it's just a matter of personal preference.  I use the first wa
 <h3>YOUR FIRST LAYOUT FILE</h3>
 
 We'll start out by doing a simple layout file for an artwork bezel.  First, here's the code:
-<hr>
-<br>&lt;!-- vanguard.lay --&gt;
-<br>
-<br>&lt;mamelayout version="2"&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;	&lt;element name="bezel"&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;		&lt;image file="vanguard_bezel.png" /&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;	&lt;/element&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;	&lt;view name="Upright_Artwork"&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;		&lt;bezel element="bezel"&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;			&lt;bounds x="0" y="0" width="4000" height="3810" /&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;		&lt;/bezel&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;		&lt;screen index="0"&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;			&lt;bounds x="1060" y="790" width="1920" height="2560" /&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;		&lt;/screen&gt;
-<br>&nbsp;&nbsp;&nbsp;&nbsp;	&lt;/view&gt;
-<br>&lt;/mamelayout&gt;
-<br>
-<br>&lt;!--
-<br>
-<br>- Artwork type: Bezel
-<br>- Scanned bezel provided by Mr. Do
-<br>- Vectorized by zorg
-<br>- Lay file by Mr. Do
-<br>
-<br>--&gt;
-<hr>
-
+ &lt;!-- vanguard.lay --&gt;
+ 
+ <mamelayout version="2">
+ 	<element name="bezel">
+ 		<image file="vanguard_bezel.png" />
+ 	</element>
+ 	<view name="Upright_Artwork">
+ 		<screen index="0">
+ 			<bounds x="1060" y="790" width="1920" height="2560" />
+ 		</screen>
+ 		<bezel element="bezel">
+ 			<bounds x="0" y="0" width="4000" height="3810" />
+ 		</bezel>
+ 	</view> 
+ </mamelayout>
+ 
+ &lt;!--
+ 
+ - Artwork type: Bezel
+ - Scanned bezel provided by Mr. Do
+ - Vectorized by zorg
+ - Lay file by Mr. Do
+ 
+ --&gt;
 
 Now let's look at each section:
 <ol>
