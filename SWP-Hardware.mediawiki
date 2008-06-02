@@ -120,7 +120,7 @@ Supported as of MAME 0.115u1.
 NOTE: This hardware is not to be confused with Proteus, which also ran some of these games, but was a Pentium II PC in a cab, running ports.
 
 = Maygay =
-=== Maygay Video ===
+=== MV1 ===
 CPU: 68000-12 <br>
 Video: MHS S-82716-4 <br>
 Sound: 8032, uPD7759C <br>
@@ -130,6 +130,12 @@ Medium: ROM <br>
 * '''Crossword Quiz'''
 * '''Give us a Clue?'''
 * Screenplay (video/fruit hybrid)
+
+=== Unknown ===
+CPU: 68000
+Video: MPEG-1
+Medium: CD-ROM <br>
+* '''The Krypton Factor'''
 
 === M2 ===
 CPU: MC68306FC16 <br>
