@@ -130,6 +130,8 @@ Medium: ROM <br>
 * '''Crossword Quiz'''
 * '''Give us a Clue?'''
 * Screenplay (video/fruit hybrid)
+* '''Special Effects''' (video/fruit hybrid)
+* '''World Cup''' (video/fruit hybrid)
 
 === Unknown ===
 CPU: 68000
