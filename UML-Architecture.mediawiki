@@ -674,43 +674,22 @@ Only the two least significant bits of the ''mode'' parameter are considered; al
 === LOAD ===
 
 '''Usage:''' 
- LOAD1U  ''dest'',''base'',''index''
- LOAD1S  ''dest'',''base'',''index''
- LOAD2U  ''dest'',''base'',''index''
- LOAD2S  ''dest'',''base'',''index''
- LOAD4   ''dest'',''base'',''index''
- 
- DLOAD1U ''dest'',''base'',''index''
- DLOAD1S ''dest'',''base'',''index''
- DLOAD2U ''dest'',''base'',''index''
- DLOAD2S ''dest'',''base'',''index''
- DLOAD4U ''dest'',''base'',''index''
- DLOAD4S ''dest'',''base'',''index''
- DLOAD8  ''dest'',''base'',''index''
+ LOAD    ''dest'',''base'',''index'',''size''
+ DLOAD   ''dest'',''base'',''index'',''size''
 
 '''Codegen Shorthand:'''
- UML_LOAD1U(block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- UML_LOAD1S(block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- UML_LOAD2U(block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- UML_LOAD2S(block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- UML_LOAD4 (block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- 
- UML_DLOAD1U(block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- UML_DLOAD1S(block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- UML_DLOAD2U(block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- UML_DLOAD2S(block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- UML_DLOAD4U(block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- UML_DLOAD4S(block, PTYPE(''dest''), ''base'', PTYPE(''index''));
- UML_DLOAD8 (block, PTYPE(''dest''), ''base'', PTYPE(''index''));
+ UML_LOAD(block, PTYPE(''dest''), ''base'', PTYPE(''index''), BYTE | WORD | DWORD);
+ UML_DLOAD(block, PTYPE(''dest''), ''base'', PTYPE(''index''), BYTE | WORD | DWORD | QWORD);
 
 '''Parameters:'''
 * ''dest'' &mdash; a 32/64-bit integer register or memory location 
 * ''base'' &mdash; a memory pointer to the base of the table to read from
 * ''index'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''size'' &mdash; the size of the memory to access; can be 1, 2, or 4 (or 8 for the 64-bit form)
 
 '''Flags:''' undefined
 
-'''Description:''' The '''LOAD''' family of opcodes performs a table-lookup memory read to a 32-bit destination; the '''DLOAD''' opcodes do the same to a 64-bit destination. Separate opcodes are provided for reading 1-byte, 2-byte, 4-byte, and 8-byte values from memory. In addition, when reading values that are smaller than the destination size, separate signed and unsigned forms are provided which describe how to populate the remaining bits. For example, the '''LOAD2U''' performs a 2-byte read from memory and zero-extends the result to 32 bits. Another example is the '''DLOAD4S''' opcode, which performs a 4-byte read from memory and sign-extends the result to 64 bits.
+'''Description:''' The '''LOAD''' opcode performs a table-lookup memory read to a 32-bit destination; the '''DLOAD''' opcode does the same to a 64-bit destination. If the ''size'' specified is smaller than the destination, the result is zero-extended before being stored.
 
 Unlike a standard memory location parameter (which must reside in the near cache), the ''base'' parameter may point anywhere in memory. Furthermore, the ''index'' parameter is truly an index and not a byte offset; thus the final address read will be ''base'' + (''size'' x ''index'').
 
@@ -719,7 +698,39 @@ Unlike a standard memory location parameter (which must reside in the near cache
  
  void generate_lookup_index_i2_to_i0(drcuml_block *block)
  {
-     UML_LOAD2U(block, IREG(0), lookup_table, IREG(2));
+     UML_LOAD(block, IREG(0), lookup_table, IREG(2), WORD);
+ }
+
+----
+
+=== LOADS ===
+
+'''Usage:''' 
+ LOADS   ''dest'',''base'',''index'',''size''
+ DLOADS  ''dest'',''base'',''index'',''size''
+
+'''Codegen Shorthand:'''
+ UML_LOADS(block, PTYPE(''dest''), ''base'', PTYPE(''index''), BYTE | WORD | DWORD);
+ UML_DLOADS(block, PTYPE(''dest''), ''base'', PTYPE(''index''), BYTE | WORD | DWORD | QWORD);
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location 
+* ''base'' &mdash; a memory pointer to the base of the table to read from
+* ''index'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''size'' &mdash; the size of the memory to access; can be 1, 2, or 4 (or 8 for the 64-bit form)
+
+'''Flags:''' undefined
+
+'''Description:''' The '''LOADS''' opcode performs a table-lookup memory read to a 32-bit destination; the '''DLOADS''' opcod does the same to a 64-bit destination. If the ''size'' specified is smaller than the destination, the result is sign-extended before being stored.
+
+Unlike a standard memory location parameter (which must reside in the near cache), the ''base'' parameter may point anywhere in memory. Furthermore, the ''index'' parameter is truly an index and not a byte offset; thus the final address read will be ''base'' + (''size'' x ''index'').
+
+'''Example:'''
+ static const INT8 my_signed_byte_array[100];
+ 
+ void generate_read_byte_from_array_index_i2(drcuml_block *block)
+ {
+     UML_LOADS(block, IREG(0), my_signed_byte_array, IREG(2), BYTE);
  }
 
 ----
@@ -727,33 +738,22 @@ Unlike a standard memory location parameter (which must reside in the near cache
 === STORE ===
 
 '''Usage:''' 
- STORE1  ''base'',''index'',''source''
- STORE2  ''base'',''index'',''source''
- STORE4  ''base'',''index'',''source''
- 
- DSTORE1 ''base'',''index'',''source''
- DSTORE2 ''base'',''index'',''source''
- DSTORE4 ''base'',''index'',''source''
- DSTORE8 ''base'',''index'',''source''
+ STORE   ''base'',''index'',''source'',''size''
+ DSTORE  ''base'',''index'',''source'',''size''
 
 '''Codegen Shorthand:'''
- UML_STORE1(block, ''base'', PTYPE(''index''), PTYPE(''source''));
- UML_STORE2(block, ''base'', PTYPE(''index''), PTYPE(''source''));
- UML_STORE4(block, ''base'', PTYPE(''index''), PTYPE(''source''));
- 
- UML_DSTORE1(block, ''base'', PTYPE(''index''), PTYPE(''source''));
- UML_DSTORE2(block, ''base'', PTYPE(''index''), PTYPE(''source''));
- UML_DSTORE4(block, ''base'', PTYPE(''index''), PTYPE(''source''));
- UML_DSTORE8(block, ''base'', PTYPE(''index''), PTYPE(''source''));
+ UML_STORE(block, ''base'', PTYPE(''index''), PTYPE(''source''), BYTE | WORD | DWORD);
+ UML_DSTORE(block, ''base'', PTYPE(''index''), PTYPE(''source''), BYTE | WORD | DWORD | QWORD);
 
 '''Parameters:'''
 * ''base'' &mdash; a memory pointer to the base of the table to store to
 * ''index'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
 * ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''size'' &mdash; the size of the memory to access; can be 1, 2, or 4 (or 8 for the 64-bit form)
 
 '''Flags:''' undefined
 
-'''Description:''' The '''STORE''' family of opcodes performs a table-lookup memory write from a 32-bit source; the '''DSTORE''' opcodes do the same from a 64-bit source. Separate opcodes are provided for writing 1-byte, 2-byte, 4-byte, and 8-byte values to memory. For example, the '''STORE2''' performs a 2-byte write to memory from a 32 bit source.
+'''Description:''' The '''STORE''' opcode performs a table-lookup memory write from a 32-bit source; the '''DSTORE''' opcode does the same from a 64-bit source. Note that because the low 32 bits are the same regardless of whether the source is 32-bit or 64-bit, STORE and DSTORE are identical when ''size'' is 1, 2, or 4.
 
 Unlike a standard memory location parameter (which must reside in the near cache), the ''base'' parameter may point anywhere in memory. Furthermore, the ''index'' parameter is truly an index and not a byte offset; thus the final address read will be ''base'' + (''size'' x ''index'').
 
@@ -762,7 +762,7 @@ Unlike a standard memory location parameter (which must reside in the near cache
  
  void generate_store_i0_to_register_array_index_i9(drcuml_block *block)
  {
-     UML_STORE4(block, register_array, IREG(9), IREG(0));
+     UML_STORE(block, register_array, IREG(9), IREG(0), DWORD);
  }
 
 ----
@@ -770,55 +770,65 @@ Unlike a standard memory location parameter (which must reside in the near cache
 === READ ===
 
 '''Usage:''' 
- READ1U  ''dest'',''space'',''address''
- READ1S  ''dest'',''space'',''address''
- READ2U  ''dest'',''space'',''address''
- READ2S  ''dest'',''space'',''address''
- READ4   ''dest'',''space'',''address''
- 
- DREAD1U  ''dest'',''space'',''address''
- DREAD1S  ''dest'',''space'',''address''
- DREAD2U  ''dest'',''space'',''address''
- DREAD2S  ''dest'',''space'',''address''
- DREAD4U  ''dest'',''space'',''address''
- DREAD4S  ''dest'',''space'',''address''
- DREAD8   ''dest'',''space'',''address''
+ READ    ''dest'',''address'',''space-size''
+ DREAD   ''dest'',''address'',''space-size''
 
 '''Codegen Shorthand:'''
- UML_READ1U(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- UML_READ1S(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- UML_READ2U(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- UML_READ2S(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- UML_READ4(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- 
- UML_DREAD1U(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- UML_DREAD1S(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- UML_DREAD2U(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- UML_DREAD2S(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- UML_DREAD4U(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- UML_DREAD4S(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
- UML_DREAD8(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''));
+ UML_READ(block, PTYPE(''dest''), PTYPE(''address''), (PROGRAM_ | DATA_ | IO_) ## (BYTE | WORD | DWORD));
+ UML_DREAD(block, PTYPE(''dest''), PTYPE(''address''), (PROGRAM_ | DATA_ | IO_) ## (BYTE | WORD | DWORD | QWORD));
 
 '''Parameters:'''
 * ''dest'' &mdash; a 32/64-bit integer register or memory location 
-* ''space'' &mdash; an immediate describing which address space to read from
 * ''address'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
+* ''space-size'' &mdash; the address space and size of the memory to access; can be one of these values:
+** PROGRAM_BYTE/DATA_BYTE/IO_BYTE &mdash; a 1-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_WORD/DATA_WORD/IO_WORD &mdash; a 2-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_DWORD/DATA_DWORD/IO_DWORD &mdash; a 4-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_QWORD/DATA_QWORD/IO_QWORD &mdash; an 8-byte value from the PROGRAM/DATA/IO address space
 
 '''Flags:''' undefined
 
-'''Description:''' The '''READ''' family of opcodes performs a read from the emulated CPU's memory system to a 32-bit destination; the '''DREAD''' opcodes do the same to a 64-bit destination. Separate opcodes are provided for reading 1-byte, 2-byte, 4-byte, and 8-byte values. In addition, when reading values that are smaller than the destination size, separate signed and unsigned forms are provided which describe how to populate the remaining bits. For example, the '''READ2U''' performs a 2-byte read from memory and zero-extends the result to 32 bits. Another example is the '''DREAD4S''' opcode, which performs a 4-byte read from memory and sign-extends the result to 64 bits.
+'''Description:''' The '''READ''' opcode performs a read from the emulated CPU's memory system to a 32-bit destination; the '''DREAD''' opcode does the same to a 64-bit destination. If the number of bytes specified by the ''space-size'' parameter is smaller than the destination, the result is zero-extended before being stored.
 
-The ''space'' parameter specifies one of three address spaces:
-* ADDRESS_SPACE_PROGRAM &mdash; the address space where code resides
-* ADDRESS_SPACE_DATA &mdash; the address space where data resides for Harvard architecture CPUs
-* ADDRESS_SPACE_IO &mdash; a third peripheral address space generally used for I/O access
-
-Note that even in its 64-bit form, the ''DREAD'' opcodes still take a fixed 32-bit size parameter for the ''address''.
+Note that even in its 64-bit form, the ''DREAD'' opcode still takes a fixed 32-bit size parameter for the ''address''.
 
 '''Example:'''
  void generate_load_qword_from_program_space_address_i0(drcuml_block *block)
  {
-     UML_DLOAD8(block, IREG(0), PROGRAM, IREG(0));
+     UML_DLOAD(block, IREG(0), IREG(0), PROGRAM_QWORD);
+ }
+
+----
+
+=== READS ===
+
+'''Usage:''' 
+ READS   ''dest'',''address'',''space-size''
+ DREADS  ''dest'',''address'',''space-size''
+
+'''Codegen Shorthand:'''
+ UML_READS(block, PTYPE(''dest''), PTYPE(''address''), (PROGRAM_ | DATA_ | IO_) ## (BYTE | WORD | DWORD));
+ UML_DREADS(block, PTYPE(''dest''), PTYPE(''address''), (PROGRAM_ | DATA_ | IO_) ## (BYTE | WORD | DWORD | QWORD));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location 
+* ''address'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
+* ''space-size'' &mdash; the address space and size of the memory to access; can be one of these values:
+** PROGRAM_BYTE/DATA_BYTE/IO_BYTE &mdash; a 1-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_WORD/DATA_WORD/IO_WORD &mdash; a 2-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_DWORD/DATA_DWORD/IO_DWORD &mdash; a 4-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_QWORD/DATA_QWORD/IO_QWORD &mdash; an 8-byte value from the PROGRAM/DATA/IO address space
+
+'''Flags:''' undefined
+
+'''Description:''' The '''READS''' opcode performs a read from the emulated CPU's memory system to a 32-bit destination; the '''DREADS''' opcode does the same to a 64-bit destination. If the number of bytes specified by the ''space-size'' parameter is smaller than the destination, the result is sign-extended before being stored.
+
+Note that even in its 64-bit form, the ''DREADS'' opcode still takes a fixed 32-bit size parameter for the ''address''.
+
+'''Example:'''
+ void generate_load_signed_word_from_data_space_address_i0(drcuml_block *block)
+ {
+     UML_LOADS(block, IREG(0), IREG(0), DATA_WORD);
  }
 
 ----
@@ -826,39 +836,35 @@ Note that even in its 64-bit form, the ''DREAD'' opcodes still take a fixed 32-b
 === READM ===
 
 '''Usage:''' 
- READ2M  ''dest'',''space'',''address'',''mask''
- READ4M  ''dest'',''space'',''address'',''mask''
- 
- DREAD2M  ''dest'',''space'',''address'',''mask''
- DREAD4M  ''dest'',''space'',''address'',''mask''
- DREAD8M  ''dest'',''space'',''address'',''mask''
+ READM   ''dest'',''address'',''mask'',''space-size''
+ DREADM  ''dest'',''address'',''mask'',''space-size''
 
 '''Codegen Shorthand:'''
- UML_READ2M(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''mask''));
- UML_READ4M(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''mask''));
- 
- UML_DREAD2M(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''mask''));
- UML_DREAD4M(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''mask''));
- UML_DREAD8M(block, PTYPE(''dest''), PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''mask''));
+ UML_READ(block, PTYPE(''dest''), PTYPE(''address''), PTYPE(''mask''), (PROGRAM_ | DATA_ | IO_) ## (BYTE | WORD | DWORD));
+ UML_DREAD(block, PTYPE(''dest''), PTYPE(''address''), PTYPE(''mask''), (PROGRAM_ | DATA_ | IO_) ## (BYTE | WORD | DWORD | QWORD));
 
 '''Parameters:'''
 * ''dest'' &mdash; a 32/64-bit integer register or memory location 
-* ''space'' &mdash; an immediate describing which address space to read from
 * ''address'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
 * ''mask'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''space-size'' &mdash; the address space and size of the memory to access; can be one of these values:
+** PROGRAM_BYTE/DATA_BYTE/IO_BYTE &mdash; a 1-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_WORD/DATA_WORD/IO_WORD &mdash; a 2-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_DWORD/DATA_DWORD/IO_DWORD &mdash; a 4-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_QWORD/DATA_QWORD/IO_QWORD &mdash; an 8-byte value from the PROGRAM/DATA/IO address space
 
 '''Flags:''' undefined
 
-'''Description:''' The '''READM''' family of opcodes performs a masked read from the emulated CPU's memory system to a 32-bit destination; the '''DREADM''' opcodes do the same to a 64-bit destination. These opcodes are similar to the '''READ''' and '''DREAD''' opcodes described above, but with two primary differences. First, the additional parameter ''mask'' specifies which bytes within the larger access should be referenced. Second, all masked reads zero-extend their results to the destination.
+'''Description:''' The '''READM''' opcode performs a masked read from the emulated CPU's memory system to a 32-bit destination; the '''DREADM''' opcode does the same to a 64-bit destination. These opcodes are similar to the '''READ''' and '''DREAD''' opcodes described above, with the exception that the additional parameter ''mask'' specifies which bytes within the larger access should be referenced. As with '''READ''' and '''DREAD''', these opcodes zero-extend the result if it is smaller than the destination size.
 
 '''Example:'''
  void generate_load_upper_or_lower_word_from_i0(drcuml_block *block, int upper)
  {
      /* big-endian */
      if (upper)
-         UML_LOAD4(block, IREG(0), PROGRAM, IREG(0), IMM(0xffff0000));
+         UML_LOADM(block, IREG(0), IREG(0), IMM(0xffff0000), PROGRAM_DWORD);
      else
-         UML_LOAD4(block, IREG(0), PROGRAM, IREG(0), IMM(0x0000ffff));
+         UML_LOADM(block, IREG(0), IREG(0), IMM(0x0000ffff), PROGRAM_DWORD);
  }
 
 ----
@@ -866,81 +872,64 @@ Note that even in its 64-bit form, the ''DREAD'' opcodes still take a fixed 32-b
 === WRITE ===
 
 '''Usage:''' 
- WRITE1  ''space'',''address'',''source''
- WRITE2  ''space'',''address'',''source''
- WRITE4  ''space'',''address'',''source''
- 
- DWRITE1 ''space'',''address'',''source''
- DWRITE2 ''space'',''address'',''source''
- DWRITE4 ''space'',''address'',''source''
- DWRITE8 ''space'',''address'',''source''
+ WRITE   ''address'',''source'',''space-size''
+ DWRITE  ''address'',''source'',''space-size''
 
 '''Codegen Shorthand:'''
- UML_WRITE1(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''source''));
- UML_WRITE2(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''source''));
- UML_WRITE4(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''source''));
- 
- UML_DWRITE1(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''source''));
- UML_DWRITE2(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''source''));
- UML_DWRITE4(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''source''));
- UML_DWRITE8(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''source''));
+ UML_WRITE(block, PTYPE(''address''), PTYPE(''source''), (PROGRAM_ | DATA_ | IO_) ## (BYTE | WORD | DWORD));
+ UML_DWRITE(block, PTYPE(''address''), PTYPE(''source''), (PROGRAM_ | DATA_ | IO_) ## (BYTE | WORD | DWORD | QWORD));
 
 '''Parameters:'''
-* ''space'' &mdash; an immediate describing which address space to read from
 * ''address'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
 * ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''space-size'' &mdash; the address space and size of the memory to access; can be one of these values:
+** PROGRAM_BYTE/DATA_BYTE/IO_BYTE &mdash; a 1-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_WORD/DATA_WORD/IO_WORD &mdash; a 2-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_DWORD/DATA_DWORD/IO_DWORD &mdash; a 4-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_QWORD/DATA_QWORD/IO_QWORD &mdash; an 8-byte value from the PROGRAM/DATA/IO address space
 
 '''Flags:''' undefined
 
-'''Description:''' The '''WRITE''' family of opcodes performs a write to the emulated CPU's memory system from a 32-bit source; the '''DWRITE''' opcodes do the same from a 64-bit source. Separate opcodes are provided for writing1-byte, 2-byte, 4-byte, and 8-byte values. For example, the '''WRITE2''' performs a 2-byte write to memory.
+'''Description:''' The '''WRITE''' opcode performss a write to the emulated CPU's memory system from a 32-bit source; the '''DWRITE''' opcode does the same from a 64-bit source. Note that because the low 32 bits are the same regardless of whether the source is 32-bit or 64-bit, WRITE and DWRITE are identical when ''size'' is 1, 2, or 4.
 
-The ''space'' parameter specifies one of three address spaces:
-* ADDRESS_SPACE_PROGRAM &mdash; the address space where code resides
-* ADDRESS_SPACE_DATA &mdash; the address space where data resides for Harvard architecture CPUs
-* ADDRESS_SPACE_IO &mdash; a third peripheral address space generally used for I/O access
-
-Note that even in its 64-bit form, the ''DWRITE'' opcodes still take a fixed 32-bit size parameter for the ''address''.
+Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-bit size parameter for the ''address''.
 
 '''Example:'''
  void generate_write_memory_to_byte(drcuml_block *block, UINT32 *memory)
  {
-     UML_WRITE1(block, PROGRAM, IREG(0), MEM(memory));
+     UML_WRITE(block, IREG(0), MEM(memory), PROGRAM_BYTE);
  }
 
 ----
 
-=== WRITM ===
+=== WRITEM ===
 
 '''Usage:''' 
- WRIT2M  ''space'',''address'',''mask'',''source''
- WRIT4M  ''space'',''address'',''mask'',''source''
- 
- DWRIT2M ''space'',''address'',''mask'',''source''
- DWRIT4M ''space'',''address'',''mask'',''source''
- DWRIT8M ''space'',''address'',''mask'',''source''
+ WRITEM  ''address'',''source'',''mask'',''space-size''
+ DWRITEM ''address'',''source'',''mask'',''space-size''
 
 '''Codegen Shorthand:'''
- UML_WRIT2M(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''mask''), PTYPE(''source''));
- UML_WRIT4M(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''mask''), PTYPE(''source''));
- 
- UML_DWRIT2M(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''mask''), PTYPE(''source''));
- UML_DWRIT4M(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''mask''), PTYPE(''source''));
- UML_DWRIT8M(block, PROGRAM | DATA | IO, PTYPE(''address''), PTYPE(''mask''), PTYPE(''source''));
+ UML_WRITEM(block, PTYPE(''address''), PTYPE(''source''), PTYPE(''mask''), (PROGRAM_ | DATA_ | IO_) ## (BYTE | WORD | DWORD));
+ UML_DWRITEM(block, PTYPE(''address''), PTYPE(''source''), PTYPE(''mask''), (PROGRAM_ | DATA_ | IO_) ## (BYTE | WORD | DWORD | QWORD));
 
 '''Parameters:'''
 * ''space'' &mdash; an immediate describing which address space to read from
-* ''address'' &mdash; a 32-bit integer register, memory location, map variable, or immediate
 * ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
 * ''mask'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''space-size'' &mdash; the address space and size of the memory to access; can be one of these values:
+** PROGRAM_BYTE/DATA_BYTE/IO_BYTE &mdash; a 1-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_WORD/DATA_WORD/IO_WORD &mdash; a 2-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_DWORD/DATA_DWORD/IO_DWORD &mdash; a 4-byte value from the PROGRAM/DATA/IO address space
+** PROGRAM_QWORD/DATA_QWORD/IO_QWORD &mdash; an 8-byte value from the PROGRAM/DATA/IO address space
 
 '''Flags:''' undefined
 
-'''Description:''' The '''WRITM''' family of opcodes performs a masked write to the emulated CPU's memory system from a 32-bit source; the '''DWRITM''' opcodes do the same from a 64-bit source. These opcodes are similar to the '''WRITE''' and '''DWRITE''' opcodes described above, but with one primary differences: the additional parameter ''mask'' specifies which bytes within the larger access should be written.
+'''Description:''' The '''WRITEM''' opcode performs a masked write to the emulated CPU's memory system from a 32-bit source; the '''DWRITEM''' opcode does the same from a 64-bit source. These opcodes are similar to the '''WRITE''' and '''DWRITE''' opcodes described above, with the exception that the additional parameter ''mask'' specifies which bytes within the larger access should be written.
 
 '''Example:'''
  void generate_write_store_masked_byte(drcuml_block *block, UINT8 byte, UINT32 mask)
  {
-     UML_WRIT4M(block, PROGRAM, IREG(0), IMM(mask), IMM(byte));
+     UML_WRITEM(block, IREG(0), IMM(byte), IMM(mask), PROGRAM_DWORD);
  }
 
 ----
