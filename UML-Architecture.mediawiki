@@ -390,7 +390,7 @@ Note that unlike a handle, a hash for a given ''mode''/''pc'' combination can be
  UML_JMPc(''block'', ''condition'', ''label'');
 
 '''Parameters:'''
-* ''label'' &mdash; - a 32-bit immediate value
+* ''label'' &mdash; a 32-bit immediate value
 * ''condition'' &mdash; an optional condition which is used to determine whether or not to jump
 
 '''Flags:''' unaffected
