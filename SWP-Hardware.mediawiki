@@ -134,8 +134,8 @@ Medium: ROM <br>
 * '''World Cup''' (video/fruit hybrid)
 
 === Unknown ===
-CPU: 68000
-Video: MPEG-1
+CPU: 68000 <br>
+Video: MPEG-1 <br>
 Medium: CD-ROM <br>
 * '''The Krypton Factor'''
 
