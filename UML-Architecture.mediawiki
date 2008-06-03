@@ -960,7 +960,7 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 '''Example:'''
  #define CARRYBIT 10
  #define CARRYMASK (1 << CARRYBIT)
-
+ 
  void generate_add_with_carry(drcuml_block *block)
  {
      UML_CARRY(block, MEM(&flagsregister), IMM(CARRYBIT));
