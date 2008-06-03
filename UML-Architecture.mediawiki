@@ -934,6 +934,72 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 
 ----
 
+=== CARRY ===
+
+'''Usage:''' 
+ CARRY   ''source'',''bitnum''
+ DCARRY  ''source'',''bitnum''
+
+'''Codegen Shorthand:'''
+ UML_CARRY(block, PTYPE(''source''), PTYPE(''bitnum''));
+ UML_DCARRY(block, PTYPE(''source''), PTYPE(''bitnum''));
+
+'''Parameters:'''
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''bitnum'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set to the value of the specified ''bitnum'' of the ''source'' operand
+* V &mdash; undefined
+* Z &mdash; undefined
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' The '''CARRY''' opcode is used to seed the live carry flag prior to performing an '''ADDC''' or '''SUBC''' operation. The value of the carry flag is set based on the value of the specified ''bitnum'' of the ''source'' operand; all other flags are undefined. For the 32-bit form, only the low 5 bits of ''bitnum'' are considered; for the 64-bit form, only the low 6 bits of ''bitnum'' are considered.
+
+'''Example:'''
+ #define CARRYBIT 10
+ #define CARRYMASK (1 << CARRYBIT)
+
+ void generate_add_with_carry(drcuml_block *block)
+ {
+     UML_CARRY(block, MEM(&flagsregister), IMM(CARRYBIT));
+     UML_ADDC(block, IREG(0), IREG(1), IREG(2));
+ }
+
+----
+
+=== MOV ===
+
+'''Usage:''' 
+ MOV     ''dest'',''source''[,''condition'']
+ DMOV    ''dest'',''source''[,''condition'']
+
+'''Codegen Shorthand:'''
+ UML_MOV(block, PTYPE(''dest''), PTYPE(''source'');
+ UML_MOVc(block, ''condition'', PTYPE(''dest''), PTYPE(''source''));
+ UML_DMOV(block, PTYPE(''dest''), PTYPE(''source'');
+ UML_DMOVc(block, ''condition'', PTYPE(''dest''), PTYPE(''source''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''condition'' &mdash; an optional condition which is used to determine whether or not to perform the move
+
+'''Flags:''' unaffected
+
+'''Description:''' The '''MOV''' opcode transfers a 32-bit value from the ''source'' operand to the ''dest'' operand; the '''DMOV''' opcode does the same with 64-bit values. An optional ''condition'' can be provided which makes the move operation dependent on the condition being true. Note that the flags are defined to remain unaffected here; '''MOV''' is one of the very few opcodes that can be reliably used between a flag-changing opcode and a flag-consuming opcode.
+
+'''Example:'''
+ void generate_swap_two_values(drcuml_block *block, UINT64 *val1, UINT64 *val2)
+ {
+     UML_DMOV(block, IREG(0), MEM(val1));
+     UML_DMOV(block, MEM(val1), MEM(val2));
+     UML_DMOV(block, MEM(val2), IREG(0));
+ }
+
+----
+
 === Template ===
 
 '''Usage:''' 
