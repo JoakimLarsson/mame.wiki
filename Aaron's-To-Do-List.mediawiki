@@ -8,16 +8,8 @@ Note that nothing here is a promise. This all just represents ideas in my head. 
 * allow setting of realtime clock to fixed value from command line for regression testing
 
 ==CPUs/Timing==
-* universal DRC backend
-** define common IR that all DRCs compile to
-** write backends for x86/x64
-** also write canonical "C" interpreted backend, designed to be run in parallel
-** update MIPS3 DRC to the new backend
-** look into TMS32031 and/or ADSP support
 * investigate and fix TMS32031 calculation bug
 * replace cpuexec.c and timer.c with more generic scheduler
-* add MDRV_SCANLINE interrupt generators
-* change MDRV_CPU_VBLANK_INT to specify a screen number
 * change MDRV_INTERLEAVE to specify interleave as per-second, not per-frame
 * add timed interrupt generator: cpunum_toggle_input_line_timed(cpu, input, time). This will ASSERT_LINE immediately and then CLEAR_LINE after the specified time. 'time' can be zero, which is equivalent to PULSE_LINE, though perhaps we should discourage such usage since it's not realistic. If you've asserted the line via this function, and another cpunum_assert_input_line_timed() call is made, it will override the previous CLEAR_LINE time with the new time. Note that this is not a proper wire-OR, so we could alternatively reschedule the CLEAR_LINE to the maximum of the new time and the previously pending time.
 
