@@ -976,9 +976,9 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
  DMOV    ''dest'',''source''[,''condition'']
 
 '''Codegen Shorthand:'''
- UML_MOV(block, PTYPE(''dest''), PTYPE(''source'');
+ UML_MOV(block, PTYPE(''dest''), PTYPE(''source''));
  UML_MOVc(block, ''condition'', PTYPE(''dest''), PTYPE(''source''));
- UML_DMOV(block, PTYPE(''dest''), PTYPE(''source'');
+ UML_DMOV(block, PTYPE(''dest''), PTYPE(''source''));
  UML_DMOVc(block, ''condition'', PTYPE(''dest''), PTYPE(''source''));
 
 '''Parameters:'''
@@ -996,6 +996,283 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
      UML_DMOV(block, IREG(0), MEM(val1));
      UML_DMOV(block, MEM(val1), MEM(val2));
      UML_DMOV(block, MEM(val2), IREG(0));
+ }
+
+----
+
+=== SEXT ===
+
+'''Usage:''' 
+ SEXT    ''dest'',''source'',''size''
+ DSEXT   ''dest'',''source'',''size''
+
+'''Codegen Shorthand:'''
+ UML_SEXT(block, PTYPE(''dest''), PTYPE(''source''), BYTE | WORD);
+ UML_DSEXT(block, PTYPE(''dest''), PTYPE(''source''), BYTE | WORD | DWORD);
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''size'' &mdash; the size of the source operand; can be 1 or 2 (or 4 for the 64-bit form)
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''SEXT''' opcode sign-extends an 8-bit or 16-bit ''source'' operand to 32 bits and stores it in the ''dest'' operand; the '''DSEXT''' opcode sign-extends 8-bit, 16-bit, or 32-bit ''source'' operands into a 64-bit ''dest''
+
+'''Example:'''
+ void generate_add_16bit_i0_to_32bit_i1(drcuml_block *block)
+ {
+     UML_SEXT(block, IREG(2), IREG(0));
+     UML_ADD(block, IREG(1), IREG(1), IREG(2));
+ }
+
+----
+
+=== ROLAND ===
+
+'''Usage:''' 
+ ROLAND  ''dest'',''source'',''rotate'',''mask''
+ DROLAND ''dest'',''source'',''rotate'',''mask''
+
+'''Codegen Shorthand:'''
+ UML_ROLAND(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''rotate''), PTYPE(''mask''));
+ UML_DROLAND(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''rotate''), PTYPE(''mask''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''rotate'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''mask'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The ''ROLAND'' opcode rotates the 32-bit ''source'' operand left by the number of bits specified in ''rotate'' and then ANDs the result with ''mask''; the '''DROLAND''' opcode performs the same operation on 64-bit operands. For the 32-bit form, only the low 5 bits of ''rotate'' are considered; for the 64-bit form, only the low 6 bits of ''rotate'' are considered.
+
+'''Example:'''
+ void generate_extract_bytes(drcuml_block *block)
+ {
+     /* extract from i0; high byte goes to i1, low byte goes to i4 */
+     UML_ROLAND(block, IREG(1), IREG(0), IMM(8), IMM(0xff));
+     UML_ROLAND(block, IREG(2), IREG(0), IMM(16), IMM(0xff));
+     UML_ROLAND(block, IREG(3), IREG(0), IMM(24), IMM(0xff));
+     UML_ROLAND(block, IREG(4), IREG(0), IMM(0), IMM(0xff));
+ }
+
+----
+
+=== ROLINS ===
+
+'''Usage:''' 
+ ROLINS  ''dest'',''source'',''rotate'',''mask''
+ DROLINS ''dest'',''source'',''rotate'',''mask''
+
+'''Codegen Shorthand:'''
+ UML_ROLINS(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''rotate''), PTYPE(''mask''));
+ UML_DROLINS(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''rotate''), PTYPE(''mask''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''rotate'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''mask'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The ''ROLINS'' opcode rotates the 32-bit ''source'' operand left by the number of bits specified in ''rotate'' and then inserts a subset of bits into ''dest'' under control of the ''mask''; the '''DROLINS''' opcode performs the same operation on 64-bit operands. For the 32-bit form, only the low 5 bits of ''rotate'' are considered; for the 64-bit form, only the low 6 bits of ''rotate'' are considered.
+
+'''Example:'''
+ void generate_copy_bit(drcuml_block *block, int srcbitnum, dstbitnum)
+ {
+     /* copy a bit from srcbitnum to dstbitnum within the i0 register */
+     UML_DROLINS(block, IREG(0), IREG(0), IMM((dstbitnum - srcbitnum) & 63), IMM(U64(1) << dstbitnum));
+ }
+
+----
+
+=== ADD ===
+
+'''Usage:''' 
+ ADD     ''dest'',''source1'',''source2''
+ DADD    ''dest'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_ADD(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DADD(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the addition results in an unsigned overflow
+* V &mdash; set if the addition results in a signed overflow
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''ADD''' opcode performs addition between the 32-bit ''source1'' and ''source2'' operands and stores the result in ''dest''; the '''DADD''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_get_cycles_plus_10_in_i0(drcuml_block *block, UINT32 *cycles)
+ {
+     UML_ADD(block, IREG(0), MEM(cycles), IMM(10));
+ }
+
+----
+
+=== ADDC ===
+
+'''Usage:''' 
+ ADDC    ''dest'',''source1'',''source2''
+ DADDC   ''dest'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_ADDC(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DADDC(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the addition results in an unsigned overflow
+* V &mdash; set if the addition results in a signed overflow
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''ADDC''' opcode performs a three-way addition between the 32-bit ''source1'' and ''source2'' operands and the carry flag (0 or 1) and stores the result in ''dest''; the '''DADDC''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_add_with_carry(drcuml_block *block)
+ {
+     UML_CARRY(block, MEM(flags), IMM(0));
+     UML_ADDC(block, IREG(0), IREG(1), IREG(2));
+ }
+
+----
+
+=== SUB ===
+
+'''Usage:''' 
+ SUB     ''dest'',''source1'',''source2''
+ DSUB    ''dest'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_SUB(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DSUB(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the subtraction results in an unsigned overflow
+* V &mdash; set if the subtraction results in a signed overflow
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''SUB''' opcode subtracts the 32-bit ''source2'' operand from the ''source1'' operand and stores the result in ''dest''; the '''DSUB''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_subtract_accumlated_cycles(drcuml_block *block, UINT32 *cycles)
+ {
+     UML_SUB(block, MEM(cycles), MEM(cycles), MVAR(10));
+ }
+
+----
+
+=== SUBC ===
+
+'''Usage:''' 
+ SUBC    ''dest'',''source1'',''source2''
+ DSUBC   ''dest'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_SUBC(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DSUBC(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the subtraction results in an unsigned overflow
+* V &mdash; set if the subtraction results in a signed overflow
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''SUBC''' opcode subtracts the 32-bit ''source2'' operand and the carry flag (0 or 1) from the ''source1'' operand and stores the result in ''dest''; the '''DSUBC''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_sub_with_carry(drcuml_block *block)
+ {
+     UML_CARRY(block, MEM(flags), IMM(0));
+     UML_SUBC(block, IREG(0), IREG(1), IREG(2));
+ }
+
+----
+
+=== MULU ===
+
+'''Usage:''' 
+ MULU    ''dest1'',''dest2'',''source1'',''source2''
+ DMULU   ''dest1'',''dest2'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_MULU(block, PTYPE(''dest1''), PTYPE(''dest2''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DMULU(block, PTYPE(''dest1''), PTYPE(''dest2''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest1'' &mdash; a 32/64-bit integer register or memory location
+* ''dest2'' &mdash; a 32/64-bit integer register or memory location; can be the same as ''dest1''
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* If ''dest1'' == ''dest2''
+** C &mdash; undefined
+** V &mdash; set if the upper half of the resulting value is not 0
+** Z &mdash; set if the lower half of the resulting value is 0
+** S &mdash; set if the high bit of the lower half of the resulting value is set
+** U &mdash; undefined
+* If ''dest1'' != ''dest2''
+** C &mdash; undefined
+** V &mdash; undefined
+** Z &mdash; set if the combined double-width result is 0
+** S &mdash; set if the high bit of the upper half of the resulting value is set
+** U &mdash; undefined
+
+'''Description:''' The '''MULU''' opcode performs a 32-bit multiply between the ''source1'' and ''source2'' parameters and stores the lower half of the result in ''dest1'' and the upper half in ''dest2''; the '''DMULTU''' opcode performs the same operation using 64-bit operands.
+
+Note that ''dest1'' can be set equal to ''dest2''; in this case, the multiply is performed and the lower half of the final result is stored to the operand specified. In this case, the V flag is set if the result could not be represented accurately using only the lower half, and the Z and S flags are set only based on the lower half value.
+
+'''Example:'''
+ void generate_64x64_wide_multiply(drcuml_block *block, UINT64 *src1, UINT64 *src2)
+ {
+     /* lower result in i0, upper result in i0 */
+     UML_MULU(block, IREG(0), IREG(1), MEM(src1), MEM(src2));
  }
 
 ----
