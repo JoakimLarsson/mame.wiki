@@ -1293,13 +1293,13 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 
 '''Description:''' The '''MULU''' opcode performs a 32-bit multiply between the ''source1'' and ''source2'' parameters and stores the lower half of the result in ''dest1'' and the upper half in ''dest2''; the '''DMULU''' opcode performs the same operation using 64-bit operands.
 
-Note that ''dest1'' can be set equal to ''dest2''; in this case, the multiply is performed and the lower half of the final result is stored to the operand specified. In this case, the V flag is set if the result could not be represented accurately using only the lower half, and the Z and S flags are set only based on the lower half value.
+Note that ''dest1'' can be set equal to ''dest2''; in this case, the multiply is performed and only the lower half of the final result is stored to the operand specified. The flags are also set differently: the V flag is set if the result could not be represented accurately using only the lower half (normally it is undefined), and the Z and S flags are set only based on the lower half value (normally they are set based on the full double-width result).
 
 '''Example:'''
  void generate_64x64_wide_multiply(drcuml_block *block, UINT64 *src1, UINT64 *src2)
  {
      /* lower result in i0, upper result in i0 */
-     UML_MULU(block, IREG(0), IREG(1), MEM(src1), MEM(src2));
+     UML_DMULU(block, IREG(0), IREG(1), MEM(src1), MEM(src2));
  }
 
 ----
