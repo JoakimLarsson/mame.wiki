@@ -969,6 +969,33 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 
 ----
 
+=== SET ===
+
+'''Usage:''' 
+ SET     ''dest'',''condition''
+ DSET    ''dest'',''condition''
+
+'''Codegen Shorthand:'''
+ UML_SET(block, ''condition'', PTYPE(''dest''));
+ UML_DSET(block, ''condition'', PTYPE(''dest''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''condition'' &mdash; the condition whose value determines the result of the SET operation
+
+'''Flags:''' undefined
+
+'''Description:''' The '''SET''' opcode tests the provided ''condition'' and sets the ''dest'' operand to 1 if the condition is true or 0 if it is false; the '''DSET''' opcode does the same with a 64-bit operand.
+
+'''Example:'''
+ void generate_set_i0_if_i1_equals_0(drcuml_block *block)
+ {
+     UML_CMP(block, IREG(1), IMM(0));
+     UML_SET(block, IF_E, IREG(0));
+ }
+
+----
+
 === MOV ===
 
 '''Usage:''' 
