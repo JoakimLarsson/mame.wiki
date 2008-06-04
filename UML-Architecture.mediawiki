@@ -1120,7 +1120,7 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 * S &mdash; set if the high bit of the resulting value is set
 * U &mdash; undefined
 
-'''Description:''' The ''ROLINS'' opcode rotates the 32-bit ''source'' operand left by the number of bits specified in ''rotate'' and then inserts a subset of bits into ''dest'' under control of the ''mask''; the '''DROLINS''' opcode performs the same operation on 64-bit operands. For the 32-bit form, only the low 5 bits of ''rotate'' are considered; for the 64-bit form, only the low 6 bits of ''rotate'' are considered.
+'''Description:''' The '''ROLINS''' opcode rotates the 32-bit ''source'' operand left by the number of bits specified in ''rotate'' and then inserts a subset of bits into ''dest'' under control of the ''mask''; the '''DROLINS''' opcode performs the same operation on 64-bit operands. For the 32-bit form, only the low 5 bits of ''rotate'' are considered; for the 64-bit form, only the low 6 bits of ''rotate'' are considered.
 
 '''Example:'''
  void generate_copy_bit(drcuml_block *block, int srcbitnum, dstbitnum)
