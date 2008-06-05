@@ -1261,6 +1261,38 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 
 ----
 
+=== CMP ===
+
+'''Usage:''' 
+ CMP     ''source1'',''source2''
+ DCMP    '''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_CMP(block, PTYPE(''source1''), PTYPE(''source2''));
+ UML_DCMP(block, PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the compare results in an unsigned overflow
+* V &mdash; set if the compare results in a signed overflow
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''CMP''' opcode subtracts the 32-bit ''source2'' operand from the ''source1'' operand and throws away the result, keeping only the flags; the '''DCMP''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_branch_if_under_16_unsigned(drcuml_block *block, UINT32 *param, drcuml_codelabel target)
+ {
+     UML_CMP(block, MEM(param), IMM(16));
+     UML_JMPc(block, IF_B, target);
+ }
+
+----
+
 === MULU ===
 
 '''Usage:''' 
@@ -1278,28 +1310,426 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 * ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
 
 '''Flags:'''
-* If ''dest1'' == ''dest2''
-** C &mdash; undefined
-** V &mdash; set if the upper half of the resulting value is not 0
-** Z &mdash; set if the lower half of the resulting value is 0
-** S &mdash; set if the high bit of the lower half of the resulting value is set
-** U &mdash; undefined
-* If ''dest1'' != ''dest2''
-** C &mdash; undefined
-** V &mdash; undefined
-** Z &mdash; set if the combined double-width result is 0
-** S &mdash; set if the high bit of the upper half of the resulting value is set
-** U &mdash; undefined
+* C &mdash; undefined
+* V &mdash; set if the upper half of the resulting value is not 0
+* Z &mdash; set if the resulting value is 0 (only lower half considered if ''dest1'' == ''dest2'')
+* S &mdash; set if the high bit of resulting value is set (only lower half considered if ''dest1'' == ''dest2'')
+* U &mdash; undefined
 
-'''Description:''' The '''MULU''' opcode performs a 32-bit multiply between the ''source1'' and ''source2'' parameters and stores the lower half of the result in ''dest1'' and the upper half in ''dest2''; the '''DMULU''' opcode performs the same operation using 64-bit operands.
+'''Description:''' The '''MULU''' opcode performs a 32-bit unsigned multiply between the ''source1'' and ''source2'' parameters and stores the lower half of the result in ''dest1'' and the upper half in ''dest2''; the '''DMULU''' opcode performs the same operation using 64-bit operands.
 
-Note that ''dest1'' can be set equal to ''dest2''; in this case, the multiply is performed and only the lower half of the final result is stored to the operand specified. The flags are also set differently: the V flag is set if the result could not be represented accurately using only the lower half (normally it is undefined), and the Z and S flags are set only based on the lower half value (normally they are set based on the full double-width result).
+Note that ''dest1'' can be set equal to ''dest2''; in this case, only the lower half of the final result is stored to the operand specified. The S and Z flags are also set differently, being based only on the lower half value (normally they are set based on the full double-width result).
 
 '''Example:'''
  void generate_64x64_wide_multiply(drcuml_block *block, UINT64 *src1, UINT64 *src2)
  {
-     /* lower result in i0, upper result in i0 */
+     /* lower result in i0, upper result in i1 */
      UML_DMULU(block, IREG(0), IREG(1), MEM(src1), MEM(src2));
+ }
+
+----
+
+=== MULS ===
+
+'''Usage:''' 
+ MULS    ''dest1'',''dest2'',''source1'',''source2''
+ DMULS   ''dest1'',''dest2'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_MULS(block, PTYPE(''dest1''), PTYPE(''dest2''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DMULS(block, PTYPE(''dest1''), PTYPE(''dest2''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest1'' &mdash; a 32/64-bit integer register or memory location
+* ''dest2'' &mdash; a 32/64-bit integer register or memory location; can be the same as ''dest1''
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; set if the upper half of the resulting value is not the sign extension of the lower half
+* Z &mdash; set if the resulting value is 0 (only lower half considered if ''dest1'' == ''dest2'')
+* S &mdash; set if the high bit of resulting value is set (only lower half considered if ''dest1'' == ''dest2'')
+* U &mdash; undefined
+
+'''Description:''' The '''MULS''' opcode performs a 32-bit signed multiply between the ''source1'' and ''source2'' parameters and stores the lower half of the result in ''dest1'' and the upper half in ''dest2''; the '''DMULS''' opcode performs the same operation using 64-bit operands.
+
+As with '''MULU''', ''dest1'' can be set equal to ''dest2''; in this case, only the lower half of the final result is stored to the operand specified. The S and Z flags are also set differently, being based only on the lower half value (normally they are set based on the full double-width result).
+
+'''Example:'''
+ void generate_multiply_i0_by_20_and_assume_no_overflow(drcuml_block *block)
+ {
+     /* lower result in i0, upper result in i1 */
+     UML_MULS(block, IREG(0), IREG(0), IREG(0), IMM(20));
+ }
+
+----
+
+=== DIVU ===
+
+'''Usage:''' 
+ DIVU    ''dest1'',''dest2'',''source1'',''source2''
+ DDIVU   ''dest1'',''dest2'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_DIVU(block, PTYPE(''dest1''), PTYPE(''dest2''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DDIVU(block, PTYPE(''dest1''), PTYPE(''dest2''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest1'' &mdash; a 32/64-bit integer register or memory location
+* ''dest2'' &mdash; a 32/64-bit integer register or memory location; can be the same as ''dest1''
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; set if the ''source2'' parameter was 0
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''DIVU''' opcode performs a 32-bit unsigned divide of ''source1'' by ''source2'' and stores the quotient in ''dest1'' and the remainder in ''dest2''; the '''DDIVU''' opcode performs the same operation using 64-bit operands.
+
+Note that ''dest1'' can be set equal to ''dest2''; in this case, only the quotient is stored to the operand specified. The remainder does not need to computed.
+
+'''Example:'''
+ void generate_64x32_unsigned_divide(drcuml_block *block, UINT64 *dividend, UINT32 *divisor)
+ {
+     UML_DSEXT(block, IREG(0), MEM(divisor), DWORD);
+     UML_DDIVU(block, IREG(0), IREG(0), MEM(dividend), IREG(0));
+ }
+
+
+----
+
+=== DIVS ===
+
+'''Usage:''' 
+ DIVS    ''dest1'',''dest2'',''source1'',''source2''
+ DDIVS   ''dest1'',''dest2'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_DIVS(block, PTYPE(''dest1''), PTYPE(''dest2''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DDIVS(block, PTYPE(''dest1''), PTYPE(''dest2''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest1'' &mdash; a 32/64-bit integer register or memory location
+* ''dest2'' &mdash; a 32/64-bit integer register or memory location; can be the same as ''dest1''
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; set if the ''source2'' parameter was 0
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''DIVS''' opcode performs a 32-bit signed divide of ''source1'' by ''source2'' and stores the quotient in ''dest1'' and the remainder in ''dest2''; the '''DDIVS''' opcode performs the same operation using 64-bit operands.
+
+Note that ''dest1'' can be set equal to ''dest2''; in this case, only the quotient is stored to the operand specified. The remainder does not need to computed.
+
+'''Example:'''
+ void generate_compute_remainder_of_i0_over_i1(drcuml_block *block)
+ {
+     /* result in i0; we use i2 for scratch space since we cannot avoid computing the quotient */
+     UML_DIVS(block, IREG(2), IREG(0), IREG(0), IREG(1));
+ }
+
+----
+
+=== AND ===
+
+'''Usage:''' 
+ AND     ''dest'',''source1'',''source2''
+ DAND    ''dest'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_AND(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DAND(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''AND''' opcode performs a logical AND between the 32-bit ''source1'' and ''source2'' operands and stores the result in ''dest''; the '''DAND''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_keep_low_16_bits(drcuml_block *block, UINT32 *param)
+ {
+     UML_AND(block, MEM(param), MEM(param), IMM(0xffff));
+ }
+
+----
+
+=== TEST ===
+
+'''Usage:''' 
+ TEST    ''source1'',''source2''
+ DTEST   ''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_TEST(block, PTYPE(''source1''), PTYPE(''source2''));
+ UML_DTEST(block, PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''TEST''' opcode performs a logical AND between the 32-bit ''source1'' and ''source2'' operands and throws away the result, keeping only the flags; the '''DTEST''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_branch_if_set(drcuml_block *block, int bitnum, drcuml_codelabel target)
+ {
+     UML_TEST(block, IREG(0), IMM(1 << bitnum));
+     UML_JMPc(block, IF_NZ, target);
+ }
+
+----
+
+=== OR ===
+
+'''Usage:''' 
+ OR      ''dest'',''source1'',''source2''
+ DOR     ''dest'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_OR(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DOR(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''OR''' opcode performs a logical OR between the 32-bit ''source1'' and ''source2'' operands and stores the result in ''dest''; the '''DOR''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_set_bit_in_i1(drcuml_block *block, int whichbit)
+ {
+     UML_OR(block, IREG(1), IREG(1), IMM(1 << Whichbit));
+ }
+
+----
+
+=== XOR ===
+
+'''Usage:''' 
+ XOR     ''dest'',''source1'',''source2''
+ DXOR    ''dest'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_XOR(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DXOR(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source1'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''source2'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''XOR''' opcode performs a logical XOR between the 32-bit ''source1'' and ''source2'' operands and stores the result in ''dest''; the '''DXOR''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_invert_all_bits_in_i0(drcuml_block *block)
+ {
+     UML_DXOR(block, IREG(0), IMM(~U64(0)));
+ }
+
+----
+
+=== LZCNT ===
+
+'''Usage:''' 
+ LZCNT   ''dest'',''source''
+ DLZCNT  ''dest'',''source''
+
+'''Codegen Shorthand:'''
+ UML_LZCNT(block, PTYPE(''dest''), PTYPE(''source'));
+ UML_DLZCNT(block, PTYPE(''dest''), PTYPE(''source''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; undefined
+* U &mdash; undefined
+
+'''Description:''' The '''LZCNT''' opcode counts the number of consecutive high order 0 bits in a 32-bit ''source'' operand and stores the result to ''dest''; the '''DLZCNT''' opcode performs the same operation using 64-bit operands. 
+
+If the ''source'' value is 0, the result is either 32 ('''LZCNT''') or 64 ('''DLZCNT''').
+
+'''Example:'''
+ void generate_left_justify_bits_in_i0(drcuml_block *block)
+ {
+     UML_LZCNT(block, IREG(1), IREG(0));
+     UML_SHL(block, IREG(0), IREG(0), IREG(1));
+ }
+
+----
+
+=== BSWAP ===
+
+'''Usage:''' 
+ BSWAP   ''dest'',''source''
+ DBSWAP  ''dest'',''source''
+
+'''Codegen Shorthand:'''
+ UML_BSWAP(block, PTYPE(''dest''), PTYPE(''source'));
+ UML_BSWAP(block, PTYPE(''dest''), PTYPE(''source''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; undefined
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''BSWAP''' opcode reverses the byte order of the 32-bit ''source'' operand and stores the result in ''dest''; the '''DBSWAP''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_byte_swap_16bit_value_in_i0(drcuml_block *block)
+ {
+     UML_BSWAP(block, IREG(0), IREG(0));
+     UML_SHR(block, IREG(0), IREG(0), IMM(16));
+ }
+
+----
+
+=== SHL ===
+
+'''Usage:''' 
+ SHL     ''dest'',''source'',''shift''
+ DSHL    ''dest'',''source'',''shift''
+
+'''Codegen Shorthand:'''
+ UML_SHL(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+ UML_DSHL(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''shift'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the final bit shifted out of the ''source'' is a 1
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''SHL''' opcode shifts the ''source'' operand left by the number of bits specified by ''shift'' and stores the result to ''dest''; the '''DSHL''' opcode performs the same operation using 64-bit operands. For each bit shifted, a 0 bit is inserted into the least significant bit.
+
+Note that only the low bits of the ''shift'' operand are considered. For '''SHL''', only the low 5 bits are used for the shift amount; for '''DSHL''', only the low 6 bits are used.
+
+'''Example:'''
+ void generate_multiply_i0_by_16(drcuml_block *block)
+ {
+     UML_SHL(block, IREG(0), IREG(0), IMM(4));
+ }
+
+----
+
+=== SHR ===
+
+'''Usage:''' 
+ SHR     ''dest'',''source'',''shift''
+ DSHR    ''dest'',''source'',''shift''
+
+'''Codegen Shorthand:'''
+ UML_SHR(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+ UML_DSHR(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''shift'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the final bit shifted out of the ''source'' is a 1
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''SHR''' opcode shifts the ''source'' operand right by the number of bits specified by ''shift'' and stores the result to ''dest''; the '''DSHR''' opcode performs the same operation using 64-bit operands. For each bit shifted, a 0 bit is inserted into the most significant bit.
+
+Note that only the low bits of the ''shift'' operand are considered. For '''SHR''', only the low 5 bits are used for the shift amount; for '''DSHR''', only the low 6 bits are used.
+
+'''Example:'''
+ void generate_unsigned_divide_i0_by_128(drcuml_block *block)
+ {
+     UML_SHR(block, IREG(0), IREG(0), IMM(7));
+ }
+
+----
+
+=== SAR ===
+
+'''Usage:''' 
+ SAR     ''dest'',''source'',''shift''
+ DSAR    ''dest'',''source'',''shift''
+
+'''Codegen Shorthand:'''
+ UML_SAR(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+ UML_DSAR(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''shift'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the final bit shifted out of the ''source'' is a 1
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''SAR''' opcode arithmetically shifts the ''source'' operand right by the number of bits specified by ''shift'' and stores the result to ''dest''; the'''DSHR''' opcode performs the same operation using 64-bit operands. For each bit shifted, a copy of the previous most significant bit is inserted as the new most significant bit.
+
+Note that only the low bits of the ''shift'' operand are considered. For '''SHR''', only the low 5 bits are used for the shift amount; for '''DSHR''', only the low 6 bits are used.
+
+'''Example:'''
+ void generate_get_sign_extension_of_i0_in_i1(drcuml_block *block)
+ {
+     UML_SAR(block, IREG(1), IREG(0), IMM(31));
  }
 
 ----
