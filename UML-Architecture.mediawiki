@@ -1607,7 +1607,7 @@ If the ''source'' value is 0, the result is either 32 ('''LZCNT''') or 64 ('''DL
  DBSWAP  ''dest'',''source''
 
 '''Codegen Shorthand:'''
- UML_BSWAP(block, PTYPE(''dest''), PTYPE(''source'));
+ UML_BSWAP(block, PTYPE(''dest''), PTYPE(''source''));
  UML_BSWAP(block, PTYPE(''dest''), PTYPE(''source''));
 
 '''Parameters:'''
