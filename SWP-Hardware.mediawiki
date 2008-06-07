@@ -8,8 +8,8 @@ Sound: Video Card SAA1099, OKI?(Later MOD), Main Board: AY8913 (MOD 2 or below),
 Medium: ROM<br>
 * Bar Quest?
 * Skill Trek
-* Strike it Lucky?
-* Ten Quid Grid?
+* Strike it Lucky
+* Ten Quid Grid
 * The Crystal Maze
 * The Mating Game
 * Turnover
