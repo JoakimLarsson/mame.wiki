@@ -27,6 +27,10 @@ The following is a list of documents describing the internal workings (core) of 
 == Universal Dynamic Recompiler ==
 * [[Core Concepts]]
 * [[UML Architecture]]
+** [[UML Control Flow Opcodes]]
+** [[UML Internal Register Opcodes]]
+** [[UML Integer Opcodes]]
+** [[UML Floating Point Opcodes]]
 * [[Dynamic Recompiler Author's Guide]]
 * [[Back-End Author's Guide]]
 
