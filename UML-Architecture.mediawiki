@@ -1734,31 +1734,140 @@ Note that only the low bits of the ''shift'' operand are considered. For '''SHR'
 
 ----
 
-=== Template ===
+=== ROL ===
 
 '''Usage:''' 
- OPCODE  ''param0''[,''param1'']
+ ROL     ''dest'',''source'',''shift''
+ DROL    ''dest'',''source'',''shift''
 
 '''Codegen Shorthand:'''
- UML_OPCODE(block, ''param0'', ''param1'');
+ UML_ROL(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+ UML_DROL(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
 
 '''Parameters:'''
-* ''param0'' &mdash;
-* ''param1'' &mdash;
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''shift'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
 
 '''Flags:'''
-* C &mdash; undefined
+* C &mdash; set if the final bit rotated out of the ''source'' is a 1; equal to the new LSB
 * V &mdash; undefined
-* Z &mdash; undefined
-* S &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
 * U &mdash; undefined
 
-'''Description:''' 
+'''Description:''' The '''ROL''' opcode rotates the ''source'' operand left by the number of bits specified by ''shift'' and stores the result to ''dest''; the '''DROL''' opcode performs the same operation using 64-bit operands. Each bit shifted out of the most-significant location is inserted as the new least-significant bit.
+
+Note that only the low bits of the ''shift'' operand are considered. For '''ROL''', only the low 5 bits are used for the shift amount; for '''DROL''', only the low 6 bits are used.
 
 '''Example:'''
- void generate_opcode(drcuml_block *block)
+ void generate_swap_words_in_i0(drcuml_block *block)
  {
-     UML_OPCODE(block, IREG(0), IMM(1));
+     UML_ROL(block, IREG(0), IREG(0), IMM(16));
  }
 
 ----
+
+=== ROR ===
+
+'''Usage:''' 
+ ROR     ''dest'',''source'',''shift''
+ DROR    ''dest'',''source'',''shift''
+
+'''Codegen Shorthand:'''
+ UML_ROR(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+ UML_DROR(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''shift'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the final bit rotated out of the ''source'' is a 1; equal to the new MSB
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''ROR''' opcode rotates the ''source'' operand right by the number of bits specified by ''shift'' and stores the result to ''dest''; the '''DROR''' opcode performs the same operation using 64-bit operands. Each bit shifted out of the least-significant location is inserted as the new most-significant bit.
+
+Note that only the low bits of the ''shift'' operand are considered. For '''ROR''', only the low 5 bits are used for the shift amount; for '''DROR''', only the low 6 bits are used.
+
+'''Example:'''
+ void generate_swap_dwords_in_i1(drcuml_block *block)
+ {
+     UML_DROR(block, IREG(1), IREG(1), IMM(32));
+ }
+
+----
+
+=== ROLC ===
+
+'''Usage:''' 
+ ROLC    ''dest'',''source'',''shift''
+ DROLC   ''dest'',''source'',''shift''
+
+'''Codegen Shorthand:'''
+ UML_ROLC(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+ UML_DROLC(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''shift'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the final bit rotated out of the ''source'' is a 1
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''ROLC''' opcode rotates the 33-bit contatenation of the ''source'' operand and the carry flag left by the number of bits specified by ''shift'' and stores the result to ''dest''; the '''DROL''' opcode performs the same operation using 64-bit operands (with an effective 65-bit source). Each bit shifted out of the most-significant location is stored in the carry; the previous value of the carry is inserted as the new least-significant bit.
+
+Note that only the low bits of the ''shift'' operand are considered. For '''ROL''', only the low 5 bits are used for the shift amount; for '''DROL''', only the low 6 bits are used.
+
+'''Example:'''
+ void generate_rotate_128bit_value_in_i0_i1(drcuml_block *block)
+ {
+     UML_CARRY(block, IREG(0), IMM(63));
+     UML_DROLC(block, IREG(1), IREG(1), IMM(1));
+     UML_DROLC(block, IREG(0), IREG(0), IMM(1));
+ }
+
+----
+
+=== ROLR ===
+
+'''Usage:''' 
+ RORC    ''dest'',''source'',''shift''
+ DRORC   ''dest'',''source'',''shift''
+
+'''Codegen Shorthand:'''
+ UML_RORC(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+ UML_DRORC(block, PTYPE(''dest''), PTYPE(''source''), PTYPE(''shift''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit integer register or memory location
+* ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+* ''shift'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
+
+'''Flags:'''
+* C &mdash; set if the final bit rotated out of the ''source'' is a 1
+* V &mdash; undefined
+* Z &mdash; set if the resulting value is 0
+* S &mdash; set if the high bit of the resulting value is set
+* U &mdash; undefined
+
+'''Description:''' The '''RORC''' opcode rotates the 33-bit contatenation of the ''source'' operand and the carry flag right by the number of bits specified by ''shift'' and stores the result to ''dest''; the '''DROR''' opcode performs the same operation using 64-bit operands (with an effective 65-bit source). Each bit shifted out of the least-significant location is stored in the carry; the previous value of the carry is inserted as the new most-significant bit.
+
+Note that only the low bits of the ''shift'' operand are considered. For '''ROL''', only the low 5 bits are used for the shift amount; for '''DROL''', only the low 6 bits are used.
+
+'''Example:'''
+ void generate_rotate_64bit_value_in_i0_i1(drcuml_block *block)
+ {
+     UML_CARRY(block, IREG(1), IMM(0));
+     UML_RORC(block, IREG(0), IREG(0), IMM(1));
+     UML_RORC(block, IREG(1), IREG(1), IMM(1));
+ }
