@@ -10,12 +10,12 @@
 * <s>Write a new driver for SANDII' games.</s>
 * <s>Write a new driver for GAME-A-TRON gambling games.</s>
 * <s>Find the algorithm to proper decrypt TAB blue PCBs.</s>
+* <s>Switch the Sandii' games color system to RESNET calculations.</s>
+* <s>Demultiplex the lamps matrix and add lamps support for all Sandii' games.</s>
 * Write a new driver for Lucky 74 (Wing) hardware.
 * Write a new driver for Joker's Wild (Sigma) hardware.
 * Re-rewrite the gdrawpkr (ex vp906iii) driver.
 * Rewrite the ltcasino driver.
-* Switch the Sandii' games color system to RESNET calculations.
-* Demultiplex the lamps matrix and add lamps support for all Sandii' games.
 
 
 == Details / Status ==
@@ -157,6 +157,16 @@
 * Done. Decryption tables were replaced with the proper algorithm.
 
 
+'''<s>Switch the Sandii' games color system to RESNET calculations:</s>'''
+
+* Done.
+
+
+'''<s>Demultiplex the lamps matrix and add lamps support for all Sandii' games:</s>'''
+
+* Done.
+
+
 '''Write a new driver for Lucky 74 (Wing) hardware:'''
 
 Starting...
@@ -177,13 +187,3 @@ A new rewrite is needed to add support for systems 903, 904, 905 & 906. These sy
 '''Rewrite the ltcasino driver:'''
 
 Analyze the ltcasino & ltcasin2 program ROMs to fix all wrong aspects of emulation.
-
-
-'''Switch the Sandii' games color system to RESNET calculations:'''
-
-Self-explanatory...
-
-
-'''Demultiplex the lamps matrix and add lamps support for all Sandii' games:'''
-
-Self-explanatory...
