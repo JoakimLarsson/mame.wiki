@@ -18,9 +18,15 @@ Returning to our example of a 320x240 screen, tilemaps typically used 8x8 pixel 
 
 Better still, increasing the color depth meant no change to the size of video memory or the amount of CPU required to update it.  The CPU didn't need to care if each 8x8 tile was 2, 4, 16, or 256 colors.  The video hardware obviously did, but it's the CPU we're most concerned about.  And from the CPU's perspective this technique is a major work saver.
 
+== The features ==
+
 === Scrolling ===
 
 As electronics got better, tilemaps were given more effects.  The first one was scrolling.  A relatively easy change to the video hardware allows the CPU to control where in the tilemap the origin of drawing is, which means the screen can be made to move horizontally or vertically in any direction.  The hardware will automatically loop around if it runs off the end of video memory, creating the illusion of an unbroken image.  By combining this with making the video memory larger (typically twice the size of the screen) you can write in new data just off screen while scrolling so it appears that you have an infinitely long image that doesn't just repeat.
+
+=== Transparency ===
+
+In order to give the programmers maximum flexibility, most tilemap hardware reserves one color (either a palette index or an actual RGB value) which is not drawn - it simply shows whatever was behind it.  This allows you to stack tilemaps to create various fake perspective and other effects.  It's also useful to increase the apparent color depth of an object.  (Note that transparency is unrelated to the effect where you can see one object through another stained-glass style - that's properly called translucency).
 
 === Flipping ===
 
@@ -29,3 +35,7 @@ Another easy thing to do in video hardware is to draw each tile mirrored: horizo
 === Color changes ===
 
 By using a few more of the bits in video RAM as a color control for each tile it became possible to change what color palette a tile was drawn with.  For instance, you could take text drawn in white and show it as grey, blue, red, green, or whatever without having the artist redraw it in all of those colors.  This again allowed memory savings.
+
+=== Rotate and zoom ===
+
+Around 1987 it was possible to pack enough circuitry into a small custom chip that arcade manufacturers started adding rotate and zoom capability (commonly abbreviated as "ROZ", and probably best known to many gamers as "Mode 7", after the display mode on the Super Nintendo that featured it).  Namco was first out with the effect (in games like "Assault"), followed by Konami and then Atari.
