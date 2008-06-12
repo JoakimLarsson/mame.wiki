@@ -38,4 +38,4 @@ By using a few more of the bits in video RAM as a color control for each tile it
 
 === Rotate and zoom ===
 
-Around 1987 it was possible to pack enough circuitry into a small custom chip that arcade manufacturers started adding rotate and zoom capability (commonly abbreviated as "ROZ", and probably best known to many gamers as "Mode 7", after the display mode on the Super Nintendo that featured it).  Namco was first out with the effect (in games like "Assault"), followed by Konami and then Atari.
+Around 1987 it was possible to pack enough circuitry into a small custom chip that arcade manufacturers started adding rotate and zoom capability (commonly abbreviated as "ROZ", and probably best known to many gamers as "Mode 7", after the display mode on the Super Nintendo that featured it).  Namco was first out with the effect (in games like "Assault"), followed by Konami and then Atari.  This was probably most commonly used to provide a perspective ground or road, but it was also usable for many other effects.
