@@ -343,3 +343,195 @@ The rounding mode used by this opcode is implied by the most recent '''SETFMOD''
      UML_FDCMP(block, FREG(0), FREG(0));
      UML_JMPc(block, IF_U, target);
  }
+
+== FMUL ==
+
+'''Usage:''' 
+ FSMUL   ''dest'',''source1'',''source2''
+ FDMUL   ''dest'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_FSMUL(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_FDMUL(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit floating point register or memory location
+* ''source1'' &mdash; a 32/64-bit floating point register or memory location
+* ''source2'' &mdash; a 32/64-bit floating point register or memory location
+
+'''Flags:''' undefined
+
+'''Description:''' The '''FSMUL''' opcode multiplies two 32-bit ''source'' operands and stores the result in ''dest''; the '''FDMUL''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_compute_f0_squared(drcuml_block *block)
+ {
+     UML_FDMUL(block, FREG(0), FREG(0), FREG(0));
+ }
+
+== FDIV ==
+
+'''Usage:''' 
+ FSDIV   ''dest'',''source1'',''source2''
+ FDDIV   ''dest'',''source1'',''source2''
+
+'''Codegen Shorthand:'''
+ UML_FSDIV(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_FDDIV(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit floating point register or memory location
+* ''source1'' &mdash; a 32/64-bit floating point register or memory location
+* ''source2'' &mdash; a 32/64-bit floating point register or memory location
+
+'''Flags:''' undefined
+
+'''Description:''' The '''FSDIV''' opcode divides the 32-bit ''source1'' operand by the 32-bit ''source2'' operand and stores the result in ''dest''; the '''FDDIV''' opcode performs the same operation using 64-bit operands. 
+
+'''Example:'''
+ void generate_divide_f5_by_constant_in_memory(drcuml_block *block, const float *divisor)
+ {
+     UML_FSDIV(block, FREG(5), FREG(5), MEM(divisor));
+ }
+
+== FNEG ==
+
+'''Usage:''' 
+ FSNEG   ''dest'',''source''
+ FDNEG   ''dest'',''source''
+
+'''Codegen Shorthand:'''
+ UML_FSNEG(block, PTYPE(''dest''), PTYPE(''source''));
+ UML_FDNEG(block, PTYPE(''dest''), PTYPE(''source''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit floating point register or memory location
+* ''source'' &mdash; a 32/64-bit floating point register or memory location
+
+'''Flags:''' undefined
+
+'''Description:''' The '''FSNEG''' opcode computes the negative of the 32-bit ''source'' operand and stores the result in ''dest''; the '''FDNEG''' opcode performs the same operation for a 64-bit operand.
+
+'''Example:'''
+ void generate_fnmadd(drcuml_block *block)
+ {
+     /* compute f0 = -(f2 * f3 + f1) */
+     UML_FSMUL(block, FREG(0), FREG(2), FREG(3));
+     UML_FSADD(block, FREG(0), FREG(0), FREG(1));
+     UML_FSNEG(block, FREG(0), FREG(0));
+ }
+
+== FABS ==
+
+'''Usage:''' 
+ FSABS   ''dest'',''source''
+ FDABS   ''dest'',''source''
+
+'''Codegen Shorthand:'''
+ UML_FSABS(block, PTYPE(''dest''), PTYPE(''source''));
+ UML_FDABS(block, PTYPE(''dest''), PTYPE(''source''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit floating point register or memory location
+* ''source'' &mdash; a 32/64-bit floating point register or memory location
+
+'''Flags:''' undefined
+
+'''Description:''' The '''FSABS''' opcode computes the absolute volume of the 32-bit ''source'' operand and stores the result in ''dest''; the '''FDABS''' opcode performs the same operation for a 64-bit operand.
+
+'''Example:'''
+ void generate_compute_absolute_delta_f1_and_f2(drcuml_block *block)
+ {
+     UML_FDSUB(block, FREG(0), FREG(1), FREG(2));
+     UML_FDABS(block, FREG(0), FREG(0));
+ }
+
+== FSQRT ==
+
+'''Usage:''' 
+ FSSQRT  ''dest'',''source''
+ FDSQRT  ''dest'',''source''
+
+'''Codegen Shorthand:'''
+ UML_FSSQRT(block, PTYPE(''dest''), PTYPE(''source''));
+ UML_FDSQRT(block, PTYPE(''dest''), PTYPE(''source''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit floating point register or memory location
+* ''source'' &mdash; a 32/64-bit floating point register or memory location
+
+'''Flags:''' undefined
+
+'''Description:''' The '''FSSQRT''' opcode computes the square root of the 32-bit ''source'' operand and stores the result in ''dest''; the '''FDSQRT''' opcode performs the same operation for a 64-bit operand.
+
+'''Example:'''
+ void generate_compute_hypoteneuse(drcuml_block *block)
+ {
+     /* lengths in f1,f2 */
+     UML_FDMUL(block, FREG(1), FREG(1), FREG(1));
+     UML_FDMUL(block, FREG(2), FREG(2), FREG(2));
+     UML_FDADD(block, FREG(0), FREG(1), FREG(2));
+     UML_FDSQRT(block, FREG(0), FREG(0));
+ }
+
+== FRECIP ==
+
+'''Usage:''' 
+ FSRECIP ''dest'',''source''
+ FDRECIP ''dest'',''source''
+
+'''Codegen Shorthand:'''
+ UML_FSRECIP(block, PTYPE(''dest''), PTYPE(''source''));
+ UML_FDRECIP(block, PTYPE(''dest''), PTYPE(''source''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit floating point register or memory location
+* ''source'' &mdash; a 32/64-bit floating point register or memory location
+
+'''Flags:''' undefined
+
+'''Description:''' The '''FSRECIP''' opcode computes an approximate reciprocal of the 32-bit ''source'' operand and stores the result in ''dest''; the '''FDRECIP''' opcode performs the same operation for a 64-bit operand.
+
+Note that it is currently undefined what the minimum accuracy of this reciprocal approximation must be.
+
+'''Example:'''
+ void generate_compute_fast_corrected_uv(drcuml_block *block)
+ {
+     /* f1=u, f2=v, f0=z */
+     UML_FSRECIP(block, FREG(0), FREG(0));
+     UML_FSMUL(block, FREG(1), FREG(1), FREG(0));
+     UML_FSMUL(block, FREG(2), FREG(2), FREG(0));
+ }
+
+== FRSQRT ==
+
+'''Usage:''' 
+ FSRSQRT ''dest'',''source''
+ FDRSQRT ''dest'',''source''
+
+'''Codegen Shorthand:'''
+ UML_FSRSQRT(block, PTYPE(''dest''), PTYPE(''source''));
+ UML_FDRSQRT(block, PTYPE(''dest''), PTYPE(''source''));
+
+'''Parameters:'''
+* ''dest'' &mdash; a 32/64-bit floating point register or memory location
+* ''source'' &mdash; a 32/64-bit floating point register or memory location
+
+'''Flags:''' undefined
+
+'''Description:''' The '''FSRSQRT''' opcode computes an approximate reciprocal square root of the 32-bit ''source'' operand and stores the result in ''dest''; the '''FDRECIP''' opcode performs the same operation for a 64-bit operand.
+
+Note that it is currently undefined what the minimum accuracy of this reciprocal square root approximation must be.
+
+'''Example:'''
+ void generate_fast_approximate_vector_length(drcuml_block *block)
+ {
+     /* f1=x, f2=y, f3=z */
+     UML_FSMUL(block, FREG(1), FREG(1), FREG(1));
+     UML_FSMUL(block, FREG(2), FREG(2), FREG(2));
+     UML_FSMUL(block, FREG(3), FREG(3), FREG(3));
+     UML_FSADD(block, FREG(0), FREG(1), FREG(2));
+     UML_FSADD(block, FREG(0), FREG(0), FREG(3));
+     UML_FSRSQRT(block, FREG(1), FREG(0));
+     UML_FSMUL(block, FREG(0), FREG(0), FREG(1));
+ }
