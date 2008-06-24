@@ -55,7 +55,7 @@ And finally, just for kicks, there is a "cocktail" layout that displays two copi
      &lt;/view&gt;
  &lt;/mamelayout&gt;</code>
 
-You'll notice a couple of interesting things here. The first is that you can repeat the same screen multiple times in a view. For fun, you could even creat a "quad" view that displays the screen 4 times rotated in all four directions. The second is that you can specify an orientation for screens and actually for any item. This allows rotation and flipping of items, and even works with vector games or other special cases. Finally, you see how the coordinate system really is arbitrary. Here we're using 1.333 as the width of each screen and 1.0 as the height. This is the essentially the same as 4:3.
+You'll notice a couple of interesting things here. The first is that you can repeat the same screen multiple times in a view. For fun, you could even create a "quad" view that displays the screen 4 times rotated in all four directions. The second is that you can specify an orientation for screens and actually for any item. This allows rotation and flipping of items, and even works with vector games or other special cases. Finally, you see how the coordinate system really is arbitrary. Here we're using 1.333 as the width of each screen and 1.0 as the height. This is the essentially the same as 4:3.
 
 For completeness sake, here are all the attributes you can specify for items:
 
