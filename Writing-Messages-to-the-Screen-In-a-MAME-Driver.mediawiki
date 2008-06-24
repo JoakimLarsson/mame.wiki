@@ -1,0 +1,1 @@
+#REDIRECT [[Writing Messages to the Screen in a MAME Driver]]
