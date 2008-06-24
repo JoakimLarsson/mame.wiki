@@ -37,4 +37,4 @@ The following is a list of documents describing the internal workings (core) of 
 == Tips & Tricks ==
 * [[Executing Code Out of a Memory Region With a Read Handler]]
 * [http://aarongiles.com/?p=195 Checklist for Cleaning Up Drivers]
-* [http://aarongiles.com/?p=180 Writing Messages to the Screen In a MAME Driver]
+* [[Writing Messages to the Screen In a MAME Driver]]
