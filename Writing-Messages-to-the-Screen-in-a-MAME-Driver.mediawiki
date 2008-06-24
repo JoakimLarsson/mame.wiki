@@ -2,10 +2,9 @@ One of the side-effects of the new video system is that drivers aren't allowed t
 
 Ideally, the state of these indicators should be made visible via the rendering system. This is great, except that in the absence of an external artwork file, there would be no visible indication at all. This is one of the reasons why it's good to have built-in layouts in the MAME code -- even if they are crude approximations of the original artwork, they at least can reflect important functional information. The problem is, built-in layouts can't really reference image files. All they can do is draw rectangles and disks, which is sufficient for basic overlays on top of old black & white games, but isn't really enough to provide textual information.
 
-In order to solve this problem, I've added a couple of new primitives to the layouts. In addition to rect and disk primitives, there are two new primitives: text and led7seg.
+In order to solve this problem, a couple of new primitives have been added to the layouts. In addition to rect and disk primitives, the two new primitives are: text and led7seg.
 
-The text primitive lets you add text anywhere within the artwork area.
-You can specify color and bounds just like the other primitives. The text is drawn using the built-in fixed-width MAME font (even if you have a different UI font), and is centered within the bounds. If there is too much text to fit in the area provided, the font will be squashed horizontally to fit. Here's an example that positions the text "GAME OVER" in red centered within the given rectangle:
+The text primitive lets you add text anywhere within the artwork area. You can specify color and bounds just like the other primitives. The text is drawn using the built-in fixed-width MAME font (even if you have a different UI font), and is centered within the bounds. If there is too much text to fit in the area provided, the font will be squashed horizontally to fit. Here's an example that positions the text "GAME OVER" in red centered within the given rectangle:
 
  <code>&lt;text string="GAME OVER"&gt;
      &lt;bounds x="0" y="0" height="10" width="200" /&gt;
@@ -31,4 +30,4 @@ The pattern attribute specifies which of the segments is visible. A 1 means "on"
 <li>Decimal point</li>
 </ol>
 
-Using these two new primitives, I've created built-in layouts for the Atari sports games (<b>Football</b> and <b>Baseball</b>), the Sega Z80 scaling games (<b>Turbo</b>, <b>Subroc 3D</b>, <b>Buck Rogers</b>), Taito's <b>Super Speed Race</b>, and the Exidy Max-a-Flex system that display all the essential lamps and score/timing information. Of course, you can continue to use the externally-provided artwork for a better visual appearance, but now it's possible to provide vital lamps and LEDs via the new built-in layouts without affecting the core game screen or abusing the UI system.
+Using these two new primitives, built-in layouts have been created for the Atari sports games (<b>Football</b> and <b>Baseball</b>), the Sega Z80 scaling games (<b>Turbo</b>, <b>Subroc 3D</b>, <b>Buck Rogers</b>), Taito's <b>Super Speed Race</b>, and the Exidy Max-a-Flex system that display all the essential lamps and score/timing information. Of course, you can continue to use the externally-provided artwork for a better visual appearance, but now it's possible to provide vital lamps and LEDs via the new built-in layouts without affecting the core game screen or abusing the UI system.
