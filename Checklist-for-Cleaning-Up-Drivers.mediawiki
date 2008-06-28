@@ -1,47 +1,48 @@
 Over the past year(s), Aaron has done some driver "cleanup" work. This generally involves picking apart a driver, revisiting all the assumptions using whatever information is available, and updating it to take advantage of newer features in MAME that have been introduced since it was first written. To do this work, Aaron keeps a checklist of things to do, just to make sure all bases are covered. This list is constantly updated, but since it is a good set of guidelines for updating a driver, or writing a new one from scratch, it is provided here.
 
-<b>Timing/interrupts:</b>
-<ul><li>all crystals on the PCB documented via #defines</li>
-<li>all CPU and sound clocks derived from #defined crystal values</li>
-<li>re-verify interrupt generation timing and sources</li> <li>implement interrupt acknowledges (many older drivers didn't bother)</li>
-<li>add accurate watchdog durations</li> </ul>
+'''Timing/interrupts:'''
+* all crystals on the PCB documented via #defines
+* all CPU and sound clocks derived from #defined crystal values
+* re-verify interrupt generation timing and sources
+* implement interrupt acknowledges (many older drivers didn't bother)
+*add accurate watchdog durations
 
-<b>Memory:</b>
-<ul><li>unified read/write memory maps (they used to be separate)</li>
-<li>map the entire address space fully, if possible from schematics</li>
-<li>use AM_SHARE where appropriate (better than sharedram read/write handlers)</li> <li>convert memory banking to the new system (memory_configure_bank)</li> </ul>
+'''Memory:'''
+* unified read/write memory maps (they used to be separate)
+* map the entire address space fully, if possible from schematics
+* use AM_SHARE where appropriate (better than sharedram read/write handlers)
+* convert memory banking to the new system (memory_configure_bank)
 
-<b>Graphics:</b>
-<ul><li>gfx layouts should use RGN_FRAC wherever possible instead of hard-coded values</li>
-<li>gfx layouts that are common should be shared (vidhrdw/generic.c)</li>
-<li>accurate hblank/vblank/visible areas, derived from schematics if possible</li>
-<li>convert from old macros to new screen macros for display info</li>
-<li>use new more accurate screen timing routines for H/V positions</li>
-<li>convert to tilemaps, if applicable</li>
-<li>change to use resistors for palette generation</li>
-<li>add limits on sprite drawing (e.g., how many per scanline), if known</li> </ul>
+'''Graphics:'''
+* gfx layouts should use RGN_FRAC wherever possible instead of hard-coded values
+* gfx layouts that are common should be shared (vidhrdw/generic.c)
+* accurate hblank/vblank/visible areas, derived from schematics if possible
+* convert from old macros to new screen macros for display info
+* use new more accurate screen timing routines for H/V positions
+* convert to tilemaps, if applicable
+* change to use resistors for palette generation
+* add limits on sprite drawing (e.g., how many per scanline), if known
 
-<b>Inputs:</b>
-<ul><li>tag all input ports</li>
-<li>change all port references in code to use tags</li>
-<li>convert non-DIP configurations to configs</li>
-<li>use PORT_CUSTOM where appropriate instead of memory overrides</li>
-<li>connect coin counters (often missing)</li>
-<li>connect PCB outputs via the new output system</li>
-<li>add DIPLOCATIONS</li>
-<li>verify DIPs and inputs</li> </ul>
+'''Inputs:'''
+* tag all input ports
+* change all port references in code to use tags
+* convert non-DIP configurations to configs
+* use PORT_CUSTOM where appropriate instead of memory overrides
+* connect coin counters (often missing)
+* connect PCB outputs via the new output system
+* add DIPLOCATIONS
+* verify DIPs and inputs
 
-<b>ROMs:</b>
-<ul><li>memory regions reduced to minimum size (they don't have to cover the whole address space)</li>
-<li>make sure ROM names are good and accurate to what we know</li>
-<li>check for any unemulated clones</li> </ul>
+'''ROMs:'''
+* memory regions reduced to minimum size (they don't have to cover the whole address space)
+* make sure ROM names are good and accurate to what we know
+* check for any unemulated clones
 
-<b>General:</b>
-<ul><li>update source files to be in order: header, includes, constants, typedefs, macros, globals, inlines, code</li>
-<li>update driver file to be in the same order, followed by: address maps, input ports, graphics definitions, sound configs, machine driver, ROMs, driver init code, drivers</li>
-<li>add save state support</li>
-<li>move all globals to hang off of driver_data</li>
-<li>de-obfuscate the code where it is confusing</li> </ul>
-
+'''General:'''
+* update source files to be in order: header, includes, constants, typedefs, macros, globals, inlines, code
+* update driver file to be in the same order, followed by: address maps, input ports, graphics definitions, sound configs, machine driver, ROMs, driver init code, drivers
+* add save state support
+* move all globals to hang off of driver_data
+* de-obfuscate the code where it is confusing
 
 Some recent driver updates that are pretty up to date include: <code>ccastles.c, cloud9.c, missile.c, turbo.c, zaxxon.c.</code>
