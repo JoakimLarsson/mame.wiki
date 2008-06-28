@@ -28,7 +28,7 @@ The data name is a string that represents the name of the specific piece of data
 Keep in mind that the combination of these three pieces of data must be 100% unique within the system. Any attempt to re-register an identical set of data will abort out of MAME with an error.
 
 So, how do you register this data? Well, you use one of the many different registration functions available in state.h:
- <source lang=c>void state_save_register_UINT8
+ <code>void state_save_register_UINT8
  void state_save_register_INT8
  void state_save_register_UINT16
  void state_save_register_INT16
@@ -37,7 +37,7 @@ So, how do you register this data? Well, you use one of the many different regis
  void state_save_register_UINT64
  void state_save_register_INT64
  void state_save_register_double
- void state_save_register_float</source>
+ void state_save_register_float</code>
 Each of these functions takes a module name, an instance number, a data name, a pointer to the variable to be saved, and a count. The first three parameters I've already explained above. The pointer is just that: the address of where the data currently lives in memory. And the count is there so that you can register a whole array of data in a single call.
 
 Let's look at an example. In this example, we have several global variables that need to be saved, one of which is an array, and one of which is dynamically allocated. For this example, we register in the MACHINE_INIT callback:
@@ -57,7 +57,7 @@ Let's look at an example. In this example, we have several global variables that
      
      state_save_register_UINT32("example1", 0, "allocated_data", allocated_data, 1000);
  }</code>
-A few observations here. First, you'll notice that I tend to set the data name equal to the name of the variable I'm saving. Since these are just global variables, they don't need special instance numbers (those are mainly useful if you have a peripheral device that could have multiple instances). I arbitrarily picked "example1" as my module name, though any name would have sufficed.
+A few observations here. First, you'll notice that we've set the data name equal to the name of the variable we're saving. Since these are just global variables, they don't need special instance numbers (those are mainly useful if you have a peripheral device that could have multiple instances). "example1" was arbitrarily picked as the module name, though any name would have sufficed.
 
 The first two items are single variables, so we pass the address of the variable and a count of 1. The third item is an array, so we pass the address of the array and a count equal to the number of items in the array. The last item is similar, except that the data is allocated dynamically before passing the pointer and length into the registration function.
 
@@ -78,8 +78,8 @@ You'll notice that writing that is kind of tedious, and there are some obvious p
      
      state_save_register_global_pointer(allocated_data, 1000);
  }</code>
-Ah, much simpler! All "global" items are registered with the "globals" module name and instance number 0. The <strong>state_save_register_global</strong> macro registers a single variable, while <strong>state_save_register_global_array</strong> registers an array, and <strong>state_save_register_global_pointer</strong> registers a dynamically allocated array.
+Ah, much simpler! All "global" items are registered with the "globals" module name and instance number 0. The '''state_save_register_global''' macro registers a single variable, while '''state_save_register_global_array''' registers an array, and '''state_save_register_global_pointer''' registers a dynamically allocated array.
 
 This is the part where it is crucial to have a good, basic understanding of C. You need to understand how pointers, arrays, and variables work in C, and how they differ. You also need to understand the answers to questions like: Why don't you need to save the pointers themselves? If you can't answer that last one, you'll probably be a bit out of your depth trying to add save state support to drivers in MAME.
 
-The final thing I will mention about registering data for save states is that there is only a small window of timeâ€”starting from early in initialization until just after the driver's MACHINE_INIT callback is calledâ€”during which registrations are allowed. This means that at init time, you need to register everything you might want to save up front. The reason for this will become clearer in a future article which explains how restore works.
+The final thing to mention about registering data for save states is that there is only a small window of time in which registrations are allowed, starting from early in initialization until just after the driver's MACHINE_INIT callback is called. This means that at init time, you need to register everything you might want to save up front. The reason for this will become clearer in a future article which explains how restore works.
