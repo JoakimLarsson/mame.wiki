@@ -25,7 +25,7 @@ The following is a list of documents describing the internal workings (core) of 
 
 == CPU Emulation ==
 * [[Virtual TLB]]
-* [http://aarongiles.com/?p=137 CPU Scheduling in MAME]
+* [[CPU Scheduling in MAME]]
 
 == Universal Dynamic Recompiler ==
 * [[Core Concepts]]
