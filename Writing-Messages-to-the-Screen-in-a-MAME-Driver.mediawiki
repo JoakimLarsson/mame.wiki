@@ -19,15 +19,13 @@ The led7seg primitive lets you position a standard 7-segment LED somewhere in th
 
 The pattern attribute specifies which of the segments is visible. A 1 means "on", and a 0 means "off". They are specified in the following order:
 
-<ol>
-<li>Top horizontal segment</li>
-<li>Upper left vertical segment</li>
-<li>Upper right vertical segment</li>
-<li>Middle horizontal segment</li>
-<li>Lower left vertical segment</li>
-<li>Lower right vertical segment</li>
-<li>Bottom horizontal segment</li>
-<li>Decimal point</li>
-</ol>
+# Top horizontal segment
+# Upper left vertical segment
+# Upper right vertical segment
+# Middle horizontal segment
+# Lower left vertical segment
+# Lower right vertical segment
+# Bottom horizontal segment
+# Decimal point
 
-Using these two new primitives, built-in layouts have been created for the Atari sports games (<b>Football</b> and <b>Baseball</b>), the Sega Z80 scaling games (<b>Turbo</b>, <b>Subroc 3D</b>, <b>Buck Rogers</b>), Taito's <b>Super Speed Race</b>, and the Exidy Max-a-Flex system that display all the essential lamps and score/timing information. Of course, you can continue to use the externally-provided artwork for a better visual appearance, but now it's possible to provide vital lamps and LEDs via the new built-in layouts without affecting the core game screen or abusing the UI system.
+Using these two new primitives, built-in layouts have been created for the Atari sports games ('''Football''' and '''Baseball'''), the Sega Z80 scaling games ('''Turbo''', '''Subroc 3D''', '''Buck Rogers), Taito's '''Super Speed Race''', and the Exidy Max-a-Flex system that display all the essential lamps and score/timing information. Of course, you can continue to use the externally-provided artwork for a better visual appearance, but now it's possible to provide vital lamps and LEDs via the new built-in layouts without affecting the core game screen or abusing the UI system.
