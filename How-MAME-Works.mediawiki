@@ -17,7 +17,7 @@ The following is a list of documents describing the internal workings (core) of 
 
 == Core Internals ==
 * [http://aarongiles.com/?p=74 Filters and streams in the MAME Sound System]
-* [http://aarongiles.com/?p=149 Save State Fundamentals]
+* [[Save State Fundamentals]]
 * [[Using the GFX/TileMap viewer (F4)]]
 * [[How To Use the 'New' Renderer]]
 * [[Layouts and Rendering for MAME Artwork System]]
