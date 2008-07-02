@@ -1,0 +1,29 @@
+== Release Date ==
+MAME 0.125u8 was released on 26 June 2008.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Brian Troha]]
+* [[couriersud]]
+* [[R. Belmont]]
+* [[XingXing]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Aaron Giles]] updated config.txt to describe debugger. Turned off debugger flag by default.
+
+* [[R. Belmont]] fixed input port read during init on most (Super) System 22 games.
+
+* [[Brian Troha]] fixed dip switches and added dip locations.
+
+
+== Game Support ==
+'''New clones added'''
+* [http://www.mameworld.net/maws/romset/mjelctrb Mahjong Electron Base (parts 2 & 4, Japan, BOOTLEG)]
+
+[[Category:Releases 2008]]
