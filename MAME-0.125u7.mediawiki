@@ -48,7 +48,7 @@ The known contributions for this version are, in the order specified in the what
 ** updated mario and dkong3 accordingly
 
 * [[couriersud]] implemented 8257 dma controller as proper device
-** rewrote 8257dma.* [[ch]]
+** rewrote 8257dma.[ch]
 ** updated dkong.c accordingly
 
 * [[couriersud]] changed dkong.c: Merge driver init code for drakton and strtheat
@@ -182,7 +182,6 @@ The known contributions for this version are, in the order specified in the what
 * [[Atari Ace]] fixed make MSVC_BUILD=1 -j2 and corrected an oversight in the cross-build support.
 
 * [[Oliver Stoeneberg]] cleaned up most of the Machine stuff in src/emu/machine. There is a bit left to clean up, but it's mostly stuck at some interfaces now.
-
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
