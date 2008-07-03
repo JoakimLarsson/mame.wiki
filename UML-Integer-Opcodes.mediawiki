@@ -268,7 +268,7 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 * S &mdash; undefined
 * U &mdash; undefined
 
-'''Description:''' The '''CARRY''' opcode is used to seed the live carry flag prior to performing an '''ADDC''' or '''SUBC''' operation. The value of the carry flag is set based on the value of the specified ''bitnum'' of the ''source'' operand; all other flags are undefined. For the 32-bit form, only the low 5 bits of ''bitnum'' are considered; for the 64-bit form, only the low 6 bits of ''bitnum'' are considered.  NOTE: the instruction immediately after a CARRY instruction must use the carry flag.
+'''Description:''' The '''CARRY''' opcode is used to seed the live carry flag prior to performing an '''ADDC''' or '''SUBC''' operation. The value of the carry flag is set based on the value of the specified ''bitnum'' of the ''source'' operand; all other flags are undefined. For the 32-bit form, only the low 5 bits of ''bitnum'' are considered; for the 64-bit form, only the low 6 bits of ''bitnum'' are considered.  NOTE: the opcode immediately after a CARRY opcode must use the carry flag.
 
 '''Example:'''
  #define CARRYBIT 10
