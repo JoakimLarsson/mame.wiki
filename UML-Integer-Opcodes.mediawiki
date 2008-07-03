@@ -1096,7 +1096,7 @@ Note that only the low bits of the ''shift'' operand are considered. For '''ROL'
      UML_DROLC(block, IREG(0), IREG(0), IMM(1));
  }
 
-== ROLR ==
+== RORC ==
 
 '''Usage:''' 
  RORC    ''dest'',''source'',''shift''
