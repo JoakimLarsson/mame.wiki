@@ -523,15 +523,15 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
      UML_SUB(block, MEM(cycles), MEM(cycles), MVAR(10));
  }
 
-== SUBC ==
+== SUBB ==
 
 '''Usage:''' 
- SUBC    ''dest'',''source1'',''source2''
- DSUBC   ''dest'',''source1'',''source2''
+ SUBB    ''dest'',''source1'',''source2''
+ DSUBB   ''dest'',''source1'',''source2''
 
 '''Codegen Shorthand:'''
- UML_SUBC(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
- UML_DSUBC(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_SUBB(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
+ UML_DSUBB(block, PTYPE(''dest''), PTYPE(''source1''), PTYPE(''source2''));
 
 '''Parameters:'''
 * ''dest'' &mdash; a 32/64-bit integer register or memory location
@@ -545,13 +545,13 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 * S &mdash; set if the high bit of the resulting value is set
 * U &mdash; undefined
 
-'''Description:''' The '''SUBC''' opcode subtracts the 32-bit ''source2'' operand and the carry flag (0 or 1) from the ''source1'' operand and stores the result in ''dest''; the '''DSUBC''' opcode performs the same operation using 64-bit operands. 
+'''Description:''' The '''SUBB''' opcode subtracts the 32-bit ''source2'' operand and the carry flag (0 or 1) from the ''source1'' operand and stores the result in ''dest''; the '''DSUBB''' opcode performs the same operation using 64-bit operands. 
 
 '''Example:'''
- void generate_sub_with_carry(drcuml_block *block)
+ void generate_sub_with_borrow(drcuml_block *block)
  {
      UML_CARRY(block, MEM(flags), IMM(0));
-     UML_SUBC(block, IREG(0), IREG(1), IREG(2));
+     UML_SUBB(block, IREG(0), IREG(1), IREG(2));
  }
 
 == CMP ==
