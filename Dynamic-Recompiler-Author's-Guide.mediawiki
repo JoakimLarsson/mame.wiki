@@ -157,6 +157,40 @@ Finally, we mark cache dirty, which will force it to be flushed on the next (fir
 
 == Front-end Analysis ==
 
+Once it has been determined that there is no translation present for a given PC, the dynamic recompiler is responsible for examining the emulated code and generating the equivalent UML output. The tricky part, believe it or not, is the "examining the emulated code" bit. For maximal efficiency, the recompiler is going to want to translate more than just one instruction at a time; however, it doesn't want to waste a bunch of time translating instructions that aren't going to be executed.
+
+Because this is a common challenge for any recompiler, the universal DRC provides a generic front-end to make it easier. Before proceeding, it is important to understand a few basic terms:
+
+* A code '''window''' is a predefined PC-relative lower and upper bound within which the analysis will take place. An example window from the MIPS3 case has a minimum of -128 and a maximum of 512. This means that as soon as any path through the code goes more than 128 bytes before the starting PC, or more than 512 bytes beyond the starting PC, it effectively stops the analysis.
+* A code '''block''' is the collection of instructions that result from walking through the code from the starting PC until all known paths terminate (either explicitly or by branching outside of the window)
+* A code '''sequence''' is a subset of a code block where all instructions from beginning to end are guaranteed to execute sequentially, with no branches into the middle
+* An opcode '''descriptor''' is a small structure that provides information about a single emulated instruction
+
+To illustrate these concepts, here's some made-up MIPS assembly:
+
+ BFBFFFFC: ...
+ BFC00000: ori  r2,0,$1000   ; block seq1
+ BFC00004: ori  r3,0,$8000   ; block seq1
+ BFC00008: sw   0,0(r2)      ; block      seq2
+ BFC0000C: addi r3,r3,-1     ; block      seq2
+ BFC00010: bgez r3,BFC00008  ; block      seq2
+ BFC00014: addi r2,r2,4      ; block      seq2 seq3
+ BFC00018: jr   r31          ; block           seq3
+ BFC0001C: nop               ; block
+ BFC00020: ...
+
+Now let's say our code cache is empty and we begin executing. Immediately, we find out that PC=BFC00000 is not present in the cache, so we exit and perform a recompilation. As a first step, we call the front-end, which we initialized previously to describe our window size and a pointer to our architecture-specific opcode analyzer.
+
+At this point, the front-end's job is to walk through the code to identify the largest block that fits within the window, and to identify sequences within the block. To do this, it starts with the first opcode and calls the architecture-specific analyzer with an empty descriptor. The analyzer's job is to set various flags in the descriptor to describe the instruction. Upon return, the front-end has enough information to know how to proceed in its analysis. It continues doing this until it has exhausted all code paths.
+
+Let's have a look at the opcode descriptor:
+
+ <insert structure here>
+
+<Describe fields>
+
+<Walk through example above>
+
 == Static Subroutines ==
 
 == Common Generation Functions ==
