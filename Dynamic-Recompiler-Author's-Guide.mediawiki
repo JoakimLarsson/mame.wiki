@@ -134,13 +134,11 @@ Now that the UML is created, we can improve the output of our disassembly by pro
      feconfig.max_sequence = 1;
  mips3->impstate->drcfe = drcfe_init(&feconfig, mips3);
 
-Initialize front-end.
+The next step is to initialize the front-end. In brief, the front-end (which is described in more detail in the next section) is responsible for walking through the code, determining register dependencies and code flow, and for breaking the code up into blocks to be recompiled. The drcfe_config structure describes the parameters for the code walk and provides a callback function pointer to the architecture-specific opcode analyzer function.
 
- /* allocate memory for cache-local state and initialize it */
+ /* copy tables to the implementation-specific state */
  memcpy(mips3->impstate->fpmode, fpmode_source, sizeof(fpmode_source));
-
-Copy tables.
-
+ 
  /* compute the register parameters */
  for (regnum = 0; regnum < 34; regnum++)
  {
@@ -150,33 +148,12 @@ Copy tables.
      mips3->impstate->regmaplo[regnum].value = (regnum == 0) ? 0 : (FPTR)LOPTR(&mips3->r[regnum]);
  }
  
- /* if we have registers to spare, assign r2, r3, r4 to leftovers */
- if (!DISABLE_FAST_REGISTERS)
- {
-     drcuml_get_backend_info(mips3->impstate->drcuml, &beinfo);
-     if (beinfo.direct_iregs > 4)
-     {
-         mips3->impstate->regmap[2].type = mips3->impstate->regmaplo[2].type = DRCUML_PTYPE_INT_REGISTER;
-         mips3->impstate->regmap[2].value = mips3->impstate->regmaplo[2].value = DRCUML_REG_I4;
-     }
-     if (beinfo.direct_iregs > 5)
-     {
-         mips3->impstate->regmap[3].type = mips3->impstate->regmaplo[3].type = DRCUML_PTYPE_INT_REGISTER;
-         mips3->impstate->regmap[3].value = mips3->impstate->regmaplo[3].value = DRCUML_REG_I5;
-     }
-     if (beinfo.direct_iregs > 6)
-     {
-         mips3->impstate->regmap[4].type = mips3->impstate->regmaplo[4].type = DRCUML_PTYPE_INT_REGISTER;
-         mips3->impstate->regmap[4].value = mips3->impstate->regmaplo[4].value = DRCUML_REG_I6;
-     }
- }
-
-Configure registers.
+Now we're in the home stretch. If there is any required static initialization of the implementation-specific state, it can be done now. In this case, we have a table that we copy so that it is always accessible from the near cache. And then we build up a table of pointers to each of the registers, which we will use during code generation to quickly determine the parameter type and value given a MIPS register number. Note that because MIPS register 0 is always hard-coded to 0, we specify the type to be DRCUML_PTYPE_IMMEDIATE instead of DRCUML_PTYPE_MEMORY. This is one of the reasons why we store both a type and value for each parameter.
 
  /* mark the cache dirty so it is updated on next execute */
  mips3->impstate->cache_dirty = TRUE;
 
-Mark cache dirty.
+Finally, we mark cache dirty, which will force it to be flushed on the next (first) call to the CPU's execute function.
 
 == Front-end Analysis ==
 
