@@ -4,7 +4,7 @@ If you own a copy of Visual Studio .NET 2003 or Visual Studio 2005, you can conf
 
 Here's how to make it work:
 
-# You must already have an environment that can build MAME using the MinGW tools. Although you won't be using gcc to compile, you will be using several of the other tools included in the standard MAME [[http://mamedev.org/tools/ MinGW Development Environment]]
+# You must already have an environment that can build MAME using the MinGW tools. Although you won't be using gcc to compile, you will be using several of the other tools included in the standard MAME [http://mamedev.org/tools/ MinGW Development Environment]
 # From the command prompt, you need to run the batch file that was installed with Visual Studio which configures the executable, include, and library paths.
 #* For Visual Studio .NET 2003, the command is: (can't remember)
 #* For Visual Studio 2005, the command is: <code>"\Program Files\Microsoft Visual Studio 8\VC\vcvarsall.bat" x86</code>
