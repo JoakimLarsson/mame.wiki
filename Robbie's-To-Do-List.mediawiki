@@ -13,8 +13,8 @@
 * <s>Switch the Sandii' games color system to RESNET calculations.</s>
 * <s>Demultiplex the lamps matrix and add lamps support for all Sandii' games.</s>
 * <s>Write a new driver for Lucky 74 (Wing) hardware.</s>
+* <s>Re-rewrite the gdrawpkr (ex vp906iii) driver.</s>
 * Write a new driver for Joker's Wild (Sigma) hardware.
-* Re-rewrite the gdrawpkr (ex vp906iii) driver.
 * Rewrite the ltcasino driver.
 
 
@@ -199,16 +199,52 @@
 ** Switched the color system to RESNET.
 
 
-'''Write a new driver for Joker's Wild (Sigma) hardware:'''
-
-Starting...
-
-
-'''Re-rewrite the gdrawpkr (ex vp906iii) driver:'''
+'''<s>Re-rewrite the gdrawpkr (ex vp906iii) driver:</s>'''
 
 A new rewrite is needed to add support for systems 903, 904, 905 & 906. These systems hold dozens of unknown/undumped games. Also the driver need a lot of changes.
 
-(in progress...)
+* Done.
+** Renamed the driver to calomega.c.
+** Extended the driver to support all the other Cal Omega systems.
+** Switched to XTAL def.
+** Fixed CPU & sound clocks based on official diagrams.
+** Replaced the AY-8910 with AY-8912 to match the real hardware.
+** Unified some memory maps.
+** Splitted machine in sys903 and sys905.
+** Fixed memory map offsets for sys905.
+** Added support to almost 40 new games + 2 diagnostics sets.
+** Added a list of official/unofficial games, and their states.
+** Fixed a bug introduced when extended the color PROM region to eliminate colortable lenght.
+** Other changes/fixes.
+** Cleaned up the driver following the MAME Coding Conventions.
+** Improved the input system for some games.
+** Fixed some wrong color codes.
+** Lots of improvements on the input system.
+** Adjusted the CPU adressing to 14 bits for systems 903/904.
+** Adjusted the CPU adressing to 15 bits for system 905.
+** Rewrote all the ROM loads based on these changes.
+** Defined CPU, UART and sound clocks.
+** Splitted the sound interface to cover different systems.
+** Splitted the PIAs interfaces to cover different systems.
+** Added sound to system 905 games.
+** Added MACHINE_START and MACHINE_RESET to initialize the devices properly.
+** Documented the systems 903/904 UART connections.
+** Traced and added PIAs connection diagrams for systems 903/904/905.
+** Hooked the missing DIP Switches bank to the AY8912 for system 903.
+** Added preliminary serial/UART support to systems 903/904.
+** Hooked the missing DIP Switches bank to the ACIA 6850 for systems 903/904. It allow to choose the proper transfer rate for UART.
+** Fixed graphics ROM loads for different Hotline versions.
+** Unified MACHINE_RESET for systems 903/904/905.
+** Created a new handler to manage the first 4 bits of system 905's PIA1 portB as input mux selector. (905 is still not working)
+** Renamed all roms of each set according to the systems schematics and official list.
+** Cleaned-up the sets.
+** Cleaned-up the driver.
+** Updated technical notes.
+
+
+'''Write a new driver for Joker's Wild (Sigma) hardware:'''
+
+Starting...
 
 
 '''Rewrite the ltcasino driver:'''
