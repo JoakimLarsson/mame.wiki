@@ -7,6 +7,7 @@ The following is a list of documents describing the internal workings (core) of 
 * [[MAME Coding Conventions]]
 
 == For Driver Writers ==
+* [[Game Drivers]]
 * [[Resource Management in MAME]]
 * [[DIP Switches in MAME]]
 * [[MAME Interrupt Function Review]]
