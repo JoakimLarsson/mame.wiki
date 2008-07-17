@@ -12,7 +12,7 @@ The following is a list of documents describing the internal workings (core) of 
 * [[DIP Switches in MAME]]
 * [[MAME Interrupt Function Review]]
 * [[Using MAME's tilemap system]]
-* [http://aarongiles.com/?p=159 Programmable Logic Devices in MAME]
+* [[Programmable Logic Devices in MAME]]
 * [[CPUs and Address Spaces]]
 * [[Address Maps]]
 
