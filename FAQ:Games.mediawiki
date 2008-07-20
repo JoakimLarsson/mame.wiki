@@ -162,5 +162,5 @@ All games need to initialize the NVRAM on the first boot. Just press RESET (F3) 
 
 This applies to the following games:
 
- - Card Games?.
- - Slots Game?.
+ - Poker 4-1.
+ - Pull Tabs.
