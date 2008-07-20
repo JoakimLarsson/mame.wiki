@@ -137,10 +137,10 @@ This applies to the following games:
  - Royal Vegas Joker Card.
  - Jolly Joker.
 
-==I'm trying to run Big Deal. I did the steps to init NVRAM, but I got the game freezed.==
+==I'm trying to run Big Deal. I did the steps to init NVRAM, and the game freezes.==
 
 Wait... Wait... Wait...
-The game need more than 40 seconds to start.
+The game need about 45 seconds to start.
 
 ==I can't start Snooker 10, Apple 10 and Ten Balls. Are they working?.==
 Same as Funworld games. All Sandii' games need to initialize the NVRAM on the first boot.
