@@ -1,15 +1,17 @@
 == Doing ==
+*Cube Quest
 *TX-1
+*Maygay M2
 
 
 == To Do ==
 *Microprose 3D Hardware
 *Turbo Sub
 *Various systems from [[SWP Hardware]]
-*Cube Quest (maybe)
 
 
 == Done ==
 *Give us a Break/Ten-Up (some issues remaining)
 *Lock-On
 *Buggy Boy Junior
+*Maygay MV1 (pending submission)
