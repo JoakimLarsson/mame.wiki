@@ -1,17 +1,22 @@
+(Not ordered by priority!)
+
 == Doing ==
-*Cube Quest
 *TX-1
-*Maygay M2
+*Maygay M2 Hardware
 
 
 == To Do ==
+*Buggy Boy (cockpit)
+*Freedom Fighter (perhaps)
 *Microprose 3D Hardware
 *Turbo Sub
-*Various systems from [[SWP Hardware]]
 
 
 == Done ==
-*Give us a Break/Ten-Up (some issues remaining)
+*Cube Quest
+*Maygay MV1
+*Give us a Break and Ten-Up (unplayable; won't coin up)
 *Lock-On
-*Buggy Boy Junior
-*Maygay MV1 (pending submission)
+*Buggy Boy Jr.
+*JPM Impact Hardware
+*BFM Cobra Hardware
