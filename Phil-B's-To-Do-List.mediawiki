@@ -14,7 +14,7 @@
 
 == Done ==
 *Cube Quest
-*Maygay MV1
+*Maygay MV1 Hardware
 *Give us a Break and Ten-Up (unplayable; won't coin up)
 *Lock-On
 *Buggy Boy Jr.
