@@ -2,6 +2,7 @@ Nothing listed here is a guarantee or promise of action.  I have many more inter
 
 ==Near-term==
 * Fix controls in ''Prop Cycle'' now that it runs 100% on my system
+* Get C75 BIOS hooked up in all games (starting to work now)
 * Help Andrew with ''Polygonet Commanders'' where possible (I AM NOT A DSP56K COWBOY)
 * Continue to work with the SpriteMind guys on YM2612 improvements
 * <s>Final polish on the SH-2 DRC</s>
