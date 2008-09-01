@@ -11,6 +11,7 @@ Nothing listed here is a guarantee or promise of action.  I have many more inter
 * SH-4 DRC
 
 ==Later==
+* Intel Xscale PXA255 CPU and peripherals so 39in1 boots now that Andreas has decrypted it
 * SCSP/AICA DSP recompiler
 * 65816 family reunion
 ** Merge 65816/M37710 so identical opcodes are used identically
