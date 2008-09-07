@@ -45,6 +45,8 @@ The [http://mamedev.org/release.html official build of MAME] is targeted for Win
 
 Other popular up-to-date MAME ports include:
 
+* [http://mameui.classicgaming.gamespy.com/ MAMEui] is a Windows based version of MAME that includes a graphical user interface, maintained by Kirmse, Mike Haaland, René Single, and John L. Hardy IV.
+
 * [http://rbelmont.mameworld.info/?page_id=163 SDLMAME] is an SDL-targeted port of MAME maintained by R. Belmont. SDL is a platform-independent library, and so SDLMAME can be configured to run on Linux, Windows, MacOS X, and many other platforms.
 
 * [https://sourceforge.net/projects/mameosx/ MAME OS X] is a native MacOS X port of MAME maintained by Dave Dribin.
