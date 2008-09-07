@@ -23,6 +23,9 @@ Try the Following:
 
 * Some games in MAME have options for disabling some sound, or reducing the volume.  Try pressing Tab and choose "Dip Switches" or press F2 for service mode and see if there are options for sound.
 
+* The sound for some games only occurs after a game is started (silent attract mode).
+
+
 == Why is the sound skipping or being choppy? How do I fix it? ==
 
 There are two different groups of causes: video-audio sync problems, and not enough CPU speed.
