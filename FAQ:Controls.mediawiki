@@ -13,7 +13,7 @@ MAME supports three basic classes of controllers:
 # Joystick type
 #* joysticks
 #* joypads / gamepads
-#** console pads via most USB adapters
+#* console pads via most USB adapters
 #* steering wheels
 #* any DirectInput-visible gaming controller that has digital buttons or analog axes
 
@@ -25,7 +25,7 @@ Press Tab in-game and choose "Input: This Game".  Select the input you want to c
 
 More fancy key combinations can be made.  To map this key OR that key, set one of the keys as before, wait until mame accepts it, then repeat for second key.  To map so two keys have to be pressed at the same time, press both (or more) keys after pressing enter.  To map a not (key1 if key2 is not also pressed), enter, press first key, then quickly press the not key(s) twice.   "Input: General" can be selected to change all games inputs, or mame's UI buttons.
 
-This will also work for joystick and mouse inputs.
+This will also work for joystick and mouse inputs if joystick support is enabled (see below).
 
 ==Why doesn't the Tab key work anymore?==
 Most likely you have re-configured the "UI Configure" key, normally Tab, to something else. To restore the default settings, the quickest way is to delete the default.cfg file from the cfg/ subdirectory below the main MAME directory.  However this will remove any other general input changes, too.
