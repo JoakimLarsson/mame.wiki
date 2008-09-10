@@ -44,7 +44,7 @@ Try increasing the accleration and sensitivity settings in the Analog Input sett
 
 There can be several reasons for this:
 
-The most common reason is that Mame disnables joysticks by default.  In your MAME.ini file, look for the "joystick" line reading "'''joystick 0"'''; simply change it to '''joystick 1'''. If this does not work, try the following:
+The most common reason is that Mame disables joysticks by default.  In your MAME.ini file, look for the "joystick" line reading "'''joystick 0"'''; simply change it to '''joystick 1'''. If this does not work, try the following:
 
 * If your joystick or game controller came with a device driver, you may need to install it first.  To do this, refer to the documentation that came with the joystick or joypad itself.
 
