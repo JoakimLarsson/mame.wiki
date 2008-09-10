@@ -3,13 +3,12 @@
 == Doing ==
 *TX-1
 *Freedom Fighter
-*Maygay M2 Hardware
-
+*Turbo Sub
 
 == To Do ==
 *Buggy Boy (cockpit)
 *Microprose 3D Hardware
-*Turbo Sub
+*Maygay M2 Hardware
 
 
 == Done ==
