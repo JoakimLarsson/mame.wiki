@@ -87,3 +87,7 @@ Let's use this format:
 * 23 Jul 2006: New video system comes online, focused on letting the video hardware do compositing (0.107)
 
 * 05 Feb 2007: CPS2 decryption fully implemented (0.112)
+
+* 20 Jun 2007: CPS3 decryption added (0.116u2)
+
+* 19 Aug 2008: First laserdisc game emulated (Cube Quest) (0.127)
