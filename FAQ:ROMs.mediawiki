@@ -14,7 +14,7 @@ There can be several reasons for this:
 
 * Older versions of MAME needed decryption tables in order for MAME to emulate Capcom Play System 2 (a.k.a. CPS2) games.  These are created by team CPS2Shock.
 
-* Some games in MAME are considered "Clones" of another game.  This is often the case when the game in question is simply an alternate version of the same game.  Common alternate versions of games include versions with text in other languages, versions with different copyright dates, later versions or updates, bootlegs, etc.   "Cloned" games often overlap some of the ROM code as the original or "parent" version of the game.  To see if you have any "clones" type "MAME -listclones".   To run a "cloned game" you simply need to place its parent ROM file in your ROMs folder (leave it zipped).  Another way to find out if a game needs a parent ROM, is to visit the MAWS database at http://www.mameworld.net/maws/ .
+* Some games in MAME are considered "Clones" of another game.  This is often the case when the game in question is simply an alternate version of the game.  Common alternate versions of games include versions with text in other languages, versions with different copyright dates, later versions or updates, bootlegs, etc.   "Cloned" games often overlap some of the ROM code as the original or "parent" version of the game.  To see if you have any "clones" type "MAME -listclones".   To run a "cloned game" you simply need to place its parent ROM file in your ROMs folder (leave it zipped).  Another way to find out if a game needs a parent ROM, is to visit the MAWS database at http://www.mameworld.net/maws/ .
 
 
 
