@@ -49,4 +49,4 @@ Anyway, mahjong isn't actually too hard to learn, and it can greatly expand your
 Like mahjong, there are many online guides.  Use your favorite search engine, or try these to get you started: [http://www.pagat.com/put/truco.html Truco], [http://en.wikipedia.org/wiki/Hanafuda Hanafuda], and [http://www.ricoh.co.jp/SHOGI/rules/erules.html Shougi].
 
 ==Can I build my own arcade cabinet?==
-Certainly, depending on your woodworking skills.  Instructions, examples, and guidance can be found on [http://directory.google.com/Top/Games/Coin-Op/Arcade_Games/Cabinets/Constructing/ Constructing Cabinets] and [http://www.arcadecontrols.com/ Build Your Own Arcade Controls].
+Certainly, depending on your woodworking skills.  Instructions, examples, and guidance can be found on [http://directory.google.com/Top/Games/Coin-Op/Arcade_Games/Cabinets/Constructing/ Constructing Cabinets] and [http://www.arcadecontrols.com/ Build Your Own Arcade Controls].   There are also pre-made cabinets available from [http://www.hanaho.com Hanaho Games] and [http://www.dreamarcades.com Dream Arcades].
