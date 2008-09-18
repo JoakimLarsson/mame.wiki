@@ -1,7 +1,6 @@
 (Not ordered by priority!)
 
 == Doing ==
-*TX-1
 *Freedom Fighter
 *Turbo Sub
 
@@ -13,6 +12,7 @@
 
 
 == Done ==
+*TX-1 (pending submission)
 *Cube Quest
 *Maygay MV1 Hardware
 *Give us a Break and Ten-Up (unplayable; won't coin up)
