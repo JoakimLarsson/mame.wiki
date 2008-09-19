@@ -164,7 +164,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Nicola Salmoria]] added new function tilemap_set_pen_data_offset(). While this isn't 'free' as tilemap_set_palette_offset() is (when the offset changes, the pixmap cache needs to be invalidated), it helps removing some redundant code from drivers. Updated snk.c and snk68.c to take advantage of the new function.
 
-Significant cleanup/rewrite of the MCS-48 CPU core:
+* Significant cleanup/rewrite of the MCS-48 CPU core:
 ** renamed from i8039 to mcs48
 ** changed to use data address space for internal RAM
 ** added internal memory maps for variants with internal RAM/ROM
