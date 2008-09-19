@@ -513,5 +513,8 @@ The pages mostly are wiki-ized versions of each version's whatsnew.txt, with hyp
 :* [[MAME 0.126u5]]
 * [[MAME 0.127]]
 :* [[MAME 0.127u1]]
+:* [[MAME 0.127u2]]
+:* [[MAME 0.127u3]]
+:* [[MAME 0.127u4]]
 
 |}
