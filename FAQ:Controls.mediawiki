@@ -38,7 +38,7 @@ Press Tab in-game and select "Input: This Game".  From there, you can assign inp
 
 ==Mouse control is too sensitive / not sensitive enough.==
 
-Try increasing the accleration and sensitivity settings in the Analog Input settings menu after pressing Tab.
+Try increasing the accleration and sensitivity settings in the Analog Input settings menu after pressing Tab.  You might also want to try adjusting the mouse settings inside the Windows Control Panel (Start -> Settings -> Control Panel -> Mouse).
 
 ==Why doesn't my joystick work?==
 
