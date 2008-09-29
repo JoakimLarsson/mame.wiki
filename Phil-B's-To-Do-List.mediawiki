@@ -1,8 +1,8 @@
 (Not ordered by priority!)
 
 == Doing ==
-*Freedom Fighter
 *Turbo Sub
+*Freedom Fighter
 
 
 == To Do ==
@@ -12,9 +12,9 @@
 
 
 == Done ==
-*TX-1 (pending submission)
+*TX-1
 *Cube Quest
-*Maygay MV1 Hardware
+*Maygay MV1 Hardware (in AGEMAME, needs upd7759/MC68681 fixes)
 *Give us a Break and Ten-Up (unplayable; won't coin up)
 *Lock-On
 *Buggy Boy Jr.
