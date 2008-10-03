@@ -14,6 +14,9 @@
 * <s>Demultiplex the lamps matrix and add lamps support for all Sandii' games.</s>
 * <s>Write a new driver for Lucky 74 (Wing) hardware.</s>
 * <s>Re-rewrite the gdrawpkr (ex vp906iii) driver.</s>
+* Added discrete sound to Golden Poker / Potten's Poker games.
+* Rewrite the pmpoker driver.
+* Try to discover the sound system of Magic Fly and 7 e Mezzo.
 * Write a new driver for Joker's Wild (Sigma) hardware.
 * Rewrite the ltcasino driver.
 
@@ -149,7 +152,8 @@
 
 '''<s>Write a new driver for GAME-A-TRON gambling games:</s>'''
 
-* Done. Both games are working properly, but without sound due to unidentified sound device. 
+* Done. Both games are working properly, but without sound due to unidentified sound device.
+EDITED (2008/09) - Added PSG sound and lamps support.
 
 
 '''<s>Find the algorithm to proper decrypt TAB blue PCBs:</s>'''
@@ -240,6 +244,22 @@ A new rewrite is needed to add support for systems 903, 904, 905 & 906. These sy
 ** Cleaned-up the sets.
 ** Cleaned-up the driver.
 ** Updated technical notes.
+
+
+'''Added discrete sound to Golden Poker / Potten's Poker games:'''
+
+Analyzing...
+
+
+'''Rewrite the pmpoker driver:'''
+
+Currently working on this...
+
+
+'''Try to discover the sound system of Magic Fly and 7 e Mezzo:'''
+
+No more remaining writes...
+How the hell is triggered?
 
 
 '''Write a new driver for Joker's Wild (Sigma) hardware:'''
