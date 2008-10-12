@@ -1,10 +1,10 @@
 Nothing listed here is a guarantee or promise of action.  I have many more interests than I have hours in a day.  This lists only things directly related to MAME.  Also, order listed here may not reflect actual implementation order.
 
 ==Near-term==
-* Fix controls in ''Prop Cycle'' now that it runs 100% on my system
-* Get C75 BIOS hooked up in all games (starting to work now)
+* <s>Fix controls in ''Prop Cycle'' now that it runs 100% on my system</s>
+* Get C75 BIOS hooked up in all games (NB1/2 done, FL pending)
 * Help Andrew with ''Polygonet Commanders'' where possible (I AM NOT A DSP56K COWBOY)
-* Continue to work with the SpriteMind guys on YM2612 improvements
+* Continue to work with the SpriteMind guys on YM2612 improvements (new improvements coming in 0.128u1)
 * <s>Final polish on the SH-2 DRC</s>
 ** <s>Add final missing opcodes for Saturn</s>
 ** <s>Add SH-1 with extra opcodes locked out, multiply instructions limited to SH-1's lower precision</s>
