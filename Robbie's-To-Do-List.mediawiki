@@ -14,10 +14,10 @@
 * <s>Demultiplex the lamps matrix and add lamps support for all Sandii' games.</s>
 * <s>Write a new driver for Lucky 74 (Wing) hardware.</s>
 * <s>Re-rewrite the gdrawpkr (ex vp906iii) driver.</s>
-* Added discrete sound to Golden Poker / Potten's Poker games.
-* Rewrite the pmpoker driver.
-* Try to discover the sound system of Magic Fly and 7 e Mezzo.
-* Write a new driver for Joker's Wild (Sigma) hardware.
+* <s>Add discrete sound to Golden Poker / Potten's Poker games.</s>
+* <s>Rewrite the pmpoker driver.</s>
+* <s>Try to discover the sound system of Magic Fly and 7 e Mezzo.</s>
+* <s>Write a new driver for Joker's Wild (Sigma) hardware.</s>
 * Rewrite the ltcasino driver.
 
 
@@ -246,9 +246,9 @@ A new rewrite is needed to add support for systems 903, 904, 905 & 906. These sy
 ** Updated technical notes.
 
 
-'''Added discrete sound to Golden Poker / Potten's Poker games:'''
+'''<s>Add discrete sound to Golden Poker / Potten's Poker games:</s>'''
 
-Analyzing...
+* Done.
 
 
 '''Rewrite the pmpoker driver:'''
@@ -256,15 +256,15 @@ Analyzing...
 Currently working on this...
 
 
-'''Try to discover the sound system of Magic Fly and 7 e Mezzo:'''
+'''<s>Try to discover the sound system of Magic Fly and 7 e Mezzo:</s>'''
 
-No more remaining writes...
-How the hell is triggered?
+* Done.
 
 
-'''Write a new driver for Joker's Wild (Sigma) hardware:'''
+'''<s>Write a new driver for Joker's Wild (Sigma) hardware:</s>'''
 
-Starting...
+* Done.
+A preliminary driver was submitted.
 
 
 '''Rewrite the ltcasino driver:'''
