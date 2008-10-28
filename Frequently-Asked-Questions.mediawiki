@@ -1,13 +1,14 @@
-[[FAQ:About|About MAME]]<br/>
-[[FAQ:Setting Up|Setting Up MAME]]<br/>
-[[FAQ:Running|Running MAME]]<br/>
-[[FAQ:Features|Features]]<br/>
-[[FAQ:Controls|Controls]]<br/>
-[[FAQ:Video|Video]]<br/>
-[[FAQ:Audio|Audio]]<br/>
-[[FAQ:Performance|Performance]]<br/>
-[[FAQ:General Games|General Games Questions]]<br/>
-[[FAQ:Games|Game-Specific]]<br/>
-[[FAQ:Development|Developing for MAME]]<br/>
-[[FAQ:ROMs|ROMs Questions]]<br/>
-[[FAQ:Tools|MAME Tools]]<br/>
+== MAME FAQ Categories ==
+* [[FAQ:About|About MAME]]
+* [[FAQ:Setting Up|Setting Up MAME]]
+* [[FAQ:Running|Running MAME]]
+* [[FAQ:Features|Features]]
+* [[FAQ:Controls|Controls]]
+* [[FAQ:Video|Video]]
+* [[FAQ:Audio|Audio]]
+* [[FAQ:Performance|Performance]]
+* [[FAQ:General Games|General Games Questions]]
+* [[FAQ:Games|Game-Specific]]
+* [[FAQ:Development|Developing for MAME]]
+* [[FAQ:ROMs|ROMs Questions]]
+* [[FAQ:Tools|MAME Tools]]
