@@ -1,4 +1,3 @@
-== Categories ==
 * [[FAQ:About|About MAME]]
 * [[FAQ:Setting Up|Setting Up MAME]]
 * [[FAQ:Running|Running MAME]]
