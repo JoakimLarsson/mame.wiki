@@ -12,19 +12,12 @@ By default, MAME generates audio at 48000Hz. For most modern sound cards, this i
 == Why do I get no sound? ==
 
 Try the Following:
-
 * Make sure your speakers are turned on and the volume turned up
-
 * Make sure your sound card drivers are installed properly.  For this, follow the directions that came with your sound card and/or motherboard (in the case of on-board sound)
-
 * Open the Volume Control (Start -> All Programs -> Accessories -> Entertainment -> Volume Control) and make sure your Master and Wave controls are both turned up and not muted.
-
 * Not all games have sound support in MAME.  Make sure the game you are playing has sound emulation
-
 * Some games in MAME have options for disabling some sound, or reducing the volume.  Try pressing Tab and choose "Dip Switches" or press F2 for service mode and see if there are options for sound.
-
 * The sound for some games only occurs after a game is started (silent attract mode).
-
 
 == Why is the sound skipping or being choppy? How do I fix it? ==
 
