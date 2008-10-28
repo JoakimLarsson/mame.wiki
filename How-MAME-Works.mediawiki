@@ -4,6 +4,7 @@ The following is a list of documents describing the internal workings (core) of 
 * [[Building MAME using Microsoft Visual Studio compilers]]
 
 == Writing for MAME ==
+* [[Contributing to MAME]]
 * [[Submitting Source Code]]
 * [[MAME Coding Conventions]]
 
