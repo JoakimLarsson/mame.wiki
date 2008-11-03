@@ -18,7 +18,7 @@ And here are links to individual developers' pages that are maintained elsewhere
 * [http://www.vcmame.net/wip/ VCMAME.NET] (Bryan McPhail)
 * [http://www.citylan.it/reip/ Reip's MAME WIP] (Pierpaolo Prazzoli)
 * [http://www.slanina.pl/mamewip.html Tomasz Slanina]
-* [http://www.citylan.it/kale/ Angelo Salese Page]
+* [http://www.emulab.it/kale/ Angelo Salese Page]
 * [http://www.lucaelia.com/mame.php Luca's MAME Drivers] (Luca Elia)
 * [http://www.mameworld.net/vlinde/ Ville's Development Log] (Ville Linde)
 * [http://www.mameworld.net/ajg/ Drew's MAMEography] (Andrew Gardner)
