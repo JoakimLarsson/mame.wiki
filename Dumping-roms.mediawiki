@@ -20,7 +20,7 @@ Third thing is to correctly identify and colour mark ROMs. They come in a variet
 
 Fourth thing are RAMs, they come in many sizes, from long 300mil to thin 600mil to other (less common) sizes. Mark them out, because you will need to mention them in the documentation.
 
-Fifth thing is to find out if any PLD is on your PCB. To understand what a PLD is, please refer to this very good article on wikipedia. PLDs always incorporate a “read protect” feature, in 95% of the case it's activated by the producer; until recently it was impossible to read them, a dumper simply gave them a try hoping to be lucky and get into the 5% which is not protected. Recently “C. McDonald” found a way to read also a certain category of PLDs (the most common on arcade PCBs), so the above situation is changing.
+Fifth thing is to find out if any PLD is on your PCB. To understand what a PLD is, please refer to this very good article on [http://en.wikipedia.org/wiki/Programmable_logic_device wikipedia]. PLDs always incorporate a “read protect” feature, in 95% of the case it's activated by the producer; until recently it was impossible to read them, a dumper simply gave them a try hoping to be lucky and get into the 5% which is not protected. Recently [http://cgfm2.emuviews.com/index.php Charles McDonald] found a way to read also a certain category of PLDs (the most common on arcade PCBs), so the above situation is changing.
 
 Sixth and last thing is to identify all other components of the PCB. You will find resistors, trimmers, LEDs, audio parts, heat exchangers, connectors, jumpers, switches and a lot of other things. You will need to describe them in the documentation as well.
 
