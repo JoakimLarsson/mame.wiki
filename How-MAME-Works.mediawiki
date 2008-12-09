@@ -19,6 +19,7 @@ The following is a list of documents describing the internal workings (core) of 
 * [[Address Maps]]
 
 == Core Internals ==
+* [[All About Devices]]
 * [[Filters and streams in the MAME Sound System]]
 * [[Save State Fundamentals]]
 * [[Using the GFX/TileMap viewer (F4)]]
