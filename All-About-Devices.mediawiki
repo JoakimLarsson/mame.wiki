@@ -22,4 +22,92 @@ However, the first and most important thing to know is: as a user, how do you ad
 
 == Using Devices ==
 
+=== Declaring Devices ===
+
 The first step to using a device is declaring its existence. This is done in the machine configuration, like so:
+
+ MDRV_DEVICE_ADD( "tag", DEVICETYPE )
+
+Here "tag" is a short, unique string that idenitifies the device, and DEVICETYPE is the name of the device in question (by convention, device names are in ALL CAPS). There can be multiple devices declared in a single machine configuration, and multiple instances of the same device (though each instance must have a unique tag).
+
+Once you define a device this way, it is considered the "current" device for the MDRV_ macros that follow. It is often the case that there are configuration macros following the declaration of a device:
+
+ MDRV_DEVICE_ADD( "tag", DEVICETYPE )     // declare device
+ MDRV_DEVICE_CONFIG( my_config_struct )   // provide configuration data
+
+In practice, however, you will rarely see MDRV_DEVICE_ADD macros in the wild. This is because it is convention for each device to define its own MDRV_ macro for declaring itself, along with any required configuration. Here is an example for the IDE controller:
+
+ MDRV_IDE_CONTROLLER_ADD("ide", ide_interrupt)
+ MDRV_IDE_BUS_MASTER_SPACE("main", PROGRAM)
+
+The first macro expands to an MDRV_DEVICE_ADD of an IDE_CONTROLLER, followed by configuration macros to specify the ide_interrupt function. The second macro provides two additional optional pieces of configuration data for the device.
+
+If you need to modify the configuration of an existing device, you can use:
+
+ MDRV_DEVICE_MODIFY( "tag", DEVICETYPE )
+
+which makes a previously-declare device "current" again so that subsequent configuration macros apply to it. You can also remove a device:
+
+ MDRV_DEVICE_REMOVE( "tag", DEVICETYPE )
+
+All this manipulation of devices (add/configure/remove) is done when the machine configuration is first created, and before the emulation begins. This means you can examine the list of devices and identify them very early on.
+
+=== Locating Devices ===
+
+Once a device has been declared, you will likely need to find it, in order to operate upon it. Since devices are created as part of the machine configuration, it makes sense that the list of devices is stored within the machine configuration structure itself:
+
+ struct _machine_config
+ {
+     ...
+     const device_config *   devicelist;          /* list head for devices */
+ };
+
+Once you have the head of the list, you can either walk through the list directly to find your device, or take advantage of several functions that help you locate devices. For example, to find a particular device in a machine configuration (config), use:
+
+ const device_config *device;
+ device = device_list_find_by_tag(config->devicelist, DEVICETYPE, "tag");
+
+You can also enumerate through all the devices of a given type:
+
+ const device_config *device;
+ for (device = device_list_first(config->devicelist, DEVICETYPE);
+      device != NULL;
+      device = device_list_next(device, DEVICETYPE)
+ {
+    ...
+ }
+
+One thing to notice is that none of these basic location functions depends on the existing of a running emulation (i.e., no running_machine object). This is primarily to allow easy enumeration and identification of devices during early startup and for informational purposes.
+
+However, since it is very common that a driver needs to find one or more of its devices during driver startup, there is a preferred shortcut:
+
+ const device_config *device;
+ device = devtag_get_device(machine, DEVICETYPE, "tag");
+
+There are several similar devtag_ functions declared in [http://mamedev.org/source/src/emu/devintrf.h.html devintrf.h], which replace the list head parameter with a running_machine object for easier use when the system is running.
+
+=== Device Configuration ===
+
+ struct _device_config
+ {
+     device_config *         next;                /* next device */
+     device_type             type;                /* device type */
+     device_class            class;               /* device class */
+     device_set_info_func    set_info;            /* quick pointer to set_info callback */
+     device_start_func       start;               /* quick pointer to start callback */
+     device_stop_func        stop;                /* quick pointer to stop callback */
+     device_reset_func       reset;               /* quick pointer to reset callback */
+     device_nvram_func       nvram;               /* quick pointer to nvram callback */
+     const void *            static_config;       /* static device configuration */
+     void *                  inline_config;       /* inline device configuration */
+ 
+     /* these fields are only valid if the device is live */
+     UINT8                   started;             /* TRUE if the start function has succeeded */
+     void *                  token;               /* token if device is live */
+     void *                  classtoken;          /* class token if device is live */
+     running_machine *       machine;             /* machine if device is live */
+     UINT8 *                 region;              /* pointer to region with the device's tag */
+     UINT32                  regionbytes;         /* size of the region, in bytes */
+ 
+     char                    tag[1];              /* tag for this instance */
+ };
