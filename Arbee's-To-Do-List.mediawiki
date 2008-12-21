@@ -14,6 +14,7 @@ Nothing listed here is a guarantee or promise of action.  I have many more inter
 ==Later==
 * Intel Xscale PXA255 CPU and peripherals so 39in1 boots now that Andreas has decrypted it (ARM9 plus MMU and peripherals)
 * SCSP/AICA DSP recompiler
+* AICA needs better envelope handling.  Shenmue DSF rips need the filters.
 * 65816 family reunion
 ** Merge 65816/M37710 so identical opcodes are used identically
 ** Add Nintendo varient that runs in terms of SNES master cycles for better accuracy
