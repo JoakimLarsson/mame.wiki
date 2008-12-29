@@ -1,0 +1,10 @@
+These may be taken up in no particular order
+
+* IPM Invader discrete sound
+* Fix some long standing mametesters bugs
+* remove __GNUC__ in core
+* merge m72.c, shisen.c, vigilante.c
+* rename  m6809_config to  m6809e_config (m6809.h)
+* merge m6809 / hd6309
+* hookup internal ram in mc68hc11
+* check 8257 halt behavior / does not appear in datasheet !
