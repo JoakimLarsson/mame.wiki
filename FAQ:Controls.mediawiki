@@ -44,13 +44,23 @@ Try increasing the accleration and sensitivity settings in the Analog Input sett
 
 There can be several reasons for this:
 
-The most common reason is that Mame disables joysticks by default.  In your MAME.ini file, look for the "joystick" line reading "'''joystick 0"'''; simply change it to '''joystick 1'''. If this does not work, try the following:
+* The most common reason is that Mame disables joysticks by default.  In your MAME.ini file, look for the "joystick" line reading "'''joystick 0"'''; simply change it to '''joystick 1'''. If this does not work, try the following:
 
 * If your joystick or game controller came with a device driver, you may need to install it first.  To do this, refer to the documentation that came with the joystick or joypad itself.
 
-* Open the Windows Control Panel (Start -> Settings -> Control Panel) and double click the "joysticks" or "game controllers" icon.  See if your controller is regonized there.  If it is, proceed further.  If not, you may need to add it there, or you may have a problem with the joystick or controller itself, or its device driver.
+* Open the Windows Control Panel (Start -> Settings -> Control Panel) and double click the "joysticks" or "game controllers" icon.  See if your controller is recognized there.  If it is, proceed further.  If not, you may need to add it there, or you may have a problem with the joystick or controller itself, or its device driver.
 
-* In MAME, try pressing "Tab" and choose "Input: This Game" and make sure that the games buttons are mapped to the appropriate joystick inputs.
+* In MAME, try pressing "Tab" and choose "Input: This Game" and make sure that the game's inputs are mapped with the appropriate joystick inputs.  If not, see [[How do I configure the keys?]] for remapping the buttons and digital axes, and [[How can I change what axes the mouse and joystick control?]] for mapping analog joystick axes to analog game axes.
+
+==Why doesn't my mouse or trackball work?==
+
+Basically the same as [[Why doesn't my joystick work?|joysticks]]:  
+
+* The most common solution is, in mame.ini, replace "'''mouse 0"'''with '''mouse 1'''.
+
+* For the mouse to work in mame, it has to work in windows.  So if it doesn't work in windows (ie doesn't more the mouse pointer), fix this first as this isn't a mame problem.  However, some virtual mice that work in windows won't work in mame; mame is currently using RawInput for mouse and keyboard inputs in Windows XP & Vista, and if the virtual mouse driver isn't RawInput compatable, it won't work in mame.
+
+* In MAME, try pressing "Tab" and choose "Input: This Game" and make sure that the game's inputs are mapped with the appropriate mouse inputs.  If not, see [[How do I configure the keys?]] for remapping the buttons, and [[How can I change what axes the mouse and joystick control?]] for mapping the mouse axes to analog game axes.
 
 ==The arrow keys work, but I can't fire, jump, etc.==
 
