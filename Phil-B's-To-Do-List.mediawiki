@@ -1,7 +1,6 @@
 (Not ordered by priority!)
 
 == Doing ==
-*Turbo Sub
 *Freedom Fighter
 
 
@@ -12,6 +11,7 @@
 
 
 == Done ==
+*Turbo Sub
 *TX-1
 *Cube Quest
 *Maygay MV1 Hardware (in AGEMAME, needs upd7759/MC68681 fixes)
