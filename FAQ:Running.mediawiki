@@ -22,6 +22,8 @@ This will run the game [http://mamedev.org/roms/robby Robby Roto] with the scree
 
 For more flexible control over your configuration, you can create a mame.ini file (use the command <code>mame -cc</code> to make one initially) and modify that file.
 
+To find the 8-character or less abbreviated name for a game, you can either check its ROM file name (minus the .ZIP extension) or you can search for it at http://www.mameworld.net/maws/ .
+
 ==How do I "press OK"?==
 When you run a game, MAME displays important messages (copyright notice, problems with game), then asks you to press OK to proceed. Press the '''O''' key, then the '''K''' key. 
 
