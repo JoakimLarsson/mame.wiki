@@ -1,6 +1,14 @@
 Return to the main [[Frequently Asked Questions]] page.
 ==Why do some games run so slowly on my system?==
-Some games have more system demands than others. While a simple game may only have one CPU to emulate, others may have many. The more hardware the game required in the arcade, the more slowly it will tend to run in MAME. (Donkey Kong's demands were simple, so it plays well on most computers. San Francisco Rush and Gauntlet Legacy, on the other hand, doesn't run fast on anyone's system.)
+There are many things that are difficult to emulate without expending a large amount of CPU power. Some specific examples are:
+
+* Emulating analog (discrete) audio circuits accurately requires higher math functions executed repeatedly, millions of times per second. Many older games which would otherwise be a walk in the park to emulate quickly can be bogged down with simulation of the analog audio. Reducing the sound output rate can help improve performance for these games.
+* Games with multiple CPUs that share memory often have very tight timing requirements. In order to prevent the two CPUs from getting out of sync, MAME must essentially execute one instruction at a time on each CPU in turn. Even if the CPUs don't get out of sync, running the two CPUs in lockstep like this improves the overall emulation accuracy.
+* Games with 3D graphics. As of this writing, MAME does not pass polygons down to the video card of your system; instead, it renders all 3D graphics by hand in software. Although this code is generally optimized to take advantage of multiple CPUs, it is still quite taxing to do this. Some 3D games give you control of the output resolution; reducing it will reduce the CPU requirements.
+
+One thing that is counterintuitive is that it is generally the older games that require analog audio simulation or very tight CPU synchronization. This means that even something as innocuous as Donkey Kong might require a pretty beefy system to run at full speed.
+
+It is important to keep in mind that MAME's primary goal is to accurately reproduce the game hardware. In some cases, it may not be possible to do this on any system that exists today. 
 
 ==How can I get games to run faster?==
 This is the most commonly-asked question in the emulation world. In general, there is not really that much you can do to significantly speed up a game. However, here are some things you can try to improve MAME's performance:
