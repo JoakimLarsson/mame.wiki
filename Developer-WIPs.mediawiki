@@ -11,22 +11,23 @@ These pages are here to serve as WIPs, to-do lists, or whatever else the develop
 And here are links to individual developers' pages that are maintained elsewhere:
 
 * [http://mamelife.blogspot.com/ Nicola's MAME Ramblings]
-* [http://haze.mameworld.info/ David Haywood's Homepage]
+* [http://mamedev.emulab.it/haze/ David Haywood's Homepage]
 * [http://www.aarongiles.com/ Aaron Giles' Homepage]
 * [http://rbelmont.mameworld.info/ Arbee's WIP Emporium] (R. Belmont)
 * [http://avoidspikes.blogspot.com/ Avoid Spikes] (Frank Palazzolo)
 * [http://cgfm2.emuviews.com/ Charles MacDonald's Home Page]
 * [http://www.vcmame.net/wip/ VCMAME.NET] (Bryan McPhail)
-* [http://www.citylan.it/reip/ Reip's MAME WIP] (Pierpaolo Prazzoli)
-* [http://www.slanina.pl/mamewip.html Tomasz Slanina]
+* [http://reip.mameworld.info/ Reip's MAME WIP] (Pierpaolo Prazzoli)
+* [http://doxdev.blogspot.com/ Tomasz Slanina]
 * [http://www.emulab.it/kale/ Angelo Salese Page]
 * [http://www.lucaelia.com/mame.php Luca's MAME Drivers] (Luca Elia)
-* [http://www.mameworld.net/vlinde/ Ville's Development Log] (Ville Linde)
-* [http://www.mameworld.net/ajg/ Drew's MAMEography] (Andrew Gardner)
+* [http://vlinde.mameworld.info/ Ville's Development Log] (Ville Linde)
+* [http://ajg.mameworld.info/ Drew's MAMEography] (Andrew Gardner)
 * [http://derrick.mameworld.info/ D's MAME Stuff] (Derrick Renaud)
 * [http://smf.mameworld.info/ smf's Blog]
-* [http://www.mameworld.net/tourniquet/ Tourniquet's MAME News] (Paul Priest)
+* [http://tourniquet.mameworld.info/ Tourniquet's MAME News] (Paul Priest)
 * [http://philwip.mameworld.info/ PhilWIP] (Philip Bennett)
-* [http://www.mameworld.net/robbie/ Risen From My Grave] (Roberto Fresca)
+* [http://robbie.mameworld.info/ Risen From My Grave] (Roberto Fresca)
 * [http://www.manuelabadia.com/blog/CategoryView,category,Games.aspx Manuel Abadia]
 * [http://web.utanet.at/nkehrer/index.html Norbert's Emulators] (Norbert Kehrer)
+* [http://mamedev.emulab.it/robiza/ Robiza’s MAME blog] (Roberto Zandonà)
