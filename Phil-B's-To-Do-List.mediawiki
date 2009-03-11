@@ -5,18 +5,19 @@
 
 
 == To Do ==
-*Buggy Boy (cockpit)
 *Microprose 3D Hardware
 *Maygay M2 Hardware
 
 
 == Done ==
+*Buggy Boy
+*JPM System 5 + Video II Hardware
 *Turbo Sub
 *TX-1
 *Cube Quest
 *Maygay MV1 Hardware (in AGEMAME, needs upd7759/MC68681 fixes)
 *Give us a Break and Ten-Up (unplayable; won't coin up)
 *Lock-On
-*Buggy Boy Jr.
+*Buggy Boy Junior
 *JPM Impact Hardware
 *BFM Cobra Hardware
