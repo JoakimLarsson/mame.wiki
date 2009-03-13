@@ -2,4 +2,6 @@ Return to the main [[Frequently Asked Questions]] page.
 ==What is romcmp?==
 ==What is jedutil?==
 ==What is chdman?==
+==What is ldplayer?==
 ==Can I use chdman to put a CHD file back onto a hard disk?==
+==How do I use ldplayer?==
