@@ -3,5 +3,7 @@ Return to the main [[Frequently Asked Questions]] page.
 ==What is jedutil?==
 ==What is chdman?==
 ==What is ldplayer?==
+ldplayer is an optional utility that simply plays the audio and video from laserdisc CHD files.  It behaves much like a real laserdisc player - you can pause, fast forward, rewind, and all the rest.
+
 ==Can I use chdman to put a CHD file back onto a hard disk?==
 ==How do I use ldplayer?==
