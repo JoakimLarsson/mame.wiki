@@ -7,6 +7,7 @@ These pages are here to serve as WIPs, to-do lists, or whatever else the develop
 * [[Robbie's To-Do List]]
 * [[Arbee's To-Do List]]
 * [[Couriersud's To-Do List]]
+* [[MooglyGuy's To-Do List]]
 
 And here are links to individual developers' pages that are maintained elsewhere:
 
