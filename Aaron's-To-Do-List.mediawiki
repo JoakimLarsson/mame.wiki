@@ -1,8 +1,8 @@
 Note that nothing here is a promise. This all just represents ideas in my head. Who knows if I'll get to it all!
 
 ==High-level==
-* convert sound cores into devices
-* make scheduling a device thing instead of a CPU thing, allowing any device to participate
+* (done) <strike>convert sound cores into devices</strike>
+* (in progress) make scheduling a device thing instead of a CPU thing, allowing any device to participate
 * integrate proper localization (work with MAMEPlus!)
 * compile with UNICODE=1 for all builds (will deprecate Windows 9x support)
 * define & implement more general pipe-like interface for external communication
