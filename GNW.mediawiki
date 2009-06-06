@@ -6,8 +6,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 Missing working simulation of the sensors.
 
 == [http://mamedev.org/source/src/mame/drivers/39in1.c.html 39in1] ==
-The program ROM appears to be encrypted.  Mame on ARM.
-
+Mame on ARM. It needs an Intel Xscale PXA255 core.
 
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' astropal ''' -
