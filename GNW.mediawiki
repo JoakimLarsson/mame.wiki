@@ -51,11 +51,8 @@ Laserdisc games. They all work in theory, but are waiting for a good quality las
 == [http://mamedev.org/source/src/mame/drivers/alpha68k.c.html alpha68k] ==
 ''' goldmedb ''' - It uses a 68705 in place of the Alpha controller.
 
-
-
-== [http://mamedev.org/source/src/mame/drivers/argus.c.html argus] ==
-''' bombsa ''' - Banking problems, Data roms won't pass ROM check.  Probably needs some checks done on the real hw (Guru has the PCB).
-
+== [http://mamedev.org/source/src/mame/drivers/aristmk5.c.html aristmk5] ==
+Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
 ''' tenpindx ''' - This game used a physical hockey puck which the player slid down the bowling alley. Sensors on the other end picked up the location and velocity of the puck and simulated the pin behavior. Requires simulation of this input interface in order to be considered working,.
