@@ -22,8 +22,7 @@ The inputs aren't fully understood yet.
 ''' starspnr ''' - Most likely needs a redump of the program ROMs.
 
 == [http://mamedev.org/source/src/mame/drivers/acommand.c.html acommand] ==
-''' acommand ''' -
-
+''' acommand ''' - Inputs aren't fully understood.
 
 == [http://mamedev.org/source/src/mame/drivers/adp.c.html adp] ==
 Skeleton driver.  Todo: "Almost everything."
