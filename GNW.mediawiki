@@ -51,8 +51,14 @@ Laserdisc games. They all work in theory, but are waiting for a good quality las
 == [http://mamedev.org/source/src/mame/drivers/alpha68k.c.html alpha68k] ==
 ''' goldmedb ''' - It uses a 68705 in place of the Alpha controller.
 
+== [http://mamedev.org/source/src/mame/drivers/aristmk4.c.html aristmk4] ==
+Driver recently added and still being updated by original author.
+
 == [http://mamedev.org/source/src/mame/drivers/aristmk5.c.html aristmk5] ==
 Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/armedf.c.html armedf] ==
+''' terrafb ''' - This bootleg runs on slightly modified hardware which need proper emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
 ''' tenpindx ''' - This game used a physical hockey puck which the player slid down the bowling alley. Sensors on the other end picked up the location and velocity of the puck and simulated the pin behavior. Requires simulation of this input interface in order to be considered working,.
@@ -66,25 +72,49 @@ All of these games suffer from some advanced protection that affects them in dif
 
 ''' rrreveng ''' -
 
-
+== [http://mamedev.org/source/src/mame/drivers/badlands.c.html badlands] ==
+''' badlandb ''' - This bootleg runs on heavily modified hardware and needs a redump of 2 roms.
 
 == [http://mamedev.org/source/src/mame/drivers/berzerk.c.html berzerk] ==
-''' moonwarp ''' -
-
+''' moonwarp ''' - Only sound roms are currently dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/bfcobra.c.html bfcobra] ==
-''' inquiztr ''' - Missing floppy disk image and 6809 program ROM.
+''' beeline ''' - Missing floppy disk image.
 
+''' inquiztr ''' - Missing floppy disk image.
+
+== [http://mamedev.org/source/src/mame/drivers/bfm_sc1.c.html bfm_sc1] ==
+Driver under heavy construction.
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc2.c.html bfm_sc2] ==
+
+''' m_bcgslm ''' Mechanical game imported from AgeMame
+
+''' m_bfocus ''' Mechanical game imported from AgeMame
+
+''' m_cpeno1 ''' Mechanical game imported from AgeMame
+
+''' m_luvjob ''' Mechanical game imported from AgeMame
+
 ''' quintond ''' - missing emulation of RS232 data  link device (see BACTA Datapak specs for more info)
 
-== [http://mamedev.org/source/src/mame/drivers/bigfghtr.c.html bigfghtr] ==
-Undumpable protection MCUs.
+== [http://mamedev.org/source/src/mame/drivers/bfmsys85.c.html bfmsys85] ==
+Driver imported from AgeMame.
 
+== [http://mamedev.org/source/src/mame/drivers/bigfghtr.c.html bigfghtr] ==
+Protection MCUs need decapping / simulation. 
+
+== [http://mamedev.org/source/src/mame/drivers/bingoc.c.html bingoc] ==
+Missing terminal roms. Sound banking could be wrong. 
+
+== [http://mamedev.org/source/src/mame/drivers/blackt96.c.html blackt96] ==
+Tilemap decoding is wrong. The audio PIC needs decapping / simulation.
+
+== [http://mamedev.org/source/src/mame/drivers/btime.c.html btime] ==
+''' tisland ''' - Needs to be decrypted.
 
 == [http://mamedev.org/source/src/mame/drivers/bublbobl.c.html bublbobl] ==
-''' tokio, tokiou ''' - Protection MCU.
+''' tokio, tokiou ''' - Protection MCUs need decapping / simulation.
 
 
 == [http://mamedev.org/source/src/mame/drivers/cham24.c.html cham24] ==
