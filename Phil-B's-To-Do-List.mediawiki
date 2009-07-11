@@ -1,12 +1,19 @@
 (Not ordered by priority!)
 
 == Doing ==
-*Freedom Fighter
-
+*Sega Model 3 (just enough to get it running as per MAME 0.102)
+*Konami M2
 
 == To Do ==
-*Microprose 3D Hardware
+*Freedom Fighter
+*Maygay MV1 Hardware (needs upd7759/MC68681 fixes)
 *Maygay M2 Hardware
+*Microprose 3D Hardware
+
+*Apache 3
+*Operation Tiger (Taito Power-JC)
+*Landing High Japan (Taito Type Zero)
+*Virtuality SU2000
 
 
 == Done ==
@@ -15,8 +22,7 @@
 *Turbo Sub
 *TX-1
 *Cube Quest
-*Maygay MV1 Hardware (in AGEMAME, needs upd7759/MC68681 fixes)
-*Give us a Break and Ten-Up (unplayable; won't coin up)
+*Give us a Break and Ten-Up
 *Lock-On
 *Buggy Boy Junior
 *JPM Impact Hardware
