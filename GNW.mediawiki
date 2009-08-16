@@ -146,8 +146,13 @@ Game runs on a Pentium (I/II/III?) class machine running Windows 98!
 == [http://mamedev.org/source/src/mame/drivers/coolridr.c.html coolridr] ==
 Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap korean rip-off of Outrunners (suspected to be recompiled from the same code ;p). CPU comms don't make sense, interrupts don't make sense.. somebody mentioned that the SH1 has 'extra' features, but according to dox it's plain sh1, and the sh2 core should be 100% backwards compatible. it SHOULD be possible to get this working, or at least doing something more and would be a good / interesting project for somebody.
 
+
 == [http://mamedev.org/source/src/mame/drivers/cop01.c.html cop01] ==
 ''' mightguy ''' - Protection not emulated.
+
+
+== [http://mamedev.org/source/src/mame/drivers/cowrace.c.html cowrace] ==
+
 
 == [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
 ''' kodb ''' -
@@ -171,6 +176,9 @@ GFX roms in black 'blobs' (Dox working on it)
 Program ROMs (Japanese version) are bad. A dump of the US version is pending.
 
 
+== [http://mamedev.org/source/src/mame/drivers/darkhors.c.html darkhors] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/dblewing.c.html dblewing] ==
 Heavy duty protection supplies jump addresses.
 
@@ -179,6 +187,9 @@ Heavy duty protection supplies jump addresses.
 ''' quizchq ''' -
 
 ''' quizchql ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/ddragon.c.html ddragon] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/ddz.c.html ddz] ==
@@ -191,16 +202,19 @@ Heavy duty protection supplies jump addresses.
 ''' midresb ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/deco_mlc.c.html deco_mlc] ==
-''' stadhr96 ''' -
-
-''' stadh96a ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/deco32.c.html deco32] ==
 ''' lockload ''' -
 
 ''' locklodu ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/deco_ld.c.html deco_ld] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/deco_mlc.c.html deco_mlc] ==
+''' stadhr96 ''' -
+
+''' stadh96a ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/decocass.c.html decocass] ==
@@ -209,6 +223,9 @@ Heavy duty protection supplies jump addresses.
 ''' cexplore ''' -
 
 ''' cgraplp2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/deshoros.c.html deshoros] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/dlair.c.html dlair] ==
@@ -307,9 +324,14 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 ''' touchgoe ''' -
 
 
+== [http://mamedev.org/source/src/mame/drivers/gal3.c.html gal3] ==
+
 
 == [http://mamedev.org/source/src/mame/drivers/galaxia.c.html galaxia] ==
 ''' galaxia ''' - Skeleton driver.  It's a galaxian rip-off on a custom board with CVS-like hardware IIRC (Haze).
+
+
+== [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
@@ -346,6 +368,15 @@ Kaneko protection MCU with internal rom, managing CPU comms.  Decap should possi
 
 == [http://mamedev.org/source/src/mame/drivers/gladiatr.c.html gladiatr] ==
 ''' ppking ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/glass.c.html glass] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/goldnpkr.c.html goldnpkr] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/goldstar.c.html goldstar] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/gpworld.c.html gpworld] ==
@@ -392,6 +423,12 @@ Tecmo MCU providing jump addresses etc.  Has direct access to entire CPU bus, pr
 ''' hdrivaip ''' -
 
 
+== [http://mamedev.org/source/src/mame/drivers/hikaru.c.html hikaru] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/hitpoker.c.html hitpoker] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/hng64.c.html hng64] ==
 ''' hng64 ''' - The I/O CPU is a protected MCU.  There is some thought that the game uses this as a protection device.
 
@@ -425,6 +462,19 @@ General - needs IO and sound cpus emulated (advanced versions of v30 (v53) and Z
 Genesis hardware, but uses a PIC to control state based encryption.  All the code that matches the Megadrive version has been decrypted, but the extra code (startup code, coins etc.) appears to have some annoying extra encryption.
 
 
+== [http://mamedev.org/source/src/mame/drivers/hvyunit.c.html hvyunit] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/igs017.c.html igs017] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
+Main program / boot code in (currently undumpable) MCU.
+
+
 == [http://mamedev.org/source/src/mame/drivers/igs_m68.c.html igs_m68] ==
 ''' lhzb2 ''' -
 
@@ -437,8 +487,10 @@ Genesis hardware, but uses a PIC to control state based encryption.  All the cod
 ''' sdmg2 ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
-Main program / boot code in (currently undumpable) MCU. 
+== [http://mamedev.org/source/src/mame/drivers/igspoker.c.html igspoker] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/ilpag.c.html ilpag] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
@@ -453,17 +505,42 @@ Main program / boot code in (currently undumpable) MCU.
 Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
 
+== [http://mamedev.org/source/src/mame/drivers/itgambl2.c.html itgambl2] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/itgambl3.c.html itgambl3] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/itgamble.c.html itgamble] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/jackpool.c.html jackpool] ==
 ''' jackpool ''' -
 
 ''' suprpool ''' -
 
 
+== [http://mamedev.org/source/src/mame/drivers/jangou.c.html jangou] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/janshi.c.html janshi] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/jokrwild.c.html jokrwild] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/jpmimpct.c.html jpmimpct] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/kaneko16.c.html kaneko16] ==
 Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Awaiting Decap results.  Afaik (Haze), SebV made some progress on it for the Kaneko 16-bit ones. No relationship has been found between the (encrypted?) data in the data rom, and the data obtained by trojans. See Bonk's Adventure protection simulation in the source for more info.
 
+
 == [http://mamedev.org/source/src/mame/drivers/kinst.c.html kinst] ==
 ''' kinst2k ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
@@ -504,6 +581,9 @@ All games on this system suffer from a corner case involving audio track playbac
 
 == [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
 This PSX-based hardware would certainly be possible (probably even easy) to emulate, and Guru has many of the CD-ROMs in hand.
+
+
+== [http://mamedev.org/source/src/mame/drivers/kungfur.c.html kungfur] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/laserbas.c.html laserbas] ==
