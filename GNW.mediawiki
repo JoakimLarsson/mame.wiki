@@ -534,10 +534,25 @@ Annoying VDP-like chip controlling access to video devices.  Commands not fully 
 ''' ltcasinn ''' -
 
 
+== [http://mamedev.org/source/src/mame/drivers/luckgrln.c.html luckgrln] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/lucky74.c.html lucky74] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/m10.c.html m10] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/m52.c.html m52] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/m72.c.html m72] ==
 ''' lohtb ''' - The bootleg hardware is different to the original hardware. 
 
 ''' lohtb2 ''' - This set has the MCU dumped, we can use the simulation code from the original, but I (Haze) have chosen not to.  The MCU should be emulated. 
+
+
+== [http://mamedev.org/source/src/mame/drivers/m92.c.html m92] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
@@ -560,10 +575,19 @@ Annoying VDP-like chip controlling access to video devices.  Commands not fully 
 ''' magic102 ''' -
 
 
+== [http://mamedev.org/source/src/mame/drivers/magicard.c.html magicard] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/magictg.c.html magictg] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/malzak.c.html malzak] ==
 ''' malzak ''' -
 
 ''' malzak2 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/maygay1b.c.html maygay1b] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/mazerbla.c.html mazerbla] ==
@@ -576,6 +600,9 @@ Uses a custom video controller which isn't fully understood.  Mazer Blazer appea
 
 == [http://mamedev.org/source/src/mame/drivers/mediagx.c.html mediagx] ==
 ''' a51site4 ''' - mainly just need the inputs hooked up, which are mapped to the parallel port via a JAMMA interface
+
+
+== [http://mamedev.org/source/src/mame/drivers/megasys1.c.html megasys1] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/megatech.c.html megatech] ==
@@ -604,6 +631,9 @@ Incorrect behavior at time out and they're sms based games which aren't yet full
 ''' megat5 ''' -
 
 ''' megat6 ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/micro3d.c.html micro3d] ==
@@ -645,6 +675,9 @@ Bad dumps, pretty much no information available other than the dump, missing col
 ''' moobl ''' -
 
 
+== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/mpu4drvr.c.html mpu4drvr] ==
 Very cranky hardware - 2 PCB comms system and a particularly bizarre GFX hardware setup.
 
@@ -652,11 +685,18 @@ Very cranky hardware - 2 PCB comms system and a particularly bizarre GFX hardwar
 
 Cursory glance at the self tests suggest we at least need a 6850 core that doesn't use hardcoded RX/TX clock frequencies, and an accurate to the point of ridiculous 6840 core, before these'll even look like booting up, let alone having correct video etc.
 
+
+== [http://mamedev.org/source/src/mame/drivers/mpu5.c.html mpu5] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
 A complete mystery. The existing dumps are 100% confirmed. Test mode works. All remaining code is heavily encrypted. Even the original author the game doesn't recall any encryption, but it is definitely there. It is not done in software; all unencrypted code has been accounted for.
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 ''' f1superb ''' - Extended MS32 board with additional video chips, however, I (Haze) suspect there is a v70 bug affecting game behavior as there are no corners and the camera is always placed at road level.  MS32 cleanups are currently in progress, but haven't helped this so far. 
+
+
+== [http://mamedev.org/source/src/mame/drivers/n8080.c.html n8080] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/namcos10.c.html namcos10] ==
@@ -753,6 +793,9 @@ Lots missing still.  Very early.
 ''' nightlov ''' -
 
 
+== [http://mamedev.org/source/src/mame/drivers/nbmj8891.c.html nbmj8891] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/nbmj8991.c.html nbmj8991] ==
 ''' av2mj1bb ''' -
 
@@ -763,8 +806,14 @@ Lots missing still.  Very early.
 ''' kog ''' -
 
 
+== [http://mamedev.org/source/src/mame/drivers/nightgal.c.html nightgal] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 NMK Protection.  There was a closed source hack build that ran Task Force Harrier, but without source it wasn't very useful.
+
+
+== [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/nss.c.html nss] ==
@@ -787,6 +836,12 @@ Menu system difficult to make sense of.
 ''' maddonnb ''' - No program roms on this set.  GFX have misplaced tiles when used with other program roms, so this is a different license / revision. 
 
 
+== [http://mamedev.org/source/src/mame/drivers/overdriv.c.html overdriv] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/pachifev.c.html pachifev] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/pangofun.c.html pangofun] ==
 ''' pangofun ''' - PC based hardware, possibly bad / incomplete dump. 
 
@@ -797,6 +852,12 @@ Menu system difficult to make sense of.
 
 == [http://mamedev.org/source/src/mame/drivers/paranoia.c.html paranoia] ==
 ''' paranoia ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
@@ -834,7 +895,8 @@ Menu system difficult to make sense of.
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' fenix ''' - Bootleg, to be checked closer.
 
-''' survival ''' - Weird protection, see details in sources.
+
+== [http://mamedev.org/source/src/mame/drivers/photoply.c.html photoply] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/plygonet.c.html plygonet] ==
@@ -845,6 +907,21 @@ Dsp56k CPU emulation needs to be completed.  Network interface needs to be worke
 Skeleton-ish.
 
 == [http://mamedev.org/source/src/mame/drivers/progolf.c.html progolf] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/psattack.c.html psattack] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/psychic5.c.html psychic5] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/quakeat.c.html quakeat] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/queen.c.html queen] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/quizpun2.c.html quizpun2] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
@@ -863,6 +940,7 @@ Undumped program roms in epoxy block.
 
 == [http://mamedev.org/source/src/mame/drivers/redalert.c.html redalert] ==
 ''' demoneye ''' - Missing 3rd graphic layer making level 2 impossible.  Unclear what the layer should show.
+
 
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 ''' mjtensin ''' -
