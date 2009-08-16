@@ -127,7 +127,7 @@ Skeleton driver
 Not fully playable beacuse of some pitfalls.
 
 == [http://mamedev.org/source/src/mame/drivers/calchase.c.html calchase] ==
-
+PC hardware needs more work.
 
 == [http://mamedev.org/source/src/mame/drivers/calomega.c.html calomega] ==
 
