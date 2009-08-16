@@ -124,7 +124,7 @@ Tilemap decoding is wrong. The audio PIC needs decapping / simulation.
 Skeleton driver
 
 == [http://mamedev.org/source/src/mame/drivers/cabaret.c.html cabaret] ==
-
+Not fully playable beacuse of some pitfalls.
 
 == [http://mamedev.org/source/src/mame/drivers/calchase.c.html calchase] ==
 
