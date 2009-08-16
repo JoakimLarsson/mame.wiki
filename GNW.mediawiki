@@ -49,7 +49,7 @@ Laserdisc games. They all work in theory, but are waiting for a good quality las
 ''' goldmedb ''' - It uses a 68705 in place of the Alpha controller.
 
 == [http://mamedev.org/source/src/mame/drivers/arcadia.c.html arcadia] ==
-''' ar_dart2 ''' -
+''' ar_dart2 ''' - Bad dump
 
 == [http://mamedev.org/source/src/mame/drivers/aristmk4.c.html aristmk4] ==
 Driver recently added and still being updated by original author.
