@@ -9,7 +9,7 @@ Missing working simulation of the sensors.
 Skeleton driver. GFX / Sound roms are bad and the PIC isn't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/4roses.c.html 4roses] ==
-''' 4roses, 4rosesa ''' - Skeleton driver. The program rom is encrypted and it has an undumped MCU whoch needs decapping or simulation.
+''' 4roses, 4rosesa ''' - Skeleton driver. The program rom is encrypted and it has an undumped MCU which needs decapping or simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/86lions.c.html 86lions] ==
 The inputs aren't fully understood yet.
@@ -47,6 +47,9 @@ Laserdisc games. They all work in theory, but are waiting for a good quality las
 
 == [http://mamedev.org/source/src/mame/drivers/alpha68k.c.html alpha68k] ==
 ''' goldmedb ''' - It uses a 68705 in place of the Alpha controller.
+
+== [http://mamedev.org/source/src/mame/drivers/arcadia.c.html arcadia] ==
+''' ar_dart2 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/aristmk4.c.html aristmk4] ==
 Driver recently added and still being updated by original author.
@@ -104,6 +107,8 @@ Protection MCUs need decapping / simulation.
 == [http://mamedev.org/source/src/mame/drivers/bingoc.c.html bingoc] ==
 Missing terminal roms. Sound banking could be wrong. 
 
+== [http://mamedev.org/source/src/mame/drivers/bingor.c.html bingor] ==
+
 == [http://mamedev.org/source/src/mame/drivers/blackt96.c.html blackt96] ==
 Tilemap decoding is wrong. The audio PIC needs decapping / simulation.
 
@@ -114,11 +119,33 @@ Tilemap decoding is wrong. The audio PIC needs decapping / simulation.
 ''' tokio, tokiou ''' - Protection MCUs need decapping / simulation.
 
 
+== [http://mamedev.org/source/src/mame/drivers/buster.c.html buster] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/cabaret.c.html cabaret] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/calchase.c.html calchase] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/calomega.c.html calomega] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/cb2001.c.html cb2001] ==
+
+
+== [http://mamedev.org/source/src/mame/drivers/cchance.c.html cchance] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/cham24.c.html cham24] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/champbas.c.html champbas] ==
 ''' champb2a ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/chihiro.c.html chihiro] ==
+
 
 == [http://mamedev.org/source/src/mame/drivers/cinemat.c.html cinemat] ==
 ''' spaceftr ''' -
@@ -126,6 +153,10 @@ Tilemap decoding is wrong. The audio PIC needs decapping / simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/cliffhgr.c.html cliffhgr] ==
 ''' goaltogo ''' - Laserdisc game. Work in theory, but is waiting for a good quality laserdisc dump.
+
+
+== [http://mamedev.org/source/src/mame/drivers/cmmb.c.html cmmb] ==
+
 
 == [http://mamedev.org/source/src/mame/drivers/cntsteer.c.html cntsteer] ==
 ''' cntsteer, zerotrgt ''' - Very old ROZ style hardware. Haze looked at it a few times, doesn't really make sense to him.
@@ -164,8 +195,14 @@ Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap k
 ''' sf2m3 ''' -
 
 
+== [http://mamedev.org/source/src/mame/drivers/cps2.c.html cps2] ==
+
+
 == [http://mamedev.org/source/src/mame/drivers/cps3.c.html cps3] ==
 ''' redeartn ''' - Missing nocd bios dump.
+
+
+== [http://mamedev.org/source/src/mame/drivers/crystal.c.html crystal] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
@@ -268,6 +305,9 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 
 == [http://mamedev.org/source/src/mame/drivers/f1gp.c.html f1gp] ==
 ''' f1gpb ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/fcrash.c.html fcrash] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/firebeat.c.html firebeat] ==
