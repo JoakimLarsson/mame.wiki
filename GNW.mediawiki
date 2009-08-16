@@ -55,7 +55,7 @@ Laserdisc games. They all work in theory, but are waiting for a good quality las
 Driver recently added and under development.
 
 == [http://mamedev.org/source/src/mame/drivers/aristmk5.c.html aristmk5] ==
-Skeleton driver.
+Skeleton driver. Needs better Acorn Archimedes hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/armedf.c.html armedf] ==
 ''' terrafb ''' - This bootleg runs on slightly modified hardware which need proper emulation.
