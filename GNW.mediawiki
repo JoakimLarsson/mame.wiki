@@ -5,9 +5,6 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/2mindril.c.html 2mindril] ==
 Missing working simulation of the sensors.
 
-== [http://mamedev.org/source/src/mame/drivers/39in1.c.html 39in1] ==
-Mame on ARM. It needs an Intel Xscale PXA255 core.
-
 == [http://mamedev.org/source/src/mame/drivers/3super8.c.html 3super8] ==
 Skeleton driver. GFX / Sound roms are bad and the PIC isn't dumped.
 
@@ -123,23 +120,12 @@ Tilemap decoding is wrong. The audio PIC needs decapping / simulation.
 == [http://mamedev.org/source/src/mame/drivers/champbas.c.html champbas] ==
 ''' champb2a ''' -
 
-
-== [http://mamedev.org/source/src/mame/drivers/cherrym.c.html cherrym] ==
-''' cmv801 ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/cherrym2.c.html cherrym2] ==
-''' cm2v841 ''' -
-
-''' cm2841a ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/cinemat.c.html cinemat] ==
 ''' spaceftr ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/cliffhgr.c.html cliffhgr] ==
-''' cliffhgr , cliffhga, goaltogo ''' - Laserdisc games. Work in theory, but are waiting for a good quality laserdisc dump.
+''' goaltogo ''' - Laserdisc game. Work in theory, but is waiting for a good quality laserdisc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/cntsteer.c.html cntsteer] ==
 ''' cntsteer, zerotrgt ''' - Very old ROZ style hardware. Haze looked at it a few times, doesn't really make sense to him.
@@ -163,19 +149,6 @@ Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap k
 == [http://mamedev.org/source/src/mame/drivers/cop01.c.html cop01] ==
 ''' mightguy ''' - Protection not emulated.
 
-
-== [http://mamedev.org/source/src/mame/drivers/couple.c.html couple] ==
-''' couple ''' -
-
-''' couplep ''' -
-
-''' couplei ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/cowrace.c.html cowrace] ==
-''' cowrace ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
 ''' kodb ''' -
 
@@ -194,34 +167,12 @@ Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap k
 GFX roms in black 'blobs' (Dox working on it)
 
 
-== [http://mamedev.org/source/src/mame/drivers/csk.c.html csk] ==
-''' stellecu ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/cubocd32.c.html cubocd32] ==
-''' cndypuzl ''' -
-
-''' haremchl ''' -
-
-''' lsrquiz ''' -
-
-''' lsrquiz2 ''' -
-
-''' mgprem11 ''' -
-
-''' lasstixx ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/cybertnk.c.html cybertnk] ==
 Program ROMs (Japanese version) are bad. A dump of the US version is pending.
 
 
 == [http://mamedev.org/source/src/mame/drivers/dblewing.c.html dblewing] ==
 Heavy duty protection supplies jump addresses.
-
-
-== [http://mamedev.org/source/src/mame/drivers/ddealer.c.html ddealer] ==
-NMK protection, like jalmah.c, MCU shares ram, supplies random numbers, code etc.  Dox has PCB.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
@@ -260,12 +211,6 @@ NMK protection, like jalmah.c, MCU shares ram, supplies random numbers, code etc
 ''' cgraplp2 ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/djmain.c.html djmain] ==
-''' bmclubmx ''' -
-
-''' bm7thmix ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/dlair.c.html dlair] ==
 Laserdisc games. Work in theory, but are waiting for a good quality laserdisc dump.
 
@@ -281,8 +226,6 @@ Skeleton driver. I8039 based CPU with CRTC6845 video and AY8910 sound.
 
 ''' hjingi ''' -
 
-
-== [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
 ''' tenkai ''' -
 
 ''' tenkai2b ''' -
@@ -294,16 +237,8 @@ Skeleton driver. I8039 based CPU with CRTC6845 video and AY8910 sound.
 ''' tenkaie ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/eolith.c.html eolith] ==
-''' hidctch3 ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/epos.c.html epos] ==
 ''' catapult, dealer, revenger ''' - Bad dumps.
-
-
-== [http://mamedev.org/source/src/mame/drivers/equites.c.html equites] ==
-''' gekisou ''' - Hangs on some cpu comms at the moment, but if you skip past that it hangs on MCU check.  It uses an alpha MCU, and uploads code for it (as do all equites.c games) it MIGHT be possible to emulate the MCU, as was done for some alpha games with an earlier MCU.  Currently MCU is simulated for equites.c games, but not this one.
 
 
 == [http://mamedev.org/source/src/mame/drivers/ertictac.c.html ertictac] ==
@@ -313,20 +248,9 @@ Skeleton driver. I8039 based CPU with CRTC6845 video and AY8910 sound.
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
 Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
-== [http://mamedev.org/source/src/mame/drivers/expro02.c.html expro02] ==
-''' galsnew ''' -
-
-''' galsnewa ''' -
-
-''' galsnewj ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/f1gp.c.html f1gp] ==
 ''' f1gpb ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/filetto.c.html filetto] ==
-''' filetto ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/firebeat.c.html firebeat] ==
@@ -388,7 +312,7 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 ''' galaxia ''' - Skeleton driver.  It's a galaxian rip-off on a custom board with CVS-like hardware IIRC (Haze).
 
 
-== [http://mamedev.org/source/src/mame/drivers/galaxian.c.html galaxian] ==
+== [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
 ''' supergx , hare ''' - Bad dump.
 
 ''' dingoe ''' - Probable bad dump and encryption.
@@ -402,10 +326,6 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 
 == [http://mamedev.org/source/src/mame/drivers/galpani2.c.html galpani2] ==
 Kaneko protection MCU with internal rom, managing CPU comms.  Decap should possible, should be the same for all games / sets.
-
-
-== [http://mamedev.org/source/src/mame/drivers/galpani3.c.html galpani3] ==
-Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Decap should be possible.
 
 
 == [http://mamedev.org/source/src/mame/drivers/gamecstl.c.html gamecstl] ==
@@ -428,18 +348,6 @@ Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Decap shoul
 ''' ppking ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/go2000.c.html go2000] ==
-''' go2000 ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/good.c.html good] ==
-''' good ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/gottlieb.c.html gottlieb] ==
-''' mach3, cobram3, usvsthem ''' - Laserdisc games. Works in theory, but are waiting for a good quality laserdisc dump.
-
-
 == [http://mamedev.org/source/src/mame/drivers/gpworld.c.html gpworld] ==
 Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
@@ -458,10 +366,6 @@ Tecmo MCU providing jump addresses etc.  Has direct access to entire CPU bus, pr
 ''' gticlubj ''' -
 
 ''' hangplt ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/gtipoker.c.html gtipoker] ==
-''' gtipoker ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/gumbo.c.html gumbo] ==
@@ -508,9 +412,6 @@ Buriki One - makes conflicting use of the HNG64 video hardware.
 
 General - needs IO and sound cpus emulated (advanced versions of v30 (v53) and Z80 ( KL5C80A12CFP ) )
 
-== [http://mamedev.org/source/src/mame/drivers/homedata.c.html homedata] ==
-''' mjikaga ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/hornet.c.html hornet] ==
 ''' sscope ''' -
@@ -522,24 +423,6 @@ General - needs IO and sound cpus emulated (advanced versions of v30 (v53) and Z
 
 == [http://mamedev.org/source/src/mame/drivers/hshavoc.c.html hshavoc] ==
 Genesis hardware, but uses a PIC to control state based encryption.  All the code that matches the Megadrive version has been decrypted, but the extra code (startup code, coins etc.) appears to have some annoying extra encryption.
-
-
-== [http://mamedev.org/source/src/mame/drivers/hyprduel.c.html hyprduel] ==
-''' magerror ''' - Mostly 'playable' but CPU comms issues means it takes forever between some scenes.
-
-
-== [http://mamedev.org/source/src/mame/drivers/igs_180.c.html igs_180] ==
-''' iqblocka ''' -
-
-''' iqblockf ''' -
-
-''' tjsb ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/igs_blit.c.html igs_blit] ==
-''' dbc ''' -
-
-''' xymg ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/igs_m68.c.html igs_m68] ==
@@ -562,12 +445,6 @@ Main program / boot code in (currently undumpable) MCU.
 ''' intrscti ''' - Probably missing code in epoxy block.
 
 
-== [http://mamedev.org/source/src/mame/drivers/iqblock.c.html iqblock] ==
-''' cabaret ''' -
-
-''' pokerigs ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/ironhors.c.html ironhors] ==
 ''' farwest ''' -
 
@@ -582,26 +459,11 @@ Laserdisc game.  Has a small list of TODO items that could be looked at prior to
 ''' suprpool ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/jalmah.c.html jalmah] ==
-''' urashima ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/jalmah.c.html jalmah] ==
-''' daireika ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/jchan.c.html jchan] ==
-Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Decap should be possible.
-
-
 == [http://mamedev.org/source/src/mame/drivers/kaneko16.c.html kaneko16] ==
 Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Awaiting Decap results.  Afaik (Haze), SebV made some progress on it for the Kaneko 16-bit ones. No relationship has been found between the (encrypted?) data in the data rom, and the data obtained by trojans. See Bonk's Adventure protection simulation in the source for more info.
 
 == [http://mamedev.org/source/src/mame/drivers/kinst.c.html kinst] ==
 ''' kinst2k ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/kinstb.c.html kinstb] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
@@ -660,16 +522,8 @@ Complex Seibu 'COP' protection device.
 Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
 
-== [http://mamedev.org/source/src/mame/drivers/liberate.c.html liberate] ==
-''' prosoccr ''' -
-
-''' prosport ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/littlerb.c.html littlerb] ==
 Annoying VDP-like chip controlling access to video devices.  Commands not fully understood, correct readback of data just as important as writes as addresses etc. are stored and it affects future writes.  Runs through attract mode with bad graphics, but no guarantees are made that the sprite-list it's currently processing is in the right format, or the right place as everything is written through the 'VDP' device.
-
-
 
 
 == [http://mamedev.org/source/src/mame/drivers/lordgun.c.html lordgun] ==
@@ -680,18 +534,10 @@ Annoying VDP-like chip controlling access to video devices.  Commands not fully 
 ''' ltcasinn ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/lucky8.c.html lucky8] ==
-''' lucky8 ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/m72.c.html m72] ==
 ''' lohtb ''' - The bootleg hardware is different to the original hardware. 
 
 ''' lohtb2 ''' - This set has the MCU dumped, we can use the simulation code from the original, but I (Haze) have chosen not to.  The MCU should be emulated. 
-
-
-== [http://mamedev.org/source/src/mame/drivers/m90.c.html m90] ==
-''' dynablsb, bomblord, riskchal, gussun ''' - Decryption or CPU bugs.
 
 
 == [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
@@ -724,8 +570,12 @@ Annoying VDP-like chip controlling access to video devices.  Commands not fully 
 Uses a custom video controller which isn't fully understood.  Mazer Blazer appears to use an MM54104 'Digitalker' speech IC, however, the two speech ROMs are undumped.
 
 
-== [http://mamedev.org/source/src/mame/drivers/meadows.c.html meadows] ==
-''' bowl3d ''' -
+== [http://mamedev.org/source/src/mame/drivers/mcr.c.html mcr] ==
+''' nflfoot ''' - CED-based disk game. Has gory Z80-based serial I/O interface that is not understood. The CED player interface is undocumented. A poor quality rip exists of the video (probably the best we will get). There is a second CED disk with different teams playing which we do not have access to.
+
+
+== [http://mamedev.org/source/src/mame/drivers/mediagx.c.html mediagx] ==
+''' a51site4 ''' - mainly just need the inputs hooked up, which are mapped to the parallel port via a JAMMA interface
 
 
 == [http://mamedev.org/source/src/mame/drivers/megatech.c.html megatech] ==
@@ -756,15 +606,6 @@ Incorrect behavior at time out and they're sms based games which aren't yet full
 ''' megat6 ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/mermaid.c.html mermaid] ==
-''' mermaid ''' -
-
-''' yachtmn ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/mcr.c.html mcr] ==
-''' nflfoot ''' - CED-based disk game. Has gory Z80-based serial I/O interface that is not understood. The CED player interface is undocumented. A poor quality rip exists of the video (probably the best we will get). There is a second CED disk with different teams playing which we do not have access to.
-
 == [http://mamedev.org/source/src/mame/drivers/micro3d.c.html micro3d] ==
 Lacking Am29000 core. Documentation and a software simulator are available, fortunately. Work in progress by Phil B.
 
@@ -772,29 +613,17 @@ Lacking Am29000 core. Documentation and a software simulator are available, fort
 == [http://mamedev.org/source/src/mame/drivers/midvunit.c.html midvunit] ==
 ''' offroadc ''' - some calculation bug in the TMS32031 (I suspect) causes the clip plane to clip out a number of close polygons, most importantly your truck. As-is, the game is sort of playable, if you like some extra challenge.
 
+
 == [http://mamedev.org/source/src/mame/drivers/midzeus.c.html midzeus] ==
 These Zeus and Zeus II-based games all use a proprietary 3D graphics chip that has no available documentation.
 
 
-== [http://mamedev.org/source/src/mame/drivers/mediagx.c.html mediagx] ==
-''' a51site4 ''' - mainly just need the inputs hooked up, which are mapped to the parallel port via a JAMMA interface
-
 == [http://mamedev.org/source/src/mame/drivers/miniboy7.c.html miniboy7] ==
 Bad dumps, pretty much no information available other than the dump, missing color prom.
-
-== [http://mamedev.org/source/src/mame/drivers/mirage.c.html mirage] ==
-Preliminary, almost skeleton, may be deco156-ish.
-
-== [http://mamedev.org/source/src/mame/drivers/mirax.c.html mirax] ==
-Skeleton driver.
 
 
 == [http://mamedev.org/source/src/mame/drivers/missile.c.html missile] ==
 ''' mcombat, mcombata ''' - Bootlegs on different hardware.
-
-
-== [http://mamedev.org/source/src/mame/drivers/mjsiyoub.c.html mjsiyoub] ==
-Skeleton driver, maybe slight encryption, Mahjong.
 
 
 == [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
@@ -816,10 +645,6 @@ Skeleton driver, maybe slight encryption, Mahjong.
 ''' moobl ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/mpatrol.c.html mpatrol] ==
-''' alpha1v ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/mpu4drvr.c.html mpu4drvr] ==
 Very cranky hardware - 2 PCB comms system and a particularly bizarre GFX hardware setup.
 
@@ -832,21 +657,6 @@ A complete mystery. The existing dumps are 100% confirmed. Test mode works. All 
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 ''' f1superb ''' - Extended MS32 board with additional video chips, however, I (Haze) suspect there is a v70 bug affecting game behavior as there are no corners and the camera is always placed at road level.  MS32 cleanups are currently in progress, but haven't helped this so far. 
-
-
-== [http://mamedev.org/source/src/mame/drivers/namcona1.c.html namcona1] ==
-''' xday2 ''' - Incomplete graphics emulation - game text is often missing/corrupt.
-
-== [http://mamedev.org/source/src/mame/drivers/namcos2.c.html namcos2] ==
-''' finalap2 ''' -
-
-''' finalp2j ''' -
-
-''' bubbletr ''' -
-
-''' finalap3 ''' -
-
-''' finalp3j ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/namcos10.c.html namcos10] ==
@@ -934,12 +744,14 @@ A complete mystery. The existing dumps are 100% confirmed. Test mode works. All 
 
 ''' finfrl2j ''' -
 
+
 == [http://mamedev.org/source/src/mame/drivers/naomi.c.html naomi] ==
 Lots missing still.  Very early.
 
 
 == [http://mamedev.org/source/src/mame/drivers/nbmj8688.c.html nbmj8688] ==
 ''' nightlov ''' -
+
 
 == [http://mamedev.org/source/src/mame/drivers/nbmj8991.c.html nbmj8991] ==
 ''' av2mj1bb ''' -
@@ -973,10 +785,6 @@ Menu system difficult to make sense of.
 
 == [http://mamedev.org/source/src/mame/drivers/oneshot.c.html oneshot] ==
 ''' maddonnb ''' - No program roms on this set.  GFX have misplaced tiles when used with other program roms, so this is a different license / revision. 
-
-
-== [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
-'''woodpeka''' - Missing and badly dumped program roms, which are tucked into an epoxy block.
 
 
 == [http://mamedev.org/source/src/mame/drivers/pangofun.c.html pangofun] ==
@@ -1029,10 +837,6 @@ Menu system difficult to make sense of.
 ''' survival ''' - Weird protection, see details in sources.
 
 
-== [http://mamedev.org/source/src/mame/drivers/playch10.c.html playch10] ==
-''' pc_pinbt ''' -
-
-
 == [http://mamedev.org/source/src/mame/drivers/plygonet.c.html plygonet] ==
 Dsp56k CPU emulation needs to be completed.  Network interface needs to be worked out.
 
@@ -1041,10 +845,6 @@ Dsp56k CPU emulation needs to be completed.  Network interface needs to be worke
 Skeleton-ish.
 
 == [http://mamedev.org/source/src/mame/drivers/progolf.c.html progolf] ==
-
-
-== [http://mamedev.org/source/src/mame/drivers/rabbit.c.html rabbit] ==
-Missing Sound, said to be some kind of ADPCM built into the imagetek chip.. also needs raster effects?  Video hardware for tmmjprd may be low-hanging fruit.
 
 
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
@@ -1149,31 +949,12 @@ Laserdisc hardware.  Has a small list of TODO items that could be looked at prio
 ''' inttoote ''' -
 
 
-== [http://mamedev.org/source/src/mame/drivers/sfkick.c.html sfkick] ==
-''' sfkick, spinkick ''' - Hacked MSX hardware, lots of strings blanked out in the BIOS etc.  Boards contain large epoxy block, content unknown, but it might just be the MSX video hardware.  Correct memory mapping not understood.
-
-
-
-== [http://mamedev.org/source/src/mame/drivers/shanghai.c.html shanghai] ==
-''' kothello ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/skychut.c.html skychut] ==
-''' andromed ''' - Bad dump (missing rom).
-
-''' greenber ''' - Bad dump (missing rom).  Note this is not the same game as Konami's Green Beret. 
-
-
 == [http://mamedev.org/source/src/mame/drivers/skylncr.c.html skylncr] ==
 ''' skylncr ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/slapfght.c.html slapfght] ==
 Undumped 68705 protection MCU.
-
-
-== [http://mamedev.org/source/src/mame/drivers/smstrv.c.html smstrv] ==
-Skeleton driver.
 
 
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
@@ -1183,20 +964,12 @@ Protection MCUs.
 * '''Rebus''' - another protected microhard game.
 
 
-== [http://mamedev.org/source/src/mame/drivers/srmp5.c.html srmp5] ==
-Preliminary, Mahjong.
-
-
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' mayjinsn ''' -
 
 
 == [http://mamedev.org/source/src/mame/drivers/statriv2.c.html statriv2] ==
 ''' quaquiz2 ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/steaser.c.html steaser] ==
-''' steaser ''' - Skeleton driver.  Board has 2x M68705s for protection. 
 
 
 == [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
@@ -1235,20 +1008,8 @@ Incomplete frankendump.
 Protection / encryption (custom CPU modules containing Z80 + encryption logic).
 
 
-== [http://mamedev.org/source/src/mame/drivers/supdrapo.c.html supdrapo] ==
-Preliminary.
-
-
 == [http://mamedev.org/source/src/mame/drivers/superdq.c.html superdq] ==
 Laserdisc games. Works in theory, but is waiting for a good quality laserdisc dump.
-
-
-== [http://mamedev.org/source/src/mame/drivers/superqix.c.html superqix] ==
-''' sqixu ''' - Incomplete dump.
-
-
-== [http://mamedev.org/source/src/mame/drivers/suprgolf.c.html suprgolf] ==
-Preliminary, may be missing proms.
 
 
 == [http://mamedev.org/source/src/mame/drivers/system1.c.html system1] ==
@@ -1313,23 +1074,12 @@ Preliminary, maybe protection.
 Skeleton, decryption incomplete.
 
 
-== [http://mamedev.org/source/src/mame/drivers/tecmosys.c.html tecmosys] ==
-MCU identified as a Motorola 68HC11A8. MCU Protection gives out code.  Need to run tests on Deroon Dero Dero.  It would be good to test Touki Denshou -Angel Eyes- as well, but we don't have a board.
-
-== [http://mamedev.org/source/src/mame/drivers/tetriunk.c.html tetriunk] ==
-PC hardware, preliminary.
-
-
 == [http://mamedev.org/source/src/mame/drivers/thayers.c.html thayers] ==
 Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
 
 == [http://mamedev.org/source/src/mame/drivers/thepit.c.html thepit] ==
 ''' zaryavos ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/tmaster.c.html tmaster] ==
-Some kind of blitter for video?
 
 
 == [http://mamedev.org/source/src/mame/drivers/tmnt.c.html tmnt] ==
@@ -1353,20 +1103,6 @@ Very strange, may be missing a rom, schematics available.
 
 == [http://mamedev.org/source/src/mame/drivers/ttchamp.c.html ttchamp] ==
 Skeleton-ish.  V30 based, Banking issues, PIC for protection? or sound?
-
-
-== [http://mamedev.org/source/src/mame/drivers/tumbleb.c.html tumbleb] ==
-''' wondl96 ''' - Undumped protection MCU.
-
-
-== [http://mamedev.org/source/src/mame/drivers/turbosub.c.html turbosub] ==
-Cannot progress without a dump of the 7 video processor instruction PROMs (AM29116DC).
-
-
-== [http://mamedev.org/source/src/mame/drivers/tx1.c.html tx1] ==
-''' tx1, tx1a ''' - Work in progress - almost complete (tx1 has corrupt sprites due to undumped ROMs).
-
-''' buggyboy ''' - ROM dump is incomplete.
 
 
 == [http://mamedev.org/source/src/mame/drivers/vcombat.c.html vcombat] ==
@@ -1406,9 +1142,6 @@ Work in progress by Ville, PPC+voodoo.
 
 == [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
 ''' wwfsstaj ''' - Bad dump.
-
-
-== [http://mamedev.org/source/src/mame/drivers/yumefuda.c.html yumefuda] ==
 
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
