@@ -121,7 +121,7 @@ Tilemap decoding is wrong. The audio PIC needs decapping / simulation.
 
 
 == [http://mamedev.org/source/src/mame/drivers/buster.c.html buster] ==
-
+Skeleton driver
 
 == [http://mamedev.org/source/src/mame/drivers/cabaret.c.html cabaret] ==
 
