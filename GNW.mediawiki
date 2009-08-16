@@ -108,6 +108,7 @@ Protection MCUs need decapping / simulation.
 Missing terminal roms. Sound banking could be wrong. 
 
 == [http://mamedev.org/source/src/mame/drivers/bingor.c.html bingor] ==
+Protection problems?
 
 == [http://mamedev.org/source/src/mame/drivers/blackt96.c.html blackt96] ==
 Tilemap decoding is wrong. The audio PIC needs decapping / simulation.
