@@ -172,6 +172,7 @@ Preliminary driver.
 ''' redeartn ''' - Missing nocd bios dump.
 
 == [http://mamedev.org/source/src/mame/drivers/crystal.c.html crystal] ==
+''' officeye, topbladv ''' - Lacking protection simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
 GFX roms in black 'blobs' (Dox working on it)
