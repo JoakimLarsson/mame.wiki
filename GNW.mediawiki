@@ -184,7 +184,7 @@ Program ROMs (Japanese version) are bad. A dump of the US version is pending.
 ''' jclub2, jclub2o ''' - Graphics seem to be compressed and aren't fully decoded yet.
 
 == [http://mamedev.org/source/src/mame/drivers/dblewing.c.html dblewing] ==
-Heavy duty protection supplies jump addresses.
+Protection simulation is pretty advanced, but still incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
 ''' quizchq ''' -
