@@ -120,6 +120,7 @@ Some bad/incomplete dumps and some hardware features are not correctly emulated.
 Encrypted CPU.
 
 == [http://mamedev.org/source/src/mame/drivers/cchance.c.html cchance] ==
+Imperfect hopper emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/cham24.c.html cham24] ==
 
