@@ -163,13 +163,7 @@ Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap k
 Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
-''' kodb ''' -
-
-''' sf2m1 ''' -
-
-''' sf2m2 ''' -
-
-''' sf2m3 ''' -
+''' captcommb, dinopic, dinopic2, knightsb, punipic, punipic2, punipic3, sf2m1, sf2m3, sf2mdt ''' - Bootlegs which run on different hardware, which needs to be correctly implemented.
 
 == [http://mamedev.org/source/src/mame/drivers/cps2.c.html cps2] ==
 
