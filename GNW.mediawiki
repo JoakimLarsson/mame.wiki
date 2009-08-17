@@ -141,9 +141,9 @@ Skeleton driver. Needs Xbox hardware emulation.
 Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/cntsteer.c.html cntsteer] ==
-''' cntsteer, zerotrgt ''' - Very old ROZ style hardware. Haze looked at it a few times, doesn't really make sense to him.
+''' cntsteer ''' - Needs better understanding of the communications and correct ROZ layer implementation. 
 
-''' gekitsui ''' -
+''' gekitsui, zerotrgt ''' - Need better ROZ layer implementation.
 
 == [http://mamedev.org/source/src/mame/drivers/coinmstr.c.html coinmstr] ==
 ''' trailblz ''' -
