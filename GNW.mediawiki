@@ -208,11 +208,11 @@ The driver needs better video e I/O emulation, laserdisc hook-ups.
 ''' stadhr96, stadhr96a ''' - Protection isn't fully simulated and they seem to require raster IRQ video update support.
 
 == [http://mamedev.org/source/src/mame/drivers/decocass.c.html decocass] ==
-''' ctislnd3 ''' -
+''' ctisland3 ''' - Different bitswap?
 
-''' cexplore ''' -
+''' cexplore ''' - Mssing rom dump from overlay PCB.
 
-''' cgraplp2 ''' -
+''' cgraplop2 ''' - Wrong dongle?
 
 == [http://mamedev.org/source/src/mame/drivers/deshoros.c.html deshoros] ==
 
