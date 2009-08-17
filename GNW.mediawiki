@@ -253,7 +253,9 @@ Missing banckswitching, inputs, ..
 == [http://mamedev.org/source/src/mame/drivers/freekick.c.html freekick] ==
 ''' freekick, countrun ''' - Main program inside of custom CPU block.
 
-''' countrb2 ''' - Possible bad dump, or encrypted. 
+''' countrb2 ''' - Possible bad dump, or encrypted.
+
+''' gigas ''' - One of the program roms is a bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
 ''' jolycdab ''' - Unknown reason. Need to investigate more deeply.
