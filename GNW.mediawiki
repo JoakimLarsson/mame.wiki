@@ -114,6 +114,7 @@ Not fully playable beacuse of some pitfalls.
 PC hardware needs more work.
 
 == [http://mamedev.org/source/src/mame/drivers/calomega.c.html calomega] ==
+Some bad/incomplete dumps and some hardware features are not correctly emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/cb2001.c.html cb2001] ==
 
