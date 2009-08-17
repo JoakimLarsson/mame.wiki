@@ -248,7 +248,7 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 Driver is incomplete. Missing MIDI card emulation, video emulation problems..
 
 == [http://mamedev.org/source/src/mame/drivers/fortecar.c.html fortecar] ==
-''' fortecar ''' -
+Missing banckswitching, inputs, ..
 
 == [http://mamedev.org/source/src/mame/drivers/freekick.c.html freekick] ==
 ''' freekick, countrun ''' - Main program inside of custom CPU block.
