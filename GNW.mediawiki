@@ -193,7 +193,7 @@ Protection simulation is pretty advanced, but still incomplete.
 ''' ddragon6809, ddragon6809a ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/ddz.c.html ddz] ==
-''' ddz ''' -
+''' ddz ''' - Skeleton driver. Hardware similar to crystal.c. Roms appear to be encrypted / scrambled.
 
 == [http://mamedev.org/source/src/mame/drivers/dec0.c.html dec0] ==
 ''' secretab ''' -
