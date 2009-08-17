@@ -221,7 +221,7 @@ Needs graphics emulation through artwork system and printer emulation.
 Laserdisc games. Work in theory, but are waiting for a good quality laserdisc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/dmndrby.c.html dmndrby] ==
-(electrocoin on snk hardware).  Could be worked on.
+Electrocoin on snk hardware.  Needs better video emulation. Enters service mode while attract mode is running.
 
 == [http://mamedev.org/source/src/mame/drivers/drw80pkr.c.html drw80pkr] ==
 Skeleton driver. I8039 based CPU with CRTC6845 video and AY8910 sound.
