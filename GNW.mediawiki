@@ -135,7 +135,7 @@ Skeleton driver. Needs Xbox hardware emulation.
 ''' spaceftr ''' - A rom needs redump.
 
 == [http://mamedev.org/source/src/mame/drivers/cliffhgr.c.html cliffhgr] ==
-''' goaltogo ''' - Laserdisc game. Work in theory, but is waiting for a good quality laserdisc dump.
+''' goaltogo ''' - Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/cmmb.c.html cmmb] ==
 
