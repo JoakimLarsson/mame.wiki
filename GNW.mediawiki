@@ -239,7 +239,7 @@ Driver shows something, but emulation is still incomplete. I8039 based CPU with 
 Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/f1gp.c.html f1gp] ==
-''' f1gpb ''' -
+''' f1gpb ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/fcrash.c.html fcrash] ==
 
