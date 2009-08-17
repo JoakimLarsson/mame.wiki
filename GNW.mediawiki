@@ -233,7 +233,7 @@ Driver shows something, but emulation is still incomplete. I8039 based CPU with 
 ''' catapult, revenger ''' - Bad dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/ertictac.c.html ertictac] ==
-''' poizone ''' - GFX problems, uses ARM7 CPU, port of Acorn Archimedes game.  Not sure what the actual problem is.
+''' poizone ''' - Needs better Archimedes hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
 Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
