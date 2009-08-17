@@ -138,6 +138,7 @@ Skeleton driver. Needs Xbox hardware emulation.
 ''' goaltogo ''' - Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/cmmb.c.html cmmb] ==
+Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/cntsteer.c.html cntsteer] ==
 ''' cntsteer, zerotrgt ''' - Very old ROZ style hardware. Haze looked at it a few times, doesn't really make sense to him.
