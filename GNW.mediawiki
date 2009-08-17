@@ -202,6 +202,7 @@ Protection simulation is pretty advanced, but still incomplete.
 ''' lockload, lockloadu  ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/deco_ld.c.html deco_ld] ==
+The driver needs better video e I/O emulation, laserdisc hook-ups.
 
 == [http://mamedev.org/source/src/mame/drivers/deco_mlc.c.html deco_mlc] ==
 ''' stadhr96 ''' -
