@@ -126,7 +126,7 @@ Imperfect hopper emulation.
 Missing coins and timer due to unemulated Amtel MCU.
 
 == [http://mamedev.org/source/src/mame/drivers/champbas.c.html champbas] ==
-''' champb2a ''' -
+''' champbb2a ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/chihiro.c.html chihiro] ==
 
