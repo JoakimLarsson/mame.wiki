@@ -205,9 +205,7 @@ Protection simulation is pretty advanced, but still incomplete.
 The driver needs better video e I/O emulation, laserdisc hook-ups.
 
 == [http://mamedev.org/source/src/mame/drivers/deco_mlc.c.html deco_mlc] ==
-''' stadhr96 ''' -
-
-''' stadh96a ''' -
+''' stadhr96, stadhr96a ''' - Protection isn't fully simulated and they seem to require raster IRQ video update support.
 
 == [http://mamedev.org/source/src/mame/drivers/decocass.c.html decocass] ==
 ''' ctislnd3 ''' -
