@@ -187,9 +187,7 @@ Program ROMs (Japanese version) are bad. A dump of the US version is pending.
 Protection simulation is pretty advanced, but still incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
-''' quizchq ''' -
-
-''' quizchql ''' -
+''' quizchq, quizchql ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/ddragon.c.html ddragon] ==
 
