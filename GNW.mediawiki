@@ -190,6 +190,7 @@ Protection simulation is pretty advanced, but still incomplete.
 ''' quizchq, quizchql ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/ddragon.c.html ddragon] ==
+''' ddragon6809, ddragon6809a ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/ddz.c.html ddz] ==
 ''' ddz ''' -
