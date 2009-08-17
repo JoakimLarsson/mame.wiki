@@ -196,9 +196,7 @@ Protection simulation is pretty advanced, but still incomplete.
 ''' ddz ''' - Skeleton driver. Hardware similar to crystal.c. Roms appear to be encrypted / scrambled.
 
 == [http://mamedev.org/source/src/mame/drivers/dec0.c.html dec0] ==
-''' secretab ''' -
-
-''' midresb ''' -
+''' automat, midresb, secretab ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/deco32.c.html deco32] ==
 ''' lockload ''' -
