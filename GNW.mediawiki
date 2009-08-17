@@ -227,19 +227,7 @@ Electrocoin on snk hardware.  Needs better video emulation. Enters service mode 
 Driver shows something, but emulation is still incomplete. I8039 based CPU with CRTC6845 video and AY8910 sound.
 
 == [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
-''' majrjhdx ''' -
-
-''' hjingi ''' -
-
-''' tenkai ''' -
-
-''' tenkai2b ''' -
-
-''' tenkaicb ''' -
-
-''' tenkaid ''' -
-
-''' tenkaie ''' -
+''' majrjhdx, hjingi, tenkai2b, tenkaid ''' - Missing dump of the internal rom of the TMP91640.
 
 == [http://mamedev.org/source/src/mame/drivers/epos.c.html epos] ==
 ''' catapult, dealer, revenger ''' - Bad dumps.
