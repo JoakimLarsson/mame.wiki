@@ -230,7 +230,7 @@ Driver shows something, but emulation is still incomplete. I8039 based CPU with 
 ''' majrjhdx, hjingi, tenkai2b, tenkaid ''' - Missing dump of the internal rom of the TMP91640.
 
 == [http://mamedev.org/source/src/mame/drivers/epos.c.html epos] ==
-''' catapult, dealer, revenger ''' - Bad dumps.
+''' catapult, revenger ''' - Bad dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/ertictac.c.html ertictac] ==
 ''' poizone ''' - GFX problems, uses ARM7 CPU, port of Acorn Archimedes game.  Not sure what the actual problem is.
