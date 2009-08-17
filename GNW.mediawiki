@@ -146,9 +146,9 @@ Skeleton driver.
 ''' gekitsui, zerotrgt ''' - Need better ROZ layer implementation.
 
 == [http://mamedev.org/source/src/mame/drivers/coinmstr.c.html coinmstr] ==
-''' trailblz ''' -
+''' supnudg2 ''' - Incomplete protection simulation.
 
-''' supnudg2 ''' -
+''' trailblz ''' - Question roms aren't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/comebaby.c.html comebaby] ==
 Game runs on a Pentium (I/II/III?) class machine running Windows 98!
