@@ -54,7 +54,7 @@ This creates an attotime for a timer which fires x number of times per second.
 
  ATTOTIME_IN_SEC(x)
 
-This creates an attotime for a timer which first every x seconds.
+This creates an attotime for a timer which fires every x seconds.
  
  ATTOTIME_IN_MSEC(x)
  ATTOTIME_IN_USEC(x)
