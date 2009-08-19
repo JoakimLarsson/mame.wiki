@@ -20,6 +20,7 @@ The following is a list of documents describing the internal workings (core) of 
 
 == Core Internals ==
 * [[All About Devices]]
+* [[Timers and timing]]
 * [[Filters and streams in the MAME Sound System]]
 * [[Save State Fundamentals]]
 * [[Using the GFX/TileMap viewer (F4)]]
