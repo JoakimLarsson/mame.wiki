@@ -17,6 +17,8 @@ To instantiate a timer, you call '''timer_alloc'''().
 '''callback''' is your function that is called when the timer expires.  It's of this form:
 
  TIMER_CALLBACK( my_timer_callback )
+ {
+ }
 
 '''reference_pointer''' is any value you want that you can fit into a pointer (beware of 32/64 bit issues here!).  It is passed to your callback as a void * named '''ptr'''.
 
