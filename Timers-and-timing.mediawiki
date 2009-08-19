@@ -12,7 +12,7 @@ To instantiate a timer, you call '''timer_alloc'''().
 
  my_timer = timer_alloc(machine, callback, reference_pointer);
 
-'''machine''' is the current machine pointer - you should be calling timer_alloc in either your MACHINE_INIT(), DRIVER_INIT(), or DEVICE_INIT()/CPU_INIT() functions, all of which have the current machine pointer available.
+'''machine''' is the current machine pointer.  You generally should be calling timer_alloc in either your MACHINE_INIT(), DRIVER_INIT(), or DEVICE_INIT()/CPU_INIT() functions, all of which have the current machine pointer available.
 
 '''callback''' is your function that is called when the timer expires.  It's of this form:
 
