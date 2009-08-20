@@ -414,6 +414,7 @@ Probably missing code in epoxy block.
 Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/itgambl2.c.html itgambl2] ==
+Italian Gambling games based on H8/3337 MCU. Internal ROM is currently undumpable.
 
 == [http://mamedev.org/source/src/mame/drivers/itgambl3.c.html itgambl3] ==
 
