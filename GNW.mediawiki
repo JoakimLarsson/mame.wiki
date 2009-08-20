@@ -505,6 +505,7 @@ Annoying VDP-like chip controlling access to video devices.  Commands not fully 
 ''' lohtb ''' - The bootleg hardware is different to the original hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/m92.c.html m92] ==
+''' ppan ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
 ''' wpksoc ''' -
