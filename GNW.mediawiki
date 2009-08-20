@@ -420,6 +420,7 @@ Italian Gambling games based on H8/3337 MCU. Internal ROM is currently undumpabl
 Italian Gambling games based on Mitsubishi (Renesas) M16C MCU family. Internal ROM is currently undumpable.
 
 == [http://mamedev.org/source/src/mame/drivers/itgamble.c.html itgamble] ==
+Mostly Italian Gambling games mostly based on H8/3048 MCU. Internal ROM is currently undumpable.
 
 == [http://mamedev.org/source/src/mame/drivers/jackpool.c.html jackpool] ==
 ''' jackpool ''' -
