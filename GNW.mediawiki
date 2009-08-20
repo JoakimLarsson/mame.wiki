@@ -426,6 +426,7 @@ Mostly Italian Gambling games mostly based on H8/3048 MCU. Internal ROM is curre
 Needs better understanding of the master/slave communications, better EEPROM and NVRAM hook-up.
 
 == [http://mamedev.org/source/src/mame/drivers/jangou.c.html jangou] ==
+''' luckygrl ''' - Encrypted program roms.
 
 == [http://mamedev.org/source/src/mame/drivers/janshi.c.html janshi] ==
 
