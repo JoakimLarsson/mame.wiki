@@ -558,6 +558,7 @@ Incorrect behavior at time out and there are some sms based games which aren't y
 ''' megat5a ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
+''' puzzlet ''' - An unknown unemulated chip (probably a PIC) provides protection.
 
 == [http://mamedev.org/source/src/mame/drivers/micro3d.c.html micro3d] ==
 Lacking Am29000 core. Documentation and a software simulator are available, fortunately. Work in progress by Phil B.
