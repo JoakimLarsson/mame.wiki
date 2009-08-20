@@ -473,7 +473,7 @@ Missing inputs and lamps.
 Jaleco-like protection device.
 
 == [http://mamedev.org/source/src/mame/drivers/laserbat.c.html laserbat] ==
-''' catmousa ''' -
+''' catnmousa ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/legionna.c.html legionna] ==
 Complex Seibu 'COP' protection device. 
