@@ -7,7 +7,7 @@
 * [[FAQ:Audio|Audio]]
 * [[FAQ:Performance|Performance]]
 * [[FAQ:General Games|General Games Questions]]
-* [[FAQ:Games|Game-Specific]]
+* [[FAQ:Games|Game-Specific Setup and Information]]
 * [[FAQ:Development|Developing for MAME]]
 * [[FAQ:ROMs|ROMs Questions]]
 * [[FAQ:Tools|MAME Tools]]
