@@ -534,6 +534,7 @@ Skeleton driver. Bad dump?
 ''' malzak, malzak2 ''' - Sprite collision detection doesn't fully work.
 
 == [http://mamedev.org/source/src/mame/drivers/maygay1b.c.html maygay1b] ==
+Mechanical game imported from AGEMAME.
 
 == [http://mamedev.org/source/src/mame/drivers/mazerbla.c.html mazerbla] ==
 Uses a custom video controller which isn't fully understood.  Mazer Blazer appears to use an MM54104 'Digitalker' speech IC, however, the two speech ROMs are undumped.
