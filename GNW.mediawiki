@@ -488,7 +488,7 @@ Annoying VDP-like chip controlling access to video devices.  Commands not fully 
 ''' hfh ''' - Graphics ROMs aren't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/ltcasino.c.html ltcasino] ==
-''' ltcasinn ''' -
+''' ltcasinn ''' - Missing inputs.
 
 == [http://mamedev.org/source/src/mame/drivers/luckgrln.c.html luckgrln] ==
 
