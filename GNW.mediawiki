@@ -324,6 +324,7 @@ Unemulated protection device with internal rom and suicide capabilities (DS5002F
 
 == [http://mamedev.org/source/src/mame/drivers/goldnpkr.c.html goldnpkr] ==
 ''' royale, royale ''' - 
+
 ''' witchcrd ''' - Unknown protection device.
 
 == [http://mamedev.org/source/src/mame/drivers/goldstar.c.html goldstar] ==
