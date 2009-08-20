@@ -295,11 +295,11 @@ In need of laserdisc dump. Skeleton driver.
 ''' trvchlng ''' - Questions roms aren't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
-''' supergx , hare ''' - Bad dump.
-
 ''' dingoe ''' - Probable bad dump and encryption.
 
-''' trvchlng ''' - No question rom dump.
+''' monsterz ''' - Unemulated protection.
+
+''' scorpiona, skelagon, supergx ''' - Bad dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/galivan.c.html galivan] ==
 ''' youmab, youmab2 ''' - Weird bootlegs, who knows.
