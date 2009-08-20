@@ -613,17 +613,7 @@ A complete mystery. The existing dumps are 100% confirmed. Test mode works. All 
 ''' helifire, helifirea ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/namcos10.c.html namcos10] ==
-''' mrdrilr2 ''' -
-
-''' gjspace ''' -
-
-''' mrdrilrg ''' -
-
-''' knpuzzle ''' -
-
-''' startrgn ''' -
-
-''' gamshara ''' -
+Incomplete dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos11.c.html namcos11] ==
 ''' souledge, ''' -
