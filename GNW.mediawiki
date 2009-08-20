@@ -576,7 +576,7 @@ Bad dumps, pretty much no information available other than the dump, missing col
 ''' mcombat, mcombata ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
-3D needs hooking up, wherever it is in the hardware/memory map.  May have details in common with taitoair, it was advertised as taitoair-without-the-c25 anyway.
+Almost working. Needs better communications, among other minor improvements.
 
 == [http://mamedev.org/source/src/mame/drivers/model1.c.html model1] ==
 ''' swa, wingwar, wingwara ''' - Guesswork incomplete on the math copro dsp functions and program impossible to dump.
