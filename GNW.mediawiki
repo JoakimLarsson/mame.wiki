@@ -496,6 +496,7 @@ Annoying VDP-like chip controlling access to video devices.  Commands not fully 
 ''' lucky74a ''' -  The program ROM seems incomplete or encrypted in some smart way.
 
 == [http://mamedev.org/source/src/mame/drivers/m10.c.html m10] ==
+''' andromed, greenber, ipminvad1 ''' - Incomplete dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/m52.c.html m52] ==
 
