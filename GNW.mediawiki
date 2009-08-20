@@ -648,13 +648,7 @@ Incomplete dumps.
 ''' tokyowar ''' - missing sprite clear DMA? Or protection?
 
 == [http://mamedev.org/source/src/mame/drivers/namcos23.c.html namcos23] ==
-''' timecrs2 ''' -
-
-''' gp500 ''' -
-
-''' finfurl2 ''' -
-
-''' finfrl2j ''' -
+Communications, inputs and the entire 3D subsystem.
 
 == [http://mamedev.org/source/src/mame/drivers/naomi.c.html naomi] ==
 Lots missing still.  Very early.
