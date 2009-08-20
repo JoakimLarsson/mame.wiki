@@ -320,6 +320,7 @@ Uses a fairly recent ARM based chip.  Almost a skeleton driver.
 ''' ppking ''' - Missing MCU dump or simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/glass.c.html glass] ==
+Unemulated protection device with internal rom and suicide capabilities (DS5002FP).
 
 == [http://mamedev.org/source/src/mame/drivers/goldnpkr.c.html goldnpkr] ==
 
