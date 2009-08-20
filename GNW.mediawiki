@@ -363,6 +363,7 @@ Complex video chip, supports compressed graphics formats etc. Skeleton driver, w
 Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/hitpoker.c.html hitpoker] ==
+Protection: needs dumping or simulating PIC.
 
 == [http://mamedev.org/source/src/mame/drivers/hng64.c.html hng64] ==
 ''' hng64 ''' - The I/O CPU is a protected MCU.  There is some thought that the game uses this as a protection device.
