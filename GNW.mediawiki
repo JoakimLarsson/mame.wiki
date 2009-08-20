@@ -549,7 +549,7 @@ Mainly just need the inputs hooked up, which are mapped to the parallel port via
 ''' monkelf ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/megatech.c.html megatech] ==
-Incorrect behavior at time out and they're sms based games which aren't yet fully supported.
+Incorrect behavior at time out and there are some sms based games which aren't yet fully supported.
 
 == [http://mamedev.org/source/src/mame/drivers/merit.c.html merit] ==
 ''' pitboss ''' -
