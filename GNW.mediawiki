@@ -396,15 +396,7 @@ All games suffer from incomplete protection simulation.
 Main program / boot code in (currently undumpable) MCU.
 
 == [http://mamedev.org/source/src/mame/drivers/igs_m68.c.html igs_m68] ==
-''' lhzb2 ''' -
-
-''' lhzb2a ''' -
-
-''' mgcs ''' -
-
-''' slqz2 ''' -
-
-''' sdmg2 ''' -
+All games suffer from incomplete protection simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/igspoker.c.html igspoker] ==
 
