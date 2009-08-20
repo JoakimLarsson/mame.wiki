@@ -616,13 +616,7 @@ A complete mystery. The existing dumps are 100% confirmed. Test mode works. All 
 Incomplete dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos11.c.html namcos11] ==
-''' souledge, ''' -
-
-''' souledga ''' -
-
-''' souledgb ''' -
-
-''' souledgc ''' -
+''' souledge and clones ''' - Random draw list corruption.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos12.c.html namcos12] ==
 ''' soulclbr ''' -
