@@ -435,6 +435,7 @@ Main CPU is an HD647180X0P6 with 16K EPROM internal rom, which isn't dumped (mig
 Missing random number generator, inputs and sound.
 
 == [http://mamedev.org/source/src/mame/drivers/jpmimpct.c.html jpmimpct] ==
+''' m_tbirds ''' - Mechanical game imported from AGEMAME.
 
 == [http://mamedev.org/source/src/mame/drivers/kaneko16.c.html kaneko16] ==
 Kaneko protection MCU, same type of chip as other 90s Kaneko games.  Awaiting Decap results.  Afaik (Haze), SebV made some progress on it for the Kaneko 16-bit ones. No relationship has been found between the (encrypted?) data in the data rom, and the data obtained by trojans. See Bonk's Adventure protection simulation in the source for more info.
