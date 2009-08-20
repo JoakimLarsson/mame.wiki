@@ -619,31 +619,15 @@ Incomplete dumps.
 ''' souledge and clones ''' - Random draw list corruption.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos12.c.html namcos12] ==
-''' soulclbr ''' -
+''' kaiunqz ''' - DMA problems.
 
-''' soulclba ''' -
+''' mdhorse ''' - DMA problems.
 
-''' soulclbb ''' -
+''' tektagtb, tektagtc ''' - Incomplete dump.
 
-''' soulclbc ''' -
+''' sws2000 ''' - DMA problems.
 
-''' soulclbd ''' -
-
-''' kaiunqz ''' -
-
-''' mdhorse ''' -
-
-''' tektagt ''' -
-
-''' tektagta ''' -
-
-''' tektagtb ''' -
-
-''' tektagtc ''' -
-
-''' sws2000 ''' -
-
-''' sws2001 ''' -
+''' sws2001 ''' - DMA problems.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos21.c.html namcos21] ==
 ''' winrun ''' -
