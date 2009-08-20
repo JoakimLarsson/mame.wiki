@@ -588,7 +588,7 @@ Implementation of the 3D systems is either guesswork (Model 2, 2A) or incomplete
 Driver is still preliminary. Most games boot and show something.
 
 == [http://mamedev.org/source/src/mame/drivers/moo.c.html moo] ==
-''' moobl ''' -
+''' moobl ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
 
