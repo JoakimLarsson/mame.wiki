@@ -637,15 +637,15 @@ Incomplete dumps.
 ''' winrun, winrun91 ''' - System 21 prototype hardware. Mostly work.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
-''' ridgera2 ''' -
+''' airco22b ''' - boots but missing sprite clear DMA?
 
-''' ridger2a ''' -
-
-''' ridger2b ''' -
-
-''' airco22b ''' -
+''' alpin2ra ''' - issues with step lock.
 
 ''' cybrcomm ''' -
+
+''' ridgera2 and clones''' - They POST but don't start.
+
+''' tokyowar ''' - missing sprite clear DMA? Or protection?
 
 == [http://mamedev.org/source/src/mame/drivers/namcos23.c.html namcos23] ==
 ''' timecrs2 ''' -
