@@ -262,11 +262,13 @@ Missing banckswitching, inputs, ..
 
 ''' royalcdc ''' - Encrypted. Seems to use an epoxy block with CPU + extras (ICs, TTL, etc) to manage the encryption.
 
+''' royalcdp ''' - Encrypted. Seems to use an epoxy block with CPU + extras (ICs, TTL, etc) to manage the encryption.
+
 ''' jokercrd ''' - Totaly encrypted. This game use a Funworld custom CPU.
 
-''' magiccda ''' - CPU issues. This game use a slightly modified instructions set.
+''' magicd2a ''' - CPU issues. This game use a slightly modified instructions set.
 
-''' magiccdb ''' - CPU issues. This game use a slightly modified instructions set.
+''' magicd2b ''' - CPU issues. This game use a slightly modified instructions set.
 
 ''' mongolnw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly. 
 
