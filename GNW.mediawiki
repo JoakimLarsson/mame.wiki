@@ -546,6 +546,7 @@ Uses a custom video controller which isn't fully understood.  Mazer Blazer appea
 Mainly just need the inputs hooked up, which are mapped to the parallel port via a JAMMA interface
 
 == [http://mamedev.org/source/src/mame/drivers/megasys1.c.html megasys1] ==
+''' monkelf ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/megatech.c.html megatech] ==
 Incorrect behavior at time out and they're sms based games which aren't yet fully supported.
