@@ -408,7 +408,7 @@ Undumpable MCUs.
 Probably missing code in epoxy block.
 
 == [http://mamedev.org/source/src/mame/drivers/ironhors.c.html ironhors] ==
-''' farwest ''' -
+''' farwest ''' - Bootleg running on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/istellar.c.html istellar] ==
 Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
