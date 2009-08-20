@@ -308,7 +308,7 @@ In need of laserdisc dump. Skeleton driver.
 Kaneko protection MCU with internal rom, managing CPU comms.  Decap should possible, should be the same for all games / sets.
 
 == [http://mamedev.org/source/src/mame/drivers/gamecstl.c.html gamecstl] ==
-''' gamecstl ''' - 'Modern' PC Hardware running a MAME bootleg.
+'Modern' PC Hardware running a MAME bootleg.
 
 == [http://mamedev.org/source/src/mame/drivers/getrivia.c.html getrivia] ==
 ''' m075 ''' -
