@@ -417,6 +417,7 @@ Laserdisc game.  Has a small list of TODO items that could be looked at prior to
 Italian Gambling games based on H8/3337 MCU. Internal ROM is currently undumpable.
 
 == [http://mamedev.org/source/src/mame/drivers/itgambl3.c.html itgambl3] ==
+Italian Gambling games based on Mitsubishi (Renesas) M16C MCU family. Internal ROM is currently undumpable.
 
 == [http://mamedev.org/source/src/mame/drivers/itgamble.c.html itgamble] ==
 
