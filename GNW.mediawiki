@@ -459,15 +459,7 @@ Incomplete protection simulation.
 ''' rungun2, vsnetscr, rushhero and clones ''' - Each of these games has a Xilinx FPGA (different per game) which primarily acts as a DMA controller, copying things all around work RAM and into the palette and sprite RAM. However, the format of it's operation list is not understood (see the comments in src/mame/drivers/konamigx.c for more details).
 
 == [http://mamedev.org/source/src/mame/drivers/konamim2.c.html konamim2] ==
-''' polystar ''' -
-
-''' totlvice ''' -
-
-''' btltryst ''' -
-
-''' heatof11 ''' -
-
-''' evilngt ''' -
+Preliminary driver, needs overall better emulation of the M2 system.
 
 == [http://mamedev.org/source/src/mame/drivers/kopunch.c.html kopunch] ==
 
