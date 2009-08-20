@@ -348,7 +348,7 @@ Driver is still in preliminary status. Most games show something and/or are some
 ''' mspuzzlen ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/gunpey.c.html gunpey] ==
-''' gunpey ''' - Complex video chip, supports compressed graphics formats etc. Skeleton driver, work has been done, but no good progress made.
+Complex video chip, supports compressed graphics formats etc. Skeleton driver, work has been done, but no good progress made.
 
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
 ''' harddrv1 ''' -
