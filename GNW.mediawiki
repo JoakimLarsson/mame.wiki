@@ -630,15 +630,11 @@ Incomplete dumps.
 ''' sws2001 ''' - DMA problems.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos21.c.html namcos21] ==
-''' winrun ''' -
+''' aircombj, aircombu ''' - No polygons displayed.
 
-''' winrun91 ''' -
+''' driveyes ''' - Uses 3 screens with dedicated board for each.
 
-''' driveyes ''' -
-
-''' aircombj ''' -
-
-''' aircombu ''' -
+''' winrun, winrun91 ''' - System 21 prototype hardware. Mostly work.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
 ''' ridgera2 ''' -
