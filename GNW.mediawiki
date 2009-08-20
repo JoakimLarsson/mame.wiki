@@ -441,7 +441,7 @@ Missing random number generator, inputs and sound.
 ''' brapboys, brapboysj, fjbuster, shogwarr, shogwarre ''' - protection simulation is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/kinst.c.html kinst] ==
-''' kinst2k ''' -
+''' kinst2k3, kinst2k4 ''' - Upgrade kits.
 
 == [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
 
