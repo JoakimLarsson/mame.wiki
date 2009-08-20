@@ -555,17 +555,7 @@ Incorrect behavior at time out and there are some sms based games which aren't y
 ''' dodge ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/meritm.c.html meritm] ==
-''' pitboss2 ''' -
-
-''' spitboss ''' -
-
-''' pitbossm ''' -
-
-''' megat3 ''' -
-
-''' megat5 ''' -
-
-''' megat6 ''' -
+''' megat5a ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
 
