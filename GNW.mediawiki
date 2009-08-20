@@ -467,6 +467,7 @@ Preliminary driver, needs overall better emulation of the M2 system.
 Game suffer from incomplete PSX-based hardware emulation and some are missing emulation of the external digital sound and I/O board.
 
 == [http://mamedev.org/source/src/mame/drivers/kungfur.c.html kungfur] ==
+Missing inputs and lamps.
 
 == [http://mamedev.org/source/src/mame/drivers/laserbas.c.html laserbas] ==
 Jaleco-like protection device.
