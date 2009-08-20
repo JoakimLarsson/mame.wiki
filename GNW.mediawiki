@@ -399,6 +399,7 @@ Main program / boot code in (currently undumpable) MCU.
 All games suffer from incomplete protection simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/igspoker.c.html igspoker] ==
+''' stellecu ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/ilpag.c.html ilpag] ==
 
