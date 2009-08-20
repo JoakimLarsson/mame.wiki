@@ -345,7 +345,7 @@ Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc
 Driver is still in preliminary status. Most games show something and/or are somewhat playable.
 
 == [http://mamedev.org/source/src/mame/drivers/gumbo.c.html gumbo] ==
-''' mspuzzln ''' -
+''' mspuzzlen ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/gunpey.c.html gunpey] ==
 ''' gunpey ''' - Complex video chip, supports compressed graphics formats etc. Skeleton driver, work has been done, but no good progress made.
