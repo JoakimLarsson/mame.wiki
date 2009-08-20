@@ -360,6 +360,7 @@ Complex video chip, supports compressed graphics formats etc. Skeleton driver, w
 ''' hdrivairp ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/hikaru.c.html hikaru] ==
+Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/hitpoker.c.html hitpoker] ==
 
