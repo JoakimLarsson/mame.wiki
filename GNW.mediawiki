@@ -552,13 +552,7 @@ Mainly just need the inputs hooked up, which are mapped to the parallel port via
 Incorrect behavior at time out and there are some sms based games which aren't yet fully supported.
 
 == [http://mamedev.org/source/src/mame/drivers/merit.c.html merit] ==
-''' pitboss ''' -
-
-''' casino5 ''' -
-
-''' bigappg ''' -
-
-''' dodge ''' -
+''' dodge ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/meritm.c.html meritm] ==
 ''' pitboss2 ''' -
