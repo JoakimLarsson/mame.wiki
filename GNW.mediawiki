@@ -402,6 +402,7 @@ All games suffer from incomplete protection simulation.
 ''' stellecu ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/ilpag.c.html ilpag] ==
+Undumpable MCUs.
 
 == [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
 ''' intrscti ''' - Probably missing code in epoxy block.
