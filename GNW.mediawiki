@@ -284,6 +284,7 @@ Missing banckswitching, inputs, ..
 ''' grtesoro ''' - Unemulated protection device with internal rom and suicide capabilities (DS5002FP). Badly dumped program roms.
 
 == [http://mamedev.org/source/src/mame/drivers/gal3.c.html gal3] ==
+In need of laserdisc dump. Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/galaxia.c.html galaxia] ==
 ''' galaxia ''' - Skeleton driver.  It's a galaxian rip-off on a custom board with CVS-like hardware IIRC (Haze).
