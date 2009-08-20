@@ -543,7 +543,7 @@ Uses a custom video controller which isn't fully understood.  Mazer Blazer appea
 ''' nflfoot ''' - CED-based disk game. Has gory Z80-based serial I/O interface that is not understood. The CED player interface is undocumented. A poor quality rip exists of the video (probably the best we will get). There is a second CED disk with different teams playing which we do not have access to.
 
 == [http://mamedev.org/source/src/mame/drivers/mediagx.c.html mediagx] ==
-''' a51site4 ''' - mainly just need the inputs hooked up, which are mapped to the parallel port via a JAMMA interface
+Mainly just need the inputs hooked up, which are mapped to the parallel port via a JAMMA interface
 
 == [http://mamedev.org/source/src/mame/drivers/megasys1.c.html megasys1] ==
 
