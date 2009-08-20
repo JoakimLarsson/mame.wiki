@@ -290,6 +290,9 @@ In need of laserdisc dump. Skeleton driver.
 ''' galaxia ''' - Skeleton driver.  It's a galaxian rip-off on a custom board with CVS-like hardware IIRC (Haze).
 
 == [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
+''' harem ''' - One of the program roms is badly dumped.
+
+''' trvchlng ''' - Questions roms aren't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
 ''' supergx , hare ''' - Bad dump.
