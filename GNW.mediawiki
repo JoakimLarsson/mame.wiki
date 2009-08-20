@@ -388,6 +388,9 @@ Protection simulation is incomplete. The MCU was recently decapped.
 ''' jingbell ''' - Protection simulation is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/igs017.c.html igs017] ==
+All games suffer from incomplete protection simulation. 
+
+''' tjsb ''' Sprites decryption is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
 Main program / boot code in (currently undumpable) MCU.
