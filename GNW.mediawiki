@@ -464,7 +464,7 @@ Preliminary driver, needs overall better emulation of the M2 system.
 == [http://mamedev.org/source/src/mame/drivers/kopunch.c.html kopunch] ==
 
 == [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
-This PSX-based hardware would certainly be possible (probably even easy) to emulate, and Guru has many of the CD-ROMs in hand.
+Game suffer from incomplete PSX-based hardware emulation and some are missing emulation of the external digital sound and I/O board.
 
 == [http://mamedev.org/source/src/mame/drivers/kungfur.c.html kungfur] ==
 
