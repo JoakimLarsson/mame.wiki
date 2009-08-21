@@ -704,7 +704,7 @@ Skeleton driver.
 Capable of reading back the background layout ROMs for collision, readback method isn't properly understood, so the game doesn't play correctly.
 
 == [http://mamedev.org/source/src/mame/drivers/paranoia.c.html paranoia] ==
-''' paranoia ''' -
+Jamma interface is not emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
 
