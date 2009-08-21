@@ -683,11 +683,7 @@ Missing protection simulation.
 Menu system difficult to make sense of.
 
 == [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
-''' racingj ''' -
-
-''' racingj2 ''' -
-
-''' thrilld ''' -
+Driver is still in preliminary status.
 
 == [http://mamedev.org/source/src/mame/drivers/nycaptor.c.html nycaptor] ==
 ''' cyclshtg ''' - Missing (protection?) MCU dump.
