@@ -701,7 +701,7 @@ Skeleton driver.
 ''' pangofun ''' - PC based hardware, possibly bad / incomplete dump. 
 
 == [http://mamedev.org/source/src/mame/drivers/panicr.c.html panicr] ==
-''' panicr ''' - Capable of reading back the background layout ROMs for collision, readback method isn't properly understood, so the game doesn't play correctly. 
+Capable of reading back the background layout ROMs for collision, readback method isn't properly understood, so the game doesn't play correctly.
 
 == [http://mamedev.org/source/src/mame/drivers/paranoia.c.html paranoia] ==
 ''' paranoia ''' -
