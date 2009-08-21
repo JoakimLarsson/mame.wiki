@@ -692,6 +692,7 @@ Driver is still in preliminary status.
 ''' maddonnb ''' - No program roms on this set.  GFX have misplaced tiles when used with other program roms, so this is a different license / revision. 
 
 == [http://mamedev.org/source/src/mame/drivers/overdriv.c.html overdriv] ==
+Driver has heavy graphic problems. Missing road (two unemulated K053250).
 
 == [http://mamedev.org/source/src/mame/drivers/pachifev.c.html pachifev] ==
 
