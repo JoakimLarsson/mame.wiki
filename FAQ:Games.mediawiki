@@ -3,125 +3,107 @@ Return to the main [[Frequently Asked Questions]] page.
 =Setup or Adjustments needed for games to function as expected/desired=
 
 == 2 on 2 Open Ice Challenge ==
-
 openice
 
+- The volume for this game is TOO LOW!
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
 
 ==American Poker 95==
-
 ampkr95
 
 - Turn ON Operator Key (9). Hit the DOOR key (W). After a moment, the Operator Mode will appear.  Turn OFF the Operator Key (9) to allow play, resetting with (F3) if needed.
 
 ==American Poker II==
-
 ampoker2, amprk228, amprk2b1, amprk2b2, ampkr2b3, ampkr2b4
 
 - Turn ON Operator Key (9). Hit the DOOR key (W). After a moment, the Operator Mode will appear.  Turn OFF the Operator Key (9) to allow play, resetting with (F3) if needed.
 
 ==Amuse==
-
 amuse		
 
 - The first time you run the game, an ERROR appears because the NVRAM needs initialising. Press F2 + F3 to enter TEST MODE. Exit with F2.
 
 ==Apple 10==
-
 apple10
 
 - To initialize NVRAM, Hold ESTATISTICA (9) and MANAGEMENT (0) then press RESET (F3).  When you see "RAM-INIZIALIZZATA!", release all keys.
 
 ==Arm Champs II==
-
 armchmp2, armchmp2o
 
 - After the 'MEMORY TEST', when the 'MOTOR TEST' message comes on the screen, you must move the joystick left then right for a second or two each direction.  The Title should soon appear.
 
 ==Beast Busters==
-
 bbusters, bbustersu
 
 - For the game to work properly, you need to calibrate ALL 3 guns!  If you try to do only one, as the manual states, the eprom has invalid gun data and the screen go black after rebooting.  1) Using P1 controls fire at the indicated spots. 2) Using P2 controls fire at the indicated spots. 3) Using P3 controls fire at the indicated spots.
 
 ==Big Deal==
+bigdeal
 
 - Be patient!  It takes about 40 seconds to initiate the game.
 
 ==Blaster==
-
 blaster, blaster30. blasterkit
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==Bottle 10==
-
 bottle10, bottl10b
 
 - Press and hold Service1 + 2 (Keys 0 & 9), then press reset (F3). When you see "RAM-INIZIALIZZATA!", release.
 
 ==Bubble Memories==
-
 bubblem, bubblemj
 
 - The first time you run the game, it will say '...BACKUP DATA FAILED'. Press F2 to enter test mode and exit to start.
 
 ==Bubble Trouble==
-
 bubbletr
 
 - Hold Service 1 (9) then press F2 to enter Service Mode.  Shoot at the targets it shows using the crosshair.  After you've shot the target, press Service 1 (9) again to move onto the next one.  Once you finished and have returned to the start again, hit F2.
 
 ==Bubbles==
-
 bubbles, bubblesr, bubblesp
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==Championship Bowling==
-
 champbwl
 
 - The first time you run the game, an ERROR appears because the NVRAM needs initializing. To proceed, just Player 1 Start.
 
 ==Complex X==
-
 complexx
 
 - You can use F1 to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
 ==Critter Crush==
-
 critcrsh
 
 - After 'ERROR ON CARTRIDGE' press SERVICE Key (9) and then TEST (F2) to get into the TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
 
 ==Cuore 1==
-
 cuoreuno
 
 - Press and hold Service1 + 2 (Keys 0 & 9), then press reset (F3). When you see "RAM-INIZIALIZZATA!", release.
 
 ==Cyber Cycles==
-
 cybrcycc
 
 - Cyber Cycles needs to be calibrated before it'll steer properly. Hold down Service ('9' by default) and tap Test (F2) until you see an 'INITIALIZING' or 'INITIALIZED' message. After that happens, quit the game (Esc) to make sure the calibration is saved, and then it should work properly.
 
 ==Dark Horse Legend==
-
 darkhleg
 
 - The first time you run the game, it will go through a special initialization procedure. This can be quite lengthy. Let it complete all the way before exiting MAME and you will not have to do it again!
 
 ==Defender==
-
 defender, defenderg, defenderb, defenderw, defndjeu, tornado1, tornado2, zero, zero2, defcmnd, defence, startrkd
 
 - The first time you run the game, it will say '01  0000 COINS LEFT'. To proceed, just hit F3.
 
 ==Dirt Fox==
-
 dirtfoxj
 
 - Hold 9 then press F2 to enter Service Mode.  Verify that controls are set to zero then press F2 to exit.
@@ -138,43 +120,36 @@ elephfam, elephfmb
 - Press and hold Service1 + 2 (Keys 0 & 9), then press reset (F3). When you see "RAM-INIZIALIZZATA!", release.
 
 ==Final Lap 2==
-
 finalap2, finalap2j
 
 - Hold Service 1 (9) then press F2 to enter Service Mode.  Verify that controls are set to zero then press F2 to exit.
 
 ==Final Lap 3==
-
 finalap3, finalap3j
 
 - Hold Service 1 (9) then press F2 to enter Service Mode.  Verify that controls are set to zero then press F2 to exit.
 
 ==Final Lap R==
-
 finalapr, finalaprb, finalapro
 
 - Hold down service (9) and tap test (F2). If you do not get an "initializing" message followed by the input test, keep doing it until you do. Exit MAME and restart the game, it's now calibrated.
 
 ==Find Love==
-
 findlove
 
 - After 'ERROR ON CARTRIDGE' press SERVICE Key (9) and then TEST (F2) to get into the TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
 
 ==Five-A-Side Soccer==
-
 fiveside
 
 - To re-initialize the EEPROM, hold down the test switch (F2) and tap reset (F3) once. Do not let go of F2 until you see a message that says "Initializing EEPROM". 
 
 ==Food Fight==
-
 foodf, foodf2, foodfc
 
 - The first time you run the game, it will say 'NVRAM FAILED:...'. Press P1 Button 1 to proceed.  The NVRAM will be automatically initialized. Exit with F2.
 
 ==Four Roses==
-
 4roses, 4rosesa
 
 - Turn on the machine getting STATISTIC & MANAGEMENT buttons pressed.
@@ -183,37 +158,32 @@ foodf, foodf2, foodfc
 - Press START to exit from programming mode.
 
 ==Funky Head Boxers==
-
 fhboxers
 
 - After 'ERROR ON CARTRIDGE' press SERVICE Key (9) and then TEST (F2) to get into the TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
 
 ==Golly Ghost==
-
 gollygho
 
 - Hold Service 1 (9) then press F2 to enter Service Mode.  Shoot at the targets it shows using the crosshair.  After you've shot the target, press Service 1 (9) again to move onto the next one.  Once you finished and have returned to the start again, hit F2.
 
 ==GTI Club==
-
 gticlub, gticlubj
 
 To re-initialize the EEPROM, hold down the test switch (F2) and tap reset (F3) once. Do not let go of F2 until you see a message that says "Initializing EEPROM". 
 
 ==Hang Pilot==
-
 hangplt
 
 To re-initialize the EEPROM, hold down the test switch (F2) and tap reset (F3) once. Do not let go of F2 until you see a message that says "Initializing EEPROM". 
 
 ==Hard Drivin' / Race Drivin'==
-
 harddriv, racedriv + all clones
 
--  Gameplay is choppy at times, but I have enough CPU power?
+- Gameplay is choppy at times, but I have enough CPU power?
 Although the FPS counter shows 100% speed for these games, they may appear choppy. This is true to the original &mdash; even the original hardware of these games struggled with them and therefore the choppiness is actually accurate emulation of these games. You may be able to get rid of it in some cases by using the -cheat parameter, hitting the tilde key and browsing the on screen menu until you find "CPU overclocking". This will run the emulated CPU faster which may or may not fix it. It may also cause the emulation to have errors, so don't bug people if overclocking screws up a game. 
 
--  If you are having trouble controlling vehicle or the brake is always on, your contoller callibration was not done correctly.
+- If you are having trouble controlling vehicle or the brake is always on, your contoller callibration was not done correctly.
 
 First off, Delete any .NV (NVRAM) file for this game contained in your NVRAM directory, called harddriv.nv or racedriv.nv or the same as the setname you intend to use.
 
@@ -243,207 +213,175 @@ Finally, here is a step-by-step tour through the calibration process.  Note that
 There, now that wasn't so hard, was it? 
 
 ==Hyper Sports==
-
 hyperspt, hpolym84
 
 - To have the high score table properly initialized, the first time you run the game you should go into the dipswitch menu, set World Records to Erase on Reset, reset the game (F3), and set the dipswitch backto Don't Erase.
 
 ==Il Pagliaccio==
-
 ilpag
 
 - At start-up a "initialize request" pops-up, press Service Mode and the Service switch, and reset with F3 for doing it.
 
 ==Inferno==
-
 inferno
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==Jockey Club==
-
 jockeyc
 
 - At start-up, hit '9' (Reset SW).  The game should then boot correctly.
 
 ==Jolly Card==
-
 jollycrd, jolyc3x3, jolyc980, jolycdev, jolyccra, jolyccrb, jolycdit, jolycdib, sjcd2kx3, jolycdab
 
 - Press and hold Service1 + 2 (Keys 0 & 9), press reset (F3) then release all keys and either reset or restart MAME.
 
 ==Jolly Joker==
-
 jolyjokr, jolyjkra
 
 - Press and hold Service1 + 2 (Keys 0 & 9), press reset (F3) then release (0 & 9) and you'll see a few rows on numbers appear.  Reset or restart MAME.
 
 ==Joust==
-
 joust, joustr, joustwr
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==Joust 2==
-
 joust2
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==King of Fighters (Series) ==
-
--  How to activate Blood?
+- How to activate Blood?
 Hit '''F2''', use the player 1 controls to navigate to "Setting up the soft dip", hit the primary button ('''Left Control'''), navigate to "Slot 1 (game name)", hit the primary button and finally navigate to the "Blood" selection and turn it on by hitting the primary button. To exit the menu, press the third button ('''Space''') two times and select "Exit". 
 
 ==King Pin==
-
 kingpin
 
 - The first time you run the game, it will say 'PLEASE SETUP GAME'. Enter the 'Dip Swiches' menu and set the 1st, 4th, 5th and 7th dipswitch to 'ON' to start the setup menu. Use P1 buttons (1, 2, 4 and 7) to change options, until the screen 'SET ALL SWITCHES OFF' appears. Set All Dips to OFF and reset or restart MAME.
 
 ==King Pin Multi-Game==
-
 kingpinm
 
 - The first time you run the game, it will say 'PLEASE SETUP GAME'. Enter the 'Dip Swiches' menu and set the 1st, 4th, 5th and 7th dipswitch to 'ON' to start the setup menu. Use P1 buttons (1, 2, 4 and 7) to change options, until the screen 'SET ALL SWITCHES OFF' appears. Set All Dips to OFF and reset or restart MAME.
 
 ==Konami 80's AC Special==
-
 konam80s, konam80a, konam80j, konam80k, konam80u
 
 - The first time you run the game, it will dump you on a clock setting screen. Keep pressing DOWN and select 'SAVE AND EXIT' then press player 1 START to continue.
 
 ==Kram==
-
 kram, kram2, kram3
 
 - You can use F1 to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
 ==Laser Ghost==
-
 lghost, lghostu
 
 - Press mouse button to start the gun adjustment of the left gun. Fire with mouse on both 'flash points' and press F2 to exit.
 
 ==Line of Fire==
-
 loffire, loffirej, loffireu
 
 - Press mouse button to start the gun adjustment of the left gun. Fire with mouse on both 'flash points' and press P1+2 Button 2 to exit.
 
 ==Lotto Fun==
-
 lottofun
 
 - The first time you run the game, it will say 'MEMORY PROTECT SWITCH MUST BE DOWN!'. Press F1 to proceed.
 
 ==Lovely Poker==
-
 lvpoker
 
 - The first time you run the game, it will say 'BATTERY BACKUP CHECK/ERROR FOUND'. Press 'Memory Reset' key (-) to initialize.
 
 ==Lucky & Wild==
-
 luckywld, luckywldj
 
 - Press F2, then press Service 1 (9) twice.  Shoot at the targets it shows using the crosshair.  Once you finished, press F2.
 
 ==Magic's 10==
-
 magic10, magic10a, magic10b
 
 - For the 1st boot switch "Disable Free Play" to ON, enter a coin and press Collect to get the 1st game over.
 
 ==Magic Card II==
-
 magicrd2, magicd2a, magicd2b
 
 - The first time you run the game, "Elektronik Defekt" message appears.  To properly initialize the NVRAM, simply restart MAME or hit Reset (F3).
 
 ==Magical Zunou Power==
-
 magzun
 
 - The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE (Key 9) and then TEST (F2) to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
 
 ==Mahjong Pon Chin Kan==
-
 ponchin, ponchina
 
 - Running the first time, you need to init the EEPROM.  You can do this by hitting F2, then F3.  When the Test screen comes up, hit F2 then F3 again.
 
 ==Mahjong Yuugi==
-
 mjyuugi, mjyuugia
 
 - Running the first time, you need to init the EEPROM.  You can do this by hitting F2, then F3.  When the Test screen comes up, hit F2 then F3 again.
 
 ==Marchen Maze==
-
 mmaze
 
 - The first time you run the game, it will say 'TEST PROGRAM INIT...'. Reset (F3) or Restart.
 
 ==Metal Slug (Series)==
-
 - Gameplay is choppy at times, but I have enough CPU power?
 Although the FPS counter shows 100% speed for these games, they may appear choppy. This is true to the original &mdash; even the original hardware of these games struggled with them and therefore the choppiness is actually accurate emulation of these games. You may be able to get rid of it in some cases by using the -cheat parameter, hitting the tilde key and browsing the on screen menu until you find "CPU overclocking". This will run the emulated CPU faster which may or may not fix it. It may also cause the emulation to have errors, so don't bug people if overclocking screws up a game.
 
--  How to activate Blood?
+- How to activate Blood?
 Hit '''F2''', use the player 1 controls to navigate to "Setting up the soft dip", hit the primary button ('''Left Control'''), navigate to "Slot 1 (game name)", hit the primary button and finally navigate to the "Blood" selection and turn it on by hitting the primary button. To exit the menu, press the third button ('''Space''') two times and select "Exit". 
 
 ==Millennium Nuovo 4000==
-
 mil4000, mil4000a, mil4000b
 
 - At first start-up, an Italian message pops up: "(translated) PCB has been hacked from external agent, it's advised to add an anti-spark device". Press F2 to enter Service Mode, then press Key B (Hold 5) to exit Service Mode.
 
 ==Mortal Kombat II==
-
 mk2, mk2chal, mk2r14, mk2r21, mk2r32, mk2r42, mk2r91
 
+-  The volume for this game is TOO LOW!
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
 
 ==Mortal Kombat 3 / Ultimate Mortal Kombat 3==
-
 mk3, mk3r10, mk3r20, mk3r40 
 umk3, umk3r10, umk3r11
 
+- The volume for this game is TOO LOW!
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
 
 ==Mystic Marathon==
-
 mysticm
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==Name Club Ver.3==
-
 nclubv3
 
 - The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE (Key 9) and then TEST (F2) to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
 
 ==Narc==
-
 narc, narc3
 
 - The first time you run the game, it will say 'DEFAULT ADJUSTMENTS RESTORED'. Press F2 to enter test mode and exit to start.
 
 ==NBA Hangtime / NBA Maximum Hangtime==
-
 nbahangt, mbamht, nbamht2
 
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
 
 ==Phrase Craze==
-
 phrcraze
 
 - The first time you run the game, 'PUSH ANY SWITCH' appears because the NVRAM needs initialising. Press SPACE to proceed.
 
 ==Player's Edge Plus (Set038) Set Chip==
-
 peset038
 
     This is not a game.  It's a one screen utility program which is meant to be used after you
@@ -509,93 +447,80 @@ pexs0006
       * be sure the door is closed (if not, press 'O' by default)
 
 ==Poker - Greyhound Electronics==
-
 gepoker, gepoker1, gepoker2
 
 - The first time you run the game, an ERROR appears because the NVRAM needs initialising. Press F2 + F3 to enter TEST MODE. Exit with F2.
 
 ==Poker 4-1==
-
 poker4-1
 
 - Simply restart the game after "DATA ERROR" appears to create proper NVRAM.
 
 ==Poker De Win==
-
 pkrdewin
 
 - Turn ON Operator Key (9). Hit the DOOR key (W). After a moment, the Operator Mode will appear.  Turn OFF the Operator Key (9) to allow play, resetting with (F3) if needed.
 
 ==Pontoon==
-
 ponttehk
 
 - The first time you run the game, it will ask for you to "Call Attendant". Press key service key (0) to proceed.
 
 ==Pool 10==
-
 pool10
 
 - Press and hold Service1 + 2 (Keys 0 & 9), then press reset (F3). When you see "RAM-INIZIALIZZATA!", release
 
 ==Pot Game==
-
 potgame
 
 - Press and hold Service1 + 2 (Keys 0 & 9), then press reset (F3). When you see "RAM-INIZIALIZZATA!", release.
 
 ==Pro Mahjong Kiwame==
-
 kiwame
 
 - The first time you run the game, it will say 'BACKUP ERROR'. Press F3 to proceed.
 
 ==Pro Mahjong Kiwame S==
-
 kiwames
 
 - After 'ERROR ON CARTRIDGE' press SERVICE Key (9) and then TEST (F2) to get into the TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
 
 ==Prop Cycle==
-
 propcycl
 
 - To calibrate the steering, Hold down service (9) and tap test (F2). Exit with F2.
 
 ==Pull Tabs==
-
 pulltabs
 
 - Simply restart the game after "DATA ERROR" appears to create proper NVRAM.
 
 ==Qix==
-
 qix, qixa, qixb, qix2
 
 - You can use F1 to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
 ==Quiz Sangokushi==
-
 qsangoku
 
 - After start the game, it will say 'M E N U...'. Press P2 Start (2) to proceed.
 
 ==Quiz Tonosama no Yabou==
-
 qtono1
 
 - After start the game, it will say 'M E N U...'. Press P2 Start (2) to proceed.
 
 ==Rampage World Tour==
-
 rmpgwt, rmpgwt11
 
+- The volume for this game is TOO LOW!
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
 
 ==Revolution X==
-
 revx
 
+- The volume for this game is TOO LOW!
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
 
 - How do I calibrate the guns?
@@ -605,181 +530,151 @@ This game will automatically ask you to calibrate the guns when you start the ga
 As for the light gun, the short answer is no. A longer answer is that Revolution X didn't actually have a light gun &mdash; it had analog joysticks mounted as guns and emulating them with a proper light gun is not viable. Try to use mouse control with this game.
 
 ==Robotron==
-
 robotron, robotronyo
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==Royal Card==
-
 royalcrd, royalcdb, royalcdc, lluck3x3, lluck4x1
 
- - Press and hold Service 1 + 2 Kays (0+9), press reset (F3).  When you see "RAM-Initializiert!" or similar message, release all keys.  Restart if needed
+- Press and hold Service 1 + 2 Kays (0+9), press reset (F3).  When you see "RAM-Initializiert!" or similar message, release all keys.  Restart if needed
 
 ==Royal Vegas Joker Card==
-
 vegasslw, vegasfst, vegasfte
 
 - Press and hold Service1 + 2 (Keys 0 & 9), then press reset (F3). Now the NVRAM has been initialized.
 
 ==Run and Gun==
-
 rungun, runguna, rungunu, rungunua
 
 - EEP ROM 35E shows up bad - hold down (F2) and TAP Reset (F3) to init the EEPROM properly.  When the message appears, let go of (F2).
 
 ==Scud Race==
-
 scud
 
 - The game has an unemulated network board. When the game says "Cancelled. Network Board not present", go to the test menu (F2). In the game assignments menu, set link id to single.
 
 ==Sea Bass Fishing==
-
 seabass
 
 - The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE (Key 9) and then TEST (F2) to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
 
 ==Selection - Greyhound Electronics==
-
 gs4002, gs4002a
 
 - The first time you run the game, an ERROR appears because the NVRAM needs initialising. Press F2 + F3 to enter TEST MODE. Exit with F2.
 
 ==Sengoku Mahjong [BET]==
-
 sengokmj
 
 - Once you see the warning message, press Reset (F3).
 
 ==Sigma Poker 2000==
-
 sigma2k
 
 - Turn ON the Supervisor Key (0). Press HOLD (B) 3 times to enter Page 4 of setup of the supervisor menu.  Use HOLD3 (C) to highlight "Clear All Informations". Keep pressed HOLD1 until you see the screeen refresh.  Turn OFF the Supervisor Key (0).
 
 ==Sigma Poker==
-
 sigmapkr
 
 - Turn ON the Operator Key (9).  Hold down the DOOR Key (W).  When you see the operator mode, hit (9) again.  Restart or reboot.
 
 ==Simpsons Bowling==
-
 simpbowl
 
 - To initialize the EEPROM, hold down test switch (F2) and press reset (F3) once. Do not let go of F2 until you see a message that says "Initializing EEPROM".
 
 ==Sinistar==
-
 sinistar, sinistar1, sinistar2
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==Slam Dunk==
-
 slmdunkj
 
 - EEP ROM 35E shows up bad - hold down (F2) and TAP Reset (F3) to init the EEPROM properly.  When the message appears, let go of (F2).
 
 ==Slither==
-
 slither, slithera
 
 - The first time you run the game, it will say 'CMOS INVALID'. Press P2 START (2) to save CMOS and proceed.
 
 ==Snooker 10==
-
 snookr10
 
 - To initialize NVRAM, Hold ESTATISTICA (9) and MANAGEMENT (0) then press RESET (F3).  When you see "RAM-INIZIALIZZATA!", release all keys.
 
 ==Solar Assault==
-
 slrasslt
 
 - Error will show for 24G.  Hold F2 then hit Reset (F3).  Continue holding F2 until the game creates the EEPROM and tells you to release it.
 
 ==Space Dungeon==
-
 sdungeon
 
 - You can use F1 to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
 ==Space Gun==
-
 spacegun
 
 - Press F2 + F3 to enter test mode. Press P2 Start (2) to calibrate the guns for P1 and P2.  Follow instructions and fire on targets for both players - when complete, press (2) again to save EEPROM.  Reset or Restart.
 
 ==Speed Racer==
-
 speedrcr
 
 - Make sure you have no .NV file for this game.  When you boot, the game will guide you to hit F2 to enter service to calibrate your controls.  "Jump" is default mapped to 1 (Player 1 Start).  Follow instructions, hitting holding each direction and pedal for a couple seconds before hitting (1).  Hit F2 and reser/restart MAME.
 
 ==Splat==
-
 splat
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==Stargate==
-
 stargate
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==Steel Gunner==
-
 sgunner, sgunnerj
 
 - Hold Service 1 (9) then press F2 to enter Service Mode.  Shoot at the targets it shows using the crosshair.  After you've shot the target, press Service 1 (9) again to move onto the next one.  Once you finished and have returned to the start again, hit F2.
 
 ==Steel Gunner 2==
-
 sgunner2, sgunner2j
 
 - Hold Service 1 (9) then press F2 to enter Service Mode.  Shoot at the targets it shows using the crosshair.  After you've shot the target, press Service 1 (9) again to move onto the next one.  Once you finished and have returned to the start again, hit F2.
 
 ==Steep Slope Sliders==
-
 sss
 
 - The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE (Key 9) and then TEST (F2) to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
 
 ==Super Gran Safari==
-
 sgsafari
 
 - When you see the black screen, enter the key sequence VXB1 (HOLD 4, HOLD 2, HOLD 5 and START) to initialize the game.
 
 ==Super High Impact==
-
 shimpact, shimpactp6, shimpactp5, shimpactp4
 
 - The first time you run the game, it will say 'CMOS INVALID...'.  Following instructions will get you into game.
 
 ==Super Loco 93==
-
 sloco93, sloco93a
 
 - There are 12 parameters to program. To program them, use the HOLD keys, CANCEL key, DEAL + HOLD keys and DEAL + CANCEL.
 
 ==Super Pool 99==
-
 spool99, spool99a
 
 - At start-up a Test Hardware with RAM NG message pops up. Do a soft reset and keep pressed start (1) + service 1 button (9) until the RAM init message appears.
 
 ==Super Real Mahjong 2==
-
 srmp2
 
 - Running the first time, you need to init the EEPROM.  You can do this by hitting F2, then F3.  When the Test screen comes up, hit F2 then F3 again.
 
 ==Ten Balls==
-
 tenballs
 
 - To initialize NVRAM, Hold ESTATISTICA (9) and MANAGEMENT (0) then press RESET (F3).  When you see "RAM-INIZIALIZZATA!", release all keys.
@@ -794,79 +689,67 @@ This game will automatically ask you to calibrate the guns when you start the ga
 As for the light gun, the short answer is no. A longer answer is that Terminator 2 didn't actually have a light gun &mdash; it had analog joysticks mounted as guns and emulating them with a proper light gun is not viable. Try to use mouse control with this game.
 
 ==The Electric Yo-Yo==
-
 elecyoyo
 
 - You can use F1 to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
 ==Tortuga Family==
-
 tortufam
 
 - Press and hold Service1 + 2 (Keys 0 & 9), then press reset (F3). When you see "RAM-INIZIALIZZATA!", release.
 
 ==Track & Field==
-
 trackfld, atlantol, hyprolymb, hyprolym
 
 - To have the high score table properly initialized, the first time you run the game you should go into the dipswitch menu, set World Records to Erase on Reset, reset the game (F3), and the set the dipswitch backto Don't Erase.
 
 ==Triple Hunt==
-
 triplhnt
 
 - The first time you run the game, it will say 'AIM GUN AT SQUARE AND FIRE'. Calibrate your gun and assure the Service Mode DIP is OFF.  Restart.
 
 ==Turkey Shoot==
-
 tshoot
 
 - When you see "FACTORY SETTINGS RESTORED", hit F2 (Service Mode)
 
 ==Vendetta==
-
 vendetta, vendettar, vendetta2p, vendetta2pu, vendetta2pd, vendettaj
 
 - The first time you run the game, the EEPROM 13B is BAD in the RAM/ROM CHECK. Hold down the test switch (F2) until you see the message "TEST... COMPLETE".
 
 ==Videomat==
-
 videomat
 
 - Turn ON Operator Key (9). Hit the DOOR key (W). After a moment, the Operator Mode will appear.  Turn OFF the Operator Key (9) to allow play, resetting with (F3) if needed.
 
 ==Virtual Mahjong==
-
 vmahjong
 
 - The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE (Key 9) and then TEST (F2) to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
 
 ==Virtual Mahjong 2 - My Fair Lady==
-
 myfairld
 
 - The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE (Key 9) and then TEST (F2) to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
 
 ==Witch==
-
 witch
 
 - Press F1 to initialize NVRAM.
 
 ==World Tennis==
-
 wtennis
 
 - On startup, you have to reset the game (F3) to make it exit service mode.
 
 ==WWF Wrestlemania==
-
 wwfmania, wwfmaniab
 
+- The volume for this game is TOO LOW!
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
 
 ==Zoo Keeper==
-
 zookeep, zookeep2, zookeep3
 
 - You can use F1 to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
