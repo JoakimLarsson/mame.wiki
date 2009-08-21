@@ -654,7 +654,7 @@ Incomplete dumps.
 Communications, inputs and the entire 3D subsystem.
 
 == [http://mamedev.org/source/src/mame/drivers/naomi.c.html naomi] ==
-Lots missing still.  Very early.
+Most games show something and some are playable, but emulation is still incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/nbmj8688.c.html nbmj8688] ==
 ''' nightlov ''' -
