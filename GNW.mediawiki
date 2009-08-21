@@ -663,9 +663,7 @@ Most games show something and some are playable, but emulation is still incomple
 ''' hnageman, hnxmasev ''' - Missing VHS dump.
 
 == [http://mamedev.org/source/src/mame/drivers/nbmj8991.c.html nbmj8991] ==
-''' av2mj1bb ''' -
-
-''' av2mj2rg ''' -
+''' av2mj1bb, av2mj2rg ''' - Missing VHS dump.
 
 == [http://mamedev.org/source/src/mame/drivers/neodrvr.c.html neodrvr] ==
 ''' kog ''' -
