@@ -657,7 +657,7 @@ Communications, inputs and the entire 3D subsystem.
 Most games show something and some are playable, but emulation is still incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/nbmj8688.c.html nbmj8688] ==
-''' nightlov ''' -
+''' nightlov ''' - Input problems.
 
 == [http://mamedev.org/source/src/mame/drivers/nbmj8891.c.html nbmj8891] ==
 
