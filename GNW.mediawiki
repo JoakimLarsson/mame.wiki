@@ -707,6 +707,7 @@ Capable of reading back the background layout ROMs for collision, readback metho
 Jamma interface is not emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
+PC hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
 
