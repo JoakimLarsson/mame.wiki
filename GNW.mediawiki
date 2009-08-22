@@ -715,7 +715,9 @@ PC hardware.
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
 ''' drgw2, drgw2j, olds, olds100, olds100a ''' - Somewhat playable, but protection simulation isn't perfect yet.
 
-''' ddp2, ddp2a, dmnfrnt, dmnfrnta, drgw3, drgw3k, killbld, killbldp, kov, kov115, kovj, kovplus, kovplusa, kov2p, kov2p205, kovshp, oldsplus, puzlstar, puzzli2, svg, theglad, theglada ''' - Need internal rom of IGS027A.
+''' drgw3, drgw3k, killbld ''' - DMA protection device non correctly emulated.
+
+''' ddp2, ddp2a, dmnfrnt, dmnfrnta, killbldp, kov, kov115, kovj, kovplus, kovplusa, kov2p, kov2p205, kovshp, oldsplus, puzlstar, puzzli2, svg, theglad, theglada ''' - Need internal rom of IGS027A.
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' fenix ''' - Bootleg, to be checked closer.
