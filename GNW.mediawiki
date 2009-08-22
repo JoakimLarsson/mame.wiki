@@ -738,6 +738,7 @@ Skeleton-ish.
 Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/psychic5.c.html psychic5] ==
+''' bombsa ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/quakeat.c.html quakeat] ==
 
