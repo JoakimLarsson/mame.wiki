@@ -793,7 +793,7 @@ MSX2 based hardware. Memory banking is wrong.
 ''' pclubj, pclubjv2, pclubjv4, pclubjv5 ''' - Need camera and printer handling.
 
 == [http://mamedev.org/source/src/mame/drivers/segag80r.c.html segag80r] ==
-''' astrob1 ''' -
+''' astrob1 ''' - Dies when you first start.
 
 == [http://mamedev.org/source/src/mame/drivers/segahang.c.html segahang] ==
 ''' endurob2 ''' - Bad dump.
