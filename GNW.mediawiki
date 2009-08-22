@@ -735,6 +735,7 @@ Skeleton-ish.
 ''' progolfa ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/psattack.c.html psattack] ==
+Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/psychic5.c.html psychic5] ==
 
