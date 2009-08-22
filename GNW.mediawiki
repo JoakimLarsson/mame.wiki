@@ -775,9 +775,7 @@ Undumped program roms in epoxy block.
 ''' mjtensin ''' - Random crashes, related to interrupts.
 
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
-''' pzlestar ''' -
-
-''' sexyboom ''' -
+MSX2 based hardware. Memory banking is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/sbugger.c.html sbugger] ==
 ''' sbugger ''' - Bad dump, different revision to working set. 
