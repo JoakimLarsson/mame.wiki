@@ -802,9 +802,9 @@ MSX2 based hardware. Memory banking is wrong.
 Laserdisc hardware.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/segaorun.c.html segaorun] ==
-''' toutrun1 ''' - Missing decryption key.
-
 ''' shangon1 ''' - Bad dump.
+
+''' toutrun1 ''' - Missing decryption key.
 
 == [http://mamedev.org/source/src/mame/drivers/segas16a.c.html segas16a] ==
 
