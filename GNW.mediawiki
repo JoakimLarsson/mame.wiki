@@ -732,6 +732,7 @@ Dsp56k CPU emulation needs to be completed.  Network interface needs to be worke
 Skeleton-ish.
 
 == [http://mamedev.org/source/src/mame/drivers/progolf.c.html progolf] ==
+''' progolfa ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/psattack.c.html psattack] ==
 
