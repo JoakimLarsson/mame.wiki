@@ -813,8 +813,6 @@ Laserdisc hardware.  Has a small list of TODO items that could be looked at prio
 ''' aceattac, altbeastj1 ''' - Missing decryption key.
 
 == [http://mamedev.org/source/src/mame/drivers/segas18.c.html segas18] ==
-''' astorm ''' - Missing decryption key.
-
 ''' pontoon ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/segas24.c.html segas24] ==
