@@ -744,6 +744,7 @@ Skeleton driver.
 Unknown PC hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/queen.c.html queen] ==
+Unknown PC hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/quizpun2.c.html quizpun2] ==
 
