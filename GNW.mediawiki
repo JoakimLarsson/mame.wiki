@@ -764,13 +764,15 @@ Undumped program roms in epoxy block.
 ''' demoneye ''' - Missing 3rd graphic layer making level 2 impossible.  Unclear what the layer should show.
 
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
-''' mjtensin ''' -
+''' cafebrk, cafedoll, jansou, mjvegas, ''' - Missing internal program rom.
 
-''' janoh ''' -
+''' janoh ''' - Incomplete dump.
 
-''' mjvegas ''' -
+''' janoha ''' - 
 
-''' cafedoll ''' -
+''' mjsenka, mjsiyoub, mjyarou ''' -
+
+''' mjtensin ''' - Random crashes, related to interrupts.
 
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
 ''' pzlestar ''' -
