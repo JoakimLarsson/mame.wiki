@@ -781,9 +781,7 @@ MSX2 based hardware. Memory banking is wrong.
 ''' sbugger ''' - Bad dump, different revision to working set. 
 
 == [http://mamedev.org/source/src/mame/drivers/scramble.c.html scramble] ==
-''' conquer, skelagon, scrpiona ''' - Bad dump.
-
-''' monsterz ''' - Incomplete protection emulation.
+''' conquer ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/sderby.c.html sderby] ==
 ''' pmroulet ''' - Protection MCU handles win rates etc.  Correct win behavior is critical to this gambling game functioning as expected, so simulation probably doesn't make sense.
