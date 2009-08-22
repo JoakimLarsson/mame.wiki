@@ -747,6 +747,7 @@ Unknown PC hardware.
 Unknown PC hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/quizpun2.c.html quizpun2] ==
+It uses an unknown DIP40 device for protection, that supplies the address to jump to (same as mosaic.c) and handles the EEPROM.
 
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
 ''' raiden2*, raidndx*, zeroteam*, nzerotea ''' - Complex Seibu COP2 protection + banking (probably linked to the protection) + sprites incompletely decrypted.
