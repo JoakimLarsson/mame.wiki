@@ -755,7 +755,7 @@ It uses an unknown DIP40 device for protection, that supplies the address to jum
 ''' nzerotea, r2dx_v33 ''' - Complex Seibu COP3 protection + banking (probably linked to the protection) + sprites incompletely decrypted.
 
 == [http://mamedev.org/source/src/mame/drivers/rbmk.c.html rbmk] ==
-Skeleton, Mahjong.
+Possibly missing MCU dump.
 
 == [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
 Undumped program roms in epoxy block.
