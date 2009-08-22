@@ -741,6 +741,7 @@ Skeleton driver.
 ''' bombsa ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/quakeat.c.html quakeat] ==
+Unknown PC hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/queen.c.html queen] ==
 
