@@ -829,7 +829,9 @@ Laserdisc hardware.  Has a small list of TODO items that could be looked at prio
 ''' gprider ''' - Program roms not dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
-''' inttoote ''' -
+''' inttoote ''' - Unemulated protection.
+
+''' inttootea ''' - Incomplete dump?
 
 == [http://mamedev.org/source/src/mame/drivers/sfbonus.c.html sfbonus] ==
 
