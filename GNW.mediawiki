@@ -864,7 +864,11 @@ Preliminary driver.
 ''' mayjinsn ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/statriv2.c.html statriv2] ==
+''' cstripxi ''' - Laserdisc game in need of laserdisc dump.
+
 ''' quaquiz2 ''' -
+
+''' tripdraw ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
 Incomplete frankendump.
