@@ -879,23 +879,19 @@ Incomplete frankendump.
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 ''' decathlt ''' - Funky DMA/decompression protection (reads gfx data via protection chip, descramble / decompress? scrambled registers).
 
-''' elandore ''' - Protection and vdp1 issues.
-
-''' ffreveng ''' - Black screen somehow.
+''' decathlt, decathlto, elandore, ffreveng, twcup98 ''' - Protection. astrass suffers from it too, but it's kludged to work. 
 
 ''' findlove ''' - Controls broken.
 
-''' myfairld ''' - Sound ram check breaks things, see source.
+''' finlarch, smleague ''' - Randomly hang / crash. They work with a ridiculous MDRV_INTERLEAVE number, might need strict SH-2 synching.
 
-''' twcup98 ''' - Missing tecmo logo.  Protection, player / ball movements etc.
+''' magzun, techbowl, micrombc ''' - I/O errors.
 
-''' stress ''' - Needs printer handling.
-
-''' vfremix ''' - Texture upload issues in some cases, see source.
+''' nclubv3, stress ''' - Unemulated printer.
 
 ''' sfish2, sfish2j ''' - CD handling broken.  Needs MPEG decoder.
 
-''' magzun ''' -
+''' vfremix ''' - Texture upload issues in some cases, see source.
 
 == [http://mamedev.org/source/src/mame/drivers/subsino.c.html subsino] ==
 
