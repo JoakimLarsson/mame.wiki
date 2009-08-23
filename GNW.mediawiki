@@ -853,6 +853,7 @@ Preliminary driver.
 ''' alcon, slapfigh, slapfigha ''' - Undumped 68705 protection MCU.
 
 == [http://mamedev.org/source/src/mame/drivers/sms.c.html sms] ==
+''' trvhanga ''' - Missing questions roms.
 
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
 Protection MCUs.
