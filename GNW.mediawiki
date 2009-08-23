@@ -858,8 +858,8 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
 Protection MCUs.
 
-* '''Funny Strip / Puck People''' - protection, controls eating of dots + other things
-* '''Rebus''' - another protected microhard game.
+* '''Funny Strip / Puck People''' - Protection, controls eating of dots + other things.
+* '''Rebus''' - Another protected Microhard game.
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' mayjinsn ''' -
