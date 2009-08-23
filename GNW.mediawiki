@@ -847,7 +847,7 @@ Preliminary driver.
 Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/skylncr.c.html skylncr] ==
-''' skylncr ''' -
+''' leader ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/slapfght.c.html slapfght] ==
 Undumped 68705 protection MCU.
