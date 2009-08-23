@@ -856,10 +856,9 @@ Preliminary driver.
 ''' trvhanga ''' - Missing questions roms.
 
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
-Protection MCUs.
+''' funystrp, puckpepl''' - Protection, controls eating of dots + other things.
 
-* '''Funny Strip / Puck People''' - Protection, controls eating of dots + other things.
-* '''Rebus''' - Another protected Microhard game.
+''' rebus ''' - Another protected Microhard game.
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' mayjinsn ''' -
