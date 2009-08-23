@@ -903,7 +903,7 @@ Preliminary driver, only "Super Rider" works since it has valid z180 code.
 Laserdisc games. Works in theory, but is waiting for a good quality laserdisc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/system1.c.html system1] ==
-''' shtngmst ''' - MCU protection, shares RAM, used in non-obvious ways, some gfx problems, system 1 driver could really do with big clean / rewrite anyway.
+''' shtngmst ''' - Missing MCU dump.
 
 == [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
 
