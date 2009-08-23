@@ -874,9 +874,7 @@ Preliminary driver.
 Incomplete frankendump.
 
 == [http://mamedev.org/source/src/mame/drivers/strnskil.c.html strnskil] ==
-''' banbam ''' - protection MCU.. seems to be a data (or code?) ROM for it tho.
-
-''' pettanp ''' -
+''' banbam, pettanp ''' - Protection MCU.. seems to be a data (or code?) ROM for it tho.
 
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 ''' decathlt ''' - Funky DMA/decompression protection (reads gfx data via protection chip, descramble / decompress? scrambled registers).
