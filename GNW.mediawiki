@@ -1015,9 +1015,9 @@ Partially working driver.  Most of the memory maps for all four CPUs are complet
 
 ''' roadburn ''' - Sound board is different; with some manual fiddling, you can get it in-game, but it doesn't work particularly well.
 
-''' nbashowt, cartfury, nbanfl ''' - These Vegas games used a Voodoo Banshee video card. The current 3dfx voodoo emulation has some basic support for the Banshee, but it is pretty minimal. The tricky bit is that the Banshee (and later, the Voodoo 3) have integrated 2D and 3D capabilities, so we need to emulate at least part of a VGA controller in addition to the 3D. These boards also had some new features that require some addition internal reworking of the Voodoo driver.
+''' nbashowt, nbanfl ''' - These Vegas games used a Voodoo Banshee video card. The current 3dfx voodoo emulation has some basic support for the Banshee, but it is pretty minimal. The tricky bit is that the Banshee (and later, the Voodoo 3) have integrated 2D and 3D capabilities, so we need to emulate at least part of a VGA controller in addition to the 3D. These boards also had some new features that require some addition internal reworking of the Voodoo driver.
 
-''' sf2049, sf2049se, sf2049te ''' - Voodoo 3-based, one step beyond the Voodoo Banshee problems
+''' cartfury, sf2049, sf2049se, sf2049te ''' - Voodoo 3-based, one step beyond the Voodoo Banshee problems.
 
 == [http://mamedev.org/source/src/mame/drivers/viper.c.html viper] ==
 Work in progress by Ville, PPC+voodoo.
