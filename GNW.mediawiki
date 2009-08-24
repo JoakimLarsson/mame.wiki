@@ -280,7 +280,7 @@ Missing banckswitching, inputs, ..
 ''' saloon ''' - This game is totally encrypted. No PIAs to drive I/O.
 
 == [http://mamedev.org/source/src/mame/drivers/gaelco2.c.html gaelco2] ==
-''' aligator, touchgo, touchgoe, touchgon, wrally2 ''' - Unemulated protection device with internal rom and suicide capabilities (DS5002FP). We have an unprotected versions of Alligator Hunt and to attempt to simulate the protection in the protected version, but it isn't easy, looks like MCU may provide ROM patches.
+''' aligator, touchgo, touchgoe, touchgon, wrally2 ''' - Unemulated protection device with internal rom and suicide capabilities (DS5002FP). There's an unprotected versions of Alligator Hunt and it might be possible to simulate the protection in the protected version, but it isn't easy, looks like MCU may provide ROM patches.
 
 ''' snowboar, snowboara ''' - Unemulated protection device (Lattice IspLSI 1016-80LJ)
 
