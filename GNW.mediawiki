@@ -917,7 +917,7 @@ Laserdisc games. Works in theory, but is waiting for a good quality laserdisc du
 Driver still in preliminary stages. TODO: inputs (coins), NVRAM, sprite priorities, dips, interrupts (sources).ö
 
 == [http://mamedev.org/source/src/mame/drivers/taito_z.c.html taito_z] ==
-''' racingb ''' -
+''' racingb ''' - Serious video emulation issues (raster irq?).
 
 == [http://mamedev.org/source/src/mame/drivers/taitoair.c.html taitoair] ==
 Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c25 code is hard to read, probably interesting.
