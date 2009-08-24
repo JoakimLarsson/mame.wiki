@@ -996,6 +996,7 @@ Very strange, may be missing a rom, schematics available.
 Skeleton driver. Needs Gamecube emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/trvmadns.c.html trvmadns] ==
+Random hangs, probably due to incorrect question banking.
 
 == [http://mamedev.org/source/src/mame/drivers/ttchamp.c.html ttchamp] ==
 Skeleton-ish.  V30 based, Banking issues, PIC for protection? or sound?
