@@ -939,6 +939,7 @@ Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c2
 ''' landgear ''' - Crashes, analog inputs don't work in-game.
 
 == [http://mamedev.org/source/src/mame/drivers/taitopjc.c.html taitopjc] ==
+Skeleton driver. Requires TLCS-900 CPU core to make progress.
 
 == [http://mamedev.org/source/src/mame/drivers/taitotz.c.html taitotz] ==
 
