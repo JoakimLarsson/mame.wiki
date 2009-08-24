@@ -948,13 +948,7 @@ Skeleton driver. Requires TLCS-900 CPU core to make progress.
 Preliminary, PC+voodoo.
 
 == [http://mamedev.org/source/src/mame/drivers/tank8.c.html tank8] ==
-''' tank8a ''' -
-
-''' tank8b ''' -
-
-''' tank8c ''' -
-
-''' tank8d ''' -
+''' tank8a, tank8b, tank8c, tank8d ''' - Bad / incomplete dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/tarzan.c.html tarzan] ==
 Skeleton, even the CPU is unsure.
