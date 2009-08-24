@@ -1032,15 +1032,7 @@ Needs 6840PTM hook-up, I/Os and sound emulation.
 ''' smgolfb ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/wgp.c.html wgp] ==
-''' wgp ''' -
-
-''' wgpj ''' -
-
-''' wgpjoy ''' -
-
-''' wgpjoya ''' -
-
-''' wgp2 ''' -
+Recently demoted to not working status.
 
 == [http://mamedev.org/source/src/mame/drivers/wheelfir.c.html wheelfir] ==
 ''' wheelfir ''' - Complex video blitter + raster effects for road. 
