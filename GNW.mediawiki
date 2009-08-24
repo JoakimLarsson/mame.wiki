@@ -914,6 +914,7 @@ Laserdisc games. Works in theory, but is waiting for a good quality laserdisc du
 ''' bubsymphb ''' - Bootleg on different hardware. Backgrounds don't show up.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_o.c.html taito_o] ==
+Driver still in preliminary stages. TODO: inputs (coins), NVRAM, sprite priorities, dips, interrupts (sources).ö
 
 == [http://mamedev.org/source/src/mame/drivers/taito_z.c.html taito_z] ==
 ''' racingb ''' -
