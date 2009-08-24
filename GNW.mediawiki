@@ -942,6 +942,7 @@ Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c2
 Skeleton driver. Requires TLCS-900 CPU core to make progress.
 
 == [http://mamedev.org/source/src/mame/drivers/taitotz.c.html taitotz] ==
+Skeleton driver. Requires TLCS-900 CPU core to make progress.
 
 == [http://mamedev.org/source/src/mame/drivers/taitowlf.c.html taitowlf] ==
 Preliminary, PC+voodoo.
