@@ -1005,6 +1005,7 @@ Skeleton-ish.  V30 based, Banking issues, PIC for protection? or sound?
 Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/twinkle.c.html twinkle] ==
+Preliminary driver. TODO:  Sound (IDE DMA, finish communications), DVD, Harddrive, 16seg led font.
 
 == [http://mamedev.org/source/src/mame/drivers/vcombat.c.html vcombat] ==
 This purely a skeleton driver.  Also missing CPU core for Intel i860 CPU.
