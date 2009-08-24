@@ -1029,7 +1029,7 @@ Skeleton driver.
 Needs 6840PTM hook-up, I/Os and sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/vsnes.c.html vsnes] ==
-''' smgolfb ''' -
+''' smgolfb ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/wgp.c.html wgp] ==
 ''' wgp ''' -
