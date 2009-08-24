@@ -993,6 +993,7 @@ Protection MCU handles inputs (and winning odds?).
 Very strange, may be missing a rom, schematics available.
 
 == [http://mamedev.org/source/src/mame/drivers/triforce.c.html triforce] ==
+Skeleton driver. Needs Gamecube emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/trvmadns.c.html trvmadns] ==
 
