@@ -1026,6 +1026,7 @@ Skeleton driver, PPC+voodoo.
 Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/vpoker.c.html vpoker] ==
+Needs 6840PTM hook-up, I/Os and sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/vsnes.c.html vsnes] ==
 ''' smgolfb ''' -
