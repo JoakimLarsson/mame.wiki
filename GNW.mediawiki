@@ -978,7 +978,7 @@ Unemulated protection device with internal rom and suicide capabilities (DS5002F
 Needs laserdisc dump. Laserdisc player models used by this game are unemulated.
 
 == [http://mamedev.org/source/src/mame/drivers/tmnt.c.html tmnt] ==
-''' ssridersb ''' -
+''' ssridersb ''' - Bootleg on different hardware. Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/toaplan2.c.html toaplan2] ==
 ''' fixeight ''' - Protection MCU supplies background data. 
