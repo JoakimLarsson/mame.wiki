@@ -1008,7 +1008,7 @@ Skeleton driver.
 Preliminary driver. TODO:  Sound (IDE DMA, finish communications), DVD, Harddrive, 16seg led font.
 
 == [http://mamedev.org/source/src/mame/drivers/vcombat.c.html vcombat] ==
-This purely a skeleton driver.  Also missing CPU core for Intel i860 CPU.
+Partially working driver.  Most of the memory maps for all four CPUs are complete.
 
 == [http://mamedev.org/source/src/mame/drivers/vegas.c.html vegas] ==
 ''' warfa ''' - Something is wrong with the on-board ethernet chip emulation. If the chip is hacked out, the game boots, but that's not accurate. There were many rendering issues last time I checked.
