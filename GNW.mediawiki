@@ -960,6 +960,7 @@ Preliminary, maybe protection.
 Skeleton, decryption incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/tehkanwc.c.html tehkanwc] ==
+''' tehkanwcc ''' - Bootleg with different inputs.
 
 == [http://mamedev.org/source/src/mame/drivers/tetrisp2.c.html tetrisp2] ==
 
