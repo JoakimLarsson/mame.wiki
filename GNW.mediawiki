@@ -1047,19 +1047,15 @@ Recently demoted to not working status.
 ''' wwfsstaj ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
-''' bam2 ''' -
+''' bam2 ''' - Lacks music (which streams from a hard disk under the control of an H8/3644 MCU).
 
-''' beastrzb ''' -
+''' beastrzb ''' - Incomplete dump.
 
-''' glpracr2 ''' -
+''' glpracr2, glpracr2j, glpracr2l ''' - Lock up when starting a game/entering test mode.
 
-''' glpracr2j ''' -
+''' nbajamex ''' - Black screen. Wrong banking?
 
-''' glpracr2l ''' -
-
-''' nbajamex ''' -
-
-''' primrag2 ''' -
+''' primrag2 ''' - Locks up when starting a game.
 
 == [http://mamedev.org/source/src/mame/drivers/zr107.c.html zr107] ==
 ''' jetwave ''' -
