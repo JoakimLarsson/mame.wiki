@@ -1001,7 +1001,8 @@ Random hangs, probably due to incorrect question banking.
 == [http://mamedev.org/source/src/mame/drivers/ttchamp.c.html ttchamp] ==
 Skeleton-ish.  V30 based, Banking issues, PIC for protection? or sound?
 
-== [http://mamedev.org/source/src/mame/drivers/turret.c.html turret] ==
+== [http://mamedev.org/source/src/mame/drivers/turrett.c.html turrett] ==
+Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/twinkle.c.html twinkle] ==
 
