@@ -911,6 +911,7 @@ Laserdisc games. Works in theory, but is waiting for a good quality laserdisc du
 ''' bayrouteb2, beautyb, dduxb1, eswatb1, fpointb1, fpointbj, goldnaxeb1, iqpipe, passshtb, passht4b, shinob1d, tturfb1, wb3bb1 ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_f3.c.html taito_f3] ==
+''' bubsymphb ''' - Bootleg on different hardware. Backgrounds don't show up.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_o.c.html taito_o] ==
 
