@@ -83,6 +83,15 @@ Hold down '''9''' Service and tap '''F2''' TEST key until you see an INITIALIZIN
 ==Dark Horse Legend==
 The first time you run the game, it will go through a special initialization procedure. This can be quite lengthy. Let it complete all the way before exiting MAME and you will not have to do it again!
 
+==Daytona USA==
+This game defaults to a MASTER game in a TWIN cabinet setup.  This needs to be changed to SINGLE game, UPLIGHT cabinet.
+
+  When you get the flashing "Network Checking" message, use '''F2''' to enter Service Mode,
+  Use the '''Left Shift''' to move to different options and Player 1 Start ('''1''') to select that option.
+  Highlight LINK ID and change this to SINGLE.
+  Highlight CABINET and change this to UPLIGHT.
+  Move to EXIT then select.  Repeat at the main menu.  The game will now be configured to start!
+
 ==Defender==
 The first time you run the game, it will say '01  0000 COINS LEFT'. To proceed, just hit '''F3'''.
 
