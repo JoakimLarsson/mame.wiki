@@ -8,6 +8,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 Sound rom is bad.
 
 == [http://mamedev.org/source/src/mame/drivers/4roses.c.html 4roses] ==
+Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' ballbomb ''' -
