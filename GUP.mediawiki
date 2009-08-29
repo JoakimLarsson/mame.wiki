@@ -72,9 +72,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' targeth ''' - Needs DS5002FP MCU with external battery ram (32k).
 
 == [http://mamedev.org/source/src/mame/drivers/tmnt.c.html tmnt] ==
-''' glfgreat ''' -
-
-''' glfgretj ''' -
+''' glfgreat, glfgreatj ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/wink.c.html wink] ==
 ''' wink ''' -
