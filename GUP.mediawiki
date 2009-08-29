@@ -31,7 +31,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' goindol, goindolk, goindolu ''' - Currently protection is simulated with rom patches.
 
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
-''' josvolly ''' -
+''' josvolly ''' - Missing MCU dump.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigx.c.html konamigx] ==
 ''' salmndr2 ''' -
