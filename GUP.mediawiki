@@ -63,7 +63,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' dumpmtmt, quartet, quarteta ''' - i8751 MCU dumps needed: the MCUs clearly do more than what we are simulating.
 
 == [http://mamedev.org/source/src/mame/drivers/segas16b.c.html segas16b] ==
-''' bullet ''' -
+''' bullet ''' - The decryption key was only partially derived.
 
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
 ''' crazyfgt ''' -
