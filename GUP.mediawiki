@@ -54,9 +54,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' ncv2, ncv2j ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
-''' hachamf ''' -
-
-''' mustangb ''' -
+''' hachamf ''' - MCU simulation *might* be wrong/incorrect.
 
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
 ''' alibaba ''' -
