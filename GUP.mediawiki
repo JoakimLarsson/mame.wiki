@@ -48,7 +48,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' couple, couplei, couplep ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/msisaac.c.html msisaac] ==
-''' msisaac ''' -
+''' msisaac ''' - Missing M68705 MCU dump.
 
 == [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
 ''' ncv2 ''' -
