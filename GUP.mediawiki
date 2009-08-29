@@ -18,16 +18,13 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/coinmstr.c.html coinmstr] ==
 ''' quizmstr ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
 ''' quiz365 ''' -
 
 ''' quiz365t ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/dec0.c.html dec0] ==
 ''' birdtry ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/equites.c.html equites] ==
 ''' bullfgtr ''' -
@@ -44,12 +41,10 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 ''' splndrbt ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/flstory.c.html flstory] ==
 ''' onna34ra ''' -
 
 ''' onna34ro ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/gaelco2.c.html gaelco2] ==
 ''' aligator ''' -
@@ -60,14 +55,12 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 ''' wrally2 ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/glass.c.html glass] ==
 ''' glass ''' -
 
 ''' glass10 ''' -
 
 ''' glass10a ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/goindol.c.html goindol] ==
 ''' goindol ''' -
@@ -76,10 +69,8 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 ''' goindolu ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
 ''' josvolly ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/konamigx.c.html konamigx] ==
 ''' salmndr2 ''' -
@@ -88,76 +79,57 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 ''' winspikj ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/lordgun.c.html lordgun] ==
 ''' lordgun ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/lsasquad.c.html lsasquad] ==
 ''' daikaiju ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/m90.c.html m90] ==
 ''' quizf1 ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/msisaac.c.html msisaac] ==
 ''' msisaac ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
 ''' ncv2 ''' -
 
 ''' ncv2j ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 ''' hachamf ''' -
 
 ''' mustangb ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
 ''' alibaba ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
 ''' killbldt ''' -
 
 ''' puzlstar ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/segas16b.c.html segas16b] ==
 ''' bullet ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
 ''' crazyfgt ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/shougi.c.html shougi] ==
 ''' shougi ''' -
 
 ''' shougi2 ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/sshangha.c.html sshangha] ==
 ''' sshangha ''' -
 
-
 == [http://mamedev.org/source/src/mame/drivers/targeth.c.html targeth] ==
 ''' targeth ''' -
-
-
-== [http://mamedev.org/source/src/mame/drivers/thoop2.c.html thoop2] ==
-''' thoop2 ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/tmnt.c.html tmnt] ==
 ''' glfgreat ''' -
 
 ''' glfgretj ''' -
-
 
 == [http://mamedev.org/source/src/mame/drivers/wink.c.html wink] ==
 ''' wink ''' -
