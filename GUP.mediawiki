@@ -27,22 +27,6 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/flstory.c.html flstory] ==
 ''' onna34ra, onna34ro ''' - Better simulation / dump of the M68705 MCU.
 
-== [http://mamedev.org/source/src/mame/drivers/gaelco2.c.html gaelco2] ==
-''' aligator ''' -
-
-''' snowbalt ''' -
-
-''' snowboar ''' -
-
-''' wrally2 ''' -
-
-== [http://mamedev.org/source/src/mame/drivers/glass.c.html glass] ==
-''' glass ''' -
-
-''' glass10 ''' -
-
-''' glass10a ''' -
-
 == [http://mamedev.org/source/src/mame/drivers/goindol.c.html goindol] ==
 ''' goindol ''' -
 
@@ -66,7 +50,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/lsasquad.c.html lsasquad] ==
 ''' daikaiju ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/m90.c.html m90] ==
+== [http://mamedev.org/source/src/mame/drivers/merit.c.html merit] ==
 ''' quizf1 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/msisaac.c.html msisaac] ==
@@ -85,24 +69,13 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
 ''' alibaba ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
-''' killbldt ''' -
-
-''' puzlstar ''' -
+== [http://mamedev.org/source/src/mame/drivers/segas16a.c.html segas16a] ==
 
 == [http://mamedev.org/source/src/mame/drivers/segas16b.c.html segas16b] ==
 ''' bullet ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
 ''' crazyfgt ''' -
-
-== [http://mamedev.org/source/src/mame/drivers/shougi.c.html shougi] ==
-''' shougi ''' -
-
-''' shougi2 ''' -
-
-== [http://mamedev.org/source/src/mame/drivers/sshangha.c.html sshangha] ==
-''' sshangha ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/targeth.c.html targeth] ==
 ''' targeth ''' -
