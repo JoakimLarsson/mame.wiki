@@ -405,12 +405,18 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/fuukifg3.c.html fuukifg3] ==
 ''' asurabus ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/gal3.c.html gal3] ==
+
 == [http://mamedev.org/source/src/mame/drivers/galaga.c.html galaga] ==
 ''' gallag ''' -
 
 ''' gatsbee ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/galaxian.c.html galaxian] ==
+== [http://mamedev.org/source/src/mame/drivers/galaxia.c.html galaxia] ==
+
+== [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
+
+== [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
 ''' 4in1 ''' -
 
 ''' dkongjrm ''' -
@@ -419,6 +425,10 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 == [http://mamedev.org/source/src/mame/drivers/galpanic.c.html galpanic] ==
 ''' zipzap ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/gamecstl.c.html gamecstl] ==
+
+== [http://mamedev.org/source/src/mame/drivers/gaplus.c.html gaplus] ==
 
 == [http://mamedev.org/source/src/mame/drivers/gcpinbal.c.html gcpinbal] ==
 ''' gcpinbal ''' -
@@ -452,6 +462,8 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 ''' sextriv2 ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/ghosteo.c.html ghosteo] ==
+
 == [http://mamedev.org/source/src/mame/drivers/goal92.c.html goal92] ==
 ''' goal92 ''' -
 
@@ -459,6 +471,10 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' kngtmare ''' -
 
 ''' tylz ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/gotya.c.html gotya] ==
+
+== [http://mamedev.org/source/src/mame/drivers/gpworld.c.html gpworld] ==
 
 == [http://mamedev.org/source/src/mame/drivers/grchamp.c.html grchamp] ==
 ''' grchamp ''' -
@@ -472,15 +488,27 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
 ''' josvolly ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
+
+== [http://mamedev.org/source/src/mame/drivers/gunpey.c.html gunpey] ==
+
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
 ''' hdrivair ''' -
 
 ''' strtdriv ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/hikaru.c.html hikaru] ==
+
 == [http://mamedev.org/source/src/mame/drivers/hitme.c.html hitme] ==
 ''' barricad ''' -
 
 ''' brickyrd ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/hitpoker.c.html hitpoker] ==
+
+== [http://mamedev.org/source/src/mame/drivers/hng64.c.html hng64] ==
+
+== [http://mamedev.org/source/src/mame/drivers/homedata.c.html homedata] ==
 
 == [http://mamedev.org/source/src/mame/drivers/homerun.c.html homerun] ==
 ''' dynashot ''' -
@@ -494,21 +522,39 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 ''' terabrst ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
+
 == [http://mamedev.org/source/src/mame/drivers/igs_blit.c.html igs_blit] ==
 ''' vbowl ''' -
 
 ''' vbowlj ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
+
+== [http://mamedev.org/source/src/mame/drivers/ilpag.c.html ilpag] ==
+
+== [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
+
+== [http://mamedev.org/source/src/mame/drivers/istellar.c.html istellar] ==
+
 == [http://mamedev.org/source/src/mame/drivers/jack.c.html jack] ==
 ''' striv ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/jalmah.c.html jalmah] ==
+
+== [http://mamedev.org/source/src/mame/drivers/jokrwild.c.html jokrwild] ==
 
 == [http://mamedev.org/source/src/mame/drivers/kickgoal.c.html kickgoal] ==
 ''' actionhw ''' -
 
 ''' kickgoal ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/kingdrby.c.html kingdrby] ==
+
 == [http://mamedev.org/source/src/mame/drivers/kingpin.c.html kingpin] ==
 Should be extremely easy to hook this sound hardware up for someone who knows what they're doing.  I don't, so I didn't.  (Andrew)
+
+== [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
 
 == [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
 ''' hyperath ''' -
@@ -522,6 +568,10 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' susume ''' -
 
 ''' weddingr ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/konamim2.c.html konamim2] ==
+
+== [http://mamedev.org/source/src/mame/drivers/kopunch.c.html kopunch] ==
 
 == [http://mamedev.org/source/src/mame/drivers/ksayakyu.c.html ksayakyu] ==
 ''' ksayakyu ''' -
@@ -593,6 +643,8 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' salarymc ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/laserbas.c.html laserbas] ==
+
 == [http://mamedev.org/source/src/mame/drivers/laserbat.c.html laserbat] ==
 ''' catnmous ''' -
 
@@ -606,6 +658,10 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/lazercmd.c.html lazercmd] ==
 ''' medlanes ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/lgp.c.html lgp] ==
+
+== [http://mamedev.org/source/src/mame/drivers/liberate.c.html liberate] ==
+
 == [http://mamedev.org/source/src/mame/drivers/limenko.c.html limenko] ==
 ''' dynabomb ''' -
 
@@ -617,6 +673,8 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' spotty ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/littlerb.c.html littlerb] ==
+
 == [http://mamedev.org/source/src/mame/drivers/looping.c.html looping] ==
 ''' looping ''' -
 
@@ -624,8 +682,16 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' skybump ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/luckgrln.c.html luckgrln] ==
+
 == [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
 ''' firebarr ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/m10.c.html m10] ==
+
+== [http://mamedev.org/source/src/mame/drivers/m14.c.html m14] ==
+
+== [http://mamedev.org/source/src/mame/drivers/m52.c.html m52] ==
 
 == [http://mamedev.org/source/src/mame/drivers/m62.c.html m62] ==
 ''' horizon ''' -
@@ -653,20 +719,22 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' ssoldier ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/madalien.c.html madalien] ==
-''' madalien ''' -
+== [http://mamedev.org/source/src/mame/drivers/macs.c.html macs] ==
 
-''' madalina ''' -
+== [http://mamedev.org/source/src/mame/drivers/magicard.c.html magicard] ==
 
-== [http://mamedev.org/source/src/mame/drivers/magicfly.c.html magicfly] ==
-''' 7mezzo ''' -
-No remaining writes, so no idea how is triggered.
+== [http://mamedev.org/source/src/mame/drivers/magictg.c.html magictg] ==
 
-''' magicfly ''' -
-No remaining writes, so no idea how is triggered.
+== [http://mamedev.org/source/src/mame/drivers/malzak.c.html malzak] ==
 
 == [http://mamedev.org/source/src/mame/drivers/marinedt.c.html marinedt] ==
 ''' marinedt ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/maygay1b.c.html maygay1b] ==
+
+== [http://mamedev.org/source/src/mame/drivers/maygayv1.c.html maygayv1] ==
+
+== [http://mamedev.org/source/src/mame/drivers/mazerbla.c.html mazerbla] ==
 
 == [http://mamedev.org/source/src/mame/drivers/mcr.c.html mcr] ==
 ''' twotiger ''' -
@@ -674,8 +742,14 @@ No remaining writes, so no idea how is triggered.
 == [http://mamedev.org/source/src/mame/drivers/meadows.c.html meadows] ==
 ''' minferno ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
+
 == [http://mamedev.org/source/src/mame/drivers/mgolf.c.html mgolf] ==
 ''' mgolf ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/miniboy7.c.html miniboy7] ==
+
+== [http://mamedev.org/source/src/mame/drivers/mirax.c.html mirax] ==
 
 == [http://mamedev.org/source/src/mame/drivers/missb2.c.html missb2] ==
 ''' missb2 ''' -
@@ -684,6 +758,22 @@ No remaining writes, so no idea how is triggered.
 ''' pangba ''' -
 
 ''' spangbl ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
+
+== [http://mamedev.org/source/src/mame/drivers/model1.c.html model1] ==
+
+== [http://mamedev.org/source/src/mame/drivers/model3.c.html model3] ==
+
+== [http://mamedev.org/source/src/mame/drivers/mpoker.c.html mpoker] ==
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4drvr] ==
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu5] ==
+
+== [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 ''' 47pie2 ''' -
@@ -726,6 +816,8 @@ No remaining writes, so no idea how is triggered.
 
 ''' murogema ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/murogmbl.c.html murogmbl] ==
+
 == [http://mamedev.org/source/src/mame/drivers/mw8080bw.c.html mw8080bw] ==
 ''' 280zzzap ''' -
 
@@ -765,11 +857,6 @@ No remaining writes, so no idea how is triggered.
 
 ''' tornbase ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/n8080.c.html n8080] ==
-''' helifira ''' -
-
-''' helifire ''' -
-
 == [http://mamedev.org/source/src/mame/drivers/namcofl.c.html namcofl] ==
 ''' finalapb ''' -
 
@@ -778,9 +865,6 @@ No remaining writes, so no idea how is triggered.
 ''' finalapr ''' -
 
 ''' speedrcr ''' -
-
-== [http://mamedev.org/source/src/mame/drivers/namcona1.c.html namcona1] ==
-The NA-2 games are using an imperfect MCU/sound simulation until the MCU BIOS can be extracted.
 
 == [http://mamedev.org/source/src/mame/drivers/namconb1.c.html namconb1] ==
 ''' gslgr94u ''' -
@@ -819,6 +903,9 @@ The NA-2 games are using an imperfect MCU/sound simulation until the MCU BIOS ca
 ''' ncv2 ''' -
 
 ''' ncv2j ''' -
+
+
+== [http://mamedev.org/source/src/mame/drivers/namcos10.c.html namcos10] ==
 
 == [http://mamedev.org/source/src/mame/drivers/namcos11.c.html namcos11] ==
 ''' danceyes ''' -
@@ -929,6 +1016,12 @@ The NA-2 games are using an imperfect MCU/sound simulation until the MCU BIOS ca
 
 ''' victlapw ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/namcos23.c.html namcos23] ==
+
+== [http://mamedev.org/source/src/mame/drivers/naomi.c.html naomi] ==
+
+== [http://mamedev.org/source/src/mame/drivers/nbmj8688.c.html nbmj8688] ==
+
 == [http://mamedev.org/source/src/mame/drivers/nitedrvr.c.html nitedrvr] ==
 ''' nitedrvr ''' -
 
@@ -968,6 +1061,12 @@ The NA-2 games are using an imperfect MCU/sound simulation until the MCU BIOS ca
 ''' vandyjal ''' -
 
 ''' vandyke ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
+
+== [http://mamedev.org/source/src/mame/drivers/nss.c.html nss] ==
+
+== [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
 
 == [http://mamedev.org/source/src/mame/drivers/nycaptor.c.html nycaptor] ==
 ''' bronx ''' -
