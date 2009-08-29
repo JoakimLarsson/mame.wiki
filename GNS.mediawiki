@@ -1097,8 +1097,16 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
 ''' eggor ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/pangofun.c.html pangofun] ==
+
+== [http://mamedev.org/source/src/mame/drivers/paranoia.c.html paranoia] ==
+
 == [http://mamedev.org/source/src/mame/drivers/pasha2.c.html pasha2] ==
 ''' pasha2 ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
+
+== [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
 
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
 ''' drgw2c ''' -
@@ -1137,6 +1145,8 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' raf102j ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/photoply.c.html photoply] ==
+
 == [http://mamedev.org/source/src/mame/drivers/pipeline.c.html pipeline] ==
 ''' pipeline ''' -
 
@@ -1144,9 +1154,6 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' pitnrun ''' -
 
 ''' pitnruna ''' -
-
-== [http://mamedev.org/source/src/mame/drivers/pktgaldx.c.html pktgaldx] ==
-''' pktgaldb ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/playmark.c.html playmark] ==
 ''' hrdtimea ''' -
@@ -1157,20 +1164,9 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' wbeachvl ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/pmpoker.c.html pmpoker] ==
-''' goldnpkb ''' - Sound is discrete and need to be implemented.
+== [http://mamedev.org/source/src/mame/drivers/plygonet.c.html plygonet] ==
 
-''' goldnpkc ''' - Sound is discrete and need to be implemented.
-
-''' goldnpkr ''' - Sound is discrete and need to be implemented.
-
-''' jokerpkr ''' - Sound is discrete and need to be implemented.
-
-''' pmpoker ''' - Sound is discrete and need to be implemented.
-
-''' pottnpkb ''' - Sound is discrete and need to be implemented.
-
-''' pottnpkr ''' - Sound is discrete and need to be implemented.
+== [http://mamedev.org/source/src/mame/drivers/pntnpuzl.c.html pntnpuzl] ==
 
 == [http://mamedev.org/source/src/mame/drivers/pokechmp.c.html pokechmp] ==
 ''' pokechmp ''' -
@@ -1186,16 +1182,24 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/psikyosh.c.html psikyosh] ==
 ''' soldivid ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/quakeat.c.html quakeat] ==
+
 == [http://mamedev.org/source/src/mame/drivers/quasar.c.html quasar] ==
 ''' quasar ''' -
 
 ''' quasara ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/queen.c.html queen] ==
+
 == [http://mamedev.org/source/src/mame/drivers/rabbit.c.html rabbit] ==
 ''' rabbit ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
+
 == [http://mamedev.org/source/src/mame/drivers/rallyx.c.html rallyx] ==
 ''' commsega ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
 
 == [http://mamedev.org/source/src/mame/drivers/realbrk.c.html realbrk] ==
 ''' dai2kaku ''' -
@@ -1212,13 +1216,6 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' zerohour ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/rockola.c.html rockola] ==
-''' satansaa ''' -
-
-''' satansat ''' -
-
-''' zarzon ''' -
-
 == [http://mamedev.org/source/src/mame/drivers/rollrace.c.html rollrace] ==
 ''' fightrol ''' -
 
@@ -1228,6 +1225,8 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 == [http://mamedev.org/source/src/mame/drivers/rotaryf.c.html rotaryf] ==
 ''' rotaryf ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 
 == [http://mamedev.org/source/src/mame/drivers/rungun.c.html rungun] ==
 ''' rungun ''' -
@@ -1242,6 +1241,8 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 == [http://mamedev.org/source/src/mame/drivers/safarir.c.html safarir] ==
 ''' safarir ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
 
 == [http://mamedev.org/source/src/mame/drivers/sbowling.c.html sbowling] ==
 ''' sbowling ''' -
@@ -1267,10 +1268,9 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' tacscan ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/segas24.c.html segas24] ==
-''' hotroda ''' -
+== [http://mamedev.org/source/src/mame/drivers/segald.c.html segald] ==
 
-''' hotrodj ''' -
+== [http://mamedev.org/source/src/mame/drivers/segas16b.c.html segas16b] ==
 
 == [http://mamedev.org/source/src/mame/drivers/seibuspi.c.html seibuspi] ==
 ''' batlbala ''' -
@@ -1334,15 +1334,16 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' sokonuke ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/skychut.c.html skychut] ==
-''' headoni ''' -
+== [http://mamedev.org/source/src/mame/drivers/seta2.c.html seta2] ==
 
-''' skychut ''' -
-
-''' spacbeam ''' -
+== [http://mamedev.org/source/src/mame/drivers/skimaxx.c.html skimaxx] ==
 
 == [http://mamedev.org/source/src/mame/drivers/skyraid.c.html skyraid] ==
 ''' skyraid ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
+
+== [http://mamedev.org/source/src/mame/drivers/snk6502.c.html snk6502] ==
 
 == [http://mamedev.org/source/src/mame/drivers/snowbros.c.html snowbros] ==
 ''' snowbro3 ''' -
@@ -1379,11 +1380,6 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' ssfindo ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/sshangha.c.html sshangha] ==
-''' sshangha ''' -
-
-''' sshanghb ''' -
-
 == [http://mamedev.org/source/src/mame/drivers/ssingles.c.html ssingles] ==
 ''' ssingles ''' -
 
@@ -1401,6 +1397,8 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/stactics.c.html stactics] ==
 ''' stactics ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/starcrus.c.html starcrus] ==
+
 == [http://mamedev.org/source/src/mame/drivers/starfire.c.html starfire] ==
 ''' fireone ''' -
 
@@ -1417,6 +1415,8 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 == [http://mamedev.org/source/src/mame/drivers/starwars.c.html starwars] ==
 ''' tomcatsw ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
 
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 ''' astrass ''' -
@@ -1508,9 +1508,6 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/subs.c.html subs] ==
 ''' subs ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/suna8.c.html suna8] ==
-''' rranger ''' -
-
 == [http://mamedev.org/source/src/mame/drivers/suprridr.c.html suprridr] ==
 ''' suprridr ''' -
 
@@ -1518,15 +1515,6 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' eswatbl ''' -
 
 ''' passshtb ''' -
-
-== [http://mamedev.org/source/src/mame/drivers/system18.c.html system18] ==
-''' astormb2 ''' -
-
-''' astormbl ''' -
-
-''' mwalkbl ''' -
-
-''' shdancbl ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/taito_f3.c.html taito_f3] ==
 ''' ridefgtj ''' -
@@ -1547,6 +1535,26 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' champwrj ''' -
 
 ''' champwru ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/taitogn.c.html taitogn] ==
+
+== [http://mamedev.org/source/src/mame/drivers/taitopjc.c.html taitopjc] ==
+
+== [http://mamedev.org/source/src/mame/drivers/taitotz.c.html taitotz] ==
+
+== [http://mamedev.org/source/src/mame/drivers/taitowlf.c.html taitowlf] ==
+
+== [http://mamedev.org/source/src/mame/drivers/tankbatt.c.html tankbatt] ==
+
+== [http://mamedev.org/source/src/mame/drivers/tarzan.c.html tarzan] ==
+
+== [http://mamedev.org/source/src/mame/drivers/tattack.c.html tattack] ==
+
+== [http://mamedev.org/source/src/mame/drivers/thayers.c.html thayers] ==
+
+== [http://mamedev.org/source/src/mame/drivers/timetrv.c.html timetrv] ==
+
+== [http://mamedev.org/source/src/mame/drivers/tmmjprd.html tmmjprd] ==
 
 == [http://mamedev.org/source/src/mame/drivers/tmnt.c.html tmnt] ==
 ''' glfgreat ''' -
@@ -1590,8 +1598,14 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/toki.c.html toki] ==
 ''' jujub ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/tokyocop.c.html tokyocop] ==
+
+== [http://mamedev.org/source/src/mame/drivers/toratora.c.html toratora] ==
+
 == [http://mamedev.org/source/src/mame/drivers/trackfld.c.html trackfld] ==
 ''' hyprolyb ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/triforce.c.html triforce] ==
 
 == [http://mamedev.org/source/src/mame/drivers/truco.c.html truco] ==
 ''' truco ''' -
@@ -1599,12 +1613,22 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/trucocl.c.html trucocl] ==
 ''' trucocl ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/ttchamp.c.html ttchamp] ==
+
 == [http://mamedev.org/source/src/mame/drivers/tumbleb.c.html tumbleb] ==
 ''' pangpang ''' -
 
 ''' tumbleb ''' -
 
 ''' tumbleb2 ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/turbo.c.html turbo] ==
+
+== [http://mamedev.org/source/src/mame/drivers/turrett.c.html turrett] ==
+
+== [http://mamedev.org/source/src/mame/drivers/twinkle.c.html twinkle] ==
+
+== [http://mamedev.org/source/src/mame/drivers/tx1.c.html tx1] ==
 
 == [http://mamedev.org/source/src/mame/drivers/uapce.c.html uapce] ==
 ''' blazlaz ''' -
@@ -1677,10 +1701,16 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' tranqgun ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/viper.c.html viper] ==
+
 == [http://mamedev.org/source/src/mame/drivers/vmetal.c.html vmetal] ==
 ''' vmetal ''' -
 
 ''' vmetaln ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/vp101.c.html vp101] ==
+
+== [http://mamedev.org/source/src/mame/drivers/vpoker.c.html vpoker] ==
 
 == [http://mamedev.org/source/src/mame/drivers/warpwarp.c.html warpwarp] ==
 ''' navarone ''' -
@@ -1697,12 +1727,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/wc90b.c.html wc90b] ==
 ''' wc90b ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/wilytowr.c.html wilytowr] ==
-''' atomboy ''' -
-
-''' fghtbskt ''' -
-
-''' wilytowr ''' -
+== [http://mamedev.org/source/src/mame/drivers/wheelfir.c.html wheelfir] ==
 
 == [http://mamedev.org/source/src/mame/drivers/wink.c.html wink] ==
 ''' wink ''' -
