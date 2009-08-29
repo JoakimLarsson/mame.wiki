@@ -28,11 +28,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' onna34ra, onna34ro ''' - Better simulation / dump of the M68705 MCU.
 
 == [http://mamedev.org/source/src/mame/drivers/goindol.c.html goindol] ==
-''' goindol ''' -
-
-''' goindolk ''' -
-
-''' goindolu ''' -
+''' goindol, goindolk, goindolu ''' - Currently protection is simulated with rom patches.
 
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
 ''' josvolly ''' -
