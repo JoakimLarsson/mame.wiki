@@ -13,10 +13,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' tmek and clones ''' - Are interesting. We have a prototype version that plays well, but has no matching sound ROMs so you don't get sound. Then we have a non-prototype version that doesn't play correctly, but has fine sound. In theory, it might be possible to see the decrypted data in the prototype version and understand the process, but not much work has happened here.
 
 == [http://mamedev.org/source/src/mame/drivers/chqflag.c.html chqflag] ==
-''' chqflag ''' -
-
-''' chqflagj ''' -
-
+''' chqflag, chqflagj ''' - Position counter doesn't behave correctly because of the K051733 protection.
 
 == [http://mamedev.org/source/src/mame/drivers/coinmstr.c.html coinmstr] ==
 ''' quizmstr ''' -
