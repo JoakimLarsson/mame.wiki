@@ -75,6 +75,4 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' glfgreat, glfgreatj ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/wink.c.html wink] ==
-''' wink ''' -
-
-''' winka ''' -
+''' wink, winka ''' - Protection module has been reverse engineered but it's still missing something.
