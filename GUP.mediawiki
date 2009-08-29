@@ -51,9 +51,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' msisaac ''' - Missing M68705 MCU dump.
 
 == [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
-''' ncv2 ''' -
-
-''' ncv2j ''' -
+''' ncv2, ncv2j ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 ''' hachamf ''' -
