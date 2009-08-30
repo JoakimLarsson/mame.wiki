@@ -12,13 +12,13 @@ The original controller for 720 Degrees was a joystick that was hardware-limited
 
 ==American Poker 95==
  Turn ON Operator Key '''9'''.
- Hit the DOOR key '''W'''.
+ Hit the DOOR key '''O'''.
  After a moment, the Operator Mode will appear.
  Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
 
 ==American Poker II==
  Turn ON Operator Key '''9'''.
- Hit the DOOR key '''W'''.
+ Hit the DOOR key '''O'''.
  After a moment, the Operator Mode will appear.
  Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
 
@@ -418,7 +418,7 @@ Simply restart the game after "DATA ERROR" appears to create proper NVRAM.
 
 ==Poker De Win==
  Turn ON Operator Key '''9'''.
- Hit the DOOR key '''W'''.
+ Hit the DOOR key '''O'''.
  After a moment, the Operator Mode will appear.
  Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
 
@@ -540,7 +540,7 @@ Once you see the warning message, press Reset (F3).
 
 ==Sigma Poker==
  Turn ON the Operator Key '''9'''.
- Hold down the DOOR Key '''W'''.
+ Hold down the DOOR Key '''O'''.
  When you see the operator mode, hit '''9''' again.
  Restart or reboot.
 
@@ -633,7 +633,7 @@ The first time you run the game, the EEPROM 13B shows as BAD in the RAM/ROM CHEC
 
 ==Videomat==
  Turn ON Operator Key '''9'''.
- Hit the DOOR key '''W'''.
+ Hit the DOOR key '''O'''.
  After a moment, the Operator Mode will appear.
  Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
 
