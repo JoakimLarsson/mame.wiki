@@ -249,7 +249,7 @@ With this and some other multiplayer games, the default number of players for a 
 Hit '''F2''', use the player 1 controls to navigate to "Setting up the soft dip", hit the primary button ('''Left Control'''), navigate to "Slot 1 (game name)", hit the primary button and finally navigate to the "Blood" selection and turn it on by hitting the primary button. To exit the menu, press the third button ('''Space''') two times and select "Exit". 
 
 ==King Pin / King Pin Multi-Game==
-  The first time you run the game, it will say 'PLEASE SETUP GAME'</B>.
+  The first time you run the game, it will say 'PLEASE SETUP GAME'.
   Enter the DIP SWITCHES menu and set the 1st, 4th, 5th and 7th dip switch to 'ON' to start setup.
   Using default key configuration, Tap the keys in this sequence:
   '''Space''', '''Left Shift''' x4 for Kingpin, x7 for Multi-Game, '''C'''
