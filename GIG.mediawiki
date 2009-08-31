@@ -85,6 +85,7 @@ Scroll isn't implemented and some gfx elements don't appear on screen.
 The color PROM is dumped, but colors are slightly off.
 
 == [http://mamedev.org/source/src/mame/drivers/btime.c.html btime] ==
+''' tisland ''' - Needs decryption.
 
 == [http://mamedev.org/source/src/mame/drivers/buggychl.c.html buggychl] ==
 ''' buggychl ''' -
