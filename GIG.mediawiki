@@ -97,6 +97,7 @@ Long list of video emulation flaws on top of driver file.
 Needs a reference for the colors.
 
 == [http://mamedev.org/source/src/mame/drivers/caswin.c.html caswin] ==
+Cherry-type subgames appear to have wrong graphics alignment.
 
 == [http://mamedev.org/source/src/mame/drivers/cball.c.html cball] ==
 ''' cball ''' -
