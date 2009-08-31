@@ -15,13 +15,11 @@ Video control registers (layer enable, scroll) need to be found.
 GFX decode and fix color decode routines need to be fixed.
 
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
-''' ballbomb ''' -
+''' ballbomb ''' - Missing clouds due to incomplete dump.
 
-''' schaser ''' -
+''' schaser, schasrcv ''' - Color PROM was hooked-up, but colors are still marked as imperfect.
 
-''' schasrcv ''' -
-
-''' sflush ''' -
+''' sflush ''' - Maybe missing a color PROM dump.
 
 == [http://mamedev.org/source/src/mame/drivers/ace.c.html ace] ==
 ''' ace ''' -
