@@ -82,7 +82,7 @@ K056832 chip emulation lacks per-tile priority.
 Scroll isn't implemented and some gfx elements don't appear on screen.
 
 == [http://mamedev.org/source/src/mame/drivers/bogeyman.c.html bogeyman] ==
-''' bogeyman ''' -
+The color PROM is dumped, but colors are slightly off.
 
 == [http://mamedev.org/source/src/mame/drivers/btime.c.html btime] ==
 
