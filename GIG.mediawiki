@@ -79,7 +79,7 @@ Blitter emulation is incomplete.
 K056832 chip emulation lacks per-tile priority.
 
 == [http://mamedev.org/source/src/mame/drivers/bmcbowl.c.html bmcbowl] ==
-''' bmcbowl ''' -
+Scroll isn't implemented and some gfx elements don't appear on screen.
 
 == [http://mamedev.org/source/src/mame/drivers/bogeyman.c.html bogeyman] ==
 ''' bogeyman ''' -
