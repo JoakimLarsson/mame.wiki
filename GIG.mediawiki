@@ -57,6 +57,7 @@ Problems with the Konami logo: in the original the outline is drawn, then there'
 
 == [http://mamedev.org/source/src/mame/drivers/atarisy1.c.html atarisy1] ==
 ''' indytempc ''' - Sprite / playfield flipping issues.
+
 ''' roadblstc1, roadblstcg ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/battlera.c.html battlera] ==
