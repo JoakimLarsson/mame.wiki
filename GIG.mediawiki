@@ -88,9 +88,7 @@ The color PROM is dumped, but colors are slightly off.
 ''' tisland ''' - Needs decryption.
 
 == [http://mamedev.org/source/src/mame/drivers/buggychl.c.html buggychl] ==
-''' buggychl ''' -
-
-''' buggycht ''' -
+Long list of video emulation flaws on top of driver file.
 
 == [http://mamedev.org/source/src/mame/drivers/carjmbre.c.html carjmbre] ==
 ''' carjmbre ''' -
