@@ -91,7 +91,7 @@ The color PROM is dumped, but colors are slightly off.
 Long list of video emulation flaws on top of driver file.
 
 == [http://mamedev.org/source/src/mame/drivers/carjmbre.c.html carjmbre] ==
-''' carjmbre ''' -
+''' carjmbre ''' - Colours are wrong: sprites and characters are only using one of the proms.
 
 == [http://mamedev.org/source/src/mame/drivers/carrera.c.html carrera] ==
 ''' carrera ''' -
