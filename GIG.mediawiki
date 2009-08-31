@@ -39,6 +39,7 @@ Colour decoding might be unperfect. Some unknown sprite attributes.
 ''' mtetrisc, starsldr, vivdolls ''' - N64 video emulation is lacking some features.
 
 == [http://mamedev.org/source/src/mame/drivers/alg.c.html alg] ==
+Probably only missing laserdisc dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/argus.c.html argus] ==
 ''' argus ''' -
