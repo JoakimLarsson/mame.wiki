@@ -12,6 +12,7 @@ Video control registers (layer enable, scroll) need to be found.
 ''' 40love ''' - Possible bad rom. Sprite memory needs to be buffered? Pixel layer needs priority?
 
 == [http://mamedev.org/source/src/mame/drivers/4roses.c.html 4roses] ==
+GFX decode and fix color decode routines need to be fixed.
 
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' ballbomb ''' -
