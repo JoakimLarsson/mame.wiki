@@ -100,7 +100,7 @@ Needs a reference for the colors.
 Cherry-type subgames appear to have wrong graphics alignment.
 
 == [http://mamedev.org/source/src/mame/drivers/cball.c.html cball] ==
-''' cball ''' -
+One of the graphics ROMs isn't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/cchance.c.html cchance] ==
 
