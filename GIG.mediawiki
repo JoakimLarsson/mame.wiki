@@ -73,17 +73,7 @@ Missing starfield.
 ''' bestleaw '''
 
 == [http://mamedev.org/source/src/mame/drivers/bfcobra.c.html bfcobra] ==
-''' escounts ''' -
-
-''' qos ''' -
-
-''' qosa ''' -
-
-''' qosb ''' -
-
-''' quizvadr ''' -
-
-''' trebltop ''' -
+Blitter emulation is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/bishi.c.html bishi] ==
 ''' bishi ''' -
