@@ -30,9 +30,7 @@ Colors are imperfect and there's a graphics ROM which is currently unused by the
 ''' spellbnd ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/aeroboto.c.html aeroboto] ==
-''' aeroboto ''' -
-
-''' formatz ''' -
+Starfield emulation is guessed and likely incorrect.
 
 == [http://mamedev.org/source/src/mame/drivers/albazc.c.html albazc] ==
 
