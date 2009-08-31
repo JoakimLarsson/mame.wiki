@@ -67,6 +67,7 @@ Priorities aren't 100 correct. Only necessary features of the PC-Engine video ha
 Missing starfield.
 
 == [http://mamedev.org/source/src/mame/drivers/bbusters.c.html bbusters] ==
+''' bbusters, bbustersu ''' - Priority problems. Moreover, the emulation completely misses the huge zombie that jumps out during the attract demo right before the text story text comes in. When you hear the the high pitch "zing" sound, there should be a zombie nearly the entire size of the screen.
 
 == [http://mamedev.org/source/src/mame/drivers/bestleag.c.html bestleag] ==
 
