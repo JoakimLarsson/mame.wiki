@@ -76,9 +76,7 @@ Missing starfield.
 Blitter emulation is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/bishi.c.html bishi] ==
-''' bishi ''' -
-
-''' sbishi ''' -
+K056832 chip emulation lacks per-tile priority.
 
 == [http://mamedev.org/source/src/mame/drivers/bmcbowl.c.html bmcbowl] ==
 ''' bmcbowl ''' -
