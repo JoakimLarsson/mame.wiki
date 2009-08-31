@@ -51,9 +51,9 @@ Driver has accurate description of the video emulation's inaccuracies.
 Problems with the Konami logo: in the original the outline is drawn, then there's a slight delay of 1 or 2 seconds, then it fills from the top to the bottom with the colour, including the word "Konami".
 
 == [http://mamedev.org/source/src/mame/drivers/astinvad.c.html astinvad] ==
-''' spaceinj ''' -
+''' spaceint ''' - Wrong colors.
 
-''' spaceint ''' -
+''' spaceintj ''' - Color PROM is marked as bad dump (same PROM as spaceint).
 
 == [http://mamedev.org/source/src/mame/drivers/atarisy1.c.html atarisy1] ==
 ''' roadblc1 ''' -
