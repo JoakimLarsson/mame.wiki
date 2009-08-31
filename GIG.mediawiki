@@ -103,6 +103,7 @@ Cherry-type subgames appear to have wrong graphics alignment.
 One of the graphics ROMs isn't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/cchance.c.html cchance] ==
+Color PROMs aren't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/cclimber.c.html cclimber] ==
 ''' cannonb ''' -
