@@ -45,17 +45,7 @@ Probably only missing laserdisc dumps.
 Driver has accurate description of the video emulation's inaccuracies.
 
 == [http://mamedev.org/source/src/mame/drivers/armedf.c.html armedf] ==
-''' kodure ''' -
-
-''' legion ''' -
-
-''' legiono ''' -
-
-''' terraf ''' -
-
-''' terrafa ''' -
-
-''' terrafu ''' -
+''' kodure, legion, legiono, terraf, terrafa, terrafu ''' - Need decapping and emulation or simulation of the mcu / blitter.
 
 == [http://mamedev.org/source/src/mame/drivers/asterix.c.html asterix] ==
 ''' asterix ''' -
