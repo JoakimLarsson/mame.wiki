@@ -22,7 +22,7 @@ GFX decode and fix color decode routines need to be fixed.
 ''' sflush ''' - Maybe missing a color PROM dump.
 
 == [http://mamedev.org/source/src/mame/drivers/ace.c.html ace] ==
-''' ace ''' -
+Colors are imperfect and there's a graphics ROM which is currently unused by the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/acefruit.c.html acefruit] ==
 ''' sidewndr ''' -
