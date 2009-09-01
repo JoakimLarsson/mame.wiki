@@ -196,7 +196,7 @@ There are some remaining graphics issues and colors are imperfect.
 ''' flytiger ''' - Layer2 palette bank.
 
 == [http://mamedev.org/source/src/mame/drivers/dwarfd.c.html dwarfd] ==
-''' dwarfd ''' -
+Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't completely understood.
 
 == [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
 ''' 7jigen ''' -
