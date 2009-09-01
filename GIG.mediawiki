@@ -257,6 +257,7 @@ Graphics rendering isn't perfect yet.
 FLIPX support in taitoic.c is not quite correct.
 
 == [http://mamedev.org/source/src/mame/drivers/galaxia.c.html galaxia] ==
+''' astrowar ''' - No color PROM dump.
 
 == [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
 ''' bagmanmc ''' -
