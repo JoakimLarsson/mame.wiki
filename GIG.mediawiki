@@ -280,17 +280,7 @@ Video hardware isn't completely understood: the priority mixing is non-obvious a
 ''' zipzap ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/gaplus.c.html gaplus] ==
-''' galaga3 ''' -
-
-''' galaga3a ''' -
-
-''' galaga3m ''' -
-
-''' gaplus ''' -
-
-''' gaplusa ''' -
-
-''' gapluso ''' -
+The starfield is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/getrivia.c.html getrivia] ==
 ''' gepoker ''' -
