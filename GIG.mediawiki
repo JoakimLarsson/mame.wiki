@@ -304,7 +304,7 @@ Some sprites flicker on attract mode.
 "Radar" is probably wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/gstriker.c.html gstriker] ==
-''' gstriker ''' -
+All games in the driver need tilemap scrolling/rotation/zooming or whatever effect it uses. Priorities are wrong. Missing mixer registers (mainly layer enable/disable).
 
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
 ''' josvolly ''' -
