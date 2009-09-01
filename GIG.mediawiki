@@ -295,11 +295,7 @@ All games in the driver have wrong colors.  This driver is strictly related to f
 ''' nfb96a, nfb96b ''' - Color PROMS might be mismatched.
 
 == [http://mamedev.org/source/src/mame/drivers/goodejan.c.html goodejan] ==
-''' goodejaa ''' -
-
-''' goodejan ''' -
-
-''' totmejan ''' -
+Some sprites flicker on attract mode.
 
 == [http://mamedev.org/source/src/mame/drivers/gottlieb.c.html gottlieb] ==
 ''' vidvince ''' -
