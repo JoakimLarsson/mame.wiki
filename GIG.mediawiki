@@ -328,6 +328,7 @@ All games suffer from the many missing features of the blitter emulation.
 Needs better emulation of gfx bank switching.
 
 == [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
+''' jingbell ''' - Marked as imperfect graphics. No other note in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/igspoker.c.html igspoker] ==
 
