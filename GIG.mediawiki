@@ -343,13 +343,7 @@ Current color implementation is incorrect.
 ''' drivedge ''' - Uses modified wideo hardware. It's emulation is quite complete, but still not 100%.
 
 == [http://mamedev.org/source/src/mame/drivers/jalmah.c.html jalmah] ==
-''' kakumei ''' -
-
-''' kakumei2 ''' -
-
-''' mjzoomin ''' -
-
-''' suchipi ''' -
+Back layer pens look ugly in some circumstances (i.e. suchipi when you win, mjzoomin when coined up).
 
 == [http://mamedev.org/source/src/mame/drivers/jantotsu.c.html jantotsu] ==
 
