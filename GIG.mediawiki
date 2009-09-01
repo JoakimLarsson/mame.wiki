@@ -248,9 +248,7 @@ Raster effects are imperfect: bad frames when lots of new sprites.
 Graphics rendering isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/gaiden.c.html gaiden] ==
-''' raiga ''' -
-
-''' stratof ''' -
+''' raiga, stratof ''' - It's unclear how lower priority sprites are affected by blended sprites.
 
 == [http://mamedev.org/source/src/mame/drivers/galaga.c.html galaga] ==
 ''' bosco ''' -
