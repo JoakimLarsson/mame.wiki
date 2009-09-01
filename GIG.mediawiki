@@ -119,7 +119,7 @@ Color PROMs aren't dumped.
 ''' draco ''' - Colors aren't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cinemat.c.html cinemat] ==
-''' qb3 ''' -
+''' qb3 ''' - Some graphics problems.
 
 == [http://mamedev.org/source/src/mame/drivers/cischeat.c.html cischeat] ==
 ''' armchm2o ''' -
