@@ -267,6 +267,11 @@ FLIPX support in taitoic.c is not quite correct.
 ''' porter ''' - Lacks proper GFX bank switch. Missing color PROM dump.
 
 == [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
+''' catacomb ''' - Color PROM might be mismatched.
+
+''' luctoday, superbon, supergx ''' - Missing color PROM dump.
+
+''' streakng ''' - Marked as imperfect colors. PROM is dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/galpani3.c.html galpani3] ==
 
