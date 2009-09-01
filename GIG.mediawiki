@@ -301,7 +301,7 @@ Some sprites flicker on attract mode.
 ''' vidvince ''' - Sprite wrapping issues.
 
 == [http://mamedev.org/source/src/mame/drivers/grchamp.c.html grchamp] ==
-''' grchamp ''' -
+"Radar" is probably wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/gstriker.c.html gstriker] ==
 ''' gstriker ''' -
