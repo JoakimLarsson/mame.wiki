@@ -160,9 +160,7 @@ it's associated to the wrong logical tilemap and the same happens in DBZ2
 test mode. It should be a bug in K056832 emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/dday.c.html dday] ==
-''' dday ''' -
-
-''' ddayc ''' -
+The driver currently hacks a handgenerated color tables, which matches the screenshot. Needs correct emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/ddayjlc.c.html ddayjlc] ==
 ''' ddayjlc ''' -
