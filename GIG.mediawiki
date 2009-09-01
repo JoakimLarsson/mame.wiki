@@ -334,6 +334,7 @@ Needs better emulation of gfx bank switching.
 ''' igs_ncs2 ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/ilpag.c.html ilpag] ==
+Blitter emulation is missing some features.
 
 == [http://mamedev.org/source/src/mame/drivers/imolagp.c.html imolagp] ==
 ''' imolagp ''' -
