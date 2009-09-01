@@ -349,6 +349,7 @@ Back layer pens look ugly in some circumstances (i.e. suchipi when you win, mjzo
 Some video hardware features aren't understood. See notes on top of driver.
 
 == [http://mamedev.org/source/src/mame/drivers/jchan.c.html jchan] ==
+There are some priority issues.
 
 == [http://mamedev.org/source/src/mame/drivers/jongkyo.c.html jongkyo] ==
 ''' jongkyo ''' -
