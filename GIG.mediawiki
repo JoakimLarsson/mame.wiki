@@ -254,6 +254,7 @@ Graphics rendering isn't perfect yet.
 ''' bosco and clones, galaga and clones ''' - The starfield is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/galastrm.c.html galastrm] ==
+FLIPX support in taitoic.c is not quite correct.
 
 == [http://mamedev.org/source/src/mame/drivers/galaxia.c.html galaxia] ==
 
