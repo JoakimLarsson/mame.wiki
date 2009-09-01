@@ -199,13 +199,9 @@ There are some remaining graphics issues and colors are imperfect.
 Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't completely understood.
 
 == [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
-''' 7jigen ''' -
+''' 7jigen, majxtal7, neruton ''' - Priority problems (more details in the deriver).
 
-''' majxtal7 ''' -
-
-''' neruton ''' -
-
-''' shpeng ''' -
+''' shpeng ''' - Color PROMs dumps are bad.
 
 == [http://mamedev.org/source/src/mame/drivers/epos.c.html epos] ==
 ''' igmo ''' -
