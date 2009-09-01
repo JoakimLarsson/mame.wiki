@@ -134,7 +134,7 @@ Needs correct roz rotation.
 Driver is still in preliminary status.
 
 == [http://mamedev.org/source/src/mame/drivers/combatsc.c.html combatsc] ==
-''' combascb ''' -
+''' combascb ''' - Colors are imperfect.
 
 == [http://mamedev.org/source/src/mame/drivers/cowrace.c.html cowrace] ==
 
