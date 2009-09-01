@@ -221,35 +221,7 @@ Colors don't seem 100% accurate.
 Needs fixing of the colors (sprites, background).
 
 == [http://mamedev.org/source/src/mame/drivers/findout.c.html findout] ==
-''' findout ''' -
-
-''' gt103 ''' -
-
-''' gt103a ''' -
-
-''' gt103a1 ''' -
-
-''' gt103a2 ''' -
-
-''' gt103a3 ''' -
-
-''' gt103a4 ''' -
-
-''' gt103aa ''' -
-
-''' gt103ab ''' -
-
-''' gt103asx ''' -
-
-''' gt5 ''' -
-
-''' gt507uk ''' -
-
-''' quiz ''' -
-
-''' quiz211 ''' -
-
-''' reelfun ''' -
+All games in the driver have wrong colors.
 
 == [http://mamedev.org/source/src/mame/drivers/fitfight.c.html fitfight] ==
 ''' bbprot ''' -
