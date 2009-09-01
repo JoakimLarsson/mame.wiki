@@ -318,11 +318,11 @@ All games suffer from the many missing features of the blitter emulation.
 ''' holeland ''' - Missing tile/sprite priority.
 
 == [http://mamedev.org/source/src/mame/drivers/homedata.c.html homedata] ==
-''' battlcry ''' -
+''' battlcry ''' - Some tiny gfx glitches.
 
-''' hourouki ''' -
+''' hourouki ''' - In attract mode, it draws a horizontal black bar on the bottom right side of the display.
 
-''' mrokumei ''' -
+''' mrokumei ''' - Wrong gfx at the beginning of a game. It is selecting the wrong gfx bank.
 
 == [http://mamedev.org/source/src/mame/drivers/homerun.c.html homerun] ==
 ''' dynashot ''' -
