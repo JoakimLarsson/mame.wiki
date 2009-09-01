@@ -230,7 +230,7 @@ All games in the driver have wrong colors.
 
 ''' histryma ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/fortecarf.c.html aeroboto] ==
+== [http://mamedev.org/source/src/mame/drivers/fortecar.c.html fortecar] ==
 
 == [http://mamedev.org/source/src/mame/drivers/fromance.c.html fromance] ==
 ''' nekkyoku ''' -
