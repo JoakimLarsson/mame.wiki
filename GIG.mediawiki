@@ -137,6 +137,7 @@ Driver is still in preliminary status.
 ''' combascb ''' - Colors are imperfect.
 
 == [http://mamedev.org/source/src/mame/drivers/cowrace.c.html cowrace] ==
+Palette format might be wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/cps3.c.html cps3] ==
 ''' jojo ''' -
