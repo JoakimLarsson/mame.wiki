@@ -163,9 +163,7 @@ test mode. It should be a bug in K056832 emulation.
 The driver currently hacks a handgenerated color tables, which matches the screenshot. Needs correct emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/ddayjlc.c.html ddayjlc] ==
-''' ddayjlc ''' -
-
-''' ddayjlca ''' -
+Missing color PROMs dumps and priorities aren't perfect.
 
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
 ''' funkyfig ''' -
