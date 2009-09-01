@@ -152,7 +152,7 @@ AGA emulation is missing some features.
 ''' darkhors ''' - Needs fixing of the disalignment between sprites and tilemap (gap in the fence) during play, without breaking the other screens, which are fine.
 
 == [http://mamedev.org/source/src/mame/drivers/darkmist.c.html darkmist] ==
-''' darkmist ''' -
+Needs fixing of sprite/background and sprite/sprite priorities (name entry screen, player on raft). There's one unknown sprite attrib bit.
 
 == [http://mamedev.org/source/src/mame/drivers/dbz.c.html dbz] ==
 ''' dbz ''' -
