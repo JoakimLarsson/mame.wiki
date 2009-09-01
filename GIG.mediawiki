@@ -215,7 +215,7 @@ Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't complet
 ''' strvmstr ''' - Color PROMs dumps are bad.
 
 == [http://mamedev.org/source/src/mame/drivers/fastlane.c.html fastlane] ==
-''' fastlane ''' -
+Colors don't seem 100% accurate.
 
 == [http://mamedev.org/source/src/mame/drivers/fcombat.c.html fcombat] ==
 ''' fcombat ''' -
