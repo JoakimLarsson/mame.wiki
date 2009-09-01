@@ -116,7 +116,7 @@ Color PROMs aren't dumped.
 ''' bullsdrt ''' - Wrong colors.
 
 == [http://mamedev.org/source/src/mame/drivers/cidelsa.c.html cidelsa] ==
-''' draco ''' -
+''' draco ''' - Colors aren't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cinemat.c.html cinemat] ==
 ''' qb3 ''' -
