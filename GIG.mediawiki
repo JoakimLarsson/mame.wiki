@@ -298,7 +298,7 @@ All games in the driver have wrong colors.  This driver is strictly related to f
 Some sprites flicker on attract mode.
 
 == [http://mamedev.org/source/src/mame/drivers/gottlieb.c.html gottlieb] ==
-''' vidvince ''' -
+''' vidvince ''' - Sprite wrapping issues.
 
 == [http://mamedev.org/source/src/mame/drivers/grchamp.c.html grchamp] ==
 ''' grchamp ''' -
