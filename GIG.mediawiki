@@ -242,9 +242,7 @@ Probably missing color PROMs dump.
 ''' saloon ''' - Marked as wrong colors.
 
 == [http://mamedev.org/source/src/mame/drivers/fuukifg3.c.html fuukifg3] ==
-''' asurabld ''' -
-
-''' asurabus ''' -
+Raster effects are imperfect: bad frames when lots of new sprites.
 
 == [http://mamedev.org/source/src/mame/drivers/gaelco3d.c.html gaelco3d] ==
 ''' radikalb ''' -
