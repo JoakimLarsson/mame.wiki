@@ -155,9 +155,9 @@ AGA emulation is missing some features.
 Needs fixing of sprite/background and sprite/sprite priorities (name entry screen, player on raft). There's one unknown sprite attrib bit.
 
 == [http://mamedev.org/source/src/mame/drivers/dbz.c.html dbz] ==
-''' dbz ''' -
-
-''' dbz2 ''' -
+The Banpresto logo in DBZ has bad colors after 1 run of the attract mode because
+it's associated to the wrong logical tilemap and the same happens in DBZ2
+test mode. It should be a bug in K056832 emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/dday.c.html dday] ==
 ''' dday ''' -
