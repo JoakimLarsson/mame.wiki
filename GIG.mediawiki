@@ -352,7 +352,7 @@ Some video hardware features aren't understood. See notes on top of driver.
 There are some priority issues.
 
 == [http://mamedev.org/source/src/mame/drivers/jongkyo.c.html jongkyo] ==
-''' jongkyo ''' -
+Colors are wrong, possibly due to wrong video ram banking.
 
 == [http://mamedev.org/source/src/mame/drivers/jpmimpct.c.html jpmimpct] ==
 ''' cluedo ''' -
