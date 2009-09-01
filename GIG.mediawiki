@@ -251,29 +251,7 @@ Graphics rendering isn't perfect yet.
 ''' raiga, stratof ''' - It's unclear how lower priority sprites are affected by blended sprites.
 
 == [http://mamedev.org/source/src/mame/drivers/galaga.c.html galaga] ==
-''' bosco ''' -
-
-''' boscomd ''' -
-
-''' boscomdo ''' -
-
-''' boscoo ''' -
-
-''' boscoo2 ''' -
-
-''' galaga ''' -
-
-''' galagamf ''' -
-
-''' galagamk ''' -
-
-''' galagamw ''' -
-
-''' galagao ''' -
-
-''' gallag ''' -
-
-''' gatsbee ''' -
+''' bosco and clones, galaga and clones ''' - The starfield is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/galastrm.c.html galastrm] ==
 
