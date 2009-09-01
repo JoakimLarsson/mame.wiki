@@ -125,7 +125,7 @@ Color PROMs aren't dumped.
 Some ROMs aren't used (priorities?). Screen control register hasn't been found yet (priorities, layers enabling etc.) In cischeat & bigrun, at the start of some levels, you can see the empty scrolling layers as they are filled. In f1gpstar, it's unsure whether they are correct in a few places (e.g. in the attract mode, where cars move horizontally, the wheels don't follow for this reason, probably)
 
 == [http://mamedev.org/source/src/mame/drivers/clshroad.c.html clshroad] ==
-''' firebatl ''' -
+''' firebatl ''' - Marked as imperfect graphics, no other comment in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/cntsteer.c.html cntsteer] ==
 
