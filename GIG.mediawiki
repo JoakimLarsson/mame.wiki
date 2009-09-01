@@ -128,6 +128,7 @@ Some ROMs aren't used (priorities?). Screen control register hasn't been found y
 ''' firebatl ''' - Marked as imperfect graphics, no other comment in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/cntsteer.c.html cntsteer] ==
+Needs correct roz rotation.
 
 == [http://mamedev.org/source/src/mame/drivers/coinmvga.c.html coinmvga] ==
 
