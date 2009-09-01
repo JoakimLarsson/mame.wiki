@@ -340,7 +340,7 @@ Blitter emulation is missing some features.
 Current color implementation is incorrect.
 
 == [http://mamedev.org/source/src/mame/drivers/itech32.c.html itech32] ==
-''' drivedge ''' -
+''' drivedge ''' - Uses modified wideo hardware. It's emulation is quite complete, but still not 100%.
 
 == [http://mamedev.org/source/src/mame/drivers/jalmah.c.html jalmah] ==
 ''' kakumei ''' -
