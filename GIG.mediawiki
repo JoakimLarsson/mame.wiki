@@ -149,7 +149,7 @@ AGA emulation is missing some features.
 ''' dacholer, kickboy ''' - Missing color PROMs dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/darkhors.c.html darkhors] ==
-''' darkhors ''' -
+''' darkhors ''' - Needs fixing of the disalignment between sprites and tilemap (gap in the fence) during play, without breaking the other screens, which are fine.
 
 == [http://mamedev.org/source/src/mame/drivers/darkmist.c.html darkmist] ==
 ''' darkmist ''' -
