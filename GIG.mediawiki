@@ -325,9 +325,7 @@ All games suffer from the many missing features of the blitter emulation.
 ''' mrokumei ''' - Wrong gfx at the beginning of a game. It is selecting the wrong gfx bank.
 
 == [http://mamedev.org/source/src/mame/drivers/homerun.c.html homerun] ==
-''' dynashot ''' -
-
-''' homerun ''' -
+Needs better emulation of gfx bank switching.
 
 == [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
 
