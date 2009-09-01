@@ -204,7 +204,7 @@ Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't complet
 ''' shpeng ''' - Color PROMs dumps are bad.
 
 == [http://mamedev.org/source/src/mame/drivers/epos.c.html epos] ==
-''' igmo ''' -
+''' dealer, igmo ''' - Missing color PROMs dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/equites.c.html equites] ==
 
