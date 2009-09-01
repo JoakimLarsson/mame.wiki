@@ -190,6 +190,7 @@ Missing color PROMs dumps and priorities aren't perfect.
 ''' pestplce ''' - Colors and origin unknown.
 
 == [http://mamedev.org/source/src/mame/drivers/dmndrby.c.html dmndrby] ==
+There are some remaining graphics issues and colors are imperfect.
 
 == [http://mamedev.org/source/src/mame/drivers/dooyong.c.html dooyong] ==
 ''' flytiger ''' -
