@@ -131,6 +131,7 @@ Some ROMs aren't used (priorities?). Screen control register hasn't been found y
 Needs correct roz rotation.
 
 == [http://mamedev.org/source/src/mame/drivers/coinmvga.c.html coinmvga] ==
+Driver is still in preliminary status.
 
 == [http://mamedev.org/source/src/mame/drivers/combatsc.c.html combatsc] ==
 ''' combascb ''' -
