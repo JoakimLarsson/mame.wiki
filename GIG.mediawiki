@@ -212,7 +212,7 @@ Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't complet
 ''' hvoltage, splndrbt ''' - the interpretation of the scaling PROMs might be wrong. The sprite x scaling is not used at all because it couldn't be figured out. Sprite y scaling is slightly wrong and leaves gaps in tall objects. Note that sprites are 30x30 instead of 32x32.
 
 == [http://mamedev.org/source/src/mame/drivers/ettrivia.c.html ettrivia] ==
-''' strvmstr ''' -
+''' strvmstr ''' - Color PROMs dumps are bad.
 
 == [http://mamedev.org/source/src/mame/drivers/fastlane.c.html fastlane] ==
 ''' fastlane ''' -
