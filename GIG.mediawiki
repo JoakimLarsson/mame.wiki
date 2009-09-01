@@ -106,7 +106,11 @@ One of the graphics ROMs isn't dumped.
 Color PROMs aren't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/cclimber.c.html cclimber] ==
-''' cannonb ''' -
+''' cannonb ''' - Dump is probably bad and/or ROMs are mismatched.
+
+''' toprollr ''' - Wrong colors (fg text layer). The game sometimes ("round" text , lives) updates only even columns of cell attribs.
+
+''' yamato, yamato2 ''' - The bg gradient color decode & table selection isn't correctly implemented.
 
 == [http://mamedev.org/source/src/mame/drivers/centiped.c.html centiped] ==
 ''' bullsdrt ''' -
