@@ -310,15 +310,7 @@ All games in the driver need tilemap scrolling/rotation/zooming or whatever effe
 ''' josvolly ''' - Video hardware isn't completely understood.
 
 == [http://mamedev.org/source/src/mame/drivers/halleys.c.html halleys] ==
-''' benberob ''' -
-
-''' halley87 ''' -
-
-''' halleycj ''' -
-
-''' halleys ''' -
-
-''' halleysc ''' -
+All games suffer from the many missing features of the blitter emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/holeland.c.html holeland] ==
 ''' crzralla ''' -
