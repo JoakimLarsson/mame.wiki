@@ -230,7 +230,7 @@ Scrolling and sprite color problems.
 Probably missing color PROMs dump.
 
 == [http://mamedev.org/source/src/mame/drivers/fromance.c.html fromance] ==
-''' nekkyoku ''' -
+''' nekkyoku ''' - Marked as imperfect graphics. No further note in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
 ''' bigdeal ''' - Need its own bipolar PROM dump.
