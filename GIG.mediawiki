@@ -177,17 +177,11 @@ Missing color PROMs dumps and priorities aren't perfect.
 ''' rongrong, rongrongg, rongrongj ''' - Marked as imperfect colors.
 
 == [http://mamedev.org/source/src/mame/drivers/deco32.c.html deco32] ==
-''' dragngun ''' -
+''' dragngun, tattass, tattassa ''' - Tattoo Assassins & Dragongun use an unemulated chip (Ace/Jack) for special blending effects. It's exact effect is unclear.
 
-''' nslashej ''' -
+''' lockload, lockloadu ''' - Marked as imperfect graphics.
 
-''' nslasher ''' -
-
-''' nslashes ''' -
-
-''' tattass ''' -
-
-''' tattassa ''' -
+''' nslasher, nslasherj, nslashers ''' - Marked as imperfect graphics.
 
 == [http://mamedev.org/source/src/mame/drivers/deniam.c.html deniam] ==
 
