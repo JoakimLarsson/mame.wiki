@@ -274,6 +274,7 @@ FLIPX support in taitoic.c is not quite correct.
 ''' streakng ''' - Marked as imperfect colors. PROM is dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/galpani3.c.html galpani3] ==
+Video hardware isn't completely understood: the priority mixing is non-obvious and there are probably some blending effects as found on suprnova.
 
 == [http://mamedev.org/source/src/mame/drivers/galpanic.c.html galpanic] ==
 ''' zipzap ''' -
