@@ -443,27 +443,9 @@ The games use a custom video controller which isn't fully understood. (See notes
 ''' hayaosi1 ''' - Game marked as imperfect graphics. No further note.
 
 == [http://mamedev.org/source/src/mame/drivers/merit.c.html merit] ==
-''' phrcraze ''' -
+''' couple and clones, pitboss and clones ''' - Games marked as imperfect graphics. No further note.
 
-''' phrcrazs ''' -
-
-''' tictac ''' -
-
-''' trvwz2 ''' -
-
-''' trvwz3h ''' -
-
-''' trvwz3v ''' -
-
-''' trvwz4 ''' -
-
-''' trvwzh ''' -
-
-''' trvwzha ''' -
-
-''' trvwzv ''' -
-
-''' trvwzva ''' -
+''' dodge ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/meritm.c.html meritm] ==
 
