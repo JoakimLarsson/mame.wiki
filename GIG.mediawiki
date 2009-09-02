@@ -398,7 +398,7 @@ Colors are wrong (tile_index in tilemap needs to be adjusted).
 ''' prosport, prosporta ''' - Marked as imperfect graphics. No further note in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/lordgun.c.html lordgun] ==
-''' lordgun ''' -
+Priorities need to be worked out.
 
 == [http://mamedev.org/source/src/mame/drivers/lsasquad.c.html lsasquad] ==
 ''' daikaiju ''' -
