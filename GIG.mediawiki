@@ -380,7 +380,7 @@ All games have minor graphics glitches.
 ''' winspike, winspikej ''' - Bad sprite colours, part of tilemap gets blanked out when a game starts (might be more protection).
 
 == [http://mamedev.org/source/src/mame/drivers/ksayakyu.c.html ksayakyu] ==
-''' ksayakyu ''' -
+Color decoding isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
 ''' bassangl ''' -
