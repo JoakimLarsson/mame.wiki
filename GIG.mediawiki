@@ -364,7 +364,7 @@ Work needed on remaining video issues, priorities, sprites, etc. Tilemap color o
 Game marked as imperfect graphics. No further note in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/koikoi.c.html koikoi] ==
-''' koikoi ''' -
+Colors are incorrect (color(?) prom outputs are connected to one of pals). It might help to have a screenshot of the original thing.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigq.c.html konamigq] ==
 ''' cryptklr ''' -
