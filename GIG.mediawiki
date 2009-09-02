@@ -383,71 +383,7 @@ All games have minor graphics glitches.
 Color decoding isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
-''' bassangl ''' -
-
-''' cr589fw ''' -
-
-''' cr589fwa ''' -
-
-''' darkhleg ''' -
-
-''' ddr2m ''' -
-
-''' ddr2mc ''' -
-
-''' ddr2mc2 ''' -
-
-''' ddr2ml ''' -
-
-''' ddra ''' -
-
-''' ddrbocd ''' -
-
-''' ddrj ''' -
-
-''' ddru ''' -
-
-''' dsfdcta ''' -
-
-''' dsftkd ''' -
-
-''' dstage ''' -
-
-''' fbait2bc ''' -
-
-''' fbaitbc ''' -
-
-''' fbaitmc ''' -
-
-''' fbaitmca ''' -
-
-''' fbaitmcj ''' -
-
-''' fbaitmcu ''' -
-
-''' gtrfrk2m ''' -
-
-''' gtrfrks ''' -
-
-''' gtrfrksa ''' -
-
-''' gtrfrksj ''' -
-
-''' gtrfrksu ''' -
-
-''' konam80a ''' -
-
-''' konam80j ''' -
-
-''' konam80k ''' -
-
-''' konam80s ''' -
-
-''' konam80u ''' -
-
-''' pbballex ''' -
-
-''' salarymc ''' -
+GPU/GTE aren't completely emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/laserbat.c.html laserbat] ==
 ''' catnmous ''' -
