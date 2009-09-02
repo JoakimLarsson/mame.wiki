@@ -386,7 +386,7 @@ Color decoding isn't understood.
 GPU/GTE aren't completely emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/laserbat.c.html laserbat] ==
-Colors are wrong colors (tile_index in tilemap needs to be adjusted).
+Colors are wrong (tile_index in tilemap needs to be adjusted).
 
 == [http://mamedev.org/source/src/mame/drivers/lastduel.c.html lastduel] ==
 
