@@ -361,6 +361,7 @@ Colors are wrong, possibly due to wrong video ram banking.
 Work needed on remaining video issues, priorities, sprites, etc. Tilemap color offsets aren't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
+Game marked as imperfect graphics. No further note in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/koikoi.c.html koikoi] ==
 ''' koikoi ''' -
