@@ -358,6 +358,7 @@ Colors are wrong, possibly due to wrong video ram banking.
 ''' cluedo and clones ''' - * During the attract mode, just after the camera flash, the camera colours go screwy and proceeding text is printed behind the camera. A TMS34010 emulation flaw or original game code bug.
 
 == [http://mamedev.org/source/src/mame/drivers/kingdrby.c.html kingdrby] ==
+Work needed on remaining video issues, priorities, sprites, etc. Tilemap color offsets aren't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
 
