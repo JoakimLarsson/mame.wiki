@@ -410,7 +410,7 @@ Colors aren't correctly decoded.
 Colors are close to screenshots for IPM Invader. The other games have not been verified.
 
 == [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
-''' firebarr ''' -
+Graphics glitches in all games.
 
 == [http://mamedev.org/source/src/mame/drivers/m62.c.html m62] ==
 ''' battroad '''
