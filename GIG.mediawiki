@@ -425,6 +425,7 @@ Graphics glitches in all games.
 Tilemap zoom is wrong, see title screen (misplaced) and level 2 boss (background scrolls faster than sprites). It should use VIDEO_RGB_DIRECT for alpha blending to work, but tilemap_draw_roz() doesn't support it. Sprite zoom on quizmoon title screen isn't right. Priorities (Sprites & Backgrounds) - see quizmoon attract mode.
 
 == [http://mamedev.org/source/src/mame/drivers/madalien.c.html madalien] ==
+An effect is missing: when you shoot an enemy in the dark, the whole screen lights up. Basically the headlights fill the whole screen.
 
 == [http://mamedev.org/source/src/mame/drivers/magicfly.c.html magicfly] ==
 ''' 7mezzo ''' - The palette system need to be understood.
