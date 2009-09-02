@@ -367,7 +367,7 @@ Game marked as imperfect graphics. No further note in the driver.
 Colors are incorrect (color(?) prom outputs are connected to one of pals). It might help to have a screenshot of the original thing.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigq.c.html konamigq] ==
-''' cryptklr ''' -
+GPU/GTE aren't completely emulated yet.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
 ''' hyperath ''' -
