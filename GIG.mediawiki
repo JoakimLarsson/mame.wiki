@@ -404,9 +404,7 @@ Priorities need to be worked out.
 Wrong sprite/tilemap priority. Scrollram not entirely understood.
 
 == [http://mamedev.org/source/src/mame/drivers/ltcasino.c.html ltcasino] ==
-''' ltcasino ''' -
-
-''' mv4in1 ''' -
+Colors aren't correctly decoded.
 
 == [http://mamedev.org/source/src/mame/drivers/m10.c.html m10] ==
 
