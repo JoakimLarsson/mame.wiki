@@ -370,17 +370,7 @@ Colors are incorrect (color(?) prom outputs are connected to one of pals). It mi
 GPU/GTE aren't completely emulated yet.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
-''' hyperath ''' -
-
-''' nagano98 ''' -
-
-''' pbball96 ''' -
-
-''' simpbowl ''' -
-
-''' susume ''' -
-
-''' weddingr ''' -
+GPU/GTE aren't completely emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigx.c.html konamigx] ==
 ''' daiskiss ''' -
