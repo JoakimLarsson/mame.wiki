@@ -419,9 +419,7 @@ Graphics glitches in all games.
 ''' quizf1 ''' - Some graphics glitches.
 
 == [http://mamedev.org/source/src/mame/drivers/m92.c.html m92] ==
-''' leaguemn ''' -
-
-''' nbbatman ''' -
+''' leaguemn, nbbatman ''' - Raster effects don't work properly.
 
 == [http://mamedev.org/source/src/mame/drivers/macrossp.c.html macrossp] ==
 ''' macrossp ''' -
