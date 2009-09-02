@@ -389,6 +389,7 @@ GPU/GTE aren't completely emulated.
 Colors are wrong (tile_index in tilemap needs to be adjusted).
 
 == [http://mamedev.org/source/src/mame/drivers/lastduel.c.html lastduel] ==
+''' ledstorm2 ''' - GFX ROMs are marked as bad.
 
 == [http://mamedev.org/source/src/mame/drivers/lethal.c.html lethal] ==
 ''' lethalej ''' -
