@@ -422,9 +422,7 @@ Graphics glitches in all games.
 ''' leaguemn, nbbatman ''' - Raster effects don't work properly.
 
 == [http://mamedev.org/source/src/mame/drivers/macrossp.c.html macrossp] ==
-''' macrossp ''' -
-
-''' quizmoon ''' -
+Tilemap zoom is wrong, see title screen (misplaced) and level 2 boss (background scrolls faster than sprites). It should use VIDEO_RGB_DIRECT for alpha blending to work, but tilemap_draw_roz() doesn't support it. Sprite zoom on quizmoon title screen isn't right. Priorities (Sprites & Backgrounds) - see quizmoon attract mode.
 
 == [http://mamedev.org/source/src/mame/drivers/madalien.c.html madalien] ==
 
