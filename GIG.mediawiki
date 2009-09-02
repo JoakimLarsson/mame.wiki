@@ -431,6 +431,7 @@ An effect is missing: when you shoot an enemy in the dark, the whole screen ligh
 The palette system needs to be understood.
 
 == [http://mamedev.org/source/src/mame/drivers/malzak.c.html malzak] ==
+Playfield graphics may be banked.
 
 == [http://mamedev.org/source/src/mame/drivers/mazerbla.c.html mazerbla] ==
 ''' greatgun ''' - Use a custom video controller which isn't fully understood.
