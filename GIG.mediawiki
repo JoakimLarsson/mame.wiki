@@ -428,7 +428,7 @@ Tilemap zoom is wrong, see title screen (misplaced) and level 2 boss (background
 An effect is missing: when you shoot an enemy in the dark, the whole screen lights up. Basically the headlights fill the whole screen.
 
 == [http://mamedev.org/source/src/mame/drivers/magicfly.c.html magicfly] ==
-The palette system need to be understood.
+The palette system needs to be understood.
 
 == [http://mamedev.org/source/src/mame/drivers/malzak.c.html malzak] ==
 
