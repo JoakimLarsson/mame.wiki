@@ -392,17 +392,7 @@ Colors are wrong (tile_index in tilemap needs to be adjusted).
 ''' ledstorm2 ''' - GFX ROMs are marked as bad.
 
 == [http://mamedev.org/source/src/mame/drivers/lethal.c.html lethal] ==
-''' lethalej ''' -
-
-''' lethalen ''' -
-
-''' lethalua ''' -
-
-''' lethalux ''' -
-
-''' letheab ''' -
-
-''' letheae ''' -
+'External' rowscroll not hooked up correctly (1st attract level, highscores). Flip bits used for the tiles haven't been found yet (p2 start screen, reload indicator).There possibly are some priority issues / sprite placement issues.
 
 == [http://mamedev.org/source/src/mame/drivers/liberate.c.html liberate] ==
 
