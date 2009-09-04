@@ -487,6 +487,7 @@ Palette banking isn't fully understood.
 ''' model 2c games ''' - 3D coprocessor isn't emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/model3.c.html model3] ==
+Video hardware emulation is lacking many features.
 
 == [http://mamedev.org/source/src/mame/drivers/moo.c.html moo] ==
 ''' moo ''' -
