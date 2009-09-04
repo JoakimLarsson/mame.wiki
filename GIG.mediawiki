@@ -482,6 +482,9 @@ Palette banking isn't fully understood.
 ''' vf, vformula, vr ''' - TGP coprocessor emulation is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/model2.c.html model2] ==
+''' model 2, model 2A, model 2B games ''' - 3D coprocessors emulation / hook-up are incomplete.
+
+''' model 2c games ''' - 3D coprocessor isn't emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/model3.c.html model3] ==
 
