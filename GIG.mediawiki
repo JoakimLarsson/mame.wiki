@@ -507,11 +507,7 @@ Marked as imperfect graphics. No further note in the driver.
 Video system is only partially understood. Extensive TODO on top of the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/murogem.c.html murogem] ==
-''' lasvegas ''' - The palette system need to be understood.
-
-''' murogem ''' - The palette system need to be understood.
-
-''' murogema ''' - The palette system need to be understood.
+The palette system needs to be understood.
 
 == [http://mamedev.org/source/src/mame/drivers/mystwarr.c.html mystwarr] ==
 ''' dadandrn ''' -
