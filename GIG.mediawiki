@@ -510,43 +510,9 @@ Video system is only partially understood. Extensive TODO on top of the driver.
 The palette system needs to be understood.
 
 == [http://mamedev.org/source/src/mame/drivers/mystwarr.c.html mystwarr] ==
-''' dadandrn ''' -
+All games are marked as imperfect graphics. No further note in the driver.
 
-''' gaiapolj ''' -
-
-''' gaiapols ''' -
-
-''' gaiapolu ''' -
-
-''' metamrph ''' -
-
-''' metamrpj ''' -
-
-''' metamrpu ''' -
-
-''' mmaulers ''' -
-
-''' mtlchamp ''' -
-
-''' mtlchmp1 ''' -
-
-''' mtlchmpa ''' -
-
-''' mtlchmpj ''' -
-
-''' mtlchmpu ''' -
-
-''' mystwarr ''' -
-
-''' mystwaru ''' -
-
-''' viostorm ''' -
-
-''' viostrma ''' -
-
-''' viostrmj ''' -
-
-''' viostrmu ''' -
+''' metamrph and clones ''' - Intro needs alpha blended sprites.
 
 == [http://mamedev.org/source/src/mame/drivers/namcofl.c.html namcofl] ==
 ''' speedrcr ''' -
