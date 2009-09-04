@@ -464,6 +464,7 @@ Marked as imperfect graphics. No further note in the driver.
 ''' crusnexo, crusnexoa, crusnexob, thegrid, thegrida ''' - Zeus 2 chip emulation is preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/miniboy7.c.html miniboy7] ==
+Color PROM isn't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/missb2.c.html missb2] ==
 ''' missb2 ''' -
