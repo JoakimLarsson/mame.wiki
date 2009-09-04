@@ -524,49 +524,7 @@ Video emulation lacks some graphical effects (ROZ, ..).
 GPU/GTE aren't completely emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos12.c.html namcos12] ==
-''' aquarush ''' -
-
-''' ehrgeiz ''' -
-
-''' ehrgeiza ''' -
-
-''' fgtlayer ''' -
-
-''' g13knd ''' -
-
-''' ghlpanic ''' -
-
-''' golgo13 ''' -
-
-''' lbgrande ''' -
-
-''' mrdrillr ''' -
-
-''' pacapp ''' -
-
-''' pacapp2 ''' -
-
-''' pacappsp ''' -
-
-''' ptblank2 ''' -
-
-''' sws98 ''' -
-
-''' sws99 ''' -
-
-''' tekken3 ''' -
-
-''' tekken3a ''' -
-
-''' tekken3b ''' -
-
-''' tekken3c ''' -
-
-''' tenkomoj ''' -
-
-''' tenkomor ''' -
-
-''' toukon3 ''' -
+GPU/GTE aren't completely emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos2.c.html namcos2] ==
 ''' finalapc ''' -
