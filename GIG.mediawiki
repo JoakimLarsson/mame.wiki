@@ -518,15 +518,7 @@ All games are marked as imperfect graphics. No further note in the driver.
 ''' speedrcr ''' - Some GFX glitches.
 
 == [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
-''' ncv1 ''' -
-
-''' ncv1j ''' -
-
-''' ncv1j2 ''' -
-
-''' ncv2 ''' -
-
-''' ncv2j ''' -
+Video emulation lacks some graphical effects (ROZ, ..).
 
 == [http://mamedev.org/source/src/mame/drivers/namcos11.c.html namcos11] ==
 ''' danceyes ''' -
