@@ -473,7 +473,7 @@ Driver inaccurately uses a PROM taken from Bubble Bobble, though it probably isn
 ''' mstworld ''' - Bootleg with different video RAM banking.
 
 == [http://mamedev.org/source/src/mame/drivers/mjkjidai.c.html mjkjidai] ==
-''' mjkjidai ''' -
+''' mjkjidai ''' - Several imperfections with sprites rendering:some sprites are misplaced by 1pixel vertically and during the tile distribution at the beginning of a match, there's something wrong with the stacks moved around, they are misaligned and something is missing.
 
 == [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
 
