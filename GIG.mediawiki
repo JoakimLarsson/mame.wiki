@@ -490,11 +490,7 @@ Palette banking isn't fully understood.
 Video hardware emulation is lacking many features.
 
 == [http://mamedev.org/source/src/mame/drivers/moo.c.html moo] ==
-''' moo ''' -
-
-''' mooaa ''' -
-
-''' mooua ''' -
+''' moo, mooaa, mooua ''' - Needs 54338 color blender support(intro gfx missing and fog blocking view).Enemies coming out of the jail cells in the last stage have wrong priority. Could be tile priority or the typical "small Z, big pri" sprite masking trick currently not supported by K053247_sprites_draw().
 
 == [http://mamedev.org/source/src/mame/drivers/mpoker.c.html mpoker] ==
 
