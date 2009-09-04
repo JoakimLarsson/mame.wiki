@@ -479,11 +479,7 @@ Driver inaccurately uses a PROM taken from Bubble Bobble, though it probably isn
 Palette banking isn't fully understood.
 
 == [http://mamedev.org/source/src/mame/drivers/model1.c.html model1] ==
-''' vf ''' -
-
-''' vformula ''' -
-
-''' vr ''' -
+''' vf, vformula, vr ''' - TGP coprocessor emulation is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/model2.c.html model2] ==
 
