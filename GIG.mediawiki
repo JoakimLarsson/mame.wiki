@@ -504,33 +504,7 @@ Color system isn't understood (no bipolar PROMs in the system). It needs a refer
 Marked as imperfect graphics. No further note in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
-''' 47pie2 ''' -
-
-''' 47pie2o ''' -
-
-''' akiss ''' -
-
-''' bbbxing ''' -
-
-''' desertwr ''' -
-
-''' gametngk ''' -
-
-''' gratia ''' -
-
-''' gratiaa ''' -
-
-''' hayaosi2 ''' -
-
-''' hayaosi3 ''' -
-
-''' kirarast ''' -
-
-''' p47aces ''' -
-
-''' tetrisp ''' -
-
-''' tp2m32 ''' -
+Video system is only partially understood. Extensive TODO on top of the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/murogem.c.html murogem] ==
 ''' lasvegas ''' - The palette system need to be understood.
