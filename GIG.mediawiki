@@ -501,6 +501,7 @@ Color system isn't understood (no bipolar PROMs in the system). It needs a refer
 ''' dealem ''' - occasional black tiles seem odd compared to video (http://youtube.com/watch?v=p0bJYxaCBao)
 
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
+Marked as imperfect graphics. No further note in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 ''' 47pie2 ''' -
