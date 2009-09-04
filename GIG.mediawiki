@@ -448,6 +448,7 @@ The games use a custom video controller which isn't fully understood. (See notes
 ''' dodge ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/meritm.c.html meritm] ==
+V9938 emulation is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
 ''' 3kokushi ''' -
