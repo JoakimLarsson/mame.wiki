@@ -470,7 +470,7 @@ Color PROM isn't dumped.
 Driver inaccurately uses a PROM taken from Bubble Bobble, though it probably isn't present on Miss Bubble 2 pcb, to make it possible to share video emulation with the Bubble Bobble driver.
 
 == [http://mamedev.org/source/src/mame/drivers/mitchell.c.html mitchell] ==
-''' mstworld ''' -
+''' mstworld ''' - Bootleg with different video RAM banking.
 
 == [http://mamedev.org/source/src/mame/drivers/mjkjidai.c.html mjkjidai] ==
 ''' mjkjidai ''' -
