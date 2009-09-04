@@ -467,7 +467,7 @@ Marked as imperfect graphics. No further note in the driver.
 Color PROM isn't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/missb2.c.html missb2] ==
-''' missb2 ''' -
+Driver inaccurately uses a PROM taken from Bubble Bobble, though it probably isn't present on Miss Bubble 2 pcb, to make it possible to share video emulation with the Bubble Bobble driver.
 
 == [http://mamedev.org/source/src/mame/drivers/mitchell.c.html mitchell] ==
 ''' mstworld ''' -
