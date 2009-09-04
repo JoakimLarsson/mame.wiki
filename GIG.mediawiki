@@ -527,23 +527,13 @@ GPU/GTE aren't completely emulated.
 GPU/GTE aren't completely emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos2.c.html namcos2] ==
-''' finalapc ''' -
+''' bubbletr '''
 
-''' finalapd ''' -
-
-''' finallap ''' -
-
-''' finlapjb ''' -
-
-''' finlapjc ''' -
+''' finallap and clones, finalap2, finalap2j ''' -
 
 ''' fourtrax ''' -
 
-''' suzuk8h2 ''' -
-
-''' suzuk8hj ''' -
-
-''' suzuka8h ''' -
+''' suzuka8h, suzuka8hj, suzuka8h2 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/namcos21.c.html namcos21] ==
 ''' cybsled ''' -
