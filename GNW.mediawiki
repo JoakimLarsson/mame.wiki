@@ -675,9 +675,6 @@ Most games show something and some are playable, but emulation is still incomple
 == [http://mamedev.org/source/src/mame/drivers/nightgal.c.html nightgal] ==
 Missing protection simulation.
 
-== [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
-''' vandykeb ''' - Protected bootleg. PIC isn't dumped.
-
 == [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
 ''' gtipoker, norautu, norautv3 ''' -
 
