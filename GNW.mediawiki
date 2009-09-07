@@ -445,9 +445,6 @@ Missing random number generator, inputs and sound.
 == [http://mamedev.org/source/src/mame/drivers/jpmimpct.c.html jpmimpct] ==
 ''' m_tbirds ''' - Mechanical game imported from AGEMAME.
 
-== [http://mamedev.org/source/src/mame/drivers/kaneko16.c.html kaneko16] ==
-''' fjbuster, shogwarr, shogwarre ''' - protection simulation is incomplete.
-
 == [http://mamedev.org/source/src/mame/drivers/kinst.c.html kinst] ==
 ''' kinst2k3, kinst2k4 ''' - Upgrade kits.
 
