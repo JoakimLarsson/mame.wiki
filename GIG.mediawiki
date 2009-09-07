@@ -527,13 +527,15 @@ GPU/GTE aren't completely emulated.
 GPU/GTE aren't completely emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos2.c.html namcos2] ==
-''' bubbletr '''
+''' bubbletr ''' - It's missing external artwork.
 
-''' finallap and clones, finalap2, finalap2j ''' -
+''' finallap and clones ''' - Sprite size bit is bogus during splash screen. Bad road colors.
+
+''' finalap2, finalap2j, suzuka8h, suzuka8hj, suzuka8h2 ''' - Bad road colors.
+
+''' finalap3, finalap3j ''' - Use unaligned 32x32 sprites, which aren't handled correctly in video/namcos2.c yet. Bad road colors.
 
 ''' fourtrax ''' -
-
-''' suzuka8h, suzuka8hj, suzuka8h2 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/namcos21.c.html namcos21] ==
 ''' cybsled ''' -
