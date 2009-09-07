@@ -237,7 +237,7 @@ Probably missing color PROMs dump.
 
 ''' jokercrd ''' - Marked as wrong colors.
 
-''' royalcdc, royalcdp ''' - Marked as wrong colors.
+''' royalcdc''' - Marked as wrong colors.
 
 ''' saloon ''' - Marked as wrong colors.
 
