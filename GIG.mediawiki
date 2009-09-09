@@ -623,6 +623,7 @@ Missing raster effects (see left side of one of the levels). Needs clean up of t
 Need priority handling (e.g during the intro, there are two black bands in the background that should obscure sprites). Sometimes sprites are shrinked to end up overlapping the background image in the tilemaps, but they are a few pixels off.
 
 == [http://mamedev.org/source/src/mame/drivers/redalert.c.html redalert] ==
+''' demoneye ''' - Missing the 3rd GFX layer.
 
 == [http://mamedev.org/source/src/mame/drivers/redclash.c.html redclash] ==
 ''' redclash ''' -
