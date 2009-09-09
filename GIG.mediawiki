@@ -656,7 +656,7 @@ Some graphics effects aren't understood / implemented yet.
 Missing alpha blending effect: screenshot on www.system16.com show that during attract mode in Viper Phase 1 the "Viper" part of the logo (the red part) should be partially transparent. Same thing with the blu "Viper" logo when on the "push 1 or 2 players button" screen. Note that the red logo is tiles, the blue logo is sprites. Same thing with the lights on the ground at the beginning of the game. They are opaque now, you should see the background tiles through.
 
 == [http://mamedev.org/source/src/mame/drivers/sengokmj.c.html sengokmj] ==
-''' sengokmj ''' -
+Some video C.R.T. registers aren't understood. Some sprites bugs at the start of a play.
 
 == [http://mamedev.org/source/src/mame/drivers/senjyo.c.html senjyo] ==
 ''' baluba ''' -
