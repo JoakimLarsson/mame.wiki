@@ -541,35 +541,7 @@ GPU/GTE aren't completely emulated.
 Graphics system emulation is lacking some features and some aren't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
-''' acedrvrw ''' -
-
-''' alpinerc ''' -
-
-''' alpinerd ''' -
-
-''' alpinesa ''' -
-
-''' alpinr2b ''' -
-
-''' cybrcycc ''' -
-
-''' propcycl ''' -
-
-''' raveracj ''' -
-
-''' raveracw ''' -
-
-''' raveraja ''' -
-
-''' ridgerac ''' -
-
-''' ridgeraj ''' -
-
-''' timecris ''' -
-
-''' timecrsa ''' -
-
-''' victlapw ''' -
+Graphics system emulation is lacking some features and some aren't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos86.c.html namcos86] ==
 ''' wndrmomo ''' -
