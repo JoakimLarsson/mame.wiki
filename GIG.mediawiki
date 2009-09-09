@@ -662,11 +662,13 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 ''' baluba ''' - Wrong background colors.
 
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
-''' crazyfgt ''' -
+''' blandia, blandiap ''' - There is at least a missing rowscroll effect.
 
-''' extdwnhl ''' -
+''' crazyfgt ''' - Graphics glitches.
 
-''' wiggie ''' -
+''' extdwnhl ''' - Has some wrong colored tiles in one of the attract mode images and in later tracks.
+
+''' wiggie ''' - There are a few gfx emulation bugs (flipping of some border tiles and sprites not leaving the screen correctly). It's possible the custom hardware doesn't behave *exactly* the same as the original seta hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/seta2.c.html seta2] ==
 ''' deerhuna ''' -
