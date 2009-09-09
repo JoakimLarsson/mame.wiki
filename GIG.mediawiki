@@ -562,7 +562,7 @@ Driver needs real bg/sprite priority system.
 Palette decoding is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/oneshot.c.html oneshot] ==
-''' oneshot ''' -
+''' oneshot ''' - Priorities for some tiles are wrong. There might be a layer order register.
 
 == [http://mamedev.org/source/src/mame/drivers/overdriv.c.html overdriv] ==
 ''' overdriv ''' -
