@@ -617,7 +617,7 @@ Palette decoding isn't perfect.
 Marked as imperfect graphics with no further note.
 
 == [http://mamedev.org/source/src/mame/drivers/rabbit.c.html rabbit] ==
-''' rabbit ''' -
+Missing raster effects (see left side of one of the levels). Needs clean up of the zoom code and a more accurate zoom effect. The status bar is the wrong colour (Timing of blitter / interrupts?).
 
 == [http://mamedev.org/source/src/mame/drivers/realbrk.c.html realbrk] ==
 ''' dai2kaku ''' -
