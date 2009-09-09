@@ -547,7 +547,7 @@ Graphics system emulation is lacking some features and some aren't understood.
 ''' wndrmomo ''' - Enemies coming out from the ground cut "holes" from the crowd in the foreground. This is because the crowd sprites have higher priority, but come earlier in the sprite list, so now that sprite/tilemap orthogonality is implemented, crowd is obscured by sprites following it, which are obscured by the tilemap. Reverting to the previous behaviour, removing orthogonality, would fix the problem, but It's almost sure it wouldn't be correct.
 
 == [http://mamedev.org/source/src/mame/drivers/naomi.c.html naomi] ==
-Graphics ssystem emulation is lacking some features.
+Graphics system emulation is lacking some features.
 
 == [http://mamedev.org/source/src/mame/drivers/nbmj8688.c.html nbmj8688] ==
 ''' orangec ''' -
