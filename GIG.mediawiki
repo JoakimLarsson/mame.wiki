@@ -593,13 +593,7 @@ EGA/CGA/VGA emulation uses the bare minimum for these games,there are still many
 ''' pktgaldxb ''' - There are GFX glitches in background of girls after each level.
 
 == [http://mamedev.org/source/src/mame/drivers/playch10.c.html playch10] ==
-''' pc_1942 ''' -
-
-''' pc_bstar ''' -
-
-''' pc_gntlt ''' -
-
-''' pc_miket ''' -
+''' pc_1942, pc_bstar, pc_gntlt, pc_miket, pc_pinbt ''' - GFX glitches due to mapper or PPU problems.
 
 == [http://mamedev.org/source/src/mame/drivers/pokechmp.c.html pokechmp] ==
 ''' pokechmp ''' -
