@@ -614,9 +614,7 @@ Map display is (almost) correct but color pens aren't.
 Palette decoding isn't perfect.
 
 == [http://mamedev.org/source/src/mame/drivers/quasar.c.html quasar] ==
-''' quasar ''' -
-
-''' quasara ''' -
+Marked as imperfect graphics with no further note.
 
 == [http://mamedev.org/source/src/mame/drivers/rabbit.c.html rabbit] ==
 ''' rabbit ''' -
