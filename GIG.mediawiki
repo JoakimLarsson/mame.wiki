@@ -590,7 +590,7 @@ EGA/CGA/VGA emulation uses the bare minimum for these games,there are still many
 ''' cashquiz ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/pktgaldx.c.html pktgaldx] ==
-''' pktgaldb ''' -
+''' pktgaldxb ''' - There are GFX glitches in background of girls after each level.
 
 == [http://mamedev.org/source/src/mame/drivers/playch10.c.html playch10] ==
 ''' pc_1942 ''' -
