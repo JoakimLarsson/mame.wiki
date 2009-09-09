@@ -559,7 +559,7 @@ Graphics system emulation is lacking some features.
 Driver needs real bg/sprite priority system.
 
 == [http://mamedev.org/source/src/mame/drivers/olibochu.c.html olibochu] ==
-''' olibochu ''' -
+Palette decoding is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/oneshot.c.html oneshot] ==
 ''' oneshot ''' -
