@@ -555,8 +555,6 @@ Graphics system emulation is lacking some features.
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 ''' hachamf ''' - Marked as imperfect graphics. No further note.
 
-== [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
-
 == [http://mamedev.org/source/src/mame/drivers/nycaptor.c.html nycaptor] ==
 ''' bronx ''' -
 
