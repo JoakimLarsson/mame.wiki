@@ -596,7 +596,7 @@ EGA/CGA/VGA emulation uses the bare minimum for these games,there are still many
 ''' pc_1942, pc_bstar, pc_gntlt, pc_miket, pc_pinbt ''' - GFX glitches due to mapper or PPU problems.
 
 == [http://mamedev.org/source/src/mame/drivers/pokechmp.c.html pokechmp] ==
-''' pokechmp ''' -
+''' pokechmp ''' - Palette system isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/popper.c.html popper] ==
 ''' popper ''' -
