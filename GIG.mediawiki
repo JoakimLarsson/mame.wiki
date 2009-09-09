@@ -573,7 +573,7 @@ Lots of problems: Missing road (two K053250). Visible area and relative placemen
 ''' eggor ''' - Color PROMs might be mismatched.
 
 == [http://mamedev.org/source/src/mame/drivers/paradise.c.html paradise] ==
-''' paradlx ''' -
+''' paradlx, para2dx ''' - Marked as imperfect graphics with no further note. Perhaps the flag wasn't removed after adding correctr gfx3 roms?
 
 == [http://mamedev.org/source/src/mame/drivers/pastelg.c.html pastelg] ==
 
