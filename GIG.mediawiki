@@ -576,6 +576,7 @@ Lots of problems: Missing road (two K053250). Visible area and relative placemen
 ''' paradlx, para2dx ''' - Marked as imperfect graphics with no further note. Perhaps the flag wasn't removed after adding correctr gfx3 roms?
 
 == [http://mamedev.org/source/src/mame/drivers/pastelg.c.html pastelg] ==
+''' 3ds ''' - Some GFX banking problems.
 
 == [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
 
