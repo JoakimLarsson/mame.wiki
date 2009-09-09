@@ -579,6 +579,9 @@ Lots of problems: Missing road (two K053250). Visible area and relative placemen
 ''' 3ds ''' - Some GFX banking problems.
 
 == [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
+EGA/CGA/VGA emulation uses the bare minimum for these games,there are still many missing features.
+
+''' tetriskr ''' - Corrupt game graphics after some time of gameplay, caused by a wrong reading of the i/o $3c8 bit 1.
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' capitol ''' -
