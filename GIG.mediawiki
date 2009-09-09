@@ -611,7 +611,7 @@ Map display is (almost) correct but color pens aren't.
 ''' s1945ii, s1945iii ''' - Line scroll / zoom effect is unemulated (s1945ii test, level 7 and s1945iii use a whole block of ram for scrolling / zooming).
 
 == [http://mamedev.org/source/src/mame/drivers/pturn.c.html pturn] ==
-''' pturn ''' -
+Palette decoding isn't perfect.
 
 == [http://mamedev.org/source/src/mame/drivers/quasar.c.html quasar] ==
 ''' quasar ''' -
