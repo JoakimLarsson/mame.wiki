@@ -538,17 +538,7 @@ GPU/GTE aren't completely emulated.
 ''' fourtrax ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/namcos21.c.html namcos21] ==
-''' aircombj, aircombu ''' - 
-
-''' cybsled, cybsledj ''' -
-
-''' driveyes ''' - 
-
-''' solvalou ''' -
-
-''' starblad ''' -
-
-''' winrun, winrun91 ''' -
+Graphics system emulation is lacking some features and some aren't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
 ''' acedrvrw ''' -
