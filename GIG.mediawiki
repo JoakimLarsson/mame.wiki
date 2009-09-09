@@ -629,6 +629,7 @@ Need priority handling (e.g during the intro, there are two black bands in the b
 Colors are unverified (some screenshots are needed). Some graphical problems.
 
 == [http://mamedev.org/source/src/mame/drivers/roul.c.html roul] ==
+Palette and blitter command 0x00 need verifying.
 
 == [http://mamedev.org/source/src/mame/drivers/rungun.c.html rungun] ==
 ''' rungun ''' -
