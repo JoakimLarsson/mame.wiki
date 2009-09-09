@@ -568,9 +568,9 @@ Palette decoding is wrong.
 Lots of problems: Missing road (two K053250). Visible area and relative placement of sprites and tiles are most likely wrong. Some flickering sprites, this might be an interrupt/timing issue. The screen is cluttered with sprites which aren't supposed to be visible, increasing the coordinate mask in K053247_sprites_draw() from 0x3ff to 0xfff fixes this but breaks other games (e.g. Vendetta). The "Continue?" sprites are not visible until you press start. Priorities need figuring out.
 
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
-''' cannonbp ''' -
+''' cannonbp ''' - Color PROMs should be correct but give wrong ugly colors.
 
-''' eggor ''' -
+''' eggor ''' - Color PROMs might be mismatched.
 
 == [http://mamedev.org/source/src/mame/drivers/paradise.c.html paradise] ==
 ''' paradlx ''' -
