@@ -641,17 +641,13 @@ Missing dual monitor support. Sprite palettes are not entirely right. ROZ update
 ''' rockduck ''' - Color PROMs are mismatched.
 
 == [http://mamedev.org/source/src/mame/drivers/segas24.c.html segas24] ==
-''' crkdown ''' -
+Missing linescroll in special modes (qgh title, mahmajn2/qrouka attract mode) and screen flipping (mix register 13 & 2).
 
-''' crkdownj ''' -
+''' crkdown, crkdownj, crkdownu ''' - Clipping / solid layer problems? (Radar display).
 
-''' crkdownu ''' -
+''' qsww ''' - Wrong background color on title screen.
 
-''' qsww ''' -
-
-''' sgmastc ''' -
-
-''' sgmastj ''' -
+''' sgmastc, sgmastj ''' - Some gfx offset / color problems?
 
 == [http://mamedev.org/source/src/mame/drivers/segas32.c.html segas32] ==
 ''' alien3 ''' -
