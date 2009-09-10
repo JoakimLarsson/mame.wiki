@@ -1065,8 +1065,6 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 ''' vandyke ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
-
 == [http://mamedev.org/source/src/mame/drivers/nss.c.html nss] ==
 
 == [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
