@@ -1054,15 +1054,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' vstetris ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/wgp.c.html wgp] ==
-''' wgp ''' -
-
-''' wgp2 ''' -
-
-''' wgpj ''' -
-
-''' wgpjoy ''' -
-
-''' wgpjoya ''' -
+Video hardware emulation needs lot of work (see top of driver for detailed notes).
 
 == [http://mamedev.org/source/src/mame/drivers/wink.c.html wink] ==
 Palette system isn't understood.
