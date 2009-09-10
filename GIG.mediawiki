@@ -722,6 +722,7 @@ There are a couple of garbage sprites on the player selection screen.
 Some GFX glitches.
 
 == [http://mamedev.org/source/src/mame/drivers/srmp5.c.html srmp5] ==
+Custom seta video chip emulation is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/srmp6.c.html srmp6] ==
 ''' srmp6 ''' -
