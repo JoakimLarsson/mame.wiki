@@ -734,7 +734,9 @@ Colors are wrong (possibly missing PROMs).
 Wrong colors (possibly missing PROMs). Video hardware isn't fully understood.
 
 == [http://mamedev.org/source/src/mame/drivers/ssv.c.html ssv] ==
-''' dynagear ''' -
+All games are missing CRT controller emulation (resolution+visible area+flip screen?).
+
+''' dynagear ''' - Visible area may be incorrect.
 
 ''' eaglshot ''' -
 
@@ -742,9 +744,9 @@ Wrong colors (possibly missing PROMs). Video hardware isn't fully understood.
 
 ''' janjans2 ''' -
 
-''' stmblade ''' -
+''' stmblade ''' - There is a rogue "tilemap" sprite that pops up at level 2 and stays there till the end of the game (a piece of sky to the left of the screen). It seems that the x&y offsets in the sprite list should be applied to it (-$200,-$200) to move it off screen. But currently those offsets are ignored for "tilemap" sprites. This may be related to the kludge for srmp4 and to the kludge for keithlcy.
 
-''' ultrax ''' -
+''' ultrax ''' - Backgrounds are offset by $10 pixels, so they're kludged to work.
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' koikois ''' -
