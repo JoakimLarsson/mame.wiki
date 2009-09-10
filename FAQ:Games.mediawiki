@@ -200,7 +200,7 @@ Finally, here is a step-by-step tour through the calibration process.  Note that
 There, now that wasn't so hard, was it? 
 
 ==Hyper Sports==
-To have the high score table properly initialized, the first time you run the game you should go into the dip switch menu, set World Records to 'Erase on Reset', reset the game '''F3''' and set the dip switch back to 'Don't Erase'</B>.
+To have the high score table properly initialized, the first time you run the game you should go into the dip switch menu, set World Records to 'Erase on Reset', reset the game '''F3''' and then set the dip switch back to 'Don't Erase'</B>.
 
 ==Il Pagliaccio==
 At start-up, 'RICHIESTA INIZIALIZZAZIONE' pops-up, Hold '''9''' then press '''F3'''.  Soon, you will get to the main service screen.  Use P1 Start '''1''' to exit.
