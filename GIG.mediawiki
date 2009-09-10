@@ -1070,9 +1070,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' winka ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/wiz.c.html wiz] ==
-''' scion ''' -
-
-''' scionc ''' -
+''' scion, scionc ''' - Needs verifying of the sprite colors.
 
 == [http://mamedev.org/source/src/mame/drivers/xmen.c.html xmen] ==
 ''' xmen6p, xmen6pu ''' - The way the double screen works in xmen6p is not fully understood.
