@@ -689,11 +689,7 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 ''' shanghai ''' - The end of round animation in Shanghai is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/sidearms.c.html sidearms] ==
-''' sidearjp ''' -
-
-''' sidearmr ''' -
-
-''' sidearms ''' -
+''' sidearms, sidearmsj, sidearmsr ''' - Starfield emulation is preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/skyarmy.c.html skyarmy] ==
 ''' skyarmy ''' -
