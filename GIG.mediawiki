@@ -1196,6 +1196,4 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' zodiack ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/zr107.c.html zr107] ==
-''' midnrun ''' -
-
-''' windheat ''' -
+Konami custom chips' features aren't fully implemented.
