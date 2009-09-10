@@ -684,7 +684,9 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 ''' turkhunt ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/shanghai.c.html shanghai] ==
-''' shanghai ''' -
+''' kothello ''' - Small GFX glitches.
+
+''' shanghai ''' - The end of round animation in Shanghai is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/sidearms.c.html sidearms] ==
 ''' sidearjp ''' -
