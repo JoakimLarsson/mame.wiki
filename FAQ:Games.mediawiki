@@ -620,7 +620,7 @@ You can use '''F1''' to proceed through all the configuration screens, stopping 
 Press and hold Service 1 + 2 (Keys '''0''' + '''9'''), then press Reset '''F3'''. When you see "RAM-INIZIALIZZATA!", release.
 
 ==Track & Field==
-To have the high score table properly initialized, the first time you run the game you should go into the dip switch menu, set World Records to 'Erase on Reset', reset the game '''F3''' and the set the dip switch back to 'Don't Erase'.
+To have the high score table properly initialized, the first time you run the game you should go into the dip switch menu, set World Records to 'Erase on Reset', reset the game '''F3''' and then set the dip switch back to 'Don't Erase'.
 
 ==Triple Hunt==
 The first time you run the game, it will say 'AIM GUN AT SQUARE AND FIRE'. Calibrate your gun and assure the Service Mode DIP is OFF.  Restart.
