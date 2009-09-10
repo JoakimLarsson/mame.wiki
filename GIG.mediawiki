@@ -713,11 +713,7 @@ Various gfx glitches.
 Sprite / tile priority is sometimes wrong (see 1st table when ball in bumpers). Some of the code which is from the other drivers such as sprite drawing needs verifying, as priorities are questionable in places. Needs support for blended sprites.
 
 == [http://mamedev.org/source/src/mame/drivers/spcforce.c.html spcforce] ==
-''' meteor ''' -
-
-''' spcforc2 ''' -
-
-''' spcforce ''' -
+Color decoding isn't fully understood.
 
 == [http://mamedev.org/source/src/mame/drivers/speedspn.c.html speedspn] ==
 ''' speedspn ''' -
