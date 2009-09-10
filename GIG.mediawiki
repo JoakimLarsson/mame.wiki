@@ -704,15 +704,7 @@ There's a chip which does hardware jpeg decompression which isn't currently emul
 Snes video emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/spacefb.c.html spacefb] ==
-''' spacebrd ''' -
-
-''' spacedem ''' -
-
-''' spacefb ''' -
-
-''' spacefbb ''' -
-
-''' spacefbg ''' -
+Bullet colors are incorrect.
 
 == [http://mamedev.org/source/src/mame/drivers/spaceg.c.html spaceg] ==
 ''' spaceg ''' -
