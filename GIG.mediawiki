@@ -698,7 +698,7 @@ Color decoding isn't understood. For the time being, colors are calibrated on ol
 Color decoding isn't fully understood.
 
 == [http://mamedev.org/source/src/mame/drivers/sliver.c.html sliver] ==
-''' sliver ''' -
+There's a chip which does hardware jpeg decompression which isn't currently emulated. Some transparency problems in some stages.
 
 == [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
 
