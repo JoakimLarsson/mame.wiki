@@ -716,7 +716,7 @@ Sprite / tile priority is sometimes wrong (see 1st table when ball in bumpers). 
 Color decoding isn't fully understood.
 
 == [http://mamedev.org/source/src/mame/drivers/speedspn.c.html speedspn] ==
-''' speedspn ''' -
+There are a couple of garbage sprites on the player selection screen.
 
 == [http://mamedev.org/source/src/mame/drivers/speglsht.c.html speglsht] ==
 ''' speglsht ''' -
