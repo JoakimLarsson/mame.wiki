@@ -1189,11 +1189,9 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' ts2j ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/zodiack.c.html zodiack] ==
-''' dogfight ''' -
+''' dogfight, zodiack ''' - Bullet color needs to be verified.
 
-''' moguchan ''' -
-
-''' zodiack ''' -
+''' moguchan ''' - Color decoding is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/zr107.c.html zr107] ==
 Konami custom chips' features aren't fully implemented.
