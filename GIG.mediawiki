@@ -695,7 +695,7 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 Color decoding isn't understood. For the time being, colors are calibrated on old Emustatus screenshots.
 
 == [http://mamedev.org/source/src/mame/drivers/skyraid.c.html skyraid] ==
-''' skyraid ''' -
+Color decoding isn't fully understood.
 
 == [http://mamedev.org/source/src/mame/drivers/sliver.c.html sliver] ==
 ''' sliver ''' -
