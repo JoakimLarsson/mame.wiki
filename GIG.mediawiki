@@ -671,25 +671,17 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 ''' wiggie ''' - There are a few gfx emulation bugs (flipping of some border tiles and sprites not leaving the screen correctly). It's possible the custom hardware doesn't behave *exactly* the same as the original seta hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/seta2.c.html seta2] ==
-''' deerhuna ''' -
+''' deerhunt and clones, wschamp and clone ''' - Offset tilemap sprite during demo.
 
-''' deerhunb ''' -
+''' grdians ''' - The map screen after the character selection needs zooming. There is a global zoom register that should affect the background map and the level picture but not the frontmost frame. This latter should use color 7ff (the last one) and ignore the individual color codes in the tiles data. Zooming is also used briefly in pengbros.
 
-''' deerhunt ''' -
+''' myangel ''' - Some gfx at the end of the game (rays just before fireworks, and the border during the wedding) have wrong colors. You can see the rays red, green and yellow because that's how the palette is preinitialized by MAME, but the game never sets up those palette entries. The game selects color depth "1", whose meaning is uncertain, and color code 0 so there doesn't seem to be a way to point to a different section of palette RAM. There are glitches in the bg horizontal scroll in the wedding sequence at the end of the game. It looks like "scrollx" should be delayed one frame wrt "xoffs".
 
-''' grdians ''' -
+''' myangel2 ''' - Before each level, the background image is shown with completely wrong colors. It corrects itself when the level starts.
 
-''' myangel ''' -
-
-''' myangel2 ''' -
-
-''' trophyh ''' -
+''' trophyh ''' - Mame hangs for around 15 seconds every now and then, at scene changes. This is probably due to a couple of frames with an odd or corrupt sprites list, taking a long time to render.
 
 ''' turkhunt ''' -
-
-''' wschamp ''' -
-
-''' wschampa ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/shanghai.c.html shanghai] ==
 ''' shanghai ''' -
