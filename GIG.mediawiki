@@ -731,7 +731,7 @@ Custom seta video chip emulation is incomplete.
 Colors are wrong (possibly missing PROMs).
 
 == [http://mamedev.org/source/src/mame/drivers/ssrj.c.html ssrj] ==
-''' ssrj ''' -
+Wrong colors (possibly missing PROMs). Video hardware isn't fully understood.
 
 == [http://mamedev.org/source/src/mame/drivers/ssv.c.html ssv] ==
 ''' dynagear ''' -
