@@ -1036,7 +1036,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' vmetaln ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/vroulet.c.html vroulet] ==
-''' vroulet ''' -
+Wrong colors (4bpp tiles and 3bpp palette?). Some problems with the ball sprite (maybe it's something else in real machine , not sprite).
 
 == [http://mamedev.org/source/src/mame/drivers/vsnes.c.html vsnes] ==
 ''' jajamaru, machridr, machridrj, platoon, tkoboxng, vsslalom, vstetris ''' - GFX glitches / color problems due to mapper / PPU emulation problems.
