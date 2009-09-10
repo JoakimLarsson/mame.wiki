@@ -1026,9 +1026,9 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 == [http://mamedev.org/source/src/mame/drivers/undrfire.c.html undrfire] ==
 
 == [http://mamedev.org/source/src/mame/drivers/vicdual.c.html vicdual] ==
-''' alphaho ''' -
+''' alphaho ''' - Missing color PROM.
 
-''' nsub ''' -
+''' nsub ''' - Colors are wrong.  It uses a different resistor ladder.  There appears to be a color fade effect missing as well. See the screen shot at: [http://www.system16.com/hardware.php?id=685&page=1#1772 System 16].
 
 == [http://mamedev.org/source/src/mame/drivers/vmetal.c.html vmetal] ==
 Some graphics glitches which could probaby be fixed by fully merging video with metro.c: it uses the same imagetek chip (although with 16x16 tiles).
