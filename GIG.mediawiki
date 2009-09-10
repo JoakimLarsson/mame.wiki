@@ -749,7 +749,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' ultrax ''' - Backgrounds are offset by $10 pixels, so they're kludged to work.
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
-''' koikois ''' -
+''' koikois, mayjinsn ''' - Marked as imperfect graphics, no further note.
 
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 ''' astrass ''' -
