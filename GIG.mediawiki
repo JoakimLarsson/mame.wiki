@@ -1065,9 +1065,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' wgpjoya ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/wink.c.html wink] ==
-''' wink ''' -
-
-''' winka ''' -
+Palette system isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/wiz.c.html wiz] ==
 ''' scion, scionc ''' - Needs verifying of the sprite colors.
