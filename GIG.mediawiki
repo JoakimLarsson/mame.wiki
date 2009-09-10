@@ -707,7 +707,7 @@ Snes video emulation isn't perfect yet.
 Bullet colors are incorrect.
 
 == [http://mamedev.org/source/src/mame/drivers/spaceg.c.html spaceg] ==
-''' spaceg ''' -
+Various gfx glitches.
 
 == [http://mamedev.org/source/src/mame/drivers/spbactn.c.html spbactn] ==
 ''' spbactn ''' -
