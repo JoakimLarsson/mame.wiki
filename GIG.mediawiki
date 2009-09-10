@@ -1075,9 +1075,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' scionc ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/xmen.c.html xmen] ==
-''' xmen6p ''' -
-
-''' xmen6pu ''' -
+''' xmen6p, xmen6pu ''' - The way the double screen works in xmen6p is not fully understood.
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
 GPU/GTE aren't completely emulated.
