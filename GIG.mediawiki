@@ -719,7 +719,7 @@ Color decoding isn't fully understood.
 There are a couple of garbage sprites on the player selection screen.
 
 == [http://mamedev.org/source/src/mame/drivers/speglsht.c.html speglsht] ==
-''' speglsht ''' -
+Some GFX glitches.
 
 == [http://mamedev.org/source/src/mame/drivers/srmp5.c.html srmp5] ==
 
