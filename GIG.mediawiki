@@ -692,7 +692,7 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 ''' sidearms, sidearmsj, sidearmsr ''' - Starfield emulation is preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/skyarmy.c.html skyarmy] ==
-''' skyarmy ''' -
+Color decoding isn't understood. For the time being, colors are calibrated on old Emustatus screenshots.
 
 == [http://mamedev.org/source/src/mame/drivers/skyraid.c.html skyraid] ==
 ''' skyraid ''' -
