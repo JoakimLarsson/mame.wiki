@@ -499,7 +499,7 @@ When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
  Turn 'Service Mode' "ON"
  Reset '''F3'''
  Turn 'Service Mode' "OFF"
- Toggle 'Short ST' once ON/OFF to move cursor down
+ Toggle 'Short ST' ON/OFF quickly to move cursor down ONE row, so it highlights INITIALIZE.
  Turn 'Service Mode' "ON" and wait for 5 second countdown.
  Turn 'Service Mode' "OFF"
  Turn 'FR Door' "OFF"
