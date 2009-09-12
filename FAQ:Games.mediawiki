@@ -437,6 +437,8 @@ The first time you run the game, it will say 'BACKUP ERROR'. Press '''F3''' to p
 ==Pro Mahjong Kiwame S==
 After 'ERROR ON CARTRIDGE' press '''9''' (SERVICE Key) and then '''F2''' (TEST) to get into the TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
 
+After the game starts to boot, re-enter the TEST MENU '''F2'''.  Use '''9'' to move down to "Each Game Test / [KIWAME S]" then press '''F2'''.  At the screen with the tables, press '''9'''.  The selection will flash and you'll be brought to a setup screen.  Press '''9''' twice and then use '''F2''' to change the option from MANUAL to AUTO.  Press '''9''' until you move down to the 2nd to last option on the screen (10 times), then Press '''F2'''.  You should be brought back to the Test Menu.  Press '''9''', then '''F2''' to EXIT the test menu.
+
 ==Prop Cycle==
 To calibrate the steering, Hold down service '''9''' and tap test '''F2'''. Exit with '''F2'''.
 
