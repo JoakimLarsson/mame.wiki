@@ -887,39 +887,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' commandw ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/taito_z.c.html taito_z] ==
-''' aquajack ''' -
-
-''' aquajckj ''' -
-
-''' bshark ''' -
-
-''' bsharkj ''' -
-
-''' chasehq ''' -
-
-''' chasehqj ''' -
-
-''' contcirc ''' -
-
-''' contcrcu ''' -
-
-''' contcrua ''' -
-
-''' dblaxle ''' -
-
-''' enforce ''' -
-
-''' nightstr ''' -
-
-''' pwheelsj ''' -
-
-''' sci ''' -
-
-''' scia ''' -
-
-''' scij ''' -
-
-''' sciu ''' -
+Video hardware needs a lot of work. Detailed list of problems in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/taitojc.c.html taitojc] ==
 ''' sidebs, sidebs2, sidebs2j ''' - 3D graphics system isn't fully implemented.
