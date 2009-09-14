@@ -22,7 +22,7 @@ Needs discrete sound emulation.
 Sound emulation is completely lacking.
 
 == [http://mamedev.org/source/src/mame/drivers/aerofgt.c.html aerofgt] ==
-''' pspikesc ''' -
+''' aerfboot, aerfboo2, pspikesc ''' - Bootlegs with slightly different sound hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/aleck64.c.html aleck64] ==
 
