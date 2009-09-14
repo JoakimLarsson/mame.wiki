@@ -16,7 +16,7 @@ Skeleton driver.
 ''' astropal, ballbomb, cosmo, darthvdr, desterth, grescue, intruder, invadpt2, invrvnge, invrvngea, lrescue, lupin3, lupin3a, moonbase, rollingc, schasercv, sflush, shuttlei, sicv, sisv, sisv2, skylove, spcewars, spacewr3, steelwkr, yosakdon, yosakdona ''' - Need discrete sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/ace.c.html ace] ==
-''' ace ''' -
+Needs discrete sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/acefruit.c.html acefruit] ==
 ''' sidewndr ''' -
