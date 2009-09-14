@@ -1018,6 +1018,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' zoom909 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/tutankhm.c.html tutankhm] ==
+Missing starfield emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/twinkle.c.html twinkle] ==
 GPU/GTE aren't completely emulated.
