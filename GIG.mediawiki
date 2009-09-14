@@ -873,13 +873,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 == [http://mamedev.org/source/src/mame/drivers/system1.c.html system1] ==
 
 == [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
-''' astormb2 ''' -
-
-''' astormbl ''' -
-
-''' mwalkbl ''' -
-
-''' shdancbl ''' -
+''' astormbl, astormb2, mwalkbl, passshtb, passht4b, shdancbl, shinobld, tturfbl ''' - Bootlegs on different hardware which need proper video hardware implementation.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_b.c.html taito_b] ==
 ''' hitice, hiticej ''' - Ice trails are incorrect. The pixel bitmap is not cleared on startup nor during attract mode. There's a kludge to fix it in the first case.
