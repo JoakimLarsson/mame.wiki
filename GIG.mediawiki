@@ -922,7 +922,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' sciu ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/taitojc.c.html taitojc] ==
-''' sidebs2 ''' -
+''' sidebs, sidebs2, sidebs2j ''' - 3D grphics system isn't fully implemented.
 
 == [http://mamedev.org/source/src/mame/drivers/tatsumi.c.html tatsumi] ==
 Video hardware is extremely complex. Detailed list of problems on top of driver.
