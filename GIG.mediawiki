@@ -990,6 +990,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' mastkin ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/trvmadns.c.html trvmadns] ==
+Palette decoding isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/tsamurai.c.html tsamurai] ==
 ''' nunchaku, vsgongf, yamagchi ''' - Colors aren't 100% accurate. Screenshots from the real thing might help.
