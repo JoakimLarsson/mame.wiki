@@ -987,7 +987,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' batugnsp ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/trackfld.c.html trackfld] ==
-''' mastkin ''' -
+''' mastkin ''' - Color PROMs aren't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/trvmadns.c.html trvmadns] ==
 Palette decoding isn't understood.
