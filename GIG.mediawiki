@@ -934,6 +934,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' roundup5 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/tattack.c.html tattack] ==
+Palette system isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/taxidrvr.c.html taxidrvr] ==
 Palette system isn't understood. Possibly missing color PROMs.
