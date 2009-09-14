@@ -980,11 +980,9 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 == [http://mamedev.org/source/src/mame/drivers/tnzs.c.html tnzs] ==
 
 == [http://mamedev.org/source/src/mame/drivers/toaplan2.c.html toaplan2] ==
-''' batsugna ''' -
+''' batsugun, batsuguna, batsugunsp ''' - Some graphics glitches.
 
-''' batsugun ''' -
-
-''' batugnsp ''' -
+''' fixeight ''' - MCU controls the backgrounds.
 
 == [http://mamedev.org/source/src/mame/drivers/trackfld.c.html trackfld] ==
 ''' mastkin ''' - Color PROMs aren't dumped.
