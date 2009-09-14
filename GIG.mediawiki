@@ -1004,15 +1004,13 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' tugboat ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/tumbleb.c.html tumbleb] ==
-''' bcstry ''' -
+''' bcstry, bcstrya ''' - Some gfx offsets problems.
 
-''' bcstrya ''' -
+''' chokchok ''' - There's corruption during attract mode (tmap disable?).
 
-''' chokchok ''' -
+''' dquizgo ''' - Layer offsets need checking.
 
-''' dquizgo ''' -
-
-''' semibase ''' -
+''' semibase ''' - Some sprite offsets problems.
 
 == [http://mamedev.org/source/src/mame/drivers/turbo.c.html turbo] ==
 ''' zoom909 ''' - Bad sprite color table PROM.
