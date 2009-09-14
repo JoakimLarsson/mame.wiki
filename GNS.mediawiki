@@ -11,27 +11,9 @@ Sound rom is bad.
 Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
-''' ballbomb ''' -
+''' indianbt ''' - Only part of the discrete sound emulation is completed.
 
-''' cosmo ''' -
-
-''' darthvdr ''' -
-
-''' invrvnga ''' -
-
-''' invrvnge ''' -
-
-''' lupin3 ''' -
-
-''' schaser ''' -
-
-''' schasrcv ''' -
-
-''' sflush ''' -
-
-''' yosakdoa ''' -
-
-''' yosakdon ''' -
+''' astropal, ballbomb, cosmo, darthvdr, desterth, grescue, intruder, invadpt2, invrvnge, invrvngea, lrescue, lupin3, lupin3a, moonbase, rollingc, schasercv, sflush, shuttlei, sicv, sisv, sisv2, skylove, spcewars, spacewr3, steelwkr, yosakdon, yosakdona ''' - Need discrete sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/ace.c.html ace] ==
 ''' ace ''' -
