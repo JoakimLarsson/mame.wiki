@@ -945,7 +945,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' rtriv ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/tiamc1.c.html tiamc1] ==
-''' konek ''' -
+Sprites priorities and background scrolling need checking on the real hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/timelimt.c.html timelimt] ==
 ''' timelimt ''' - One color PROM is bad and one is probably missing.
