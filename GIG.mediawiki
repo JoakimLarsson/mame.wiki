@@ -827,6 +827,8 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 == [http://mamedev.org/source/src/mame/drivers/subsino.c.html subsino] ==
 
 == [http://mamedev.org/source/src/mame/drivers/suprgolf.c.html suprgolf] ==
+Some weird framebuffer vertical gaps with some object, namely the green and the
+trees (zooming?).
 
 == [http://mamedev.org/source/src/mame/drivers/suprnova.c.html suprnova] ==
 Video emulation is missing many features. Detailed list in the driver.
