@@ -992,11 +992,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 == [http://mamedev.org/source/src/mame/drivers/trvmadns.c.html trvmadns] ==
 
 == [http://mamedev.org/source/src/mame/drivers/tsamurai.c.html tsamurai] ==
-''' nunchaku ''' -
-
-''' vsgongf ''' -
-
-''' yamagchi ''' -
+''' nunchaku, vsgongf, yamagchi ''' - Colors aren't 100% accurate. Screenshots from the real thing might help.
 
 == [http://mamedev.org/source/src/mame/drivers/tugboat.c.html tugboat] ==
 Score display is kludged and looks wrong and colors may not be 100% accurate.
