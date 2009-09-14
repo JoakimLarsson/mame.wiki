@@ -1745,13 +1745,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' tinv2650 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/zaccaria.c.html zaccaria] ==
-''' jackrab2 ''' -
-
-''' jackrabs ''' -
-
-''' jackrabt ''' -
-
-''' monymony ''' -
+The TMS5200 is kludged to work (see zaccaria_ca2_r). There seems to be a strange kind of DAC connected to 8910 #0 port A, but it sounds horrible. Lacks analog circuitry emulation (see driver notes).
 
 == [http://mamedev.org/source/src/mame/drivers/zaxxon.c.html zaxxon] ==
 Missing discrete sound emulation.
