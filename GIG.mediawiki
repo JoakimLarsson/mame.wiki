@@ -868,7 +868,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' vblokbrk ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/suprslam.c.html suprslam] ==
-''' suprslam ''' -
+Sprite offset control hasn't been found. Priorities are incorrect (see hi-score table during attract mode).
 
 == [http://mamedev.org/source/src/mame/drivers/system1.c.html system1] ==
 ''' gardiab ''' - Some graphics glitches.
