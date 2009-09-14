@@ -884,7 +884,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 == [http://mamedev.org/source/src/mame/drivers/taito_b.c.html taito_b] ==
 
 == [http://mamedev.org/source/src/mame/drivers/taito_f3.c.html taito_f3] ==
-''' commandw ''' -
+''' commandw ''' - Some clipping and layer problems.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_z.c.html taito_z] ==
 Video hardware needs a lot of work. Detailed list of problems in the driver.
