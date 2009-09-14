@@ -942,7 +942,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' rocknms ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/thepit.c.html thepit] ==
-''' rtriv ''' -
+''' rtriv ''' - One ROM is badly dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/tiamc1.c.html tiamc1] ==
 Sprites priorities and background scrolling need checking on the real hardware.
