@@ -1868,6 +1868,4 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' ts2j ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/zr107.c.html zr107] ==
-''' midnrun ''' -
-
-''' windheat ''' -
+It uses a Konami K058141 sound chip which is currently unemulated. The driver uses the K054539 sound core.
