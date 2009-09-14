@@ -19,9 +19,7 @@ Skeleton driver.
 Needs discrete sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/acefruit.c.html acefruit] ==
-''' sidewndr ''' -
-
-''' spellbnd ''' -
+Sound emulation is completely lacking.
 
 == [http://mamedev.org/source/src/mame/drivers/aerofgt.c.html aerofgt] ==
 ''' pspikesc ''' -
