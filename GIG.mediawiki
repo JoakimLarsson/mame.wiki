@@ -953,29 +953,11 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 == [http://mamedev.org/source/src/mame/drivers/tmmjprd.c.html tmmjprd] ==
 
 == [http://mamedev.org/source/src/mame/drivers/tmnt.c.html tmnt] ==
-''' glfgreat ''' -
+''' glfgreat, glfgreatj ''' - They have some problems with the zooming sprites and playfield graphics.
 
-''' glfgretj ''' -
+''' ssriders and clones ''' - Marked as imperfect graphics. No further note in the driver.
 
-''' ssrdrabd ''' -
-
-''' ssrdradd ''' -
-
-''' ssrdreaa ''' -
-
-''' ssrdrebc ''' -
-
-''' ssrdrebd ''' -
-
-''' ssrdrjbd ''' -
-
-''' ssrdruac ''' -
-
-''' ssrdrubc ''' -
-
-''' ssrdruda ''' -
-
-''' ssriders ''' -
+''' ssridersb ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/tnzs.c.html tnzs] ==
 ''' jpoponics ''' -   Palette format (or gfx decode?) appears to be incorrect, some colours clearly don't match the screenshot. The bar behind the players flickers first during boot / first attract levels. Is might be a bug.
