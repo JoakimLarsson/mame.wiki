@@ -1738,11 +1738,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' rocktris ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/zac2650.c.html zac2650] ==
-''' dodgem ''' -
-
-''' sia2650 ''' -
-
-''' tinv2650 ''' -
+Missing discrete sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/zaccaria.c.html zaccaria] ==
 The TMS5200 is kludged to work (see zaccaria_ca2_r). There seems to be a strange kind of DAC connected to 8910 #0 port A, but it sounds horrible. Lacks analog circuitry emulation (see driver notes).
