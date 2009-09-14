@@ -752,77 +752,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' koikois, mayjinsn ''' - Marked as imperfect graphics, no further note.
 
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
-''' astrass ''' -
-
-''' bakubaku ''' -
-
-''' colmns97 ''' -
-
-''' cotton2 ''' -
-
-''' cottonbm ''' -
-
-''' critcrsh ''' -
-
-''' danchih ''' -
-
-''' ejihon ''' -
-
-''' fhboxers ''' -
-
-''' finlarch ''' -
-
-''' grdforce ''' -
-
-''' groovef ''' -
-
-''' hanagumi ''' -
-
-''' introdon ''' -
-
-''' kiwames ''' -
-
-''' maruchan ''' -
-
-''' mausuke ''' -
-
-''' nclubv3 ''' -
-
-''' othellos ''' -
-
-''' pblbeach ''' -
-
-''' prikura ''' -
-
-''' puyosun ''' -
-
-''' rsgun ''' -
-
-''' sandor ''' -
-
-''' sanjeon ''' -
-
-''' sasissu ''' -
-
-''' seabass ''' -
-
-''' shanhigw ''' -
-
-''' shienryu ''' -
-
-''' smleague ''' -
-
-''' sokyugrt ''' -
-
-''' thunt ''' -
-
-''' thuntk ''' -
-
-''' vmahjong ''' -
-
-''' winterht ''' -
-
-''' znpwfv ''' -
+Video emulation is lacking some features / the video system isn't completely understood. Detailed list of problems in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/subsino.c.html subsino] ==
 ''' smoto16, smoto20 ''' - Palette system isn't understood.
