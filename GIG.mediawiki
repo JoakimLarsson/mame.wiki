@@ -1015,7 +1015,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' semibase ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/turbo.c.html turbo] ==
-''' zoom909 ''' -
+''' zoom909 ''' - Bad sprite color table PROM.
 
 == [http://mamedev.org/source/src/mame/drivers/tutankhm.c.html tutankhm] ==
 Missing starfield emulation.
