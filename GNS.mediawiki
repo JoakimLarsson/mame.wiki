@@ -1754,9 +1754,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' monymony ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/zaxxon.c.html zaxxon] ==
-''' ixion ''' -
-
-''' razmataz ''' -
+Missing discrete sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
 SPU emulation isn't perfect yet.
