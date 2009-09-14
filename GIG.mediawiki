@@ -882,6 +882,7 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 ''' shdancbl ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/taito_b.c.html taito_b] ==
+''' hitice, hiticej ''' - Ice trails are incorrect. The pixel bitmap is not cleared on startup nor during attract mode. There's a kludge to fix it in the first case.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_f3.c.html taito_f3] ==
 ''' commandw ''' - Some clipping and layer problems.
