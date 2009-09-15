@@ -1727,7 +1727,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' stinger2 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/wldarrow.c.html wldarrow] ==
-''' wldarrow ''' -
+Sound system is guessed.
 
 == [http://mamedev.org/source/src/mame/drivers/wolfpack.c.html wolfpack] ==
 Missing discrete sound emulation.
