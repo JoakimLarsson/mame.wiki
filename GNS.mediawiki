@@ -1733,11 +1733,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' wolfpack ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/yunsung8.c.html yunsung8] ==
-''' cannball ''' -
-
-''' magix ''' -
-
-''' rocktris ''' -
+Sound emulation isn't fully accurate.
 
 == [http://mamedev.org/source/src/mame/drivers/zac2650.c.html zac2650] ==
 Missing discrete sound emulation.
