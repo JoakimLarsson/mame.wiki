@@ -1692,6 +1692,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' vmetaln ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/vp101.c.html vp101] ==
+Skeleton driver. Audio device is AC97 with custom DMA frontend which streams 8 stereo channels.
 
 == [http://mamedev.org/source/src/mame/drivers/vpoker.c.html vpoker] ==
 Sound isn't hooked up yet (AY8910).
