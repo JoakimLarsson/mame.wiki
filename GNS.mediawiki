@@ -1628,7 +1628,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' wyvernwg ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/vegaeo.c.html vegaeo] ==
-''' crazywar ''' -
+Audio CPU isn't emulated yet (QDSP).
 
 == [http://mamedev.org/source/src/mame/drivers/vegas.c.html vegas] ==
 ''' gauntleg12 ''' - Sound doesn't work in this clone.
