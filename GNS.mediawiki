@@ -1586,7 +1586,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/toratora.c.html toratora] ==
 
 == [http://mamedev.org/source/src/mame/drivers/trackfld.c.html trackfld] ==
-''' hyprolyb ''' -
+''' hyprolymb ''' - Bootleg with different sound hardware, which isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/triforce.c.html triforce] ==
 Gamecube sound system isn't emulated yet.
