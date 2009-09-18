@@ -1175,7 +1175,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/queen.c.html queen] ==
 
 == [http://mamedev.org/source/src/mame/drivers/rabbit.c.html rabbit] ==
-''' rabbit ''' -
+Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
 
