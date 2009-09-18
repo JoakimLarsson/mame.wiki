@@ -1597,6 +1597,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' trucocl ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/ttchamp.c.html ttchamp] ==
+Sound isn't hooked up yet (possibily driven by a protected PIC).
 
 == [http://mamedev.org/source/src/mame/drivers/tumbleb.c.html tumbleb] ==
 ''' pangpang, tumbleb2 ''' - Sound PIC is protected and simulation isn't 100% correct. We need a dump of the PICs.
