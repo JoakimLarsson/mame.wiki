@@ -1708,7 +1708,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' wc90t ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/wc90b.c.html wc90b] ==
-''' wc90b ''' -
+MSM5205 sound isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/wheelfir.c.html wheelfir] ==
 Sound is completely unimplemented.
