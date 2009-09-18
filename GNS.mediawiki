@@ -1687,9 +1687,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/viper.c.html viper] ==
 
 == [http://mamedev.org/source/src/mame/drivers/vmetal.c.html vmetal] ==
-''' vmetal ''' -
-
-''' vmetaln ''' -
+ES8712 sound may not be quite right. Samples are currently looped, but it's unknown whether they should and how.
 
 == [http://mamedev.org/source/src/mame/drivers/vp101.c.html vp101] ==
 Skeleton driver. Audio device is AC97 with custom DMA frontend which streams 8 stereo channels.
