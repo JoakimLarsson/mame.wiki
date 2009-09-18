@@ -1701,11 +1701,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' sos ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/wc90.c.html wc90] ==
-''' wc90 ''' -
-
-''' wc90a ''' -
-
-''' wc90t ''' -
+Sound isn't correctly hoodep up.
 
 == [http://mamedev.org/source/src/mame/drivers/wc90b.c.html wc90b] ==
 MSM5205 sound isn't perfect yet.
