@@ -1614,7 +1614,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/tx1.c.html tx1] ==
 
 == [http://mamedev.org/source/src/mame/drivers/uapce.c.html uapce] ==
-''' blazlaz ''' -
+The tone played by the jamma if board is not emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/ultrsprt.c.html ultrsprt] ==
 Sound cpu irqs generation is unknown and very prone to get broken (i.e. if 4G and 2G returns as bad in POST screen). Sound is lagged, reason is probably the same.
