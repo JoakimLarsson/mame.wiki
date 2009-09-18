@@ -1536,6 +1536,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/thayers.c.html thayers] ==
 
 == [http://mamedev.org/source/src/mame/drivers/timetrv.c.html timetrv] ==
+Missing laserdisc audio.
 
 == [http://mamedev.org/source/src/mame/drivers/tmmjprd.c.html tmmjprd] ==
 Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
