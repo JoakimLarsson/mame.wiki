@@ -1685,6 +1685,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' tranqgun ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/viper.c.html viper] ==
+Driver doesn't do much yet, thus sound isn't hooked up.
 
 == [http://mamedev.org/source/src/mame/drivers/vmetal.c.html vmetal] ==
 ES8712 sound may not be quite right. Samples are currently looped, but it's unknown whether they should and how.
