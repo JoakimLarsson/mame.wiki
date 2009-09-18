@@ -1599,11 +1599,9 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/ttchamp.c.html ttchamp] ==
 
 == [http://mamedev.org/source/src/mame/drivers/tumbleb.c.html tumbleb] ==
-''' pangpang ''' -
+''' pangpang, tumbleb2 ''' - Sound PIC is protected and simulation isn't 100% correct. We need a dump of the PICs.
 
-''' tumbleb ''' -
-
-''' tumbleb2 ''' -
+''' tumbleb ''' - Sound is not quite correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/turbo.c.html turbo] ==
 Driver needs discrete sound emulation instead of samples.
