@@ -1579,7 +1579,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' vfive ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/toki.c.html toki] ==
-''' jujub ''' -
+''' jujub ''' - In this bootleg sound hardware seems to have been slightly modified, the coins are handled ok, but there is no music and bad sfx.
 
 == [http://mamedev.org/source/src/mame/drivers/tokyocop.c.html tokyocop] ==
 Skeleton driver. Sound isn't hooked up.
