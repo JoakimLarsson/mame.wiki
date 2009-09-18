@@ -1608,6 +1608,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/turbo.c.html turbo] ==
 
 == [http://mamedev.org/source/src/mame/drivers/turrett.c.html turrett] ==
+Skeleton driver. Sound isn't hooked up.
 
 == [http://mamedev.org/source/src/mame/drivers/twinkle.c.html twinkle] ==
 Sound isn't fully hookep up yet (IDE DMA, finish comms).
