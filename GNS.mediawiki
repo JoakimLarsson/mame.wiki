@@ -1620,7 +1620,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' fiveside ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/upscope.c.html upscope] ==
-''' upscope ''' -
+Amiga sound emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/vamphalf.c.html vamphalf] ==
 ''' misncrft, wyvernwg ''' - Audio CPU isn't emulated yet (QDSP).
