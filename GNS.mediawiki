@@ -1584,6 +1584,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/tokyocop.c.html tokyocop] ==
 
 == [http://mamedev.org/source/src/mame/drivers/toratora.c.html toratora] ==
+Sound is hooked up according to schematics, but it sounds horrible. It's supposed that real hardware differs from schematics.
 
 == [http://mamedev.org/source/src/mame/drivers/trackfld.c.html trackfld] ==
 ''' hyprolymb ''' - Bootleg with different sound hardware, which isn't correctly hooked up yet.
