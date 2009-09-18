@@ -1591,7 +1591,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/triforce.c.html triforce] ==
 
 == [http://mamedev.org/source/src/mame/drivers/truco.c.html truco] ==
-''' truco ''' -
+Sound is hooked up, but not perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/trucocl.c.html trucocl] ==
 Audio is almost there, but not perfect yet.
