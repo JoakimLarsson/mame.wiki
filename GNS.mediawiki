@@ -1631,7 +1631,11 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' crazywar ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/vegas.c.html vegas] ==
-''' gauntl12 ''' -
+''' gauntleg12 ''' - Sound doesn't work in this clone.
+
+''' cartfury, nbanfl, nbashowt ''' - Use unknown DCS boards.
+
+''' sf2049, sf2049se, sf2049te ''' - Use DCS2 "Denver" board which isn't fully implemented yet.
 
 == [http://mamedev.org/source/src/mame/drivers/vicdual.c.html vicdual] ==
 All games are missing discrete sound emulation.
