@@ -1545,7 +1545,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' glfgretj ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/toaplan1.c.html toaplan1] ==
-''' fireshrk and clones, vimana and clones ''' -
+''' fireshrk and clones, vimana and clones ''' - No sound because of missing sound MCU dump. Chip is protected. It's a QFP80 Hitachi HD647180.
 
 == [http://mamedev.org/source/src/mame/drivers/toaplan2.c.html toaplan2] ==
 ''' batsugun, batsuguna, batsugunsp, dogyuun, dogyuunk, grindstm, grindstm, kbash, vfive ''' - No or partial sound because of missing sound MCU dump, probably NEC V25+ based.
