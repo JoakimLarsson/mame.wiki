@@ -1522,6 +1522,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 == [http://mamedev.org/source/src/mame/drivers/taitogn.c.html taitogn] ==
 
 == [http://mamedev.org/source/src/mame/drivers/taitopjc.c.html taitopjc] ==
+Zoom sound DSP is currently unemulated.
 
 == [http://mamedev.org/source/src/mame/drivers/taitotz.c.html taitotz] ==
 Zoom sound DSP is currently unemulated.
