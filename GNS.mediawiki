@@ -1513,11 +1513,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' ringragu ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/taito_l.c.html taito_l] ==
-''' champwr ''' -
-
-''' champwrj ''' -
-
-''' champwru ''' -
+''' champwr, champwrj, champwru ''' - Additional MSM5205 isn't 100% correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/taitogn.c.html taitogn] ==
 Zoom sound DSP is currently unemulated.
