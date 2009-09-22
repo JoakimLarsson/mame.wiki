@@ -1223,7 +1223,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' slmdunkj ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/safarir.c.html safarir] ==
-''' safarir ''' -
+Needs discrete sound hardware emulation instead of samples.
 
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
 Sound isn't hooked up yet.
