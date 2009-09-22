@@ -669,5 +669,8 @@ On startup, you have to reset the game '''F3''' to make it exit service mode.
 
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
 
+==Zombie Raid==
+Use '''F2''' (Service Mode) and then reset '''F3''' or restart MAME.  Use '''CTRL''' or '''ALT''' and highlight "7. Gun Adjust Mode".  Hit '''1''' (P1 Start) two times to begin gun adjustments.  Just follow the directions, aiming at the targets for both guns.  When done, use '''F2''' to shut off Service Mode and reset '''F3''' or restart MAME.
+
 ==Zoo Keeper==
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
