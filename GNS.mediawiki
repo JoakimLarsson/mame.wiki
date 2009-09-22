@@ -1254,6 +1254,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 == [http://mamedev.org/source/src/mame/drivers/segald.c.html segald] ==
 
 == [http://mamedev.org/source/src/mame/drivers/segas16b.c.html segas16b] ==
+''' tturf ''' - One of the sound roms isn't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/seibuspi.c.html seibuspi] ==
 All SPI games suffer from incomplete Yamaha YMF271-F sound chip emulation.
