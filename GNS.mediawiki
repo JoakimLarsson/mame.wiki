@@ -1200,11 +1200,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' zerohour ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/rollrace.c.html rollrace] ==
-''' fightrol ''' -
-
-''' rollace ''' -
-
-''' rollace2 ''' -
+Needs discrete sounf hardware emulation for sound effects.
 
 == [http://mamedev.org/source/src/mame/drivers/rotaryf.c.html rotaryf] ==
 Needs discrete sound hardware emulation.
