@@ -1163,7 +1163,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' ppmast93 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/psikyosh.c.html psikyosh] ==
-''' soldivid ''' -
+''' soldivid ''' - Music is missing since SH2 DRC was added.
 
 == [http://mamedev.org/source/src/mame/drivers/quakeat.c.html quakeat] ==
 Skeleton driver (PC hardware).
