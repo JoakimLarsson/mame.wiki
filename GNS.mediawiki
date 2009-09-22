@@ -1375,7 +1375,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' sstrngr2 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/ssv.c.html ssv] ==
-''' srmp7 ''' -
+''' srmp7 ''' - Needs interrupts by the sound chip (not properly hooked up yet). Kludged to work.
 
 == [http://mamedev.org/source/src/mame/drivers/stactics.c.html stactics] ==
 Needs discrete sound hardware emulation.
