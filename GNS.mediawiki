@@ -1329,7 +1329,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 == [http://mamedev.org/source/src/mame/drivers/snk6502.c.html snk6502] ==
 
 == [http://mamedev.org/source/src/mame/drivers/snowbros.c.html snowbros] ==
-''' snowbro3 ''' -
+''' snowbro3 ''' - It's not confirmed if the sound cpu code is missing or it's driven by the main cpu.
 
 == [http://mamedev.org/source/src/mame/drivers/spacefb.c.html spacefb] ==
 Needs discrete sound hardware emulation instead of samples.
