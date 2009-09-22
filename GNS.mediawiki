@@ -1346,9 +1346,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' spaceg ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
-''' roldfrga ''' -
-
-''' roldfrog ''' -
+''' funystrp, puckpepl, rebus, roldfrog, roldfroga ''' - Sound isn't hookep up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/sprint8.c.html sprint8] ==
 Needs discrete sound hardware emulation.
