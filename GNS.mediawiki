@@ -1378,7 +1378,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' srmp7 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/stactics.c.html stactics] ==
-''' stactics ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/starcrus.c.html starcrus] ==
 Needs discrete sound hardware emulation instead of samples.
