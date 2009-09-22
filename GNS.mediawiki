@@ -1489,7 +1489,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' znpwfv ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/subs.c.html subs] ==
-''' subs ''' -
+Discrete sound hardware emulation is incomplete (missing sonar sound).
 
 == [http://mamedev.org/source/src/mame/drivers/suprridr.c.html suprridr] ==
 The board seems to contain a discrete sound portion which needs to be emulated.
