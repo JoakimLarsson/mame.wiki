@@ -1178,6 +1178,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
+The main sets should use a variant of the Seibu Sound System, with an extra OKI6295. Currently no sound is hooked up in these sets.  The V33 set uses weaker sound hardware which is emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/rallyx.c.html rallyx] ==
 ''' commsega ''' - The first time you kill a soldier, the music stops. When you die the music restarts and won't stop a second time.
