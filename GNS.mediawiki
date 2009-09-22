@@ -1313,9 +1313,11 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' viprp1s ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
-''' crazyfgt ''' -
+''' crazyfgt ''' - Level 2 interrupt should probably be triggered by the 3812 but sound tends to die that way.
 
-''' sokonuke ''' -
+''' jjsquawk, jjsquawkb ''' - Player's shot sound is missing (not requested to X1-010?). Many sounds are wrong since MAME 0.62.
+
+''' sokonuke ''' - Sound is imperfect.
 
 == [http://mamedev.org/source/src/mame/drivers/seta2.c.html seta2] ==
 ''' funcube2, funcube4 ''' - Unemulated OKI MSM9810 chip.
