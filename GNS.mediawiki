@@ -1235,8 +1235,6 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 
 ''' mariner ''' - Discrete sound in addition to the 8910.
 
-''' scorpion ''', ''' scrpionb ''' - Uses a natsemi digitalker.  Being worked on.
-
 ''' turpins ''' - Sound CPU to be added.
 
 == [http://mamedev.org/source/src/mame/drivers/segag80r.c.html segag80r] ==
