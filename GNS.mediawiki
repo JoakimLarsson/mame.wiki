@@ -1495,9 +1495,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' suprridr ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
-''' eswatbl ''' -
-
-''' passshtb ''' -
+Most games in the driver lack / have incomplete sound. Needs support for custom sound HW used by the various bootlegs.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_f3.c.html taito_f3] ==
 ''' ridingf, ridingfj, ridingfu ''' - Sound doesn't work in this game.
