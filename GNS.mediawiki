@@ -1183,6 +1183,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' commsega ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
+Skeleton driver (imcomplete dump).
 
 == [http://mamedev.org/source/src/mame/drivers/realbrk.c.html realbrk] ==
 ''' dai2kaku ''' - Sound isn't correctly hooked up.
