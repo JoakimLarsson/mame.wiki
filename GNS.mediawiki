@@ -1191,13 +1191,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' redalert ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/redclash.c.html redclash] ==
-''' redclash ''' -
-
-''' redclask ''' -
-
-''' redclsha ''' -
-
-''' zerohour ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/rollrace.c.html rollrace] ==
 Needs discrete sound hardware emulation for sound effects.
