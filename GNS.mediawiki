@@ -1402,91 +1402,9 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 == [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
 
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
-''' astrass ''' -
+Sound is marked as imperfect in most games and there is no sound in some others due to incomplete SCSP emulation / hook up.
 
-''' bakubaku ''' -
-
-''' batmanfr ''' -
-
-''' colmns97 ''' -
-
-''' cotton2 ''' -
-
-''' cottonbm ''' -
-
-''' critcrsh ''' -
-
-''' danchih ''' -
-
-''' diehard ''' -
-
-''' dnmtdeka ''' -
-
-''' ejihon ''' -
-
-''' fhboxers ''' -
-
-''' finlarch ''' -
-
-''' gaxeduel ''' -
-
-''' grdforce ''' -
-
-''' groovef ''' -
-
-''' hanagumi ''' -
-
-''' introdon ''' -
-
-''' kiwames ''' -
-
-''' maruchan ''' -
-
-''' mausuke ''' -
-
-''' nclubv3 ''' -
-
-''' othellos ''' -
-
-''' pblbeach ''' -
-
-''' prikura ''' -
-
-''' puyosun ''' -
-
-''' rsgun ''' -
-
-''' sandor ''' -
-
-''' sanjeon ''' -
-
-''' sasissu ''' -
-
-''' seabass ''' -
-
-''' shanhigw ''' -
-
-''' shienryu ''' -
-
-''' smleague ''' -
-
-''' sokyugrt ''' -
-
-''' sss ''' -
-
-''' suikoenb ''' -
-
-''' thunt ''' -
-
-''' thuntk ''' -
-
-''' vfkids ''' -
-
-''' vmahjong ''' -
-
-''' winterht ''' -
-
-''' znpwfv ''' -
+''' batmanfr ''' Extra ADSP-2181 chip isn't hooked up (Same used by NBA Jam Extreme (ZN game)).
 
 == [http://mamedev.org/source/src/mame/drivers/subs.c.html subs] ==
 Discrete sound hardware emulation is incomplete (missing sonar sound).
