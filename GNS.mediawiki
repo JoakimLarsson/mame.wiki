@@ -1392,9 +1392,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' starfire ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/starshp1.c.html starshp1] ==
-''' starshp1 ''' -
-
-''' starshpp ''' -
+Discrete sound hardware is emulated, but still needs proper emulation of the MC3340.
 
 == [http://mamedev.org/source/src/mame/drivers/starwars.c.html starwars] ==
 ''' tomcatsw ''' - Sound roms aren't dumped.
