@@ -1240,11 +1240,11 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' turpins ''' - Sound CPU to be added.
 
 == [http://mamedev.org/source/src/mame/drivers/segag80r.c.html segag80r] ==
-''' 005 ''' -
+''' 005 ''' - Sound PROM for melody generator is missing. Need discrete sound hardware emulation.
 
-''' pignewt ''' -
+''' astrob and clones, monsterb, monsterb2, spaceod, spaceod2 ''' - Need discrete sound hardware emulation.
 
-''' pignewta ''' -
+''' pignewt, pignewta ''' - Sega Universal Sound Board emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/segag80v.c.html segag80v] ==
 ''' elim2, elim4, spacfury and clones, zektor ''' - Need discrete sound hardware emulation instead of samples.
