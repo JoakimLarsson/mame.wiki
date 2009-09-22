@@ -1351,9 +1351,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' roldfrog ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/sprint8.c.html sprint8] ==
-''' sprint8 ''' -
-
-''' sprint8a ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/srmp6.c.html srmp6] ==
 NiLe chipo emulation / hook up isn't perfect yet.
