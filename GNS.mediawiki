@@ -1247,9 +1247,9 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' pignewta ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/segag80v.c.html segag80v] ==
-''' startrek ''' -
+''' elim2, elim4, spacfury and clones, zektor ''' - Need discrete sound hardware emulation instead of samples.
 
-''' tacscan ''' -
+''' startrek, tacscan ''' - Sega Universal Sound Board emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/segald.c.html segald] ==
 Needs laserdisc sound and discrete sound hardware emulation.
