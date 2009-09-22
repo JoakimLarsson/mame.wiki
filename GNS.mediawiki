@@ -1212,15 +1212,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 
 == [http://mamedev.org/source/src/mame/drivers/rungun.c.html rungun] ==
-''' rungun ''' -
-
-''' runguna ''' -
-
-''' rungunu ''' -
-
-''' rungunua ''' -
-
-''' slmdunkj ''' -
+All games are marked as imperfect sound. Incorrect hook up of the Konami 054539 PCM sound chip?
 
 == [http://mamedev.org/source/src/mame/drivers/safarir.c.html safarir] ==
 Needs discrete sound hardware emulation instead of samples.
