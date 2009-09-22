@@ -1367,7 +1367,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' ssingles ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/sspeedr.c.html sspeedr] ==
-''' sspeedr ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/sstrangr.c.html sstrangr] ==
 Needs discrete sound hardware emulation.
