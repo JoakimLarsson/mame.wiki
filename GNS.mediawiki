@@ -1356,7 +1356,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' sprint8a ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/srmp6.c.html srmp6] ==
-''' srmp6 ''' -
+NiLe chipo emulation / hook up isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/ssfindo.c.html ssfindo] ==
 Audio CPU isn't emulated yet (QDSP).
