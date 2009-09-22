@@ -1364,7 +1364,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' ssfindo ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/ssingles.c.html ssingles] ==
-''' ssingles ''' -
+Some sounds are missing: at least two of the unused roms contain samples (unknown format, perhaps adpcm).
 
 == [http://mamedev.org/source/src/mame/drivers/sspeedr.c.html sspeedr] ==
 Needs discrete sound hardware emulation.
