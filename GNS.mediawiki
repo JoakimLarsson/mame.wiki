@@ -1320,6 +1320,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 == [http://mamedev.org/source/src/mame/drivers/seta2.c.html seta2] ==
 
 == [http://mamedev.org/source/src/mame/drivers/skimaxx.c.html skimaxx] ==
+Preliminary driver. Sound isn't hooked up yet. However, Luca Elia posted about progress being made on his website.
 
 == [http://mamedev.org/source/src/mame/drivers/skyraid.c.html skyraid] ==
 Needs discrete sound hardware emulation.
