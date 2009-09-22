@@ -1256,61 +1256,9 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 == [http://mamedev.org/source/src/mame/drivers/segas16b.c.html segas16b] ==
 
 == [http://mamedev.org/source/src/mame/drivers/seibuspi.c.html seibuspi] ==
-''' batlbala ''' -
+All SPI games suffer from incomplete Yamaha YMF271-F sound chip emulation.
 
-''' batlball ''' -
-
-''' batlbalu ''' -
-
-''' ejanhs ''' -
-
-''' rdft ''' -
-
-''' rdft2 ''' -
-
-''' rdft2a ''' -
-
-''' rdft2a2 ''' -
-
-''' rdft2j ''' -
-
-''' rdft2us ''' -
-
-''' rdftau ''' -
-
-''' rdftdi ''' -
-
-''' rdftit ''' -
-
-''' rdftj ''' -
-
-''' rdftu ''' -
-
-''' rfjet ''' -
-
-''' rfjeta ''' -
-
-''' rfjetj ''' -
-
-''' rfjetu ''' -
-
-''' rfjetus ''' -
-
-''' senkyu ''' -
-
-''' senkyua ''' -
-
-''' viprp1 ''' -
-
-''' viprp1hk ''' -
-
-''' viprp1j ''' -
-
-''' viprp1o ''' -
-
-''' viprp1ot ''' -
-
-''' viprp1s ''' -
+''' ejsakura, ejsakura12 ''' - Suffer from incorrect Yamaha YMZ280B sound chip hook up.
 
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
 ''' crazyfgt ''' - Level 2 interrupt should probably be triggered by the 3812 but sound tends to die that way.
