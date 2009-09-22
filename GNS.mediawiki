@@ -1228,7 +1228,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
 
 == [http://mamedev.org/source/src/mame/drivers/sbowling.c.html sbowling] ==
-''' sbowling ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/scramble.c.html scramble] ==
 ''' ad2083 ''' - Bad dump of the tms5110 roms.
