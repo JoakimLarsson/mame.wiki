@@ -1492,7 +1492,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' subs ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/suprridr.c.html suprridr] ==
-''' suprridr ''' -
+The board seems to contain a discrete sound portion which needs to be emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
 Most games in the driver lack / have incomplete sound. Needs support for custom sound HW used by the various bootlegs.
