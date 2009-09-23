@@ -618,6 +618,10 @@ As for the light gun, the short answer is no. A longer answer is that the game d
 ==The Electric Yo-Yo==
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
+==Time Crisis==
+<B>Gunsight Adjustment:</B>
+Hit '''9''' (Service SW) + '''F2''' (Test SW) to enter gun calibration.  Hit '''LEFT ALT''' two times then aim for the target, using '''LEFT ALT''' to shoot, lining up your shot.  Test to see that the target is aligned then hit '''9''' (Service SW) and then '''F2''' (Test SW) to write NVRAM and return to game.  It's suggested you fully restart the game after this step as there is sometimes left over target graphics from procedure.
+
 ==Tortuga Family==
 Press and hold Service 1 + 2 (Keys '''0''' + '''9'''), then press Reset '''F3'''. When you see "RAM-INIZIALIZZATA!", release.
 
@@ -650,7 +654,6 @@ There is no avoiding the NVRAM initialization process.  The game must be allowed
 
 ==Water Match==
 <B>This game is impossible to control.  What do I do to play this?</B><BR>
-
 The instructions are on the game's bezel. The game involves waggling the two joysticks around like an idiot. Here's what you have to do: 
 For freestyle and backstroke swimming, move the two joysticks up and down in opposition to each other (when one is up, the other must be down). 
 For butterfly, turn the joysticks "outward" &mdash; left clockwise, right counterclockwise. For breaststroke, turn them "inward" (left counterclockwise, right clockwise). 
