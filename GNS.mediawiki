@@ -926,49 +926,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' xevi3dg ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/namcos12.c.html namcos12] ==
-''' aquarush ''' -
-
-''' ehrgeiz ''' -
-
-''' ehrgeiza ''' -
-
-''' fgtlayer ''' -
-
-''' g13knd ''' -
-
-''' ghlpanic ''' -
-
-''' golgo13 ''' -
-
-''' lbgrande ''' -
-
-''' mrdrillr ''' -
-
-''' pacapp ''' -
-
-''' pacapp2 ''' -
-
-''' pacappsp ''' -
-
-''' ptblank2 ''' -
-
-''' sws98 ''' -
-
-''' sws99 ''' -
-
-''' tekken3 ''' -
-
-''' tekken3a ''' -
-
-''' tekken3b ''' -
-
-''' tekken3c ''' -
-
-''' tenkomoj ''' -
-
-''' tenkomor ''' -
-
-''' toukon3 ''' -
+Namco C352 sound chip emulation isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
 ''' acedrvrw ''' -
