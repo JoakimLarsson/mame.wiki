@@ -759,6 +759,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu5] ==
 
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
+Sound system isn't correctly hooked up yet (Amiga custom + Ensoniq ES5503).
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 Z80 - YMF271 comms aren't 100% correct yet.
