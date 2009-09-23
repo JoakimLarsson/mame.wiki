@@ -761,33 +761,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
-''' 47pie2 ''' -
-
-''' 47pie2o ''' -
-
-''' akiss ''' -
-
-''' bbbxing ''' -
-
-''' desertwr ''' -
-
-''' gametngk ''' -
-
-''' gratia ''' -
-
-''' gratiaa ''' -
-
-''' hayaosi2 ''' -
-
-''' hayaosi3 ''' -
-
-''' kirarast ''' -
-
-''' p47aces ''' -
-
-''' tetrisp ''' -
-
-''' tp2m32 ''' -
+Z80 - YMF271 comms aren't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/munchmo.c.html munchmo] ==
 There are some sustained sounds when there should be silence.
