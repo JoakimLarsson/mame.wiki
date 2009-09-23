@@ -1088,6 +1088,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' pasha2 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
+PC hardware. Sound isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
 ''' filetto ''' - Needs "buzzer" PC sound plus the UM5100 sound chip, might be connected to the prototyping card.
