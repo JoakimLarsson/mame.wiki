@@ -1134,9 +1134,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' pipeline ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/pitnrun.c.html pitnrun] ==
-''' pitnrun ''' -
-
-''' pitnruna ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/playmark.c.html playmark] ==
 ''' hrdtimes, hrdtimesa, wbeachvl, wbeachvl2 ''' - Missing PIC dump.
