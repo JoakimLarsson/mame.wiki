@@ -1069,13 +1069,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' olibochu ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/opwolf.c.html opwolf] ==
-''' opwolf ''' -
-
-''' opwolfa ''' -
-
-''' opwolfb ''' -
-
-''' opwolfu ''' -
+There are a few unmapped writes for the sound Z80 and unknown writes to the MSM5205 control addresses.
 
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
 ''' eggor ''' - Sound hook up isn't 100% correct.
