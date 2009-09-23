@@ -802,6 +802,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' murogema ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/murogmbl.c.html murogmbl] ==
+Sound isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/mw8080bw.c.html mw8080bw] ==
 ''' 280zzzap, lagunar, shuffle, spacwalk ''' - Need discrete sound hardware emulation.
