@@ -929,35 +929,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 Namco C352 sound chip emulation isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
-''' acedrvrw ''' -
-
-''' alpinerc ''' -
-
-''' alpinerd ''' -
-
-''' alpinesa ''' -
-
-''' alpinr2b ''' -
-
-''' cybrcycc ''' -
-
-''' propcycl ''' -
-
-''' raveracj ''' -
-
-''' raveracw ''' -
-
-''' raveraja ''' -
-
-''' ridgerac ''' -
-
-''' ridgeraj ''' -
-
-''' timecris ''' -
-
-''' timecrsa ''' -
-
-''' victlapw ''' -
+Namco C352 sound chip emulation isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos23.c.html namcos23] ==
 Namco C352 sound chip emulation isn't 100% correct yet.
