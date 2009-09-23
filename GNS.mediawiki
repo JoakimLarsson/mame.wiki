@@ -1148,6 +1148,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' wbeachvl ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/plygonet.c.html plygonet] ==
+Driver is still preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/pntnpuzl.c.html pntnpuzl] ==
 Sound system isn't hooked up yet.
