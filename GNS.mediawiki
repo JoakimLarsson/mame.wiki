@@ -1052,11 +1052,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
 
 == [http://mamedev.org/source/src/mame/drivers/nycaptor.c.html nycaptor] ==
-''' bronx ''' -
-
-''' colt ''' -
-
-''' nycaptor ''' -
+Needs better sound emulation (mixing ?).
 
 == [http://mamedev.org/source/src/mame/drivers/nyny.c.html nyny] ==
 Function of port A on IC37 AY8910 is unknown. It looks like a DAC, but this is not supported by the writes to the port. All the writes are 0x9X, usually 0x9b or 0x9d.  Note that this is incorrectly referred to as port B on the schematics, but the pin #'s confirm it is, in fact port A.
