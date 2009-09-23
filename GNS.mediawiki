@@ -1078,7 +1078,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' opwolfu ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
-''' eggor ''' -
+''' eggor ''' - Sound hook up isn't 100% correct.
 
 == [http://mamedev.org/source/src/mame/drivers/pangofun.c.html pangofun] ==
 Skeleton driver. PC hardware. ISA 16bit sound card.
