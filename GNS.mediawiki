@@ -1066,7 +1066,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' nynyg ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/olibochu.c.html olibochu] ==
-''' olibochu ''' -
+Main -> sound cpu communication is completely wrong, commands don't play the intended sound.
 
 == [http://mamedev.org/source/src/mame/drivers/opwolf.c.html opwolf] ==
 There are a few unmapped writes for the sound Z80 and unknown writes to the MSM5205 control addresses.
