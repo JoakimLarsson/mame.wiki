@@ -843,13 +843,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' tornbase ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/namcofl.c.html namcofl] ==
-''' finalapb ''' -
-
-''' finalapo ''' -
-
-''' finalapr ''' -
-
-''' speedrcr ''' -
+Namco C352 sound chip emulation isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/namconb1.c.html namconb1] ==
 Namco C352 sound chip emulation isn't 100% correct yet.
