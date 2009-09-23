@@ -756,7 +756,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4drvr] ==
 
-== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu5] ==
+== [http://mamedev.org/source/src/mame/drivers/mpu5.c.html mpu5] ==
 
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
 Sound system isn't correctly hooked up yet (Amiga custom + Ensoniq ES5503).
