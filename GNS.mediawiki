@@ -852,31 +852,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' speedrcr ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/namconb1.c.html namconb1] ==
-''' gslgr94u ''' -
-
-''' gslugrsj ''' -
-
-''' gunbulet ''' -
-
-''' machbrkr ''' -
-
-''' nebulray ''' -
-
-''' nebulryj ''' -
-
-''' outfxesj ''' -
-
-''' outfxies ''' -
-
-''' ptblank ''' -
-
-''' sws95 ''' -
-
-''' sws96 ''' -
-
-''' sws97 ''' -
-
-''' vshoot ''' -
+Namco C352 sound chip emulation isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
 Namco C352 sound chip emulation isn't 100% correct yet.
