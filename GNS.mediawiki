@@ -893,37 +893,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/namcos10.c.html namcos10] ==
 
 == [http://mamedev.org/source/src/mame/drivers/namcos11.c.html namcos11] ==
-''' danceyes ''' -
-
-''' dunkmnia ''' -
-
-''' dunkmnic ''' -
-
-''' myangel3 ''' -
-
-''' pocketrc ''' -
-
-''' primglex ''' -
-
-''' ptblnk2a ''' -
-
-''' starswep ''' -
-
-''' tekken ''' -
-
-''' tekken2 ''' -
-
-''' tekken2a ''' -
-
-''' tekken2b ''' -
-
-''' tekkena ''' -
-
-''' tekkenb ''' -
-
-''' tekkenc ''' -
-
-''' xevi3dg ''' -
+Correct C76 MCU dump rom hasn't been implemented yet.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos12.c.html namcos12] ==
 Namco C352 sound chip emulation isn't 100% correct yet.
