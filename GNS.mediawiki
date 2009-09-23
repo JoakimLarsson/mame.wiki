@@ -1152,7 +1152,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/pntnpuzl.c.html pntnpuzl] ==
 
 == [http://mamedev.org/source/src/mame/drivers/pokechmp.c.html pokechmp] ==
-''' pokechmp ''' -
+Sound banking needs to be fixed.
 
 == [http://mamedev.org/source/src/mame/drivers/portrait.c.html portrait] ==
 Sound CPU (TMS5200) isn't hooked up yet.
