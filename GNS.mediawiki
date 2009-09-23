@@ -1090,6 +1090,9 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
 
 == [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
+''' filetto ''' - Needs "buzzer" PC sound plus the UM5100 sound chip, might be connected to the prototyping card.
+
+''' tetriskr ''' - Needs "buzzer" plus identifying if there's any kind of sound chip on it.
 
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
 Sound system hook up isn't 100% correct yet (Z80 + ICS WaveFront ICS2115V Wavetable Midi Synthesizer).
