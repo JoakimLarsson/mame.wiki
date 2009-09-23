@@ -795,11 +795,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' mnchmobl ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/murogem.c.html murogem] ==
-''' lasvegas ''' -
-
-''' murogem ''' -
-
-''' murogema ''' -
+No sound chip has been confirmed to exist on the PCB.
 
 == [http://mamedev.org/source/src/mame/drivers/murogmbl.c.html murogmbl] ==
 Sound isn't hooked up yet.
