@@ -1155,9 +1155,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' pokechmp ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/portrait.c.html portrait] ==
-''' portrait ''' -
-
-''' portrata ''' -
+Sound CPU (TMS5200) isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/ppmast93.c.html ppmast93] ==
 Sound system hook up isn't 100% correct yet.
