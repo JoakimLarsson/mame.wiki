@@ -879,16 +879,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' vshoot ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
-''' ncv1 ''' -
-
-''' ncv1j ''' -
-
-''' ncv1j2 ''' -
-
-''' ncv2 ''' -
-
-''' ncv2j ''' -
-
+Namco C352 sound chip emulation isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos10.c.html namcos10] ==
 Sound hardware isn't hooked up yet.
