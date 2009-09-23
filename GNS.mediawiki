@@ -1083,6 +1083,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/pangofun.c.html pangofun] ==
 
 == [http://mamedev.org/source/src/mame/drivers/paranoia.c.html paranoia] ==
+Sound system hook up isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/pasha2.c.html pasha2] ==
 Needs ATMEL DREAM SAM9773 Single Chip Synthesizer/MIDI emulation.
