@@ -1092,41 +1092,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
 
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
-''' drgw2c ''' -
-
-''' killbldt ''' -
-
-''' kov ''' -
-
-''' kov115 ''' -
-
-''' kov2 ''' -
-
-''' kov2106 ''' -
-
-''' kovj ''' -
-
-''' kovplus ''' -
-
-''' kovplusa ''' -
-
-''' martmast ''' -
-
-''' orld105k ''' -
-
-''' orld111c ''' -
-
-''' orlegend ''' -
-
-''' orlegndc ''' -
-
-''' orlegnde ''' -
-
-''' photoy2k ''' -
-
-''' puzlstar ''' -
-
-''' raf102j ''' -
+Sound system hook up isn't 100% correct yet (Z80 + ICS WaveFront ICS2115V Wavetable Midi Synthesizer).
 
 == [http://mamedev.org/source/src/mame/drivers/photoply.c.html photoply] ==
 PC hardware. Unemulated sound card.
