@@ -468,7 +468,7 @@ Missing laserdisc sound.
 ''' gridlee ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/gstream.c.html gstream] ==
-''' gstream ''' -
+Sound banking isn't 100% correct.
 
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
 ''' josvolly ''' - DAC sound needs to be implemented.
