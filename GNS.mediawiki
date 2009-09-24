@@ -501,11 +501,7 @@ Missing laserdisc sound.
 ''' homerun ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/hornet.c.html hornet] ==
-''' gradius4 ''' -
-
-''' nbapbp ''' -
-
-''' terabrst ''' -
+Sound hardware isn't 100% correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
 ''' gp98 ''' - Sound hardware isn't correctly hooked up yet.
