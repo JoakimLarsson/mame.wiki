@@ -453,9 +453,11 @@ Missing laserdisc sound.
 ''' goal92 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/gottlieb.c.html gottlieb] ==
-''' kngtmare ''' -
+''' kngtmare ''' - Sound rom isn't dumped.
 
-''' tylz ''' -
+''' qbert and clones, reactor ''' - Need Votrax SC-01 speech synthesizer emulation.
+
+''' tylz ''' - Different sound hardware needs proper implementation.
 
 == [http://mamedev.org/source/src/mame/drivers/gotya.c.html gotya] ==
 Missing speech synthesis chips emulation. HD38880 is the main chip whereas HD38882 is an eprom interface. PARCOR based.
