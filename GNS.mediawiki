@@ -725,7 +725,9 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' twotiger ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/meadows.c.html meadows] ==
-''' minferno ''' -
+''' bowl3d ''' - Missing sound ROMs dump.
+
+''' minferno ''' - Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
 ''' puzzlet ''' - The game does not write to the OKI sound chip (probably the timers don't work properly).
