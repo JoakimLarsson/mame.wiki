@@ -369,15 +369,7 @@ Missing laserdisc sound.
 ''' flowerbl ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/flstory.c.html flstory] ==
-''' flstory ''' -
-
-''' flstoryj ''' -
-
-''' onna34ra ''' -
-
-''' onna34ro ''' -
-
-''' victnine ''' -
+TA7630 emulation needs filter support (bass sounds from MSM5232 should be about 2 times louder).
 
 == [http://mamedev.org/source/src/mame/drivers/flyball.c.html flyball] ==
 Needs discrete sound hardware emulation.
