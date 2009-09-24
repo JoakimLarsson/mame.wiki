@@ -670,7 +670,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/luckgrln.c.html luckgrln] ==
 
 == [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
-''' firebarr ''' -
+''' firebarr ''' - Sound hook up isn't correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/m10.c.html m10] ==
 Needs discrete sound hardware emulation.
