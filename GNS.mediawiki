@@ -629,6 +629,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' salarymc ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/laserbas.c.html laserbas] ==
+Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/laserbat.c.html laserbat] ==
 Sound hardware isn't correctly hooked up yet. Would greatly benefit from
