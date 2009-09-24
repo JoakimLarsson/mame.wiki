@@ -740,9 +740,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' missb2 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/mitchell.c.html mitchell] ==
-''' pangba ''' -
-
-''' spangbl ''' -
+''' pangba, spangbl ''' - Bootlegs with different sound hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
 Sound is nowhere near perfect, mode 5 causes "sound cpu error" for whatever reason.
