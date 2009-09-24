@@ -638,7 +638,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' lazarian ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/lastfght.c.html lastfght] ==
-''' lastfght ''' -
+''' lastfght ''' - Sound chip is unknown.
 
 == [http://mamedev.org/source/src/mame/drivers/lazercmd.c.html lazercmd] ==
 ''' medlanes ''' - Needs discrete sound hardware emulation.
