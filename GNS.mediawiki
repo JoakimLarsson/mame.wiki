@@ -648,15 +648,9 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/liberate.c.html liberate] ==
 
 == [http://mamedev.org/source/src/mame/drivers/limenko.c.html limenko] ==
-''' dynabomb ''' -
+''' dynabomb, legendoh, sb2003, sb2003a ''' - Need QDSP QS1000 sound chip emulation.
 
-''' legendoh ''' -
-
-''' sb2003 ''' -
-
-''' sb2003a ''' -
-
-''' spotty ''' -
+''' spotty ''' - Different sound hardware isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/littlerb.c.html littlerb] ==
 Sound hardware isn't hooked up yet.
