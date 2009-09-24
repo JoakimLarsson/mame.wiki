@@ -713,7 +713,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/malzak.c.html malzak] ==
 
 == [http://mamedev.org/source/src/mame/drivers/marinedt.c.html marinedt] ==
-''' marinedt ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/maygay1b.c.html maygay1b] ==
 Preliminary driver.
