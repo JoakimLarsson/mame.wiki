@@ -646,6 +646,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/lgp.c.html lgp] ==
 
 == [http://mamedev.org/source/src/mame/drivers/liberate.c.html liberate] ==
+''' prosport, prosporta ''' - Sound hook up isn't 100% correct.
 
 == [http://mamedev.org/source/src/mame/drivers/limenko.c.html limenko] ==
 ''' dynabomb, legendoh, sb2003, sb2003a ''' - Need QDSP QS1000 sound chip emulation.
