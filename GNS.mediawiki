@@ -364,9 +364,7 @@ Missing laserdisc sound.
 ''' histryma ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/flower.c.html flower] ==
-''' flower ''' -
-
-''' flowerbl ''' -
+There are some hanging notes.
 
 == [http://mamedev.org/source/src/mame/drivers/flstory.c.html flstory] ==
 TA7630 emulation needs filter support (bass sounds from MSM5232 should be about 2 times louder).
