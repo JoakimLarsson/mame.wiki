@@ -749,6 +749,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/model1.c.html model1] ==
 
 == [http://mamedev.org/source/src/mame/drivers/model3.c.html model3] ==
+Driver is still preliminary. Sound is partially hooked up but isn't working.
 
 == [http://mamedev.org/source/src/mame/drivers/mpoker.c.html mpoker] ==
 Need discrete sound hardware emulation.
