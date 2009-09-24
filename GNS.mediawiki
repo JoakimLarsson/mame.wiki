@@ -707,6 +707,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/macs.c.html macs] ==
 
 == [http://mamedev.org/source/src/mame/drivers/magicard.c.html magicard] ==
+The sound chip is unknown (it's an ADPCM with eight channels).
 
 == [http://mamedev.org/source/src/mame/drivers/magictg.c.html magictg] ==
 Skeleton driver. Sound hardware isn't hooked up yet.
