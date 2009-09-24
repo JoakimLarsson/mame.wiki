@@ -644,6 +644,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' medlanes ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/lgp.c.html lgp] ==
+Sound hardware (Z80 + 3 AY-3-8910) isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/liberate.c.html liberate] ==
 ''' prosport, prosporta ''' - Sound hook up isn't 100% correct.
