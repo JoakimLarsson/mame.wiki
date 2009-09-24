@@ -476,6 +476,7 @@ Missing laserdisc sound.
 == [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
 
 == [http://mamedev.org/source/src/mame/drivers/gunpey.c.html gunpey] ==
+Skeleton driver. Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
 ''' hdrivair, hdrivairp, strtdriv ''' - These prototypes use different sound hardware which needs to be hooked up.
