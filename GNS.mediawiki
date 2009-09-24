@@ -386,6 +386,7 @@ Missing laserdisc sound.
 ''' magiccrd ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/fuukifg2.c.html fuukifg2] ==
+''' gogomile, gogomilej ''' - M6295 banking is incorrect (the story sequence should have speech).
 
 == [http://mamedev.org/source/src/mame/drivers/fuukifg3.c.html fuukifg3] ==
 ''' asurabus ''' - Sounds seem to loop forever.
