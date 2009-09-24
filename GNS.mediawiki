@@ -557,6 +557,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/konamim2.c.html konamim2] ==
 
 == [http://mamedev.org/source/src/mame/drivers/kopunch.c.html kopunch] ==
+Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/ksayakyu.c.html ksayakyu] ==
 Needs correct communication between main and sound CPU.
