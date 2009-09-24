@@ -326,35 +326,7 @@ Missing laserdisc sound.
 ''' finalizr ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/findout.c.html findout] ==
-''' findout ''' -
-
-''' gt103 ''' -
-
-''' gt103a ''' -
-
-''' gt103a1 ''' -
-
-''' gt103a2 ''' -
-
-''' gt103a3 ''' -
-
-''' gt103a4 ''' -
-
-''' gt103aa ''' -
-
-''' gt103ab ''' -
-
-''' gt103asx ''' -
-
-''' gt5 ''' -
-
-''' gt507uk ''' -
-
-''' quiz ''' -
-
-''' quiz211 ''' -
-
-''' reelfun ''' -
+Sound hardware (DAC) isn't 100% correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/fitfight.c.html fitfight] ==
 Sound hardware isn't correctly hooked up yet.
