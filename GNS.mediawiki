@@ -357,11 +357,7 @@ Missing laserdisc sound.
 ''' reelfun ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/fitfight.c.html fitfight] ==
-''' bbprot ''' -
-
-''' fitfight ''' -
-
-''' histryma ''' -
+Sound hardware isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/flower.c.html flower] ==
 There are some hanging notes.
