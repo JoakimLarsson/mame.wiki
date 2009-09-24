@@ -460,6 +460,7 @@ Missing laserdisc sound.
 == [http://mamedev.org/source/src/mame/drivers/gotya.c.html gotya] ==
 
 == [http://mamedev.org/source/src/mame/drivers/gpworld.c.html gpworld] ==
+Missing laserdisc sound.
 
 == [http://mamedev.org/source/src/mame/drivers/grchamp.c.html grchamp] ==
 Missing engine noise.
