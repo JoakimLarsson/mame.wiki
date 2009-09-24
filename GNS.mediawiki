@@ -474,6 +474,7 @@ Missing laserdisc sound.
 ''' josvolly ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
+Sound hardware isn't 100% correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/gunpey.c.html gunpey] ==
 Skeleton driver. Sound hardware isn't hooked up yet.
