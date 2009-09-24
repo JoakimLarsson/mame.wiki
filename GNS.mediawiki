@@ -528,6 +528,7 @@ Missing laserdisc sound.
 == [http://mamedev.org/source/src/mame/drivers/jalmah.c.html jalmah] ==
 
 == [http://mamedev.org/source/src/mame/drivers/jokrwild.c.html jokrwild] ==
+Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/kickgoal.c.html kickgoal] ==
 Missing PIC dumps. The kickgoal sound rom is also bad.
