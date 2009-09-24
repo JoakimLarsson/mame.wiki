@@ -492,6 +492,7 @@ Missing laserdisc sound.
 == [http://mamedev.org/source/src/mame/drivers/hitpoker.c.html hitpoker] ==
 
 == [http://mamedev.org/source/src/mame/drivers/hng64.c.html hng64] ==
+Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/homedata.c.html homedata] ==
 ''' mjikaga ''' - Sound sfxs don't work. CPU communication issue?
