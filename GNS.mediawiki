@@ -517,6 +517,9 @@ Missing laserdisc sound.
 == [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
 
 == [http://mamedev.org/source/src/mame/drivers/ilpag.c.html ilpag] ==
+''' ilpag ''' - Sound is composed by a DAC (MP7524 is an 8-bit DAC), but the MCU seems to control the sound writes.
+
+''' steaser ''' - Sound is composed by an OkiM6295, controlled by the sub MCU.
 
 == [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
 Sound hardware isn't hooked up yet.
