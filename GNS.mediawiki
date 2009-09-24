@@ -535,6 +535,7 @@ Missing laserdisc sound.
 ''' kickgoal ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/kingdrby.c.html kingdrby] ==
+Possibly missing discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/kingpin.c.html kingpin] ==
 Sound chip (AY-3-8912) isn't hooked up yet.
