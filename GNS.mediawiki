@@ -728,6 +728,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' minferno ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
+''' puzzlet ''' - The game does not write to the OKI sound chip (probably the timers don't work properly).
 
 == [http://mamedev.org/source/src/mame/drivers/mgolf.c.html mgolf] ==
 Needs discrete sound hardware emulation.
