@@ -705,6 +705,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' ssoldier ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/macs.c.html macs] ==
+''' cultname, kisakaeh, kisakaen ''' - ST016 hook up / emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/magicard.c.html magicard] ==
 The sound chip is unknown (it's an ADPCM with eight channels).
