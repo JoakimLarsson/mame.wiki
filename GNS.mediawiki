@@ -692,7 +692,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' yanchamr ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/m79amb.c.html m79amb] ==
-''' m79amb ''' -
+Boom, Thud, Shot discrete sounds need more accurate emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/m90.c.html m90] ==
 ''' bbmanw, bbmanwj, bomblord, newapunk ''' - Samples are not played.
