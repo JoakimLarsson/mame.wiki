@@ -709,6 +709,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/magicard.c.html magicard] ==
 
 == [http://mamedev.org/source/src/mame/drivers/magictg.c.html magictg] ==
+Skeleton driver. Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/malzak.c.html malzak] ==
 Sound isn't correctly hooked up yet (2x SN76477).
