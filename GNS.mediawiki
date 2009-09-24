@@ -380,7 +380,7 @@ Missing laserdisc sound.
 ''' victnine ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/flyball.c.html flyball] ==
-''' flyball ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
 ''' magicrd2 ''' - Sound hook up isn't 100% correct yet.
