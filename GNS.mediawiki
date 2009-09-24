@@ -496,9 +496,7 @@ Missing laserdisc sound.
 == [http://mamedev.org/source/src/mame/drivers/homedata.c.html homedata] ==
 
 == [http://mamedev.org/source/src/mame/drivers/homerun.c.html homerun] ==
-''' dynashot ''' -
-
-''' homerun ''' -
+Voice emulation is missing (unemulated D7756C with internal rom).
 
 == [http://mamedev.org/source/src/mame/drivers/hornet.c.html hornet] ==
 Sound hardware isn't 100% correctly hooked up yet.
