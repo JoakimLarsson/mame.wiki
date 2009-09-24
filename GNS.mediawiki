@@ -562,71 +562,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' ksayakyu ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
-''' bassangl ''' -
-
-''' cr589fw ''' -
-
-''' cr589fwa ''' -
-
-''' darkhleg ''' -
-
-''' ddr2m ''' -
-
-''' ddr2mc ''' -
-
-''' ddr2mc2 ''' -
-
-''' ddr2ml ''' -
-
-''' ddra ''' -
-
-''' ddrbocd ''' -
-
-''' ddrj ''' -
-
-''' ddru ''' -
-
-''' dsfdcta ''' -
-
-''' dsftkd ''' -
-
-''' dstage ''' -
-
-''' fbait2bc ''' -
-
-''' fbaitbc ''' -
-
-''' fbaitmc ''' -
-
-''' fbaitmca ''' -
-
-''' fbaitmcj ''' -
-
-''' fbaitmcu ''' -
-
-''' gtrfrk2m ''' -
-
-''' gtrfrks ''' -
-
-''' gtrfrksa ''' -
-
-''' gtrfrksj ''' -
-
-''' gtrfrksu ''' -
-
-''' konam80a ''' -
-
-''' konam80j ''' -
-
-''' konam80k ''' -
-
-''' konam80s ''' -
-
-''' konam80u ''' -
-
-''' pbballex ''' -
-
-''' salarymc ''' -
+PSX SPU emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/laserbas.c.html laserbas] ==
 Sound hardware isn't hooked up yet.
