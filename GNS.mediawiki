@@ -677,6 +677,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/m14.c.html m14] ==
 
 == [http://mamedev.org/source/src/mame/drivers/m52.c.html m52] ==
+''' alpha1v ''' - Sound isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/m62.c.html m62] ==
 ''' kidniki and clones, horizon, spelunk2 ''' - Missing analog drums emulation.
