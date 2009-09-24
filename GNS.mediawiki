@@ -673,6 +673,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' firebarr ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/m10.c.html m10] ==
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/m14.c.html m14] ==
 Needs discrete sound hardware emulation.
