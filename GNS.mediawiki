@@ -521,6 +521,7 @@ Missing laserdisc sound.
 == [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
 
 == [http://mamedev.org/source/src/mame/drivers/istellar.c.html istellar] ==
+Missing laserdisc sound.
 
 == [http://mamedev.org/source/src/mame/drivers/jack.c.html jack] ==
 ''' striv ''' - Sound hook up isn't 100% correct yet.
