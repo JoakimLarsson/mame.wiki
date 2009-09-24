@@ -700,9 +700,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' newapunk ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/m92.c.html m92] ==
-''' psoldier ''' -
-
-''' ssoldier ''' -
+''' psoldier, ssoldier ''' - Shortly into the fight, the sound CPU enters a tight loop, continuously writing to the status port and with interrupts disabled.
 
 == [http://mamedev.org/source/src/mame/drivers/macs.c.html macs] ==
 ''' cultname, kisakaeh, kisakaen ''' - ST016 hook up / emulation isn't perfect yet.
