@@ -836,7 +836,7 @@ Discrete motor/skid sounds are not 100% correct.
 SNES sound emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
-Soun emulation is hooked up but driver is still preliminary.
+Sound emulation is hooked up but driver is still preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/nycaptor.c.html nycaptor] ==
 Needs better sound emulation (mixing ?).
