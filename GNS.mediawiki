@@ -695,9 +695,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' m79amb ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/m90.c.html m90] ==
-''' bbmanw ''' -
-
-''' newapunk ''' -
+''' bbmanw, bbmanwj, bomblord, newapunk ''' - Samples are not played.
 
 == [http://mamedev.org/source/src/mame/drivers/m92.c.html m92] ==
 ''' psoldier, ssoldier ''' - Shortly into the fight, the sound CPU enters a tight loop, continuously writing to the status port and with interrupts disabled.
