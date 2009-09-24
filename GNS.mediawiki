@@ -540,6 +540,7 @@ Missing laserdisc sound.
 Should be extremely easy to hook this sound hardware up for someone who knows what they're doing.  I don't, so I didn't.  (Andrew)
 
 == [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
+Sound hardware isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
 PSX SPU emulation isn't perfect yet.
