@@ -542,17 +542,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 == [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
 
 == [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
-''' hyperath ''' -
-
-''' nagano98 ''' -
-
-''' pbball96 ''' -
-
-''' simpbowl ''' -
-
-''' susume ''' -
-
-''' weddingr ''' -
+PSX SPU emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/konamim2.c.html konamim2] ==
 Sound hardware isn't hooked up yet.
