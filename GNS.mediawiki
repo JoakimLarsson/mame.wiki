@@ -471,7 +471,7 @@ Missing laserdisc sound.
 ''' gstream ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
-''' josvolly ''' -
+''' josvolly ''' - DAC sound needs to be implemented.
 
 == [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
 Sound hardware isn't 100% correctly hooked up yet.
