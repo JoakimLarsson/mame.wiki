@@ -659,6 +659,7 @@ Should be extremely easy to hook this sound hardware up for someone who knows wh
 ''' spotty ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/littlerb.c.html littlerb] ==
+Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/looping.c.html looping] ==
 DAC emulation can be improved by adding the missing signals for decay etc. (see schematics).
