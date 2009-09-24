@@ -448,6 +448,7 @@ Missing laserdisc sound.
 ''' sextriv2 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/ghosteo.c.html ghosteo] ==
+Needs QDSP QS1000 sound chip emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/goal92.c.html goal92] ==
 Sound hardware isn't 100% correctly hooked up yet.
