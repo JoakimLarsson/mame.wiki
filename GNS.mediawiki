@@ -537,7 +537,7 @@ Missing laserdisc sound.
 == [http://mamedev.org/source/src/mame/drivers/kingdrby.c.html kingdrby] ==
 
 == [http://mamedev.org/source/src/mame/drivers/kingpin.c.html kingpin] ==
-Should be extremely easy to hook this sound hardware up for someone who knows what they're doing.  I don't, so I didn't.  (Andrew)
+Sound chip (AY-3-8912) isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
 Sound hardware isn't correctly hooked up yet.
