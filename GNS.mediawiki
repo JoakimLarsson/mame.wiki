@@ -490,6 +490,7 @@ Missing laserdisc sound.
 ''' brickyrd ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/hitpoker.c.html hitpoker] ==
+Sound isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/hng64.c.html hng64] ==
 Sound hardware isn't hooked up yet.
