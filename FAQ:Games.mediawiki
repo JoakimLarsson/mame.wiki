@@ -606,6 +606,9 @@ Running the first time, you need to init the EEPROM.  You can do this by hitting
  Hold Cancel '''Z''' for 5 seconds while counter counts down.
  When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
+==Target Panic==
+The game works, you just need to wait out the initialization process which takes in the neighborhood of 7 minutes!  Use '''INSERT''' to fast-forward the emulation for a while, if you get impatient.
+
 ==Ten Balls==
 To initialize NVRAM, Hold ESTATISTICA '''9''' and MANAGEMENT '''0''' then press RESET '''F3'''.  When you see "RAM-INIZIALIZZATA!", release all keys.
 
