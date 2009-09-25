@@ -59,6 +59,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' bldwolfj ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/bbusters.c.html bbusters] ==
+''' bbusters, bbustersu ''' - Sound hardware isn't 100% correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/beaminv.c.html beaminv] ==
 Needs discrete sound hardware emulation.
