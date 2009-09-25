@@ -144,9 +144,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' saiyugb1 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/chqflag.c.html chqflag] ==
-''' chqflag ''' -
-
-''' chqflagj ''' -
+007232 volume & panning control is almost certainly wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/chsuper.c.html chsuper] ==
 Sound hardware isn't correctly hooked up yet.
