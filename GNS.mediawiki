@@ -890,6 +890,9 @@ Needs discrete sound hardware emulation instead of samples.
 == [http://mamedev.org/source/src/mame/drivers/spaceg.c.html spaceg] ==
 Needs hook up of the SN76477s.
 
+== [http://mamedev.org/source/src/mame/drivers/spiders.c.html spiders] ==
+Missing filters emulation.
+
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
 ''' funystrp, puckpepl, rebus, roldfrog, roldfroga ''' - Sound isn't hookep up yet.
 
