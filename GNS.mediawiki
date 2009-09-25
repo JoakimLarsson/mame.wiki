@@ -40,7 +40,11 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/astinvad.c.html astinvad] ==
 
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
-''' demndrgn ''' -
+''' demndrgn ''' - Audio board isn't emulated yet.
+
+''' gorf, gorfpgm1, wow ''' - Need Votrax SC-01 speech synthesizer emulation.
+
+''' seawolf2 ''' - Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/astrof.c.html astrof] ==
 Needs discrete sound hardware emulation.
