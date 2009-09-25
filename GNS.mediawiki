@@ -160,7 +160,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' draco ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/cinemat.c.html cinemat] ==
-''' speedfrk ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/circus.c.html circus] ==
 Discrete sound hardware is only partially emulated. Needs full emulation instead of samples.
