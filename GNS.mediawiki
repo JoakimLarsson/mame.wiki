@@ -102,7 +102,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' weststry ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/bmcbowl.c.html bmcbowl] ==
-''' bmcbowl ''' -
+Background music is missing.
 
 == [http://mamedev.org/source/src/mame/drivers/bnstars.c.html bnstars] ==
 Sound hardware isn't correctly hooked up yet.
