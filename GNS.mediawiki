@@ -108,7 +108,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' bnstars1 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/boxer.c.html boxer] ==
-''' boxer ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/buggychl.c.html buggychl] ==
 Support for the 7630's controlling the sound chip outputs (bass/treble, volume) is completely missing. The sound Z80 seems to write answers for the main Z80, but the latter doesn't seem to read them.
