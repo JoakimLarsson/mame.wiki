@@ -118,7 +118,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/buster.c.html buster] ==
 
 == [http://mamedev.org/source/src/mame/drivers/cabal.c.html cabal] ==
-''' cabalbl ''' -
+''' cabalbl ''' - Bootleg with different sound hardware, which isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/calchase.c.html calchase] ==
 PC hardware. Sound hardware isn't hooked up yet.
