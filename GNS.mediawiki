@@ -151,13 +151,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/chsuper.c.html chsuper] ==
 
 == [http://mamedev.org/source/src/mame/drivers/cidelsa.c.html cidelsa] ==
-''' altair ''' -
-
-''' destryea ''' -
-
-''' destryer ''' -
-
-''' draco ''' -
+''' altair, destryer, destryea ''' - Missing white noise.
 
 == [http://mamedev.org/source/src/mame/drivers/cinemat.c.html cinemat] ==
 Needs discrete sound hardware emulation.
