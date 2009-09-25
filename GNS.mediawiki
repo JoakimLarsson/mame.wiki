@@ -111,9 +111,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' boxer ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/buggychl.c.html buggychl] ==
-''' buggychl ''' -
-
-''' buggycht ''' -
+Support for the 7630's controlling the sound chip outputs (bass/treble, volume) is completely missing. The sound Z80 seems to write answers for the main Z80, but the latter doesn't seem to read them.
 
 == [http://mamedev.org/source/src/mame/drivers/buster.c.html buster] ==
 Sound hardware isn't hooked up yet (AY8910).
