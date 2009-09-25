@@ -38,6 +38,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/aristmk5.c.html aristmk5] ==
 
 == [http://mamedev.org/source/src/mame/drivers/astinvad.c.html astinvad] ==
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
 ''' demndrgn ''' - Audio board isn't emulated yet.
