@@ -238,7 +238,7 @@ Sound board most probably has discrete circuits. The 393Hz tone used for shots (
 ''' animaljr ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/deniam.c.html deniam] ==
-''' logicpr2 ''' -
+''' logicpr2 ''' - OKIM6295 ROM has four banks, but the game seems to only use 0 and 1.
 
 == [http://mamedev.org/source/src/mame/drivers/deshoros.c.html deshoros] ==
 Driver doesn't work. Sound hook up can't be verified.
