@@ -52,11 +52,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' tomahawk ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/battlera.c.html battlera] ==
-''' battlera ''' -
-
-''' bldwolf ''' -
-
-''' bldwolfj ''' -
+There seems to be a bug with a stuck note from the YM2203 FM channel at the start of scene 3 and near the ending when your characters are flying over a forest in a helicopter.
 
 == [http://mamedev.org/source/src/mame/drivers/bbusters.c.html bbusters] ==
 ''' bbusters, bbustersu ''' - Sound hardware isn't 100% correctly hooked up yet.
