@@ -181,9 +181,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/comebaby.c.html comebaby] ==
 
 == [http://mamedev.org/source/src/mame/drivers/coolpool.c.html coolpool] ==
-''' amerdar2 ''' -
-
-''' amerdart ''' -
+''' amerdart, amerdart2 ''' - Missing TMS32015 internal ROM dump.
 
 == [http://mamedev.org/source/src/mame/drivers/coolridr.c.html coolridr] ==
 Skeleton driver. Sound hardware isn't hooked up yet.
