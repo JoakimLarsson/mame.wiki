@@ -310,7 +310,7 @@ Sound board most probably has discrete circuits. The 393Hz tone used for shots (
 == [http://mamedev.org/source/src/mame/drivers/equites.c.html equites] ==
 
 == [http://mamedev.org/source/src/mame/drivers/ertictac.c.html ertictac] ==
-''' ertictac ''' -
+Sound hardware isn't hookep up yet. Guesses are provided on top of driver.
 
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
 Missing laserdisc sound.
