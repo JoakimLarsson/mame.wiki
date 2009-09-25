@@ -133,7 +133,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/cb2001.c.html cb2001] ==
 
 == [http://mamedev.org/source/src/mame/drivers/cball.c.html cball] ==
-''' cball ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/cheekyms.c.html cheekyms] ==
 Sound hardware emulation is incomplete.
