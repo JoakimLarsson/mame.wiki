@@ -35,6 +35,7 @@ Laserdisc games. They all work in theory, but are waiting for a good quality las
 ''' goldmedb ''' - It uses a 68705 in place of the Alpha controller.
 
 == [http://mamedev.org/source/src/mame/drivers/amaticmg.c.html amaticmg] ==
+Porgram ROMs need to be decrypted and CPU is custom / unidentified.
 
 == [http://mamedev.org/source/src/mame/drivers/arcadia.c.html arcadia] ==
 ''' ar_dart2 ''' - Bad dump.
