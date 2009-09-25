@@ -141,7 +141,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/chihiro.c.html chihiro] ==
 
 == [http://mamedev.org/source/src/mame/drivers/chinagat.c.html chinagat] ==
-''' saiyugb1 ''' -
+''' saiyugb1 ''' - There are sync problems between the i8049 and the m5205 which need further looking at.
 
 == [http://mamedev.org/source/src/mame/drivers/chqflag.c.html chqflag] ==
 007232 volume & panning control is almost certainly wrong.
