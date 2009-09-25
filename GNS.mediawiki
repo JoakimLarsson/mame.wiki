@@ -84,6 +84,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' bishjan ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/blackt96.c.html blackt96] ==
+Sound chips are driven by an undumped PIC.
 
 == [http://mamedev.org/source/src/mame/drivers/blockade.c.html blockade] ==
 Needs noise generator emulation, along with proper mixing and volume control.
