@@ -71,9 +71,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' beezer1 ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc2.c.html bfm_sc2] ==
-''' quintono ''' - Sound ROM needs redumping, the one currently used is suspiciously similar to qos
-
-''' quintoon ''' - As above
+''' quintond, quintono, quintoon ''' - Sound ROM needs redumping, the one currently used is suspiciously similar to qos.
 
 == [http://mamedev.org/source/src/mame/drivers/bigstrkb.c.html bigstrkb] ==
 Sound hardware isn't correctly hooked up yet.
