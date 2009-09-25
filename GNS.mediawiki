@@ -188,6 +188,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/coolridr.c.html coolridr] ==
 
 == [http://mamedev.org/source/src/mame/drivers/cop01.c.html cop01] ==
+Missing emulation of the 1412M2 protection chip, used by the sound CPU.
 
 == [http://mamedev.org/source/src/mame/drivers/copsnrob.c.html copsnrob] ==
 Needs discrete sound hardware emulation.
