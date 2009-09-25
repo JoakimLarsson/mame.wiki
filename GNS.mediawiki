@@ -286,7 +286,7 @@ Sound board most probably has discrete circuits. The 393Hz tone used for shots (
 ''' driblino ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/embargo.c.html embargo] ==
-''' embargo ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/eolith.c.html eolith] ==
 Needs QDSP QS1000 sound chip emulation.
