@@ -126,9 +126,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' carpolo ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/cave.c.html cave] ==
-''' gaia ''' -
-
-''' theroes ''' -
+''' gaia, theroes ''' - Sound cuts out occasionally.
 
 == [http://mamedev.org/source/src/mame/drivers/cb2001.c.html cb2001] ==
 Sound hardware isn't hooked up yet.
