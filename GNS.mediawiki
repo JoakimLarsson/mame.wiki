@@ -136,7 +136,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' cball ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/cheekyms.c.html cheekyms] ==
-''' cheekyms ''' -
+Sound hardware emulation is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/chihiro.c.html chihiro] ==
 X-BOX sound hardware isn't emulated yet.
