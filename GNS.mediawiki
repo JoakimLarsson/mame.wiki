@@ -289,23 +289,7 @@ Sound board most probably has discrete circuits. The 393Hz tone used for shots (
 ''' embargo ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/eolith.c.html eolith] ==
-''' fort2b ''' -
-
-''' fort2ba ''' -
-
-''' hidctch2 ''' -
-
-''' hidnctch ''' -
-
-''' landbrk ''' -
-
-''' landbrka ''' -
-
-''' nhidctch ''' -
-
-''' puzzlekg ''' -
-
-''' raccoon ''' -
+Needs QDSP QS1000 sound chip emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/equites.c.html equites] ==
 Analog drums/cymbals are missing. The bassline is imperfect. This is just the square wave output of the 5232 at the moment. It should go through analog stages. Needs proper emulation of the 8155 on the sound board. Missing implementation of the low-pass filters on the DAC output. The purpose of the sound PROM is unclear. From the schematics, it seems it should influence the MSM5232 clock. However, even removing it from the board doesn't seem to affect the sound.
