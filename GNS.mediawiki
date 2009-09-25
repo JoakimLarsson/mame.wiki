@@ -212,9 +212,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
 
 == [http://mamedev.org/source/src/mame/drivers/crbaloon.c.html crbaloon] ==
-''' crbalon2 ''' -
-
-''' crbaloon ''' -
+Discrete sound hardware emulation isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
 Sound hardware isn't hooked up yet (YM2151 and ym3931 seibu custom cpu).
