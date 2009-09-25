@@ -105,7 +105,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' bmcbowl ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/bnstars.c.html bnstars] ==
-''' bnstars1 ''' -
+Sound hardware isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/boxer.c.html boxer] ==
 Needs discrete sound hardware emulation.
