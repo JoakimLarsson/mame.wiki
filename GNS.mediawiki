@@ -219,6 +219,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
 
 == [http://mamedev.org/source/src/mame/drivers/cubocd32.c.html cubocd32] ==
+Cubo CD32 sound hardware isn't 100% correctly emulated / hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cvs.c.html cvs] ==
 Sound board most probably has discrete circuits. The 393Hz tone used for shots (superbike) and collisions (8ball) is just a guess. Some sounds seem to be missing.
