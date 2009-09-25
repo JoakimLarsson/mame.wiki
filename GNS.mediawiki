@@ -1110,7 +1110,7 @@ Sound emulation isn't fully accurate.
 Missing discrete sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/zaccaria.c.html zaccaria] ==
-The TMS5200 is kludged to work (see zaccaria_ca2_r). There seems to be a strange kind of DAC connected to 8910 #0 port A, but it sounds horrible. Lacks analog circuitry emulation (see driver notes).
+Lacks analog circuitry emulation (see driver notes). Needs implementation of discrete filters for analog signals 1 to 5 and attenuation control for signal 5 (74LS156).
 
 == [http://mamedev.org/source/src/mame/drivers/zaxxon.c.html zaxxon] ==
 Missing discrete sound emulation.
