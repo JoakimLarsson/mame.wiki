@@ -36,6 +36,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/aristmk4.c.html aristmk4] ==
 
 == [http://mamedev.org/source/src/mame/drivers/aristmk5.c.html aristmk5] ==
+Skeleton driver. Sound hardware hook up can't be verified.
 
 == [http://mamedev.org/source/src/mame/drivers/astinvad.c.html astinvad] ==
 Needs discrete sound hardware emulation.
