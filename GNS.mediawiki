@@ -149,6 +149,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' chqflagj ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/chsuper.c.html chsuper] ==
+Sound hardware isn't correctly hookep up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cidelsa.c.html cidelsa] ==
 ''' altair, destryer, destryea ''' - Missing white noise.
