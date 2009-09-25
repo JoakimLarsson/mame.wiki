@@ -170,7 +170,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' robotbwl ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/clayshoo.c.html clayshoo] ==
-''' clayshoo ''' -
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/cmmb.c.html cmmb] ==
 Sound hardware isn't hooked up yet.
