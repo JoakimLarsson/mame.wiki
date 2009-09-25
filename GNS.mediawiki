@@ -313,6 +313,7 @@ Sound board most probably has discrete circuits. The 393Hz tone used for shots (
 ''' ertictac ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
+Missing laserdisc sound.
 
 == [http://mamedev.org/source/src/mame/drivers/exidy.c.html exidy] ==
 ''' phantoma, rallys, sidetrac, spectar, spectar1, targ, targc ''' - Need proper sound hardware emulation instead of samples.
