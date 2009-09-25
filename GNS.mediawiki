@@ -210,6 +210,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' nomnlndg ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
+''' sf2mdt ''' - Runs on heavily modified (sound) hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/crbaloon.c.html crbaloon] ==
 Discrete sound hardware emulation isn't 100% correct yet.
