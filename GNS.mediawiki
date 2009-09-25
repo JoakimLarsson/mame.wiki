@@ -173,6 +173,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' clayshoo ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/cmmb.c.html cmmb] ==
+Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cntsteer.c.html cntsteer] ==
 According to a side-by-side test, sound should be "darker" by some octaves. It's likely that a sound filter is needed.
