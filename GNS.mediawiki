@@ -76,7 +76,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' quintoon ''' - As above
 
 == [http://mamedev.org/source/src/mame/drivers/bigstrkb.c.html bigstrkb] ==
-''' bigstrkb ''' -
+Sound hardware isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/bingor.c.html bingor] ==
 Driver is preliminary, sound hook up can't be verified.
