@@ -99,7 +99,7 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 ''' mineswpr ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/bloodbro.c.html bloodbro] ==
-''' weststry ''' -
+''' weststry ''' - Bootleg with different sound hardware, which needs correct hook up.
 
 == [http://mamedev.org/source/src/mame/drivers/bmcbowl.c.html bmcbowl] ==
 Background music is missing.
