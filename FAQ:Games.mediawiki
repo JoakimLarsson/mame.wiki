@@ -31,6 +31,9 @@ To initialize NVRAM, Hold ESTATISTICA '''9''' and MANAGEMENT '''0''' then press 
 ==Arm Champs II==
 After the 'MEMORY TEST', when the 'MOTOR TEST' message comes on the screen, you must move the joystick '''Left''' then '''Right''' for a second or two in each direction.  The Title should soon appear.
 
+==Avengers in Galactic Storm==
+Press '''F2''' to enter Test Mode.  Hit '''Up-ARROW''' once which will bring you to the "Game Mode" selection then press '''Left CTRL''' (Button 1) to return to Game.
+
 ==Beast Busters==
 For the game to work properly, you need to calibrate ALL 3 guns!  If you try to do only one, as the manual states, the eprom has invalid gun data and the screen go black after rebooting.
 Fire at indicated spots with P1, P2 and P3 controls. Only then will a proper eprom be made.
