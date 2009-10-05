@@ -810,9 +810,6 @@ All SPI games suffer from incomplete Yamaha YMF271-F sound chip emulation.
 == [http://mamedev.org/source/src/mame/drivers/skimaxx.c.html skimaxx] ==
 Preliminary driver. Sound isn't hooked up yet. However, Luca Elia posted about progress being made on his website.
 
-== [http://mamedev.org/source/src/mame/drivers/skyraid.c.html skyraid] ==
-Discrete sound hardware is only partially emulated.
-
 == [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
 SNES sound emulation isn't perfect yet.
 
