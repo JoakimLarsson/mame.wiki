@@ -654,6 +654,9 @@ Main -> sound cpu communication is completely wrong, commands don't play the int
 == [http://mamedev.org/source/src/mame/drivers/opwolf.c.html opwolf] ==
 There are a few unmapped writes for the sound Z80 and unknown writes to the MSM5205 control addresses.
 
+== [http://mamedev.org/source/src/mame/drivers/othello.c.html othello] ==
+Needs hook up of the upd7751c sample player (it works correctly but there's main cpu side write(latch/command) missing).
+
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
 ''' eggor ''' - Sound hook up isn't 100% correct.
 
