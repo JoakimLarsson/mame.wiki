@@ -1,0 +1,156 @@
+== Release Date ==
+MAME 0.134u2 was released on 3 October 2009.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andrew Conroy]]
+* [[Andrew Gardner]]
+* [[Andy Welburn]]
+* [[Atari Ace]]
+* [[Choi Sung Ho]]
+* [[Christophe Jaillet]]
+* [[couriersud]]
+* [[D. Beneke]]
+* [[Darran]]
+* [[David Haywood]]
+* [[Derrick Renaud]]
+* [[f205v]]
+* [[Guru]]
+* [[Harmony]]
+* [[Irongiant]]
+* [[Mamesick]]
+* [[MetalliC]]
+* [[Phil Bennett]]
+* [[R. Belmont]]
+* [[Sandro Ronco]]
+* [[Smitdogg]]
+* [[Stefan Lindberg]]
+* [[Team Europe]]
+* [[Team Japump!!!]]
+* [[The Dumping Union]]
+* [[Tomasz Slanina]]
+* [[Volker Hann]]
+
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Team Japump!!!]] added genuine sets of Rally-X and New Rally-X.
+
+* [[couriersud]] modified discrete_sound_r to let it inquiry any node:
+** The return type is UINT8, consequently the designer needs to ensure that the node delivers adequately scaled data.
+** Input nodes allow the input data to be scaled. The return value is the node value *after* scaling.
+
+* [[Derrick Renaud]] optimized DISCRETE_74LS624 for some more speed.
+
+* [[Derrick Renaud]] started making a more accurate simulation of DISCRETE_566 based on testing of a real IC. This made the rest of Sky Raider sounds work.
+
+* [[Guru]] completed the dump of the Gun Survivor 2 cart.
+
+* [[Andrew Gardner]] hacked in the dsp56156's "Long Interrupts." Added SUB opcode. Polygonet Commanders now goes in-game!
+
+* [[R. Belmont]] and [[David Haywood]] hooked up 53936 roz layer in plygonet.c.
+
+* [[Harmony]] fleshed out the SCC68070 definition in m68k core, for CD-i use in MESS.
+
+* [[R. Belmont]] added the PMOVE instruction (move to/from PMMU) to the m68k disassembler.
+
+* [[couriersud]] optimized the discrete sound system:
+** More LS624 optimization, replace pow(10, x) by pow10(x).
+** Mixer loop optimizations.
+
+* [[couriersud]] improved discrete performance for mario:
+** pow to exp : 5%
+** parallel tasks : 45%
+** minor tweaks
+
+* [[R. Belmont]] updated the M680x0 core.
+** Added CPU types 68EC030, 68030, and 68EC040.
+** Started 030/040 PMMU, including stubbed PMOVE.
+
+* [[Aaron Giles]] Fixed up RAM bank names to prevent crashes with memdump. Extended explicit banks to 96.
+
+* [[MetalliC]] fixed and improved the multfish.c driver:
+** Hooked up inputs for Roll Fruit.
+** Added hopper emulation, payout now works.
+** Added information on how to initialize Roll Fruit.
+** Added in missing rom to a few MultiFish sets.
+
+* [[Derrick Renaud]] optimized speed and added new operating modes to DISCRETE_555_MSTABLE. 
+
+* [[Team Japump!!!]] fixed ROM name of warpwarp. Also removed 4th program ROM which is not present on real board.
+
+* [[Aaron Giles]] allowed memory references to explicitly specify logical or physical access by prepending with an 'l' or 'p'. Logical remains the default. Example: ppb@1000 = physical program space byte at address $1000. ldw@2000 = logical data space word at address $2000. Changed cheat finder to explicitly reference physical memory when writing out new cheats.
+
+* [[Stefano Ronco]] added simple system for auto-detecting cheat-worthy RAM areas.
+
+* [[David Haywood]] added a NULL check to prevent MAME from crashing if a new input device as connected at runtime.
+
+* [[Christophe Jaillet]] expanded PROFILER_USERx to support up to 8 custom profiler areas.
+
+* [[Atari Ace]] added more _NAME macros to be consistent with the standard naming conventions.
+
+* [[David Haywood]] removed old master system code from megaplay.c, megatech.c, segae.c and updated the drivers to use more recent implementation (from HazeMD).
+
+* [[Derrick Renaud]] sped up mario_custom_run() discrete sound.
+
+* [[Derrick Renaud]] added discrete sound to Sprint 8.
+
+* [[couriersud]] removed capacitor aging code and assumed range input is gnd for all 74LS629.
+
+* [[couriersud]] implemented m:n logic for buffered task nodes in discrete sound.
+** Preparation work so that a task node output buffer may be read by more than one following task.
+** target: implementation of task groups: tasks in a task group run parallel, task groups serial. The current main task may than just be task (in the last task group).
+
+* [[Derrick Renaud]] started discrete sounds for Space Walk.
+
+* [[Atari Ace]] added static qualifiers where possible throughout the code.
+
+* [[couriersud]] implemented discrete task groups:
+** DISCRETE_TASK_START now requires a parameter TASK_GROUP (>=0, <=9).
+** Tasks are scheduled in the order of their task group.
+** Nodes are automatically buffered between task groups.
+** Discrete core determines nodes which need buffering to minimize overhead (information in DISCRETE_LOG).
+** A discrete block list now must put each stepped node into a task if it uses tasks.
+** Drivers not using tasks will get one task allocated automatically.
+** Updated drivers accordingly.
+** Some more constification.
+
+* [[Atari Ace]] optimized tab removal in srcclean.
+
+* [[Mamesick]] centralized color definitions and made some colors more specific.
+
+* [[Andrew Gardner]] hooked up Polynet Warriors joystick properly. 
+
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/othello Othello (version 3.0)]
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/totlvice Total Vice (ver UAC)]
+* [http://maws.mameworld.info/maws/romset/sf2qp1 Street Fighter II - The World Warrior (Quicken Pt-I, bootleg)]
+* [http://maws.mameworld.info/maws/romset/sf2acc Street Fighter II' - Champion Edition (Accelerator!, bootleg)]
+* [http://maws.mameworld.info/maws/romset/offrdtp2 Ironman Ivan Stewart's Super Off-Road Track-Pak (2 Players)]
+* [http://maws.mameworld.info/maws/romset/galpani4k Gals Panic 4 (Korea)]
+* [http://maws.mameworld.info/maws/romset/mk2r31e Mortal Kombat II (rev L3.1 (European))]
+* [http://maws.mameworld.info/maws/romset/cadashg Cadash (Germany)]
+* [http://maws.mameworld.info/maws/romset/spacempr Space Empire (bootleg)]
+* [http://maws.mameworld.info/maws/romset/targetha Target Hits (ver 1.0)]
+* [http://maws.mameworld.info/maws/romset/vulcana Vulcan Venture (Older)]
+* [http://maws.mameworld.info/maws/romset/astrode Astro Blaster (German)]
+* [http://maws.mameworld.info/maws/romset/pacmanbla Pac-Man (Galaxian hardware, set 2)]
+* [http://maws.mameworld.info/maws/romset/zaxxonj Zaxxon (Japan)]
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://maws.mameworld.info/maws/romset/vf4evoct Virtua Fighter 4 Evolution (Cartridge)]
+* [http://maws.mameworld.info/maws/romset/48in1 48-in-1 MAME bootleg (ver 3.09)]
+* [http://maws.mameworld.info/maws/romset/48in1a 48 in 1 MAME bootleg (ver 3.02)]
+* [http://maws.mameworld.info/maws/romset/setaroul Seta Roulette?]
+
+[[Category:Releases 2009]]
