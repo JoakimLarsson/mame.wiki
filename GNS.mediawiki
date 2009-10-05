@@ -2,7 +2,7 @@ __NOTOC__
 This page is designed to allow for a quick look over all the drivers with a GAME_NO_SOUND or GAME_IMPERFECT_SOUND flag by giving, as much as possible, an idea on the amount of effort needed to fix them.
 
 == [http://mamedev.org/source/src/mame/drivers/39in1.c.html 39in1] ==
-''' 39in1 ''' - Preliminary sound support only.
+Preliminary sound support only.
 
 == [http://mamedev.org/source/src/mame/drivers/3super8.c.html 3super8] ==
 Sound rom is bad.
