@@ -728,7 +728,7 @@ The main sets should use a variant of the Seibu Sound System, with an extra OKI6
 == [http://mamedev.org/source/src/mame/drivers/rallyx.c.html rallyx] ==
 ''' commsega ''' - The first time you kill a soldier, the music stops. When you die the music restarts and won't stop a second time.
 
-''' nrallyx, rallyx, rallyxm ''' - Needs emulation of the explosion with discrete sound components. The schematics are available so it should be possible eventually.
+''' nrallyx, nrallyxb, rallyx, rallyxa, rallyxm ''' - Needs emulation of the explosion with discrete sound components. The schematics are available so it should be possible eventually.
 
 == [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
 Skeleton driver (imcomplete dump).
