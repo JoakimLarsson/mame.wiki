@@ -64,15 +64,15 @@ The known contributions for this version are, in the order specified in the what
 ** Mixer loop optimizations.
 
 * [[couriersud]] improved discrete performance for mario:
-** pow to exp : 5%
-** parallel tasks : 45%
-** minor tweaks
+** Pow to exp : 5%
+** Parallel tasks : 45%
+** Minor tweaks.
 
 * [[R. Belmont]] updated the M680x0 core.
 ** Added CPU types 68EC030, 68030, and 68EC040.
 ** Started 030/040 PMMU, including stubbed PMOVE.
 
-* [[Aaron Giles]] Fixed up RAM bank names to prevent crashes with memdump. Extended explicit banks to 96.
+* [[Aaron Giles]] fixed up RAM bank names to prevent crashes with memdump. Extended explicit banks to 96.
 
 * [[MetalliC]] fixed and improved the multfish.c driver:
 ** Hooked up inputs for Roll Fruit.
@@ -104,7 +104,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[couriersud]] implemented m:n logic for buffered task nodes in discrete sound.
 ** Preparation work so that a task node output buffer may be read by more than one following task.
-** target: implementation of task groups: tasks in a task group run parallel, task groups serial. The current main task may than just be task (in the last task group).
+** Target: implementation of task groups: tasks in a task group run parallel, task groups serial. The current main task may than just be task (in the last task group).
 
 * [[Derrick Renaud]] started discrete sounds for Space Walk.
 
@@ -124,9 +124,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Mamesick]] centralized color definitions and made some colors more specific.
 
-* [[Andrew Gardner]] hooked up Polynet Warriors joystick properly. 
-
-
+* [[Andrew Gardner]] hooked up Polynet Warriors joystick properly.
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
