@@ -62,11 +62,11 @@ The known contributions for this version are, in the order specified in the what
 * [[hap]] reverted driftout workaround, see latest comments here for reason: http://www.mametesters.org/view.php?id=3356.
 
 * [[R. Belmont]], [[Guru]] and [[Cah4e3]] committed Naomi / AW updates.
-** Hooked up protection for Power Stone 2 and Toy Fighter
-** Redumped bad rom in Heavy Metal Geomatrix
-** Redumped bad roms in Virtua Fighter 4 (cartridge version)
-** Redumped Club Kart: European Session
-** Updated Atomiswave hardware documentation
+** Hooked up protection for Power Stone 2 and Toy Fighter.
+** Redumped bad rom in Heavy Metal Geomatrix.
+** Redumped bad roms in Virtua Fighter 4 (cartridge version).
+** Redumped Club Kart: European Session.
+** Updated Atomiswave hardware documentation.
 
 * [[Stefan Lindberg]] verified CPU clocks for Atomic Point.
 
@@ -104,25 +104,25 @@ The known contributions for this version are, in the order specified in the what
 * [[Harmony]] ported Capcom CX4 implementation over from bsnes (original code by zsKnight, anomie and Nach). Mega Man X2 and X3 are now playable in MESS, with bugs.
 
 * [[couriersud]] partially implemented TMS5110_CMD_TEST_TALK:
-** according to the documentation, this needs to be issued to read status on CTL1.
-** cvs driver needs this.
+** According to the documentation, this needs to be issued to read status on CTL1.
+** CVS driver needs this.
 
 * [[Fabio Priuli]] fixed a bug in the DSP1 emulation. Super Mario Kart can be played again in MESS.
 
 * [[couriersud]] improved the CVS driver:
-** hook up speech cpu.
-** get rid of "temporary" code which hardwire ctl & pdc writes.
-** use tms rom clock as sense input for the s2650. darkwar now speaks again on startup.
-** only one latch used for sound & speech.
-** hooked up 393Hz signal to "dac3".
-** pcb pictures indicate discrete logic on the sound board. Marked all games as GAME_IMPERFECT_SOUND since we seem to miss some sounds.
+** Hooked up speech cpu.
+** Got rid of "temporary" code which hardwire ctl & pdc writes.
+** Used tms rom clock as sense input for the s2650. darkwar now speaks again on startup.
+** Only one latch used for sound & speech.
+** Hooked up 393Hz signal to "dac3".
+** PCB pictures indicate discrete logic on the sound board. Marked all games as GAME_IMPERFECT_SOUND since we seem to miss some sounds.
 ** 4bit dac remains mysterious.
 
-* [[couriersud]] improvemed the tms5110 sound core: 
-** Implement ctl port input/output for status reads.
+* [[couriersud]] improved the tms5110 sound core: 
+** Implemented ctl port input/output for status reads.
 ** Input/output is switched by clocking pdc after a TALK STATUS command.
-** update drivers to support new tms5110_ctl_r.
-** now exhibits Rom Clock signal.
+** Updated drivers to support new tms5110_ctl_r.
+** Now exhibits Rom Clock signal.
 
 * [[Eke-Eke]] and [[Nemesis]] updated the ym2612/3834 core to track latest knowledge:
 ** Moved LFO vars inside the chip struct.
@@ -154,13 +154,13 @@ The known contributions for this version are, in the order specified in the what
 * [[R. Belmont]] added support for external baud rates in the MC68681 DUART.
 
 * [[couriersud]] implemented a RS and WS line interface for tms5220:
-** this emulates the RS/WS and READY handshaking according to the tms5220 manual. Drivers reading the ready line should most probably use it. 
+** This emulates the RS/WS and READY handshaking according to the tms5220 manual. Drivers reading the ready line should most probably use it. 
 ** Note: For cases where the READY handshake is done by the cpu sufficient cycles have to be burnt to simulate that the cpu waited. This yet has to be implemented.
 
 * [[couriersud]] updated the zaccaria.c driver:
 ** Remove tms5220 kludge.
-** hooked up new RS/WS/READY tms5220 interface.
-** removed dac1 as well. Replaced it by attenuation control for ay2, channel B.
+** Hooked up new RS/WS/READY tms5220 interface.
+** Removed dac1 as well. Replaced it by attenuation control for ay2, channel B.
 
 * [[Rene Single]] made INI file order explicit via priorities.
 
@@ -178,7 +178,7 @@ The known contributions for this version are, in the order specified in the what
 ** Removed some trampoline functions.
 
 * [[Lord Nightmare]] added TMS5220C variant to tms5220.c:
-** implemented reset for TMS5220C if /RS and /WS are pulled down together.
+** Implemented reset for TMS5220C if /RS and /WS are pulled down together.
 ** Inserted LNs email and corrections as comment into source.
 ** Created a TODO section.
 
@@ -193,9 +193,9 @@ The known contributions for this version are, in the order specified in the what
 * [[Angelo Salese]] fixed SNES CG ram reading address.
 
 * [[couriersud]] converted 6532riot to devcb interfaces:
-** updated all drivers.
-** converted drivers to RS/WS tms5220 interface where appropriate.
-** removed quite some trampoline functions.
+** Updated all drivers.
+** Converted drivers to RS/WS tms5220 interface where appropriate.
+** Removed quite some trampoline functions.
 
 * [[ArcadeNUT]] corrected incorrect XTAL value for XTAL_32_768kHz.
 
@@ -226,11 +226,10 @@ The known contributions for this version are, in the order specified in the what
 * [[David Haywood]] added dipswitches for the photon2 coins, you can now select between 1 and 6 minutes per coin. Also added information about the original games that these have been bootlegged from.
 
 * [[Oliver Stoeneberg]] changed listxml:
-** added an "optional" flag for rom/disk entries to -listxml output.
-** removed the obsolete "dispose" flag from the DTD in the -listxml output.
+** Added an "optional" flag for rom/disk entries to -listxml output.
+** Removed the obsolete "dispose" flag from the DTD in the -listxml output.
 
 * [[Christophe Jaillet]] added a minor optimization/cleanup of Neo Geo rendering.
-
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
