@@ -619,7 +619,8 @@ To initialize NVRAM, Hold ESTATISTICA '''9''' and MANAGEMENT '''0''' then press 
 <B>How do I calibrate the guns?  Can I use a real light gun?</B><BR>
 
 The game will automatically ask you to calibrate the guns when you start the game for the first time. Simply put, use your mouse or keyboard to "target" the top left corner when the game asks so. There aren't any visual cues to help this, so you'll have to go by the numerical coordinates that are visible on the screen. The numbers you see are in a simple 8-bit scale going from 0 to 255. To "target" the top left corner, keep moving your mouse until you get P1 X and P1 Y as near to 0 as possible. The middle is located at about 127, 127, and the bottom right corner as close to 255 as possible. Repeat the process for the second player. 
-As for the light gun, the short answer is no. A longer answer is that the game didn't actually have a light gun &mdash; it had analog joysticks mounted as guns, and emulating them with a proper light gun is not viable. Try to use mouse control with this game. 
+
+As for the light gun, the short answer is no. A longer answer is that the game didn't actually have a light gun &mdash; it had analog joysticks mounted as guns, allowing for constant tracking updates and continuous trigger. To do both the tracking and trigger with a proper light gun is not viable for most lightguns. Try to use mouse or trackball control, or analog joystick with this game.
 
 ==The Electric Yo-Yo==
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
