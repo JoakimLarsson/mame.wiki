@@ -682,7 +682,9 @@ Most games show something and some are playable, but emulation is still incomple
 Missing protection simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
-''' gtipoker, norautu, norautv3 ''' -
+''' dphl, dphla, gtipoker, tpoker2 ''' -
+
+''' norautu, norautv3, pma ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/nss.c.html nss] ==
 Menu system difficult to make sense of.
