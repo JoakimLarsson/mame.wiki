@@ -585,9 +585,9 @@ No sound chip has been confirmed to exist on the PCB.
 Sound isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/mw8080bw.c.html mw8080bw] ==
-''' 280zzzap, lagunar, shuffle ''' - Need discrete sound hardware emulation.
+''' 280zzzap, lagunar ''' - Need discrete sound hardware emulation.
 
-''' blueshrk, bowler, clowns, clowns1, desertgu, dogpatch, invad2ct, roadrunm, spacwalk, spcenctr, tornbase ''' - Discrete sound hardware is only partially emulated.
+''' blueshrk, bowler, clowns, clowns1, desertgu, dogpatch, invad2ct, roadrunm, shuffle, spacwalk, spcenctr, tornbase ''' - Discrete sound hardware is only partially emulated.
 
 ''' checkmat ''' - Needs breadboarding to get noise/filter frequencies.
 
