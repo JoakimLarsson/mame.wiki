@@ -327,6 +327,9 @@ Kaneko protection MCU with internal rom, managing CPU comms.  Decap should possi
 == [http://mamedev.org/source/src/mame/drivers/getrivia.c.html getrivia] ==
 ''' jokpokera ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/ggconnie.c.html ggconnie] ==
+Preliminary driver. Hardware is PC-Engine based.
+
 == [http://mamedev.org/source/src/mame/drivers/ghosteo.c.html ghosteo] ==
 Uses a fairly recent ARM based chip.  Almost a skeleton driver.
 
