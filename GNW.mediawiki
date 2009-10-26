@@ -364,6 +364,9 @@ Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc
 == [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
 Driver is still in preliminary status. Most games show something and/or are somewhat playable.
 
+== [http://mamedev.org/source/src/mame/drivers/guab.c.html guab] ==
+''' crisscrs ''' - Missing disk image dump.
+
 == [http://mamedev.org/source/src/mame/drivers/gumbo.c.html gumbo] ==
 ''' mspuzzlen ''' - Bad dump.
 
