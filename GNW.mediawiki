@@ -591,6 +591,9 @@ Lacking Am29000 core. Documentation and a software simulator are available, fort
 == [http://mamedev.org/source/src/mame/drivers/miniboy7.c.html miniboy7] ==
 Bad dumps, pretty much no information available other than the dump, missing color prom.
 
+== [http://mamedev.org/source/src/mame/drivers/mirderby.c.html mirderby] ==
+Preliminary driver. Hardware is similar to homedata.c.
+
 == [http://mamedev.org/source/src/mame/drivers/missile.c.html missile] ==
 ''' mcombat, mcombata ''' - Bootlegs on different hardware.
 
