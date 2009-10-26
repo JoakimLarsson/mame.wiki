@@ -313,6 +313,8 @@ In need of laserdisc dump. Skeleton driver.
 
 ''' scorpiona, skelagon, supergx ''' - Bad dumps.
 
+''' tenspot ''' - Menu isn't working yet.
+
 == [http://mamedev.org/source/src/mame/drivers/galivan.c.html galivan] ==
 ''' youmab, youmab2 ''' - Weird bootlegs, who knows.
 
