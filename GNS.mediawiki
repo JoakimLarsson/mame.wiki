@@ -327,6 +327,9 @@ Background music is missing (controlled by MSM-6585 sound chip).
 == [http://mamedev.org/source/src/mame/drivers/getrivia.c.html getrivia] ==
 Sound hardware (DAC) isn't 100% correctly hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/ggconnie.c.html ggconnie] ==
+Preliminary driver. Hardware is PC-Engine based. 
+
 == [http://mamedev.org/source/src/mame/drivers/ghosteo.c.html ghosteo] ==
 Needs QDSP QS1000 sound chip emulation.
 
