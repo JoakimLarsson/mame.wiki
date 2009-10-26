@@ -1,0 +1,203 @@
+== Release Date ==
+MAME 0.134u4 was released on 24 October 2009.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Alan Griffin]]
+* [[Alex]]
+* [[Andrew Gardner]]
+* [[Angelo Salese]]
+* [[ANY]]
+* [[Arthur Peale]]
+* [[Atari Ace]]
+* [[Bnathan]]
+* [[Brian Troha]]
+* [[Christophe Jaillet]]
+* [[Corrado Tomaselli]]
+* [[couriersud]]
+* [[Curt Coder]]
+* [[Daniel Palmer]]
+* [[Darklord]]
+* [[Darran]]
+* [[David Alves]]
+* [[David Haywood]]
+* [[Derrick Renaud]]
+* [[Deunan Knute]]
+* [[Dirk Best]]
+* [[Dyq]]
+* [[Gerald (COY)]]
+* [[Guru]]
+* [[Hugo Cesar Somellera Calderon]]
+* [[J. Bijl]]
+* [[Jeremy Ostrowski]]
+* [[krick]]
+* [[Lei Wu]]
+* [[Luca Elia]]
+* [[Mariusz Wojcieszek]]
+* [[N. Francfort]]
+* [[Naibo Zhang]]
+* [[Paul Hogger]]
+* [[Philip Bennett]]
+* [[R. Belmont]]
+* [[Roberto Fresca]]
+* [[Smitdogg]]
+* [[Stefan Lindberg]]
+* [[stephh]]
+* [[Team Europe]]
+* [[Team Japump!!!]]
+* [[The Dumping Union]]
+* [[Tormod]]
+* [[TrevEB]]
+* [[Yasuhiro Ogawa]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[couriersud]] added discrete sound improvements:
+** DSS_INVERTER_OSC optimizations.
+** OSD_PROFILING is now an environment variable. No more recompiling to turn profiling on.
+** Added two asserts to task processing.
+
+* [[stephh]] updated beaminv.c driver, in attempt to fix MT bug 03473.
+
+* [[Derrick Renaud]] added discrete sound to Draw Poker Hi-Lo.
+
+* [[Philip Bennett]] relaxed romcmp filename length restriction.
+
+* [[Derrick Renaud]] added shark sound to Blue Shark.
+
+* [[Team Japump!!!]] fixed Sega System 16 ROM names according to real machine, and corrected game version description for Alien Syndrome and SDI.
+
+* [[Mariusz Wojcieszek]] fixed TRIG3 register handling in GTIA for Atari XL/XE.
+
+* [[Roberto Fresca]] added Noraut/DPHL driver improvements:
+** Added Draw Poker Hi-Lo (japanese), based on 8080A CPU.
+** Merged the gtipoker memory map and machine driver with dphl.
+** Created a base machine driver and then derivatives by hardware.
+** Splitted the regular RAM and NVRAM systems.
+** Added 'Hi-Lo Double Up Joker Poker' from SMS Manufacturing.
+** Added smshilo hardware details and PCB layout.
+** Added smshilo discrete sound circuitry scheme/documentation.
+
+* [[Angelo Salese]] implemented SLDT & STR opcodes in the 1386 core.
+
+* [[R. Belmont]] added scsihd updates:
+** Fixed parameter interpretation for READ(10) and READ(12).
+** Added WRITE(10).
+
+* The Naomi driver was updated:
+** [[R. Belmont]] added hackish support for 8888 tiles (Shootout Pool displays something).
+** [[R. Belmont]] increased number of JVS analog channels for driving games.
+** [[Deunan Knute]] and [[ANY] added protection data for Crazy Taxi, Jambo! Safari, and Virtua Tennis 2.
+
+* [[Team Europe]] added PCB layouts of Bingo Roll / Bell Star (4 sets).
+
+* [[Roberto Fresca]] added Xtal location and values to Bingo Roll / Bell Star hardware/PCB layouts.
+
+* [[Team Europe]] added Multi Game I (V.Ger 2.4) PCB layout.
+
+* [[Derrick Renaud]] converted final mixing stage of mario to DISCRETE_MIXER. This adds the missing filtering on the walking sounds.
+
+* [[Andrew Gardner]] fixed dsp56156 DO & BSCC opcode bugs.
+
+* [[Curt Coder]] refactored Z80CTC to use devcb. Emulated coin flag flip-flop in Cosmic Chasm.
+
+* [[Derrick Renaud]] promoted skyraid custom charge to it's own module (DISCRETE_RC_CIRCUIT_1) so it could be used with the same circuit in Battlezone.
+
+* [[Derrick Renaud]] updated Battlezone to use new module. Adjusted sound levels. Adjusted engine frequency. Remember there is a slider to adjust the frequency.
+
+* [[Derrick Renaud]] set noise clock to a fixed measured frequency in Donkey Kong Jr. (Speed optimization).
+
+* [[Atari Ace]] removed most remaining instances of statically initialized variables, improving multisession support. 
+
+* [[Atari Ace]] Removed dead function prototypes.
+
+* [[Lei Wu]] swapped ddp2/ddp2a program ROMs around to match set descriptions.
+
+* [[Christophe Jaillet]] fixed a couple of source typos.
+
+* [[Alex]], [[Paul Hogger]], [[David Alves]], [[Hugo Cesar Somellera Calderon]], [[Jeremy Ostrowski]] and [[Daniel Palmer]] added Chihiro BIOS loading.
+
+* [[Arthur Peale]] fixed crimfght 4P version inputs.
+
+* [[Team Europe]] added colour proms to Seta / Visco Roulette.
+
+* [[Christophe Jaillet]] sped up ertictac driver VIDEO_UPDATE.
+
+* [[Christophe Jaillet]] achieved minor speed improvement to the e132xs core -don't pass opcode parameter when calling instruction handlers.
+
+* [[Naibo Zhang]] added two-sided polygon flag and back-face culling to Model 3 video emulation.
+
+* [[Naibo Zhang]] changed stepstag set description to Stepping Stage Special.
+
+* [[Corrado Tomaselli]] added verified PAL dump to Tokio/Scramble Formation.
+
+* [[Corrado Tomaselli]] verified on PCB all the clocks for Mikie, changed the M6809 clock to 1.536MHz and Vsync to 60.59Hz. Changed the sound chips to variant SN76489A which are the ones on the PCB.
+
+* [[Deunan Knute]] and [[ANY]] added protection data for 18 Wheeler.
+
+* [[Derrick Renaud]] added MIN parameter and optimized speed of DISCRETE_COUNTER.
+
+* [[Gerald (COY)]] added 18 Wheeler JVS I/O and motor controller dumps.
+
+* [[Curt Coder]] added helper macro for CDP1864 screen creation.
+
+* [[TrevEB]] added PROM dumps to starfire and fireone.
+
+* [[Derrick Renaud]] set unclipped volume to 50% slider position in Battlezone. This allows you to drive the audio into clipping like a real game.
+
+* [[Curt Coder]] added helper macro for CDP1869.
+
+* [[R. Belmont]] added Naomi revision G export BIOS.
+
+* [[Roberto Fresca]] added Goldstar driver improvements:
+** Added new game: New Lucky 8 Lines / New Super 8 Lines.
+** Inputs and DIP switches from the scratch.
+** Added Hopper service button to all New Lucky 8 Lines sets. 
+** Added Paytable settings DIP switch to all New Lucky 8 Lines sets. 
+** Minor clean-ups.
+** Created a new machine driver for wcat3.
+** Mapped the missing d000-efff ROM space range.
+** Added PCB & DIP switches banks layouts for ns8lines.
+
+* [[Dirk Best]] changed CPU clock display in the UI to display multiplied/divided clocks instead of raw clocks.
+
+* [[Dirk Best]] changed device callback system to look up devices owned by the same parent if a child device references another device.
+
+* [[Christophe Jaillet]] fixed a couple of unbalaced profiling calls, and added output to help identify the source of unbalanced calls.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/mt_tout Turbo Outrun (Mega-Tech)]
+* [http://maws.mameworld.info/maws/romset/gekisha Mahjong Gekisha]
+* [http://maws.mameworld.info/maws/romset/mirderby Miracle Derby - Ascot]
+* [http://maws.mameworld.info/maws/romset/ns8lines New Lucky 8 Lines / New Super 8 Lines]
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/aliensynj Alien Syndrome (System 16B, Japan, New version)]
+* [http://maws.mameworld.info/maws/romset/hjingi Hana Jingi (Japan, Bet)]
+* [http://maws.mameworld.info/maws/romset/shangonro Super Hang-On (Japan, FD1094 317-0038)]
+* [http://maws.mameworld.info/maws/romset/zaxxon3 Zaxxon (set 3)]
+* [http://maws.mameworld.info/maws/romset/1942abl 1942 (Revision A, bootleg)]
+* [http://maws.mameworld.info/maws/romset/sf2dkot2 Street Fighter II' - Champion Edition (Double K.O. Turbo II, bootleg)]
+* [http://maws.mameworld.info/maws/romset/schamp Sonic Championship]
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://maws.mameworld.info/maws/romset/crisscrs Criss Cross (Sweden)]
+* [http://maws.mameworld.info/maws/romset/shootopl Shootout Pool]
+* [http://maws.mameworld.info/maws/romset/vtenis2c Virtua Tennis 2 (cartridge)]
+* [http://maws.mameworld.info/maws/romset/dphljp Draw Poker Hi-Lo (Japanese)]
+* [http://maws.mameworld.info/maws/romset/smshilo Hi-Lo Double Up Joker Poker]
+* [http://maws.mameworld.info/maws/romset/tenspot Ten Spot]
+* [http://maws.mameworld.info/maws/romset/crzytaxi Crazy Taxi]
+* [http://maws.mameworld.info/maws/romset/18wheelr 18 Wheeler]
+* [http://maws.mameworld.info/maws/romset/jambo Jambo! Safari]
+* [http://maws.mameworld.info/maws/romset/f355twin F355 Challenge (Twin)]
+* [http://maws.mameworld.info/maws/romset/f355twin2 F355 Challenge 2 (Twin)]
+* [http://maws.mameworld.info/maws/romset/ggconnie Go! Go! Connie chan Jaka Jaka Janken]
+
+[[Category:Releases 2009]]
