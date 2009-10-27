@@ -524,6 +524,9 @@ Press and hold Service 1 + 2 Keys ('''0''' + '''9'''), then press reset (F3). No
 ==Run and Gun==
 EEP ROM 35E shows up bad - hold down '''F2''' and TAP Reset '''F3''' to init the EEPROM properly.  When the message appears, let go of '''F2'''.
 
+==San Fransisco Rush==
+The Abort button is the player 1 start button.
+
 ==Scud Race==
 The game has an unemulated network board. When the game says "Cancelled. Network Board not present", go to the test menu '''F2'''. In the game assignments menu, set link id to Single.
 
