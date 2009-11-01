@@ -715,6 +715,9 @@ Sound system isn't hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/pokechmp.c.html pokechmp] ==
 Sound banking needs to be fixed.
 
+== [http://mamedev.org/source/src/mame/drivers/polepos.c.html polepos] ==
+Bootleg on different hardware. Sound hardware (Z80 + TMS5220) aren't properly hooked up yet.
+
 == [http://mamedev.org/source/src/mame/drivers/portrait.c.html portrait] ==
 Sound CPU (TMS5200) isn't hooked up yet.
 
