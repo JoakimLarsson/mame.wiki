@@ -705,6 +705,9 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 == [http://mamedev.org/source/src/mame/drivers/sidearms.c.html sidearms] ==
 ''' sidearms, sidearmsj, sidearmsr ''' - Starfield emulation is preliminary.
 
+== [http://mamedev.org/source/src/mame/drivers/skimaxx.c.html skimaxx] ==
+The player often disappears (when she's too slow?). Is this normal ?
+
 == [http://mamedev.org/source/src/mame/drivers/skyarmy.c.html skyarmy] ==
 Color decoding isn't understood. For the time being, colors are calibrated on old Emustatus screenshots.
 
