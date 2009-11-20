@@ -857,9 +857,6 @@ Laserdisc hardware.  Has a small list of TODO items that could be looked at prio
 == [http://mamedev.org/source/src/mame/drivers/skeetsht.c.html skeetsht] ==
 Preliminary driver.
 
-== [http://mamedev.org/source/src/mame/drivers/skimaxx.c.html skimaxx] ==
-Preliminary driver.
-
 == [http://mamedev.org/source/src/mame/drivers/skylncr.c.html skylncr] ==
 ''' leader ''' - Bootleg on different hardware.
 
