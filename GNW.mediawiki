@@ -466,9 +466,7 @@ Incomplete protection simulation.
 
 ''' le2j ''' - Bad dump.
 
-''' soccerss and clones''' - This game would probably work if the video emulation were simply sorted out a bit more.
-
-''' rungun2, vsnetscr, rushhero and clones ''' - Each of these games has a Xilinx FPGA (different per game) which primarily acts as a DMA controller, copying things all around work RAM and into the palette and sprite RAM. However, the format of it's operation list is not understood (see the comments in src/mame/drivers/konamigx.c for more details).
+''' vsnetscr and clones ''' - This game has a Xilinx FPGA which primarily acts as a DMA controller, copying things all around work RAM and into the palette and sprite RAM. However, the format of it's operation list is not understood (see the comments in src/mame/drivers/konamigx.c for more details).
 
 == [http://mamedev.org/source/src/mame/drivers/konamim2.c.html konamim2] ==
 Preliminary driver, needs overall better emulation of the M2 system.
