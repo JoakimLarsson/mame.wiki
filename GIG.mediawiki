@@ -382,7 +382,7 @@ All games have minor graphics glitches.
 
 ''' ggreats2, opengolf, opengolf2, racinfrc, racinfrcu ''' - Need ROZ layer emulation.
 
-''' winspike, winspikej ''' - Bad sprite colours, part of tilemap gets blanked out when a game starts (might be more protection).
+''' winspike, winspikej ''' - Bad sprite colours (might be more protection).
 
 == [http://mamedev.org/source/src/mame/drivers/ksayakyu.c.html ksayakyu] ==
 Color decoding isn't understood.
