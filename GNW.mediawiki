@@ -716,7 +716,7 @@ Capable of reading back the background layout ROMs for collision, readback metho
 Jamma interface is not emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/pcat_dyn.c.html pcat_dyn] ==
-PC hardware.
+PC hardware. Gets stuck on 640K DRAM banking, beeps endlessly once it gets to memory test.
 
 == [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
 PC hardware.
