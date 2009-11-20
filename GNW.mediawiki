@@ -413,9 +413,6 @@ All games but sdmg2 and mgdh suffer from incomplete protection simulation.
 == [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
 Main program / boot code in (currently undumpable) MCU.
 
-== [http://mamedev.org/source/src/mame/drivers/igs_m68.c.html igs_m68] ==
-All games suffer from incomplete protection simulation.
-
 == [http://mamedev.org/source/src/mame/drivers/igspoker.c.html igspoker] ==
 ''' stellecu ''' - Bad dump.
 
