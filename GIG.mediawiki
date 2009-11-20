@@ -557,6 +557,9 @@ Graphics system emulation is lacking some features.
 == [http://mamedev.org/source/src/mame/drivers/nbmj8688.c.html nbmj8688] ==
 ''' orangec, orangeci, vipclub ''' - Some graphics glitches.
 
+== [http://mamedev.org/source/src/mame/drivers/nbmj8900.c.html nbmj8900] ==
+''' ohpaipee ''' - 
+
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 ''' hachamf ''' - Marked as imperfect graphics. No further note.
 
