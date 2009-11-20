@@ -394,7 +394,7 @@ Sound hardware isn't 100% correctly hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
 ''' gp98 ''' - Sound hardware isn't correctly hooked up yet.
 
-== [http://mamedev.org/source/src/mame/drivers/igs_blit.c.html igs_blit] ==
+== [http://mamedev.org/source/src/mame/drivers/igs011.c.html igs011] ==
 ''' vbowl, vbowlj ''' - Sound is slow and low volume.
 
 == [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
