@@ -961,9 +961,6 @@ Preliminary, PC+voodoo.
 == [http://mamedev.org/source/src/mame/drivers/tank8.c.html tank8] ==
 ''' tank8a, tank8b, tank8c, tank8d ''' - Bad / incomplete dumps.
 
-== [http://mamedev.org/source/src/mame/drivers/tarzan.c.html tarzan] ==
-Only partially decrypted, even the CPU is unsure (possibly Z180).
-
 == [http://mamedev.org/source/src/mame/drivers/tattack.c.html tattack] ==
 Preliminary, maybe protection.
 
