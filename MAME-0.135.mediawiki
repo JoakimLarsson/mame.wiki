@@ -59,7 +59,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Arthur Peale]] added abort button to sfrush.
 
-* [[David Haywood]] úpdated mt_tout CRC/SHA1 and added note about old, likely bad dump.
+* [[David Haywood]] updated mt_tout CRC/SHA1 and added note about old, likely bad dump.
 
 * [[Phil Bennett]] added missing dependencies for video/model2.c and video/model3.c.
 
@@ -86,7 +86,6 @@ The known contributions for this version are, in the order specified in the what
 * [[Aaron Giles]] added -flipped option to unidasm to output with disassembly first and address/data bytes afterwards in comment form.
 
 * [[Aaron Giles]] changed 32010 unknown opcode to output in $xxx format like all other hex values.
-
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
