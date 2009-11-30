@@ -628,6 +628,9 @@ A complete mystery. The existing dumps are 100% confirmed. Test mode works. All 
 == [http://mamedev.org/source/src/mame/drivers/n8080.c.html n8080] ==
 ''' helifire, helifirea ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/namcops2.c.html namcops2] ==
+Skeleton driver. PlayStation2 hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/namcos10.c.html namcos10] ==
 Incomplete dumps.
 
