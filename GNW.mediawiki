@@ -690,9 +690,11 @@ Most games show something and some are playable, but emulation is still incomple
 Missing protection simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
-''' dphl, dphla, dphljp, gtipoker, smshilo, tpoker2 ''' -
+''' dphl, dphla, dphljp, drhl, gtipoker, kimbldhl, smshilo ''' - Missing interrupts for I8080 CPU.
 
-''' norautu, norautv3, pma ''' -
+''' bjpoker, noraut3a, noraut3b, norautu, norautua, norautub, pma ''' -
+
+''' tpoker2 ''' - Missing 68705 MCU dump / simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/nss.c.html nss] ==
 Menu system difficult to make sense of.
