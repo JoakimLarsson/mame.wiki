@@ -610,6 +610,9 @@ Namco C352 sound chip emulation isn't 100% correct yet.
 == [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
 Namco C352 sound chip emulation isn't 100% correct yet.
 
+== [http://mamedev.org/source/src/mame/drivers/namcops2.c.html namcops2] ==
+Missing SPU2 emulation (Almost literally 2 PS1 SPUs stuck together, with 2 MB of wave RAM, a 48 kHz sample rate (vs. 44.1 on PS1), and 2 stereo DMADACs). Skeleton driver.
+
 == [http://mamedev.org/source/src/mame/drivers/namcos10.c.html namcos10] ==
 Sound hardware isn't hooked up yet.
 
