@@ -1036,6 +1036,9 @@ Partially working driver.  Most of the memory maps for all four CPUs are complet
 
 ''' cartfury, sf2049, sf2049se, sf2049te ''' - Voodoo 3-based, one step beyond the Voodoo Banshee problems.
 
+== [http://mamedev.org/source/src/mame/drivers/vicdual.c.html vicdual] ==
+''' headonsa, headon2s ''' - Won't coin up.
+
 == [http://mamedev.org/source/src/mame/drivers/viper.c.html viper] ==
 Skeleton driver, PPC+voodoo.
 
