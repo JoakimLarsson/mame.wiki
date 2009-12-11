@@ -300,6 +300,8 @@ In need of laserdisc dump. Skeleton driver.
 
 ''' trvchlng ''' - Questions roms aren't dumped.
 
+''' vstars ''' - Encrypted?
+
 == [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
 ''' dingoe ''' - Probable bad dump and encryption.
 
