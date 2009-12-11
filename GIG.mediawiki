@@ -384,9 +384,6 @@ All games have minor graphics glitches.
 
 ''' winspike, winspikej ''' - Bad sprite colours (might be more protection).
 
-== [http://mamedev.org/source/src/mame/drivers/ksayakyu.c.html ksayakyu] ==
-Color decoding isn't understood.
-
 == [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
 GPU/GTE aren't completely emulated.
 
