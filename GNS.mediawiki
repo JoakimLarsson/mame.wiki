@@ -253,7 +253,7 @@ Sound hardware isn't hookep up yet. Guesses are provided on top of driver.
 Missing laserdisc sound.
 
 == [http://mamedev.org/source/src/mame/drivers/exidy.c.html exidy] ==
-''' phantoma, rallys, sidetrac, spectar, spectar1, targ, targc ''' - Need proper sound hardware emulation instead of samples.
+''' panzer, phantom, phantoma, rallys, sidetrac, spectar, spectar1, targ, targc ''' - Need proper sound hardware emulation instead of samples.
 
 == [http://mamedev.org/source/src/mame/drivers/fantland.c.html fantland] ==
 ''' galaxygn ''' - Sound hardware hook up isn't 100% correct yet.
