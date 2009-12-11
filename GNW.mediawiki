@@ -694,7 +694,9 @@ Missing protection simulation.
 == [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
 ''' dphl, dphla, dphljp, drhl, gtipoker, kimbldhl, smshilo ''' - Missing interrupts for I8080 CPU.
 
-''' bjpoker, noraut3a, noraut3b, norautu, norautua, norautub, pma ''' -
+''' bjpoker, kimblz80, noraut3a, noraut3b, norautu, norautua, norautub, pma ''' - 
+
+''' fastdrwp, dphlunka, dphlunkb ''' - Hardware unknown.
 
 ''' tpoker2 ''' - Missing 68705 MCU dump / simulation.
 
