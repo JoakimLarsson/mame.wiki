@@ -7,15 +7,15 @@ Nothing listed here is a guarantee or promise of action.  I have many more inter
 * SH-4 DRC for Naomi/Atomiswave (and Dreamcast in MESS)
 
 ==Later==
-* Intel Xscale PXA255 CPU and peripherals so 39in1 boots now that Andreas has decrypted it (ARM9 plus MMU and peripherals)
 * SCSP/AICA DSP recompiler
 * AICA needs better envelope handling.  Shenmue DSF rips need the filters.
 * 65816 family reunion
-** Merge 65816/M37710 so identical opcodes are used identically
+** Merge 65816/M37710 so identical opcodes use the same code
 ** Add Nintendo varient that runs in terms of SNES master cycles for better accuracy
-* Rewrite SNES renderer from scratch for better accuracy, including modern discoveries
 * Rewrite Konami video chain and trojan unclear details
 * Further reverse-engineering on (Super) System 23
+* Investigate 680x0 instruction restart
+* ARM DRC
 
 ==SDLMAME/MESS==
 * Rework OpenGL backend:
