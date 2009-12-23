@@ -457,6 +457,9 @@ After start the game, it will say 'M E N U...'. Press P2 Start '''2''' to procee
 ==Quiz Tonosama no Yabou==
 After start the game, it will say 'M E N U...'. Press P2 Start '''2''' to proceed.
 
+==Raiden Fighters Jet (US, Single Board)==
+Use '''F2''' to enter testmode if no nvram exists.  Upon entering service mode, you select: RESET SETTING with Button 1. This will create the valid NVRAM the game needs to boot. Select: EXIT (RESET BOARD) with Button 1 again and the game should start with no problems.
+
 ==Rampage World Tour==
 <B>The volume for this game is TOO LOW!</B><BR>
 
