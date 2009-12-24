@@ -922,7 +922,7 @@ Incomplete frankendump.
 ''' vfremix ''' - Texture upload issues in some cases, see source.
 
 == [http://mamedev.org/source/src/mame/drivers/suna8.c.html suna8] ==
-''' brickzn, brickzn3, sparkman, sranger, srangerb, srangerw, starfigh ''' - Protection / encryption (custom CPU modules containing Z80 + encryption logic).
+''' brickzn, brickzn3, sparkman, starfigh ''' - Protection / encryption (custom CPU modules containing Z80 + encryption logic).
 
 == [http://mamedev.org/source/src/mame/drivers/superdq.c.html superdq] ==
 Laserdisc games. Works in theory, but is waiting for a good quality laserdisc dump.
