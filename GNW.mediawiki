@@ -140,6 +140,9 @@ Skeleton driver. Needs Xbox hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/cmmb.c.html cmmb] ==
 Skeleton driver.
 
+== [http://mamedev.org/source/src/mame/drivers/cninja.c.html cninja] ==
+''' cninjabl ''' - Bootleg on different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/cntsteer.c.html cntsteer] ==
 ''' cntsteer ''' - Needs better understanding of the communications and correct ROZ layer implementation. 
 
