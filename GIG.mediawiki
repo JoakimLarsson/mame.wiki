@@ -458,7 +458,7 @@ V9938 emulation is incomplete.
 Marked as imperfect graphics. No further note in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/midzeus.c.html midzeus] ==
-''' invasnab, invasnv4, mk4, mk4a ''' - Zeus chip emulation is incomplete.
+''' invasnab, invasnv4, mk4, mk4a, mk4b ''' - Zeus chip emulation is incomplete.
 
 ''' crusnexo, crusnexoa, crusnexob, thegrid, thegrida ''' - Zeus 2 chip emulation is preliminary.
 
