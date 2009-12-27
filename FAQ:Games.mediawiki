@@ -31,6 +31,9 @@ To initialize NVRAM, Hold ESTATISTICA '''9''' and MANAGEMENT '''0''' then press 
 ==Arm Champs II==
 After the 'MEMORY TEST', when the 'MOTOR TEST' message comes on the screen, you must move the joystick '''Left''' then '''Right''' for a second or two in each direction.  The Title should soon appear.
 
+==Asterix==
+The first time you run the game, the EEPROM 17B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Avengers in Galactic Storm==
 Press '''F2''' to enter Test Mode.  Hit '''Up-ARROW''' once which will bring you to the "Game Mode" selection then press '''Left CTRL''' (Button 1) to return to Game.
 
@@ -159,6 +162,9 @@ After 'ERROR ON CARTRIDGE' press '''9''' (SERVICE Key) and then '''F2''' (TEST) 
  Move pointer to INIT with '''C''', then press '''1'''.
  Hold Cancel '''Z''' for 5 seconds while counter counts down.
  When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+
+==GI Joe==
+The first time you run the game, the EEPROM 7D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Golly Ghost==
 Hold Service 1 '''9''' then press '''F2''' to enter Service Mode.  Shoot at the targets it shows using the crosshair.  After you've shot the target, press Service 1 '''9''' again to move onto the next one.  Once you finished and have returned to the start again, hit '''F2'''.
