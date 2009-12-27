@@ -41,6 +41,9 @@ Press '''F2''' to enter Test Mode.  Hit '''Up-ARROW''' once which will bring you
 For the game to work properly, you need to calibrate ALL 3 guns!  If you try to do only one, as the manual states, the eprom has invalid gun data and the screen go black after rebooting.
 Fire at indicated spots with P1, P2 and P3 controls. Only then will a proper eprom be made.
 
+==Bells & Whistles==
+The first time you run the game, the EEPROM 17A shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Big Deal==
 Nothing special here, just be patient!  It takes about 40 seconds to initiate the game.
 
@@ -58,6 +61,9 @@ Hold Service 1 '''9''' then press '''F2''' to enter Service Mode.  Shoot at the 
 
 ==Bubbles==
 When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
+
+==Bucky O'Hare==
+The first time you run the game, the EEPROM N2 shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Captain Commando==
 <B>I remember playing a cabinet with that allowed 4 players, but the game is only allowing 2.  How do I set this game up for 4 players?</B><BR>
@@ -101,6 +107,9 @@ This game defaults to a MASTER game in a TWIN cabinet setup.  This needs to be c
 ==Defender==
 The first time you run the game, it will say '01  0000 COINS LEFT'. To proceed, just hit '''F3'''.
 
+==Detana!! Twin Bee==
+The first time you run the game, the EEPROM 17A shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Dirt Fox==
 Hold '''9''' then press '''F2''' to enter Service Mode.  Verify that controls are set to zero then press '''F2''' to exit.
 
@@ -108,6 +117,9 @@ Hold '''9''' then press '''F2''' to enter Service Mode.  Verify that controls ar
 <B>Gameplay is choppy at times, but I have enough CPU power?</B><BR>
 
 Although the FPS counter shows 100% speed for these games, they may appear choppy. This is true to the original &mdash; even the original hardware of these games struggled with them and therefore the choppiness is actually accurate emulation of these games. You may be able to get rid of it in some cases by using the -cheat parameter, hitting the tilde key and browsing the on screen menu until you find "CPU overclocking". This will run the emulated CPU faster which may or may not fix it. It may also cause the emulation to have errors, so don't bug people if overclocking screws up a game. 
+
+==Dragoon Might==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Dream Soccer '94==
 <B>I remember playing a cabinet with that allowed 4 players, but the game is only allowing 2.  How do I set this game up for 4 players?</B><BR>
@@ -121,6 +133,12 @@ With this and some other multiplayer games, the default number of players for a 
 
 ==Elephant Family==
 Press and hold Service 1 + 2 (Keys '''0'''&'''9'''), then press Reset '''F3'''. When you see "RAM-INIZIALIZZATA!", release.
+
+==Escape Kids==
+The first time you run the game, the EEPROM 13B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
+==Fantastic Journey==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Final Lap 2==
 Hold '''9''' then press '''F2''' to enter Service Mode.  Verify that controls are set to zero then press '''F2''' to exit.
@@ -157,6 +175,9 @@ The first time you run the game, it will say <B>NVRAM FAILED:...</B>. Press P1 -
 ==Funky Head Boxers==
 After 'ERROR ON CARTRIDGE' press '''9''' (SERVICE Key) and then '''F2''' (TEST) to get into the TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
 
+==Gaiapolis==
+The first time you run the game, the EEPROM 28B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Garage==
  To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
  Move pointer to INIT with '''C''', then press '''1'''.
@@ -165,6 +186,12 @@ After 'ERROR ON CARTRIDGE' press '''9''' (SERVICE Key) and then '''F2''' (TEST) 
 
 ==GI Joe==
 The first time you run the game, the EEPROM 7D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
+==Gokujyou Parodius==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
+==Golfing Greats 2==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Golly Ghost==
 Hold Service 1 '''9''' then press '''F2''' to enter Service Mode.  Shoot at the targets it shows using the crosshair.  After you've shot the target, press Service 1 '''9''' again to move onto the next one.  Once you finished and have returned to the start again, hit '''F2'''.
@@ -267,11 +294,20 @@ Hit '''F2''', use the player 1 controls to navigate to "Setting up the soft dip"
 ==Konami 80's AC Special==
 The first time you run the game, it will dump you on a clock setting screen. Keep pressing DOWN and select 'SAVE AND EXIT' then press P1 START '''1''' to continue.
 
+==Konami's Open Golf Championship==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Kram==
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
+==Kyukyoku Sentai Dadandarn==
+The first time you run the game, the EEPROM 28B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Laser Ghost==
 Press mouse button to start the gun adjustment of the left gun. Fire with mouse on both 'flash points' and press '''F2''' to exit.
+
+==Lethal Enforcers==
+The first time you run the game, the game might complain with the message:  '''Version Error''' or similar.  You must hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine.  After a short wait, contining to hold '''F2''', the game should say "EEPROM INITIALIZE COMPLETE".
 
 ==Line of Fire==
 Press mouse button to start the gun adjustment of the left gun. Fire with mouse on both 'flash points' and press '''Left Alt''' + '''S''' to exit.
@@ -309,6 +345,9 @@ Running the first time, you need to init the EEPROM.  You can do this by hitting
 ==Marchen Maze==
 The first time you run the game, it will say 'TEST PROGRAM INIT...'. Reset '''F3''' or Restart.
 
+==Martial Champion==
+The first time you run the game, you will likely get the message: '''VERSION ERROR''' and the game will reboot.  Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Metal Slug (Series)==
 <B>Gameplay is choppy at times, but I have enough CPU power?</B><BR>
 
@@ -320,8 +359,14 @@ Although the FPS counter shows 100% speed for these games, they may appear chopp
 
 Hit '''F2''', use the player 1 controls to navigate to "Setting up the soft dip", hit the primary button ('''Left Control'''), navigate to "Slot 1 (game name)", hit the primary button and finally navigate to the "Blood" selection and turn it on by hitting the primary button. To exit the menu, press the third button ('''Space''') two times and select "Exit". 
 
+==Metamorphic Force==
+The first time you run the game, you will likely get the message: '''VERSION ERROR'''. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Millennium Nuovo 4000==
 At first start-up, an Italian message pops up: "(translated) PCB has been hacked from external agent, it's advised to add an anti-spark device". Press '''F2''' to enter Service Mode, then press Key '''B''' (Hold 5) to exit Service Mode.
+
+==Monster Maulers==
+The first time you run the game, the EEPROM 28B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Mortal Kombat II / Mortal Kombat 3 / Ultimate Mortal Kombat 3==
 <B>The volume for this game is TOO LOW!</B><BR>
@@ -336,6 +381,9 @@ When the game is running, hit '''F2''' to get to the internal service menu.  Hit
 ==Mystic Marathon==
 When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
 
+==Mystic Warriors==
+The first time you run the game, the EEPROM 15B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Name Club Ver.3==
 The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE '''9''' and then TEST '''F2''' to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
 
@@ -344,6 +392,9 @@ The first time you run the game, it will say 'DEFAULT ADJUSTMENTS RESTORED'. Pre
 
 ==NBA Hangtime / NBA Maximum Hangtime==
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
+
+==Premier Soccer==
+The first time you run the game, the EEPROM 15A shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Phrase Craze==
 The first time you run the game, 'PUSH ANY SWITCH' appears because the NVRAM needs initializing. Press '''Space''' to proceed.
@@ -457,11 +508,17 @@ Simply restart the game after "DATA ERROR" appears to create proper NVRAM.
 ==Qix==
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
+==Quiz Gakumon no Susume==
+The first time you run the game, the EEPROM 15B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Quiz Sangokushi==
 After start the game, it will say 'M E N U...'. Press P2 Start '''2''' to proceed.
 
 ==Quiz Tonosama no Yabou==
 After start the game, it will say 'M E N U...'. Press P2 Start '''2''' to proceed.
+
+==Racing Force==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Raiden Fighters Jet (US, Single Board)==
 Use '''F2''' to enter testmode if no nvram exists.  Upon entering service mode, you select: RESET SETTING with Button 1. This will create the valid NVRAM the game needs to boot. Select: EXIT (RESET BOARD) with Button 1 again and the game should start with no problems.
@@ -533,6 +590,9 @@ Press and hold Service 1 + 2 Keys ('''0''' + '''9'''), then press reset (F3). No
 ==Run and Gun==
 EEP ROM 35E shows up bad - hold down '''F2''' and TAP Reset '''F3''' to init the EEPROM properly.  When the message appears, let go of '''F2'''.
 
+==Salamander 2==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==San Fransisco Rush==
 The Abort button is the player 1 start button.
 
@@ -576,6 +636,9 @@ The first time you run the game, it will say 'CMOS INVALID'. Press P2 START '''2
 ==Snooker 10==
 Press and hold Service 1 + 2 (Keys '''0''' + '''9'''), then press Reset '''F3'''. When you see "RAM-INIZIALIZZATA!", release.
 
+==Soccer Superstars==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Solar Assault==
 Error will show for 24G.  Hold '''F2''' then hit Reset '''F3'''.  Continue holding '''F2''' until the game creates the EEPROM and tells you to release it.
 
@@ -603,6 +666,9 @@ The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE
 ==Street Fighter III (Series)==
 There is no avoiding the NVRAM initialization process.  In order to use any game that is not labeled as NO CD, the game must be allowed to create a complete and valid NVRAM file.  This process takes nearly an hour and only needs to be done once.  Once a proper NVRAM is created, the game will start quickly.
 
+==Sunset Riders==
+The first time you run the game, the EEPROM 15B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Super Gran Safari==
 When you see the black screen, enter the key sequence '''VXB1''' (HOLD 4, HOLD 2, HOLD 5 and START) to initialize the game.
 
@@ -621,8 +687,17 @@ Running the first time, you need to init the EEPROM.  You can do this by hitting
  Hold Cancel '''Z''' for 5 seconds while counter counts down.
  When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
+==Taisen Puzzle-dama==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
+==Taisen Tokkar-dama==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Target Panic==
 The game works, you just need to wait out the initialization process which takes in the neighborhood of 7 minutes!  Use '''INSERT''' to fast-forward the emulation for a while, if you get impatient.
+
+==Teenage Mutant Ninja (Hero) Turtles 2 - Turtles in Time==
+The first time you run the game, the EEPROM 15B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Ten Balls==
 To initialize NVRAM, Hold ESTATISTICA '''9''' and MANAGEMENT '''0''' then press RESET '''F3'''.  When you see "RAM-INIZIALIZZATA!", release all keys.
@@ -637,9 +712,18 @@ As for the light gun, the short answer is no. A longer answer is that the game d
 ==The Electric Yo-Yo==
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
+==The Simpsons==
+The first time you run the game, the EEPROM 12C shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
+==Thunder Cross II==
+The first time you run the game, the EEPROM 17F shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Time Crisis==
 <B>Gunsight Adjustment:</B>
 Hit '''9''' (Service SW) + '''F2''' (Test SW) to enter gun calibration.  Hit '''LEFT ALT''' two times then aim for the target, using '''LEFT ALT''' to shoot, lining up your shot.  Test to see that the target is aligned then hit '''9''' (Service SW) and then '''F2''' (Test SW) to write NVRAM and return to game.  It's suggested you fully restart the game after this step as there is sometimes left over target graphics from procedure.
+
+==Tokimeki Memorial Taisen Puzzle-dama==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Tortuga Family==
 Press and hold Service 1 + 2 (Keys '''0''' + '''9'''), then press Reset '''F3'''. When you see "RAM-INIZIALIZZATA!", release.
@@ -653,6 +737,9 @@ The first time you run the game, it will say 'AIM GUN AT SQUARE AND FIRE'. Calib
 ==Turkey Shoot==
 When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
 
+==Twin Bee Yahhoo!==
+The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Vendetta==
 The first time you run the game, the EEPROM 13B shows as BAD in the RAM/ROM CHECK. Hold down the test switch '''F2''' until you see the message "TEST... COMPLETE".
 
@@ -661,6 +748,9 @@ The first time you run the game, the EEPROM 13B shows as BAD in the RAM/ROM CHEC
  Hit the DOOR key '''O'''.
  After a moment, the Operator Mode will appear.
  Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
+
+==Violent Storm==
+The first time you run the game, the EEPROM 13B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Virtual Mahjong==
 The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE '''9''' and then TEST '''F2''' to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
@@ -680,6 +770,9 @@ For butterfly, turn the joysticks "outward" &mdash; left clockwise, right counte
 For rowing the rowboat, move the joysticks up and down in sync (both up, both down, both up, etc.). 
 For rowing the canoe, move the joysticks up and down independently: the left one if the canoe is veering to the left or the right one if the canoe is veering to the right. (One of the buttons is involved as well, but it's too hard to make out in the photo.) You have to press one of the buttons (not sure which one) to right your canoe when it capsizes. 
 
+==Wild West C.O.W.-Boys of Moo Mesa==
+The first time you run the game, the EEPROM N2 shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
 ==Witch==
 Press F1 to initialize NVRAM.
 
@@ -688,8 +781,13 @@ On startup, you have to reset the game '''F3''' to make it exit service mode.
 
 ==WWF Wrestlemania==
 <B>The volume for this game is TOO LOW!</B><BR>
-
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
+
+==X-Men==
+The first time you run the game, the EEPROM 13B or 16B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
+
+==Xexex==
+The first time you run the game, you will likely get the message: '''VERSION ERROR'''. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Zombie Raid==
 Use '''F2''' (Service Mode) and then reset '''F3''' or restart MAME.  Use '''CTRL''' or '''ALT''' and highlight "7. Gun Adjust Mode".  Hit '''1''' (P1 Start) two times to begin gun adjustments.  Just follow the directions, aiming at the targets for both guns.  When done, use '''F2''' to shut off Service Mode and reset '''F3''' or restart MAME.
