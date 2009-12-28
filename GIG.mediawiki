@@ -762,9 +762,6 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 Video emulation is lacking some features / the video system isn't completely understood. Detailed list of problems in the driver.
 
-== [http://mamedev.org/source/src/mame/drivers/subsino.c.html subsino] ==
-''' smoto16, smoto20 ''' - Palette system isn't understood.
-
 == [http://mamedev.org/source/src/mame/drivers/suprgolf.c.html suprgolf] ==
 Some weird framebuffer vertical gaps with some object, namely the green and the
 trees (zooming?).
