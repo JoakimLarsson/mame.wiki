@@ -347,7 +347,7 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 '''Parameters:'''
 * ''dest'' &mdash; a 32/64-bit integer register or memory location
 * ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
-* ''size'' &mdash; the size of the source operand; can be 1 or 2 (or 4 for the 64-bit form)
+* ''size'' &mdash; the width to sign-extend to; can be 1 or 2 (or 4 for the 64-bit form)
 
 '''Flags:'''
 * C &mdash; undefined
@@ -356,7 +356,11 @@ Note that even in its 64-bit form, the ''DWRITE'' opcode still takes a fixed 32-
 * S &mdash; set if the high bit of the resulting value is set
 * U &mdash; undefined
 
-'''Description:''' The '''SEXT''' opcode sign-extends an 8-bit or 16-bit ''source'' operand to 32 bits and stores it in the ''dest'' operand; the '''DSEXT''' opcode sign-extends 8-bit, 16-bit, or 32-bit ''source'' operands into a 64-bit ''dest''
+'''Description:''' The '''SEXT''' opcode take a 32-bit ''source'' operand, sign-extends the lower 8 or 16 bits to 32 bits, and stores it into the 32-bit ''dest'' operand; the '''DSEXT''' opcode takes a 64-bit ''source'' operand, sign-extends the lower 8, 16, or 32 bits to 64 bits, and stores it into the 64-bit ''dest'' operand.
+
+Note that there is no equivalent '''ZEXT''' opcode; to zero-extend, just perform the equivalent '''AND''' or '''DAND'''.
+
+Also note that if you specify a memory parameter for ''source'', a full 32-bit value is read and truncated down to 8 or 16 bits. This means that you cannot reliably specify a 16-bit memory location for ''source'', as it will produce different results on big-endian systems versus little-endian systems.
 
 '''Example:'''
  void generate_add_16bit_i0_to_32bit_i1(drcuml_block *block)
