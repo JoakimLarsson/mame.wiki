@@ -67,27 +67,29 @@ Unlike a standard memory location parameter (which must reside in the near cache
  DSTORE  ''base'',''index'',''source'',''size''
 
 '''Codegen Shorthand:'''
- UML_STORE(block, ''base'', PTYPE(''index''), PTYPE(''source''), BYTE | WORD | DWORD);
- UML_DSTORE(block, ''base'', PTYPE(''index''), PTYPE(''source''), BYTE | WORD | DWORD | QWORD);
+ UML_STORE(block, ''base'', PTYPE(''index''), PTYPE(''source''), 
+           (BYTE_ | WORD_ | DWORD_) ## (x1 | x2 | x4 | x8));
+ UML_DSTORE(block, ''base'', PTYPE(''index''), PTYPE(''source''), 
+            (BYTE_ | WORD_ | DWORD_ | QWORD_) ## (x1 | x2 | x4 | x8));
 
 '''Parameters:'''
 * ''base'' &mdash; a memory pointer to the base of the table to store to
 * ''index'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
 * ''source'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
-* ''size'' &mdash; the size of the memory to access; can be 1, 2, or 4 (or 8 for the 64-bit form)
+* ''size_scale'' &mdash; the size of the memory to access, combined with the scale factor to apply to the index; the size portion can be 1, 2, or 4 (or 8 for the 64-bit form), while the scale factor can be 1, 2, 4, or 8
 
 '''Flags:''' undefined
 
 '''Description:''' The '''STORE''' opcode performs a table-lookup memory write from a 32-bit source; the '''DSTORE''' opcode does the same from a 64-bit source. Note that because the low 32 bits are the same regardless of whether the source is 32-bit or 64-bit, STORE and DSTORE are identical when ''size'' is 1, 2, or 4.
 
-Unlike a standard memory location parameter (which must reside in the near cache), the ''base'' parameter may point anywhere in memory. Furthermore, the ''index'' parameter is truly an index and not a byte offset; thus the final address read will be ''base'' + (''size'' x ''index'').
+Unlike a standard memory location parameter (which must reside in the near cache), the ''base'' parameter may point anywhere in memory. The ''index'' parameter is scaled by the ''scale'' parameter prior to being added to the base.
 
 '''Example:'''
  static const INT32 register_aray[32];
  
  void generate_store_i0_to_register_array_index_i9(drcuml_block *block)
  {
-     UML_STORE(block, register_array, IREG(9), IREG(0), DWORD);
+     UML_STORE(block, register_array, IREG(9), IREG(0), DWORD_x4);
  }
 
 == READ ==
