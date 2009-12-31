@@ -67,10 +67,8 @@ Unlike a standard memory location parameter (which must reside in the near cache
  DSTORE  ''base'',''index'',''source'',''size''
 
 '''Codegen Shorthand:'''
- UML_STORE(block, ''base'', PTYPE(''index''), PTYPE(''source''), 
-           (BYTE_ | WORD_ | DWORD_) ## (x1 | x2 | x4 | x8));
- UML_DSTORE(block, ''base'', PTYPE(''index''), PTYPE(''source''), 
-            (BYTE_ | WORD_ | DWORD_ | QWORD_) ## (x1 | x2 | x4 | x8));
+ UML_STORE(block, ''base'', PTYPE(''index''), PTYPE(''source''), (BYTE_ | WORD_ | DWORD_) ## (x1 | x2 | x4 | x8));
+ UML_DSTORE(block, ''base'', PTYPE(''index''), PTYPE(''source''), (BYTE_ | WORD_ | DWORD_ | QWORD_) ## (x1 | x2 | x4 | x8));
 
 '''Parameters:'''
 * ''base'' &mdash; a memory pointer to the base of the table to store to
