@@ -33,31 +33,31 @@ Unlike a standard memory location parameter (which must reside in the near cache
 == LOADS ==
 
 '''Usage:''' 
- LOADS   ''dest'',''base'',''index'',''size''
- DLOADS  ''dest'',''base'',''index'',''size''
+ LOADS   ''dest'',''base'',''index'',''size_scale''
+ DLOADS  ''dest'',''base'',''index'',''size_scale''
 
 '''Codegen Shorthand:'''
- UML_LOADS(block, PTYPE(''dest''), ''base'', PTYPE(''index''), BYTE | WORD | DWORD);
- UML_DLOADS(block, PTYPE(''dest''), ''base'', PTYPE(''index''), BYTE | WORD | DWORD | QWORD);
+ UML_LOADS(block, PTYPE(''dest''), ''base'', PTYPE(''index''), (BYTE_ | WORD_ | DWORD_) ## (x1 | x2 | x4 | x8));
+ UML_DLOADS(block, PTYPE(''dest''), ''base'', PTYPE(''index''), (BYTE_ | WORD_ | DWORD_ | QWORD_) ## (x1 | x2 | x4 | x8)););
 
 '''Parameters:'''
 * ''dest'' &mdash; a 32/64-bit integer register or memory location 
 * ''base'' &mdash; a memory pointer to the base of the table to read from
 * ''index'' &mdash; a 32/64-bit integer register, memory location, map variable, or immediate
-* ''size'' &mdash; the size of the memory to access; can be 1, 2, or 4 (or 8 for the 64-bit form)
+* ''size_scale'' &mdash; the size of the memory to access, combined with the scale factor to apply to the index; the size portion can be 1, 2, or 4 (or 8 for the 64-bit form), while the scale factor can be 1, 2, 4, or 8
 
 '''Flags:''' undefined
 
-'''Description:''' The '''LOADS''' opcode performs a table-lookup memory read to a 32-bit destination; the '''DLOADS''' opcod does the same to a 64-bit destination. If the ''size'' specified is smaller than the destination, the result is sign-extended before being stored.
+'''Description:''' The '''LOADS''' opcode performs a table-lookup memory read to a 32-bit destination; the '''DLOADS''' opcode does the same to a 64-bit destination. If the ''size'' specified is smaller than the destination, the result is sign-extended before being stored.
 
-Unlike a standard memory location parameter (which must reside in the near cache), the ''base'' parameter may point anywhere in memory. Furthermore, the ''index'' parameter is truly an index and not a byte offset; thus the final address read will be ''base'' + (''size'' x ''index'').
+Unlike a standard memory location parameter (which must reside in the near cache), the ''base'' parameter may point anywhere in memory. The ''index'' parameter is scaled by the ''scale'' parameter prior to being added to the base.
 
 '''Example:'''
  static const INT8 my_signed_byte_array[100];
  
  void generate_read_byte_from_array_index_i2(drcuml_block *block)
  {
-     UML_LOADS(block, IREG(0), my_signed_byte_array, IREG(2), BYTE);
+     UML_LOADS(block, IREG(0), my_signed_byte_array, IREG(2), BYTE_x1);
  }
 
 == STORE ==
