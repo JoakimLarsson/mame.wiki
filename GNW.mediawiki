@@ -186,6 +186,9 @@ GFX roms in black 'blobs' (Dox working on it)
 == [http://mamedev.org/source/src/mame/drivers/cybertnk.c.html cybertnk] ==
 Program ROMs (Japanese version) are bad. A dump of the US version is pending.
 
+== [http://mamedev.org/source/src/mame/drivers/cyclemb.c.html cyclemb] ==
+Needs decap or simulation of the 2 MCUs (8741).
+
 == [http://mamedev.org/source/src/mame/drivers/darkhors.c.html darkhors] ==
 ''' jclub2, jclub2o ''' - Graphics seem to be compressed and aren't fully decoded yet.
 
