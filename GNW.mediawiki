@@ -380,7 +380,7 @@ Complex video chip, supports compressed graphics formats etc. Skeleton driver, w
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
 ''' harddriv1 ''' -
 
-''' racedrv1, racedrv2, racedrivb1, racedrivg1 ''' -
+''' racedrv1, racedrv2, racedrivb1, racedrivg1, racedrivpan ''' -
 
 ''' steeltalp ''' -
 
