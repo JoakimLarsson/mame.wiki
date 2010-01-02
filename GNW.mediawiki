@@ -580,6 +580,9 @@ Incorrect behavior at time out and there are some sms based games which aren't y
 == [http://mamedev.org/source/src/mame/drivers/meritm.c.html meritm] ==
 ''' megat5a ''' - Bad dump.
 
+== [http://mamedev.org/source/src/mame/drivers/meritm.c.html meritm] ==
+Skeleton driver. Extremely complex prototype hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
 ''' puzzlet ''' - An unknown unemulated chip (probably a PIC) provides protection.
 
