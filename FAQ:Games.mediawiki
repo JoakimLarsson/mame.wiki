@@ -47,6 +47,9 @@ The first time you run the game, the EEPROM 17A shows as BAD in the RAM/ROM Chec
 ==Big Deal==
 Nothing special here, just be patient!  It takes about 40 seconds to initiate the game.
 
+==Big Karnak==
+Nothing special here, just be patient!  It takes nearly 20 seconds to initiate the game.
+
 ==Blaster==
 When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
 
