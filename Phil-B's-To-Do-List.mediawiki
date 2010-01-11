@@ -1,20 +1,24 @@
 (Not ordered by priority!)
 
 == Doing ==
-*Sega Model 3 (just enough to get it running as per MAME 0.102)
+*Microprose 3D Hardware
 *Konami M2
 
 == To Do ==
+*Hyper Neo Geo 64 sound emulation
+*Great Guns/Mazer Blazer
+*Metal Maniax
 *Freedom Fighter
-*Maygay MV1 Hardware (needs upd7759/MC68681 fixes)
-*Maygay M2 Hardware
-*Microprose 3D Hardware
-
-*Apache 3
-*Operation Tiger (Taito Power-JC)
-*Landing High Japan (Taito Type Zero)
+*QS1000 wavetable chip (Eolith games)
+*Imagetek 15000 sound chip (Rabbit)
+*Maygay MV1 hardware (needs upd7759/MC68681 fixes)
+*Maygay M2 hardware
+*Apache 3 (road layer + sprite rotation)
+*Taito Power-JC (Operation Tiger)
+*Taito Type Zero (Landing High Japan)
+*Taito Air
 *Virtuality SU2000
-
+*Virtuality SU3000
 
 == Done ==
 *Buggy Boy
@@ -22,7 +26,7 @@
 *Turbo Sub
 *TX-1
 *Cube Quest
-*Give us a Break and Ten-Up
+*JPM 'Give us a Break' hardware
 *Lock-On
 *Buggy Boy Junior
 *JPM Impact Hardware
