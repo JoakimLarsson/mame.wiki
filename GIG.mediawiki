@@ -202,6 +202,7 @@ There are some remaining graphics issues and colors are imperfect.
 
 == [http://mamedev.org/source/src/mame/drivers/dwarfd.c.html dwarfd] ==
 Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't completely understood.
+''' quarterh and clones ''' - Laserdisc isn't dumped yet.
 
 == [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
 ''' 7jigen, majxtal7, neruton ''' - Priority problems (more details in the deriver).
