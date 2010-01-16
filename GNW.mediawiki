@@ -1051,6 +1051,9 @@ Preliminary driver. TODO:  Sound (IDE DMA, finish communications), DVD, Harddriv
 == [http://mamedev.org/source/src/mame/drivers/vcombat.c.html vcombat] ==
 Partially working driver.  Most of the memory maps for all four CPUs are complete.
 
+== [http://mamedev.org/source/src/mame/drivers/vega.c.html vega] ==
+Rom dump is probably bad.
+
 == [http://mamedev.org/source/src/mame/drivers/vegas.c.html vegas] ==
 ''' warfa ''' - Something is wrong with the on-board ethernet chip emulation. If the chip is hacked out, the game boots, but that's not accurate. There were many rendering issues last time I checked.
 
