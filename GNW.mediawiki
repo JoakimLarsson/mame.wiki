@@ -14,6 +14,9 @@ Skeleton driver. GFX / Sound roms are bad and the PIC isn't dumped.
 == [http://mamedev.org/source/src/mame/drivers/4roses.c.html 4roses] ==
 ''' 4roses, 4rosesa ''' - Skeleton driver. The program rom is encrypted and it has an undumped MCU which needs decapping or simulation.
 
+== [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
+''' vortex ''' - Encrypted 8080.
+
 == [http://mamedev.org/source/src/mame/drivers/86lions.c.html 86lions] ==
 The inputs aren't fully understood yet.
 
