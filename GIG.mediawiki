@@ -677,7 +677,7 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 
 ''' extdwnhl ''' - Has some wrong colored tiles in one of the attract mode images and in later tracks.
 
-''' wiggie ''' - There are a few gfx emulation bugs (flipping of some border tiles and sprites not leaving the screen correctly). It's possible the custom hardware doesn't behave *exactly* the same as the original seta hardware.
+''' superbar, wiggie ''' - There are a few gfx emulation bugs (flipping of some border tiles and sprites not leaving the screen correctly). It's possible the custom hardware doesn't behave *exactly* the same as the original seta hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/seta2.c.html seta2] ==
 ''' deerhunt and clones, wschamp and clone ''' - Offset tilemap sprite during demo.
