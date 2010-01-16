@@ -300,7 +300,7 @@ Skeleton driver. Sound hardware isn't hooked up yet.
 The board has no apparent sound circuitry. That's possibly what the 3 S2636 are for.
 
 == [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
-''' 4in1, dkongjrm, kkgalax ''' - Sound hardware isn't 100% correctly hooked up yet and / or needs verifying with real PCBs. 
+''' 4in1, dkongjrm ''' - Sound hardware isn't 100% correctly hooked up yet and / or needs verifying with real PCBs. 
 
 ''' harem ''' - Game doesn't work, sound can't be tested.
 
