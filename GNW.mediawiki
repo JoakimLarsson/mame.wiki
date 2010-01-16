@@ -187,7 +187,7 @@ Preliminary driver.
 GFX roms in black 'blobs' (Dox working on it)
 
 == [http://mamedev.org/source/src/mame/drivers/cybertnk.c.html cybertnk] ==
-Program ROMs (Japanese version) are bad. A dump of the US version is pending.
+Missing sprite ram emulation (very likely that it can do zooming), road emulation, tilemap video registers, color banking for the tilemaps.
 
 == [http://mamedev.org/source/src/mame/drivers/cyclemb.c.html cyclemb] ==
 Needs decap or simulation of the 2 MCUs (8741).
