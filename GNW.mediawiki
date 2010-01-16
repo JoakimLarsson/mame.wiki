@@ -482,7 +482,7 @@ Incomplete protection simulation.
 
 ''' le2j ''' - Bad dump.
 
-''' vsnetscr and clones ''' - This game has a Xilinx FPGA which primarily acts as a DMA controller, copying things all around work RAM and into the palette and sprite RAM. However, the format of it's operation list is not understood (see the comments in src/mame/drivers/konamigx.c for more details).
+''' vsnetscr and clones ''' - Need redump of the GFX roms and the sound rom, adding of 'Roz Doubling' support to the Type-4 roz rendering when width > 512, fixing of the issues with FG Tilemaps (the hack used for Soccer Superstars clearly doesn't work here causing most of the left screen tilemaps to vanish).
 
 == [http://mamedev.org/source/src/mame/drivers/konamim2.c.html konamim2] ==
 Preliminary driver, needs overall better emulation of the M2 system.
