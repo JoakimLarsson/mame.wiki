@@ -905,6 +905,9 @@ Preliminary driver.
 ''' rebus ''' - Another protected Microhard game.
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
+''' atamanot ''' - Preliminary driver.
+
+== [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' mayjinsn ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/statriv2.c.html statriv2] ==
