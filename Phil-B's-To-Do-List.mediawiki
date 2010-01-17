@@ -1,7 +1,6 @@
 (Not ordered by priority!)
 
 == Doing ==
-*Microprose 3D Hardware
 *Konami M2
 
 == To Do ==
@@ -21,6 +20,7 @@
 *Virtuality SU3000
 
 == Done ==
+*Microprose 3D Hardware
 *Buggy Boy
 *JPM System 5 + Video II Hardware
 *Turbo Sub
