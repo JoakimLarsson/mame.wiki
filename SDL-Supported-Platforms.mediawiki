@@ -1,13 +1,32 @@
-{| class="wikitable sortable"
-|+Sortable table
+{| class="wikitable sortable" style="text-align:center"
+{| style="font-style:italic;"
+|+Supported platforms for sdlmame
+|-}
+! TARGETOS !! Arch !! class="unsortable" | Auto !! Tested !! Comments
 |-
-! TARGETOS !! Arch !! class="unsortable" | Auto !! Comments
+| solaris || i386 || D || Y || CC=@gcc-4.3.2 LD=@g++-4.3.2
 |-
-| solaris || i386 || X || CC=@gcc-4.3.2 LD=@g++-4.3.2
+| solaris || x86_64 || - ||  Y || PTR64=1 CC=@gcc-4.3.2 LD=@g++-4.3.2
 |-
-| b || 8 || 2004-03-01 || column
+| win32 || i386 || A ||  Y || OSD=sdl
 |-
-| a || 6 || 1979-07-23 || cannot
+| win32 || x86_64 || A ||  Y || OSD=sdl
+|-
+| unix || i386 || A ||  Y || 
+|-
+| unix || x86_64 || A ||  Y || 
+|-
+| macosx || i386 || D || Y ||
+|-
+| macosx || x86_64 || - || Y || PTR64=1
+|-
+| macosx || ppc || D || N ||
+|-
+| macosx || ppc64 || - || N || PTR64=1
+|-
+| freebsd || i386 || A || Y ||
+|-
+| freebsd || amd64 || A || N ||
 |-
 | c || 4 || 1492-12-08 || be
 |-
