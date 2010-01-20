@@ -1,10 +1,6 @@
-{| class="wikitable sortable" style="text-align:center"
-{| style="font-style:italic;"
-|+Supported platforms for sdlmame
-|-}
+{| class="wikitable sortable" style="text-align:center; border:1"
 ! TARGETOS !! Arch !! class="unsortable" | Auto !! Tested !! Comments
 |-
-{| textalign="center"
 | solaris || i386 || D || Y || CC=@gcc-4.3.2 LD=@g++-4.3.2
 |-
 | solaris || x86_64 || - ||  Y || PTR64=1 CC=@gcc-4.3.2 LD=@g++-4.3.2
@@ -29,8 +25,4 @@
 |-
 | freebsd || amd64 || A || N ||
 |-
-|}
-| c || 4 || 1492-12-08 || be
-|-
-| e || 0 || 1601-08-13 || sorted.
 |}
