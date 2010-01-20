@@ -1,0 +1,15 @@
+{| class="wikitable sortable"
+|+Sortable table
+|-
+! TARGETOS !! Arch !! class="unsortable" | Auto !! Comments
+|-
+| solaris || i386 || X || CC=@gcc-4.3.2 LD=@g++-4.3.2
+|-
+| b || 8 || 2004-03-01 || column
+|-
+| a || 6 || 1979-07-23 || cannot
+|-
+| c || 4 || 1492-12-08 || be
+|-
+| e || 0 || 1601-08-13 || sorted.
+|}
