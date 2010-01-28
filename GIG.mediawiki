@@ -381,6 +381,8 @@ All games have minor graphics glitches.
 
 ''' ggreats2, opengolf, opengolf2, racinfrc, racinfrcu ''' - Need ROZ layer emulation.
 
+''' vsnetscr and clones ''' - Need adding of 'Roz Doubling' support to the Type-4 roz rendering when width > 512 and fixing of the issues with FG Tilemaps (the hack used for Soccer Superstars clearly doesn't work here causing most of the left screen tilemaps to vanish).
+
 ''' winspike, winspikej ''' - Bad sprite colours (might be more protection).
 
 == [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
