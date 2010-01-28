@@ -539,6 +539,9 @@ Sound hardware hook up isn't correct yet.
 == [http://mamedev.org/source/src/mame/drivers/mgolf.c.html mgolf] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/micro3d.c.html micro3d] ==
+Sound system implementation isn't 100% accurate yet.
+
 == [http://mamedev.org/source/src/mame/drivers/miniboy7.c.html miniboy7] ==
 Sound hardware is unknown.
 
