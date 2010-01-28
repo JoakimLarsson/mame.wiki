@@ -435,6 +435,9 @@ PSX SPU emulation isn't perfect yet.
 == [http://mamedev.org/source/src/mame/drivers/konamim2.c.html konamim2] ==
 Sound hardware isn't hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/kongambl.c.html kongambl] ==
+Skeleton driver for mostly unknown hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/kopunch.c.html kopunch] ==
 Sound hardware isn't hooked up yet.
 
