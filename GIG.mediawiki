@@ -619,9 +619,6 @@ Some sprite issues and palette system isn't understood.
 == [http://mamedev.org/source/src/mame/drivers/progolf.c.html progolf] ==
 Map display is (almost) correct but color pens aren't.
 
-== [http://mamedev.org/source/src/mame/drivers/psikyosh.c.html psikyosh] ==
-''' s1945ii, s1945iii ''' - Line scroll / zoom effect is unemulated (s1945ii test, level 7 and s1945iii use a whole block of ram for scrolling / zooming).
-
 == [http://mamedev.org/source/src/mame/drivers/pturn.c.html pturn] ==
 Palette decoding isn't perfect.
 
