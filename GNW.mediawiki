@@ -912,6 +912,9 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/sms.c.html sms] ==
 ''' trvhanga ''' - Missing questions roms.
 
+== [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
+''' endless ''' - Game isn't correctly decrypted yet.
+
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
 ''' funystrp, puckpepl''' - Protection, controls eating of dots + other things.
 
