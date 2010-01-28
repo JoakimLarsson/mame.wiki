@@ -241,6 +241,9 @@ Electrocoin on snk hardware.  Needs better video emulation. Enters service mode 
 == [http://mamedev.org/source/src/mame/drivers/drw80pkr.c.html drw80pkr] ==
 Driver shows something, but emulation is still incomplete. I8039 based CPU with CRTC6845 video and AY8910 sound.
 
+== [http://mamedev.org/source/src/mame/drivers/dwarfd.c.html dwarfd] ==
+''' qc ''' - Slightly different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
 ''' majrjhdx, tenkai2b, tenkaid ''' - Missing dump of the internal rom of the TMP91640.
 
