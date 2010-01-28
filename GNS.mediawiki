@@ -429,6 +429,9 @@ Sound hardware isn't correctly hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
 PSX SPU emulation isn't perfect yet.
 
+== [http://mamedev.org/source/src/mame/drivers/konamigx.c.html konamigx] ==
+''' vsnetscr and clones ''' - Sound rom is badly dumped.
+
 == [http://mamedev.org/source/src/mame/drivers/konamim2.c.html konamim2] ==
 Sound hardware isn't hooked up yet.
 
