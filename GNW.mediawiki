@@ -190,7 +190,7 @@ Preliminary driver.
 GFX roms in black 'blobs' (Dox working on it)
 
 == [http://mamedev.org/source/src/mame/drivers/cybertnk.c.html cybertnk] ==
-Missing sprite ram emulation (very likely that it can do zooming), road emulation, tilemap video registers, color banking for the tilemaps.
+Sprite emulation is incorrect (very likely that it can do zooming), road emulation, tilemap scrolling, color banking, inputs dont't seem to work in game.
 
 == [http://mamedev.org/source/src/mame/drivers/cyclemb.c.html cyclemb] ==
 Needs decap or simulation of the 2 MCUs (8741).
