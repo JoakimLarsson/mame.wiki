@@ -615,6 +615,9 @@ Preliminary driver. Hardware is similar to homedata.c.
 == [http://mamedev.org/source/src/mame/drivers/missile.c.html missile] ==
 ''' mcombat, mcombata ''' - Bootlegs on different hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/mitchell.c.html mitchell] ==
+''' pkladiesbl ''' - Needs CPU "decrytpion" / ordering.
+
 == [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
 Almost working. Needs better communications, among other minor improvements.
 
