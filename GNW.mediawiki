@@ -780,6 +780,9 @@ Coin system isn't emulated yet.
 == [http://mamedev.org/source/src/mame/drivers/photoply.c.html photoply] ==
 PC hardware. Possible CPU core bugs.
 
+== [http://mamedev.org/source/src/mame/drivers/pinkiri8.c.html pinkiri8] ==
+Missing MCU dump.
+
 == [http://mamedev.org/source/src/mame/drivers/plygonet.c.html plygonet] ==
 Dsp56k CPU emulation needs to be completed.  Network interface needs to be worked out.
 
