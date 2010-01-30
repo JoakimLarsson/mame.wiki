@@ -95,6 +95,9 @@ Press and hold Service 1 + 2 (Keys '''0''' + '''9'''), then press Reset '''F3'''
 Cyber Cycles needs to be calibrated before it'll steer properly.
 Hold down '''9''' Service and tap '''F2''' TEST key until you see an INITIALIZING or INITIALIZED message. After that happens, quit the game with '''ESC''' to make sure the calibration is saved and then it should work properly.
 
+==Cyber Sled==
+Set DSW2 (Test Mode) DIP to ON.  Reset machine '''F3''' while holding the Service Button/Coin 3 '''7'''.  A screen titled "Volume Adjust" will appear.  Exit game or shut off Test Mode DIP.  The controls should be automatically aligned, allowing proper movement in-game and in the service menus.
+
 ==Dark Horse Legend==
 The first time you run the game, it will go through a special initialization procedure. This can be quite lengthy. Let it complete all the way before exiting MAME and you will not have to do it again!
 
