@@ -261,29 +261,29 @@ The known contributions for this version are, in the order specified in the what
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
-* [http://maws.mameworld.info/maws/romset/secondch F-15 Strike Eagle (2 sets)]
-* [http://maws.mameworld.info/maws/romset/multigmt Battle of the Solar System (rev. 1.1)]
-* [http://maws.mameworld.info/maws/romset/secondch Tank Battle (prototype rev. 4/21/92)]
-* [http://maws.mameworld.info/maws/romset/multigmt Fortune I (PK485-S) Draw Poker]
-* [http://maws.mameworld.info/maws/romset/secondch Versus Net Soccer (5 sets)]
-* [http://maws.mameworld.info/maws/romset/multigmt Island 2 (060529, banking address hack)]
+* [http://maws.mameworld.info/maws/romset/f15se F-15 Strike Eagle (2 sets)]
+* [http://maws.mameworld.info/maws/romset/botss Battle of the Solar System (rev. 1.1)]
+* [http://maws.mameworld.info/maws/romset/tankbatl Tank Battle (prototype rev. 4/21/92)]
+* [http://maws.mameworld.info/maws/romset/fortune1 Fortune I (PK485-S) Draw Poker]
+* [http://maws.mameworld.info/maws/romset/vsnetscr Versus Net Soccer (5 sets)]
+* [http://maws.mameworld.info/maws/romset/island2a Island 2 (060529, banking address hack)]
 
 
 '''New clones added'''
-* [http://maws.mameworld.info/maws/romset/exctsccrj2 Insector X (Japan)]
-* [http://maws.mameworld.info/maws/romset/superbar Viper Phase 1 =U.S.A=]
-* [http://maws.mameworld.info/maws/romset/megablstu Cube Quest (12/30/83)]
+* [http://maws.mameworld.info/maws/romset/insectxj Insector X (Japan)]
+* [http://maws.mameworld.info/maws/romset/viprp1u Viper Phase 1 =U.S.A=]
+* [http://maws.mameworld.info/maws/romset/cubeqsta Cube Quest (12/30/83)]
 
 
 '''New games marked as GAME_NOT_WORKING'''
-* [http://maws.mameworld.info/maws/romset/fstation King Tut (Australia)]
-* [http://maws.mameworld.info/maws/romset/vega Money Bank (Australia)]
-* [http://maws.mameworld.info/maws/romset/monzagp Penguin Adventure (bootleg)]
-* [http://maws.mameworld.info/maws/romset/quarterh Quarter Horse Classic]
-* [http://maws.mameworld.info/maws/romset/vortex Pinkiri 8]
-* [http://maws.mameworld.info/maws/romset/begas Poker Ladies (Censored bootleg)]
-* [http://maws.mameworld.info/maws/romset/atamanot Gundam Wing: Endless Duel (SNES bootleg)]
-* [http://maws.mameworld.info/maws/romset/trackfldnz Mortal Kombat 3 (bootleg of Megadrive version)]
+* [http://maws.mameworld.info/maws/romset/kingtut King Tut (Australia)]
+* [http://maws.mameworld.info/maws/romset/moneybnk Money Bank (Australia)]
+* [http://maws.mameworld.info/maws/romset/pengadvb Penguin Adventure (bootleg)]
+* [http://maws.mameworld.info/maws/romset/qc Quarter Horse Classic]
+* [http://maws.mameworld.info/maws/romset/pinkiri8 Pinkiri 8]
+* [http://maws.mameworld.info/maws/romset/pkladiesbl Poker Ladies (Censored bootleg)]
+* [http://maws.mameworld.info/maws/romset/endless Gundam Wing: Endless Duel (SNES bootleg)]
+* [http://maws.mameworld.info/maws/romset/mk3ghw Mortal Kombat 3 (bootleg of Megadrive version)]
 
 
 [[Category:Releases 2010]]
