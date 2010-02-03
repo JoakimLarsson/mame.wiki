@@ -76,6 +76,9 @@ With this and some other multiplayer games, the default number of players for a 
 ==Championship Bowling==
 The first time you run the game, an ERROR appears because the NVRAM needs initializing. To proceed, just press '''1''' (P1 Start).
 
+==Champion Super==
+Press and hold Service 1 + 2 Keys (0 + 9), then press reset (F3). Now the NVRAM has been initialized. 
+
 ==Complex X==
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
