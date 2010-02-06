@@ -318,6 +318,9 @@ Press mouse button to start the gun adjustment of the left gun. Fire with mouse 
 ==Lethal Enforcers==
 The first time you run the game, the game might complain with the message:  '''Version Error''' or similar.  You must hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine.  After a short wait, contining to hold '''F2''', the game should say "EEPROM INITIALIZE COMPLETE".
 
+==Lethal Enforcers 2==
+The first time you run the game, you must perform the typical Konami F2+F3 procedure to properly initialize the EEPROM.  The problem is this game does not currently give any types of feedback like the other Konami games (due to video problems).  Simply hold '''F2''' down, hit '''F3''' - continuing to hold '''F2''' for a couple of seconds to make sure it takes.  Shortly thereafter, you should see a test pattern on screen signifying it worked.
+
 ==Line of Fire==
 Press mouse button to start the gun adjustment of the left gun. Fire with mouse on both 'flash points' and press '''Left Alt''' + '''S''' to exit.
 
