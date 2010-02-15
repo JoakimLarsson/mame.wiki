@@ -34,9 +34,11 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' josvolly ''' - Missing MCU dump.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigx.c.html konamigx] ==
+''' fantjoura ''' - 
+
 ''' salmndr2, salamndr2a ''' - ESC protection emulation incomplete (ships in attract mode).
 
-''' winspike, winspikej ''' - Incomplete simulation of the protection provided by a Xilinx FPGA causes half of the playing field to be black.
+''' winspike, winspikej ''' - Incomplete simulation of the protection provided by a Xilinx FPGA.
 
 == [http://mamedev.org/source/src/mame/drivers/lordgun.c.html lordgun] ==
 ''' lordgun ''' - Protection emulation instead of patching the roms.
