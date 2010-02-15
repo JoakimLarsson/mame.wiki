@@ -125,6 +125,9 @@ Encrypted CPU.
 == [http://mamedev.org/source/src/mame/drivers/cchance.c.html cchance] ==
 Imperfect hopper emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/cclimber.c.html cclimber] ==
+''' bagmanf ''' - Botleg on different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/cham24.c.html cham24] ==
 Missing coins and timer due to unemulated Amtel MCU.
 
