@@ -620,7 +620,7 @@ Missing SPU2 emulation (Almost literally 2 PS1 SPUs stuck together, with 2 MB of
 Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos11.c.html namcos11] ==
-Correct C76 MCU dump rom hasn't been implemented yet.
+Namco C352 sound chip emulation isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos12.c.html namcos12] ==
 Namco C352 sound chip emulation isn't 100% correct yet.
@@ -636,6 +636,9 @@ AICA emulation / hook up isn't 100% yet.
 
 == [http://mamedev.org/source/src/mame/drivers/nbmj8688.c.html nbmj8688] ==
 ''' barline ''' - Wrong NMI enable trigger, causing wrong sample pitch (and sometimes crashes when you soft reset).
+
+== [http://mamedev.org/source/src/mame/drivers/neptunp2.c.html neptunp2] ==
+Skeleton driver. Sound hook-up is preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/nitedrvr.c.html nitedrvr] ==
 Discrete motor/skid sounds are not 100% correct.
