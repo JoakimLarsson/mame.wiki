@@ -677,6 +677,9 @@ Needs hook up of the upd7751c sample player (it works correctly but there's main
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
 ''' eggor ''' - Sound hook up isn't 100% correct.
 
+== [http://mamedev.org/source/src/mame/drivers/pachifev.c.html pachifev] ==
+One of the sound ROMs might be badly dumped. Sound hardware and frequencies are mostly guessed.
+
 == [http://mamedev.org/source/src/mame/drivers/pangofun.c.html pangofun] ==
 Skeleton driver. PC hardware. ISA 16bit sound card.
 
