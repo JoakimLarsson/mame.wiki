@@ -784,9 +784,6 @@ All games are marked as imperfect sound. Incorrect hook up of the Konami 054539 
 == [http://mamedev.org/source/src/mame/drivers/safarir.c.html safarir] ==
 Needs discrete sound hardware emulation instead of samples.
 
-== [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
-Sound isn't hooked up yet.
-
 == [http://mamedev.org/source/src/mame/drivers/sbowling.c.html sbowling] ==
 Needs discrete sound hardware emulation.
 
