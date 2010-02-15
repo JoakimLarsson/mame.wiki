@@ -362,6 +362,8 @@ Unemulated protection device with internal rom and suicide capabilities (DS5002F
 
 ''' cmasterbv, cmv4a ''' - Missing switch between normal and "stealth" game.
 
+''' magical ''' - Possibly a bad dump.
+
 ''' mtonic ''' - Unidentified CPU.
 
 ''' nfm ''' - Some roms don't seem to belong to the dumped set.
