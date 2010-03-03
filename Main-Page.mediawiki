@@ -10,8 +10,10 @@ This is the home page of the MAME developer wiki. It is intended to be a source 
 
 * [[Frequently Asked Questions]]. The existing MAME FAQ is seriously out of date in many respects. These pages are an attempt to freshen up the content and make it easier to manage by a larger group of people.
 
-* [[Previous MAME Versions]]. This is an interesting historical section that takes the whatsnew.txt files from previous MAME releases and creates new wiki-fied and hyperlinked versions of them for easier browsing and identification of contributors.
+* [[Previous MAME Versions]].  This is an interesting historical section that takes the whatsnew.txt files from previous MAME releases and creates new wiki-fied and hyperlinked versions of them for easier browsing and identification of contributors.
 
-* [[How Arcade Games Work]]. Eventually this section will talk about some of the more interesting details of how arcade games work. You learn a lot from working on an emulation project!
+* [[How Arcade Games Work]].   This section will eventually talk about some of the more interesting details of how arcade games work. You learn a lot from working on an emulation project!
+
+* [[Let's Emulate Space Invaders]]!  This section will eventually provide a step-by-step guide to emulating a simple 8080A-based arcade game in the MAME framework, circa the late 0.13x dev cycle, from CPU core to driver.
 
 For obvious reasons, the editing controls on this wiki are locked down to trusted members of the development team and select others who have requested access. If you feel that you have something to offer here, or would like to contribute, please use the [http://mamedev.org/contact.html MAMEDev Contacts Page] to send an email to the team expressing your interest and what you wish to contribute.
