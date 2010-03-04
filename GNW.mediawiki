@@ -821,7 +821,7 @@ Undumped program roms in epoxy block.
 ''' demoneye ''' - Missing 3rd graphic layer making level 2 impossible.  Unclear what the layer should show.
 
 == [http://mamedev.org/source/src/mame/drivers/rgum.c.html rgum] ==
-Skeleton driver.
+Skeleton driver. There is a Big Black Box in the middle of the PCB (for encryption, or containing roms?).
 
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 ''' cafebrk, cafedoll, jansou, mjvegas, ''' - Missing internal program rom.
