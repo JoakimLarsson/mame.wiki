@@ -820,6 +820,9 @@ Undumped program roms in epoxy block.
 == [http://mamedev.org/source/src/mame/drivers/redalert.c.html redalert] ==
 ''' demoneye ''' - Missing 3rd graphic layer making level 2 impossible.  Unclear what the layer should show.
 
+== [http://mamedev.org/source/src/mame/drivers/rgum.c.html rgum] ==
+Skeleton driver.
+
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 ''' cafebrk, cafedoll, jansou, mjvegas, ''' - Missing internal program rom.
 
