@@ -772,6 +772,9 @@ Skeleton driver (imcomplete dump).
 == [http://mamedev.org/source/src/mame/drivers/redclash.c.html redclash] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/rgum.c.html rgum] ==
+Skeleton driver. Sound hardware isn't hooked up yet.
+
 == [http://mamedev.org/source/src/mame/drivers/rollrace.c.html rollrace] ==
 Needs discrete sound hardware emulation for sound effects.
 
