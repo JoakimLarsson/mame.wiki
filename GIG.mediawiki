@@ -136,9 +136,6 @@ Driver is still in preliminary status.
 == [http://mamedev.org/source/src/mame/drivers/cosmic.c.html cosmic] ==
 ''' cosmica ''' - The sprite colors for the aliens when in formation are clearly wrong. There is probably a missing bit for color prom banking or for forcing all sprites on a row to have an added blue component.
 
-== [http://mamedev.org/source/src/mame/drivers/cowrace.c.html cowrace] ==
-Palette format might be wrong.
-
 == [http://mamedev.org/source/src/mame/drivers/cps3.c.html cps3] ==
 Various graphics problems. There's an exhaustive TODO on top of the driver.
 
