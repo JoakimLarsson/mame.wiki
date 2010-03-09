@@ -1,13 +1,13 @@
 These pages are here to serve as WIPs, to-do lists, or whatever else the developer wants to talk about here (as long as it's MAME related!)
 
-* [[Aaron's To-Do List]]
-* [[Ernesto's To-Do List]]
-* [[Phil B's To-Do List]]
-* [[Reip's To-Do List]]
-* [[Robbie's To-Do List]]
-* [[Arbee's To-Do List]]
-* [[Couriersud's To-Do List]]
-* [[MooglyGuy's To-Do List]]
+* [[Aaron's To-Do List]] (Aaron Giles)
+* [[Ernesto's To-Do List]] (Ernesto Corvi)
+* [[Phil B's To-Do List]] (Philip Bennett)
+* [[Reip's To-Do List]] (Pierpaolo Prazzoli)
+* [[Robbie's To-Do List]] (Roberto Fresca)
+* [[Arbee's To-Do List]] (R. Belmont)
+* [[Couriersud's To-Do List]] (Couriersud)
+* [[MooglyGuy's To-Do List]] (MooglyGuy)
 
 
 And here are links to individual developers' pages that are maintained elsewhere:
