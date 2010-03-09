@@ -21,4 +21,3 @@ Nothing listed here is a guarantee or promise of action.  I have many more inter
 * Rework OpenGL backend:
 ** Need to use a pixel shader to do YUV to RGB conversion or else laserdisc games will suck mightily on modern video cards (which no longer have dedicated conversion hardware)
 ** Render to texture first so user shader can still be used for final blit?  (And how bad will this break fglrx and Apple drivers?)
-* Improve GTK debugger so memory editing is possible
