@@ -37,3 +37,4 @@ And here are links to individual developers' pages that are maintained elsewhere
 * [http://stolistic.blogspot.com/ PE+/S+ Emulation via MAME] (Stolistic / Jim Stolis)
 * [http://nebula.emulatronia.com/ Nebula's Homepage] (ElSemi / Miguel Ángel Horna)
 * [http://www.widel.com/ Dave's Arcade] (Dave Widel)
+* [http://mamedev.emulab.it/etabeta/?cat=4 etabeta's playground] (etabeta)
