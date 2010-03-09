@@ -11,24 +11,28 @@ These pages are here to serve as WIPs, to-do lists, or whatever else the develop
 
 And here are links to individual developers' pages that are maintained elsewhere:
 
-* [http://mamelife.blogspot.com/ Nicola's MAME Ramblings]
-* [http://mamedev.emulab.it/haze/ David Haywood's Homepage]
-* [http://www.aarongiles.com/ Aaron Giles' Homepage]
+* [http://mamelife.blogspot.com/ Nicola's MAME Ramblings] (Nicola Salmoria)
+* [http://mamedev.emulab.it/haze/ David Haywood's MAME™ WIP] (Haze / David Haywood)
+* [http://www.aarongiles.com/ Aaron's Almanac (Home of Aaron Giles)] (Aaron Giles)
 * [http://rbelmont.mameworld.info/ Arbee's WIP Emporium] (R. Belmont)
 * [http://avoidspikes.blogspot.com/ Avoid Spikes] (Frank Palazzolo)
-* [http://cgfm2.emuviews.com/ Charles MacDonald's Home Page]
-* [http://www.vcmame.net/wip/ VCMAME.NET] (Bryan McPhail)
-* [http://reip.mameworld.info/ Reip's MAME WIP] (Pierpaolo Prazzoli)
-* [http://doxdev.blogspot.com/ Tomasz Slanina]
-* [http://www.emulab.it/kale/ Angelo Salese Page]
+* [http://cgfm2.emuviews.com/ Charles MacDonald's Home Page] (Charles MacDonald)
+* [http://www.vcmame.net/wip/ VCMAME.NET - Bryan's MAME WIP] (Mish / Bryan McPhail)
+* [http://reip.mameworld.info/ Reip's MAME WIP] (Reip / Pierpaolo Prazzoli)
+* [http://doxdev.blogspot.com/ doxDev] (dox / Tomasz Slanina) 
+* [http://mamedev.emulab.it/kale/ Kale's MAME WIP] (Kale / Angelo Salese)
 * [http://www.lucaelia.com/mame.php Luca's MAME Drivers] (Luca Elia)
 * [http://vlinde.mameworld.info/ Ville's Development Log] (Ville Linde)
 * [http://ajg.mameworld.info/ Drew's MAMEography] (Andrew Gardner)
 * [http://derrick.mameworld.info/ D's MAME Stuff] (Derrick Renaud)
-* [http://smf.mameworld.info/ smf's Blog]
-* [http://tourniquet.mameworld.info/ Tourniquet's MAME News] (Paul Priest)
+* [http://smf.mameworld.info/ smf's Blog] (smf)
+* [http://tourniquet.mameworld.info/ Tourniquet's MAME News] (Tourniquet / Paul Priest)
 * [http://philwip.mameworld.info/ PhilWIP] (Philip Bennett)
 * [http://robbie.mameworld.info/ Risen From My Grave] (Roberto Fresca)
-* [http://www.manuelabadia.com/blog/CategoryView,category,Games.aspx Manuel Abadia]
+* [http://www.manuelabadia.com/blog/CategoryView,category,Games.aspx Manuel Abadia] (Manuel Abadia)
 * [http://web.utanet.at/nkehrer/index.html Norbert's Emulators] (Norbert Kehrer)
-* [http://mamedev.emulab.it/robiza/ Robiza’s MAME blog] (Roberto Zandonà)
+* [http://mamedev.emulab.it/robiza/ Robiza’s MAME blog] (Robiza / Roberto Zandonà)
+* [http://andreasnaive.blogspot.com/search/label/emulaci%C3%B3n/ Notas de Andy] (Andreas Naive)
+* [http://stolistic.blogspot.com/ PE+/S+ Emulation via MAME] (Stolistic / Jim Stolis)
+* [http://nebula.emulatronia.com/ Nebula's Homepage] (ElSemi / Miguel Ángel Horna)
+* [http://www.widel.com/ Dave's Arcade] (Dave Widel)
