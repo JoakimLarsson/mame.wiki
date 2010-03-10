@@ -576,22 +576,7 @@ When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
  When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Roll Fruit==
- -0.133u3
- Using the DIP SWITCHES -
- Turn 'FR Door' "ON"
- Turn 'Service Mode' "ON"
- Reset '''F3'''
- Turn 'Service Mode' "OFF"
- Toggle 'Short ST' ON/OFF quickly to move cursor down ONE row, so it highlights INITIALIZE.
- Turn 'Service Mode' "ON" and wait for 5 second countdown.
- Turn 'Service Mode' "OFF"
- Turn 'FR Door' "OFF"
- 
- -Normal Procedure
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+Turn on "BK DOOR" and "SERVICE MODE" Dips to '''ON'''.  Hold '''9'''+'''0''' then also hold '''F3''' to enter Total Parameters screen.  Use '''0''' to select "Initialization".  Hold '''9''' until the game finishes the count down from 5.  When complete, turn Dips mentioned above to '''OFF''' and restart MAME.
 
 ==Royal Card==
 Press and hold Service 1 + 2 Keys ('''0''' + '''9'''), press reset '''F3'''.  When you see "RAM-Initializiert!" or similar message, release all keys.  Restart if needed.
