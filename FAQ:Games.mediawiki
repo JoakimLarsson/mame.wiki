@@ -576,7 +576,7 @@ When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
  When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Roll Fruit==
-Turn on "BK DOOR" and "SERVICE MODE" Dips to '''ON'''.  Hold '''9'''+'''0''' then also hold '''F3''' to enter Total Parameters screen.  Use '''0''' to select "Initialization".  Hold '''9''' until the game finishes the count down from 5.  When complete, turn Dips mentioned above to '''OFF''' and restart MAME.
+Turn on "BK DOOR" and "SERVICE MODE" Dips to '''ON'''.  Hold '''9'''+'''0''' then reset the machine '''F3''' to enter Total Parameters screen.  Use '''0''' to select "Initialization".  Hold '''9''' until the game finishes the countdown from 5.  When complete, turn Dips mentioned above to '''OFF''' and restart MAME if needed.
 
 ==Royal Card==
 Press and hold Service 1 + 2 Keys ('''0''' + '''9'''), press reset '''F3'''.  When you see "RAM-Initializiert!" or similar message, release all keys.  Restart if needed.
