@@ -53,6 +53,8 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
 ''' ncv2, ncv2j ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/namcos23.c.html namcos23] ==
+
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 ''' hachamf ''' - MCU simulation *might* be wrong/incorrect.
 
