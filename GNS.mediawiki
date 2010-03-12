@@ -923,7 +923,7 @@ Most games in the driver lack / have incomplete sound. Needs support for custom 
 == [http://mamedev.org/source/src/mame/drivers/taito_f3.c.html taito_f3] ==
 ''' ridingf, ridingfj, ridingfu ''' - Sound doesn't work in this game.
 
-''' ringrage, ringragej, ringrageu ''' - Sound only partially works.
+''' ringrage, ringragej, ringrageu ''' - Sound only partially works. Probably a timing / cpu sync bug, if you go into test mode for a while then exit you'll have sound.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_l.c.html taito_l] ==
 ''' champwr, champwrj, champwru ''' - Additional MSM5205 isn't 100% correctly hooked up yet.
