@@ -1128,4 +1128,4 @@ Recently demoted to not working status.
 ''' primrag2 ''' - Locks up when starting a game.
 
 == [http://mamedev.org/source/src/mame/drivers/zr107.c.html zr107] ==
-''' jetwave ''' - Uses the lower board from GTI Club (GN678), and a ZR107(PWB(A)300769A top board.
+''' waveshrk ''' - Uses the lower board from GTI Club (GN678), and a ZR107(PWB(A)300769A top board.
