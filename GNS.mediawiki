@@ -10,6 +10,9 @@ Sound rom is bad.
 == [http://mamedev.org/source/src/mame/drivers/4roses.c.html 4roses] ==
 Skeleton driver.
 
+== [http://mamedev.org/source/src/mame/drivers/5clown.c.html 5clown] ==
+Unknown writes and reads.
+
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' indianbt ''' - Only part of the discrete sound emulation is completed.
 
