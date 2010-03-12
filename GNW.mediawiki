@@ -697,7 +697,7 @@ Incomplete dumps.
 ''' tokyowar ''' - missing sprite clear DMA? Or protection?
 
 == [http://mamedev.org/source/src/mame/drivers/namcos23.c.html namcos23] ==
-Communications, inputs and the entire 3D subsystem.
+The entire 3D subsystem needs to be emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/naomi.c.html naomi] ==
 Most games show something and some are playable, but emulation is still incomplete.
