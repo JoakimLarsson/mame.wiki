@@ -506,6 +506,9 @@ Press and hold Service 1 + 2 (Keys '''0''' + '''9'''), then press reset '''F3'''
 ==Pot Game==
 Press and hold Service 1 + 2 (Keys '''0''' + '''9'''), then press Reset '''F3'''. When you see "RAM-INIZIALIZZATA!", release.
 
+==Print Club 2==
+After 'ERROR ON CARTRIDGE' press '''9''' (SERVICE Key) and then '''F2''' (TEST) to get into the TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.  Also, you need to select -BIOS US as the game expects that region to function.
+
 ==Pro Mahjong Kiwame==
 The first time you run the game, it will say 'BACKUP ERROR'. Press '''F3''' to proceed.
 
