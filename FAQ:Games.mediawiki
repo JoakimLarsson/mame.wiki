@@ -699,6 +699,9 @@ The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Chec
 ==Target Panic==
 The game works, you just need to wait out the initialization process which takes in the neighborhood of 7 minutes!  Use '''INSERT''' to fast-forward the emulation for a while, if you get impatient.
 
+==Technical Bowling==
+The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE '''9''' and then TEST '''F2''' to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
+
 ==Teenage Mutant Ninja (Hero) Turtles 2 - Turtles in Time==
 The first time you run the game, the EEPROM 15B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
