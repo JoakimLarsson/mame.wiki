@@ -759,7 +759,7 @@ The first time you run the game, the EEPROM 13B shows as BAD in the RAM/ROM CHEC
 The first time you run the game, the EEPROM 13B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Virtual Mahjong==
-The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE '''9''' and then TEST '''F2''' to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
+The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE '''9''' and then TEST '''F2''' to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
 
 ==Virtual Mahjong 2 - My Fair Lady==
 The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE '''9''' and then TEST '''F2''' to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (One player) and EXIT the test menu.
