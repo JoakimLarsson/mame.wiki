@@ -374,6 +374,9 @@ Hit '''F2''', use the player 1 controls to navigate to "Setting up the soft dip"
 ==Metamorphic Force==
 The first time you run the game, you will likely get the message: '''VERSION ERROR'''. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
+==Microman Battle Charge==
+After 'ERROR ON CARTRIDGE' press 9 (SERVICE Key) and then F2  (TEST) to get into the TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu. 
+
 ==Millennium Nuovo 4000==
 At first start-up, an Italian message pops up: "(translated) PCB has been hacked from external agent, it's advised to add an anti-spark device". Press '''F2''' to enter Service Mode, then press Key '''B''' (Hold 5) to exit Service Mode.
 
