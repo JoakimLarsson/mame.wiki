@@ -603,7 +603,7 @@ The Abort button is the player 1 start button.
 The game has an unemulated network board. When the game says "Cancelled. Network Board not present", go to the test menu '''F2'''. In the game assignments menu, set link id to Single.
 
 ==Sea Bass Fishing==
-The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE '''9''' and then TEST '''F2''' to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
+The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE '''9''' and then TEST '''F2''' to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
 
 ==Selection - Greyhound Electronics==
 The first time you run the game, an ERROR appears because the NVRAM needs initializing. Press '''F2''' + '''F3''' to enter TEST MODE. Exit with '''F2'''.
