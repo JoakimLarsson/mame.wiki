@@ -664,7 +664,7 @@ When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
 Hold Service 1 '''9''' then press '''F2''' to enter Service Mode.  Shoot at the targets it shows using the crosshair.  After you've shot the target, press Service 1 '''9''' again to move onto the next one.  Once you finished and have returned to the start again, hit '''F2'''.
 
 ==Steep Slope Sliders==
-The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE '''9''' and then TEST '''F2''' to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 3P (three players) and EXIT the test menu.
+The first time you run the game, it will say 'ERROR ON CARTRIDGE'. Press SERVICE '''9''' and then TEST '''F2''' to get into the ST-V TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
 
 ==Street Fighter III (Series)==
 There is no avoiding the NVRAM initialization process.  In order to use any game that is not labeled as NO CD, the game must be allowed to create a complete and valid NVRAM file.  This process takes nearly an hour and only needs to be done once.  Once a proper NVRAM is created, the game will start quickly.
