@@ -50,10 +50,7 @@ offset-per-tile, cleaned up the code in snes.c.
 
 * [[Olivier Galibert]] added dips to namcos23.c.
 
-* [[Fabio Priuli]] added very preliminary driver_data class for snes based
-drivers (it only contains input-related items for the moment, because
-these are needed to add support for additional controller types in
-MESS).
+* [[Fabio Priuli]] added very preliminary driver_data class for snes based drivers (it only contains input-related items for the moment, because these are needed to add support for additional controller types in MESS).
 
 * [[jbo_85]] fixed Offset-per-tile graphics in snes.c.
 
@@ -169,7 +166,6 @@ MESS).
 * [[Harmony]] and [[Segher]] added FJMP/JMPF opcode to the SunPlus u'nSP core.
 
 * [[Harmony]] performed an initial code cleanup pass on the N64 rendering code to make use of booleans and inline variable instantiation, and removed a number of unused variables that were exposed as a result of the latter.
-
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
