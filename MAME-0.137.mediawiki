@@ -33,8 +33,7 @@ The known contributors for this version are, in alphabetical order:
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
 
-* [[Fabio Priuli]] simplified drawing routines, added support for
-offset-per-tile, cleaned up the code in snes.c.
+* [[Fabio Priuli]] simplified drawing routines, added support for offset-per-tile, cleaned up the code in snes.c.
 
 * [[R. Belmont]] added analog input ports to the H8/3334 core.
 
