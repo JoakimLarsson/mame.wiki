@@ -233,6 +233,8 @@ Probably missing color PROMs dump.
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
 ''' bigdeal, bigdealb, jolycdat ''' - Each game needs its own bipolar PROM dump.
 
+''' funquiz ''' - Needs proper banking, and both graphics and bipolar PROM redumps.
+
 ''' jokercrd ''' - Marked as wrong colors.
 
 ''' royalcdc''' - Marked as wrong colors.
