@@ -282,7 +282,9 @@ Missing banckswitching, inputs, ..
 
 ''' magicd2b ''' - CPU issues. This game use a slightly modified instructions set.
 
-''' mongolnw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly. 
+''' mongolnw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly.
+
+''' multiwin ''' - Encrypted with unidentified CPU.
 
 ''' soccernw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly.
 
