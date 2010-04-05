@@ -11,16 +11,16 @@ When the game is running, hit '''F2''' to get to the internal service menu.  Hit
 The original controller for 720 Degrees was a joystick that was hardware-limited to only travel along the outermost edges in a circle. The internal mechanism for reading this control was similar to a spinner except that it had the additional benefit of knowing which direction the joystick was pointing. Because this knowledge is an important aspect of the game, the current emulation of the controller maps an analog joystick to the underlying controls instead of a spinner.
 
 ==American Poker 95==
- Turn ON Operator Key '''9'''.
- Hit the DOOR key '''O'''.
- After a moment, the Operator Mode will appear.
- Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
+Turn ON Operator Key '''9'''.
+Hit the DOOR key '''O'''.
+After a moment, the Operator Mode will appear.
+Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
 
 ==American Poker II==
- Turn ON Operator Key '''9'''.
- Hit the DOOR key '''O'''.
- After a moment, the Operator Mode will appear.
- Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
+Turn ON Operator Key '''9'''.
+Hit the DOOR key '''O'''.
+After a moment, the Operator Mode will appear.
+Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
 
 ==Amuse==
 The first time you run the game, an ERROR appears because the NVRAM needs initializing. Press F2 + F3 to enter TEST MODE. Exit with F2.
@@ -83,10 +83,10 @@ Press and hold Service 1 + 2 Keys (0 + 9), then press reset (F3). Now the NVRAM 
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
 ==Crazy Monkey==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Critter Crush==
 After 'ERROR ON CARTRIDGE' press '''9''' (SERVICE Key) and then '''F2''' (TEST) to get into the TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
@@ -107,11 +107,11 @@ The first time you run the game, it will go through a special initialization pro
 ==Daytona USA==
 This game defaults to a MASTER game in a TWIN cabinet setup.  This needs to be changed to SINGLE game, UPLIGHT cabinet.
 
-  When you get the flashing "Network Checking" message, use '''F2''' to enter Service Mode,
-  Use the '''Left Shift''' to move to different options and Player 1 Start ('''1''') to select that option.
-  Highlight LINK ID and change this to SINGLE.
-  Highlight CABINET and change this to UPLIGHT.
-  Move to EXIT then select.  Repeat at the main menu.  The game will now be configured to start!
+When you get the flashing "Network Checking" message, use '''F2''' to enter Service Mode,
+Use the '''Left Shift''' to move to different options and Player 1 Start ('''1''') to select that option.
+Highlight LINK ID and change this to SINGLE.
+Highlight CABINET and change this to UPLIGHT.
+Move to EXIT then select.  Repeat at the main menu.  The game will now be configured to start!
 
 ==Defender==
 The first time you run the game, it will say '01  0000 COINS LEFT'. To proceed, just hit '''F3'''.
@@ -168,18 +168,17 @@ To re-initialize the EEPROM, hold down the test switch '''F2''' and tap '''F3'''
 The first time you run the game, it will say <B>NVRAM FAILED:...</B>. Press P1 - Button 1 to proceed.  The NVRAM will be automatically initialized. Exit with '''F2'''.
 
 ==Four Roses==
- Turn on the machine getting STATISTIC & MANAGEMENT buttons pressed.
- STATISTICS == Show credits in/out. To cancel statistics press CANCEL for some seconds.
- MANAGEMENT == Settings. The following menu will show up: HOLD3 == Verify In/Out, even
-   when the stats were cleared. HOLD2 + HOLD4 == Modify maximum bet, pressing HOLD1.
-   Modify minimum bet, pressing HOLD2. Modify percentage (1, 2, 3, 4), pressing HOLD3.
- Press START to exit from programming mode.
+Turn on the machine getting STATISTIC & MANAGEMENT buttons pressed.
+STATISTICS == Show credits in/out. To cancel statistics press CANCEL for some seconds.
+MANAGEMENT == Settings. The following menu will show up: HOLD3 == Verify In/Out, even when the stats were cleared. HOLD2 + HOLD4 == Modify maximum bet, pressing HOLD1.
+Modify minimum bet, pressing HOLD2. Modify percentage (1, 2, 3, 4), pressing HOLD3.
+Press START to exit from programming mode.
 
 ==Fruit Cocktail==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Funky Head Boxers==
 After 'ERROR ON CARTRIDGE' press '''9''' (SERVICE Key) and then '''F2''' (TEST) to get into the TEST MENU. Select 'SYSTEM ASSIGNMENTS' with SERVICE and press TEST to proceed, then set 'CABINET TYPE' to 1P (one player) and EXIT the test menu.
@@ -188,10 +187,10 @@ After 'ERROR ON CARTRIDGE' press '''9''' (SERVICE Key) and then '''F2''' (TEST) 
 The first time you run the game, the EEPROM 28B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Garage==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==GI Joe==
 The first time you run the game, the EEPROM 7D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
@@ -254,10 +253,10 @@ At start-up, 'RICHIESTA INIZIALIZZAZIONE' pops-up, Hold '''9''' then press '''F3
 When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
 
 ==Island / Island 2==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Jockey Club==
 At start-up, hit '''9''' (Reset SW).  The game should then boot correctly.
@@ -283,10 +282,10 @@ When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
 With this and some other multiplayer games, the default number of players for a cabinet is two &mdash; even if the program supports more.  You can usually set these settings with a dip switch assignment or adjusting an option in the Service Mode (Using '''F2''' to enter and exit).
 
 ==Keks==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==King of Fighters (Series) ==
 <B>How to activate Blood?</B><BR>
@@ -294,11 +293,11 @@ With this and some other multiplayer games, the default number of players for a 
 Hit '''F2''', use the player 1 controls to navigate to "Setting up the soft dip", hit the primary button ('''Left Control'''), navigate to "Slot 1 (game name)", hit the primary button and finally navigate to the "Blood" selection and turn it on by hitting the primary button. To exit the menu, press the third button ('''Space''') two times and select "Exit". 
 
 ==King Pin / King Pin Multi-Game==
-  The first time you run the game, it will say 'PLEASE SETUP GAME'.
-  Enter the DIP SWITCHES menu and set the 1st, 4th, 5th and 7th dip switch to 'ON' to start setup.
-  Using default key configuration, Tap the keys in this sequence:
-  '''Space''', '''Left Shift''' x4 for Kingpin, x7 for Multi-Game, '''C'''
-  The message 'SET ALL SWITCHES OFF' appears.  Set All dip switches to OFF and reset or restart MAME.
+The first time you run the game, it will say 'PLEASE SETUP GAME'.
+Enter the DIP SWITCHES menu and set the 1st, 4th, 5th and 7th dip switch to ON' to start setup.
+Using default key configuration, Tap the keys in this sequence:
+'''Space''', '''Left Shift''' x4 for Kingpin, x7 for Multi-Game, '''C'''
+The message 'SET ALL SWITCHES OFF' appears.  Set All dip switches to OFF and reset or restart MAME.
 
 ==Konami 80's AC Special==
 The first time you run the game, it will dump you on a clock setting screen. Keep pressing DOWN and select 'SAVE AND EXIT' then press P1 START '''1''' to continue.
@@ -685,10 +684,10 @@ At start-up a Test Hardware with 'RAM NG' message pops up. Do a soft reset '''F3
 Running the first time, you need to init the EEPROM.  You can do this by hitting '''F2''', then '''F3'''.  When the Test screen comes up, hit '''F2''' then '''F3''' again.
 
 ==Sweet Life==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Taisen Puzzle-dama==
 The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
