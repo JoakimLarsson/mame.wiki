@@ -334,10 +334,10 @@ The first time you run the game, it will say 'BATTERY BACKUP CHECK/ERROR FOUND'.
 Press '''F2''', then press Service 1 '''9''' twice.  Shoot at the targets it shows using the crosshair.  Once you finished, press '''F2'''.
 
 ==Lucky Haunter==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Magic's 10==
 For the 1st boot, switch "Disable Free Play" to ON in the dip switches, enter a coin and press Collect to get the first game over.
@@ -388,10 +388,10 @@ The first time you run the game, the EEPROM 28B shows as BAD in the RAM/ROM Chec
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
 
 ==Multi Fish==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Mystic Marathon==
 When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
@@ -415,10 +415,10 @@ The first time you run the game, the EEPROM 15A shows as BAD in the RAM/ROM Chec
 The first time you run the game, 'PUSH ANY SWITCH' appears because the NVRAM needs initializing. Press '''Space''' to proceed.
 
 ==Pirate==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Player's Edge Plus (Set038) Set Chip==
 peset038
@@ -492,10 +492,10 @@ The first time you run the game, an ERROR appears because the NVRAM needs initia
 Simply restart the game after "DATA ERROR" appears to create proper NVRAM.
 
 ==Poker De Win==
- Turn ON Operator Key '''9'''.
- Hit the DOOR key '''O'''.
- After a moment, the Operator Mode will appear.
- Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
+Turn ON Operator Key '''9'''.
+Hit the DOOR key '''O'''.
+After a moment, the Operator Mode will appear.
+Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
 
 ==Pontoon==
 The first time you run the game, it will ask for you to "Call Attendant". Press key service key '''0''' to proceed.
@@ -550,10 +550,10 @@ When the game is running, hit '''F2''' to get to the internal service menu.  Hit
 There is no avoiding the NVRAM initialization process.  In order to use any game that is not labeled (NO CD), the game must be allowed to create a complete and valid NVRAM file.  This process takes nearly an hour and only needs to be done once.  Once a proper NVRAM is created, the game will start quickly.
 
 ==Resident==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Revolution X==
 <B>The volume for this game is TOO LOW!</B><BR>
@@ -576,10 +576,10 @@ With this and some other multiplayer games, the default number of players for a 
 When you see "FACTORY SETTINGS RESTORED", hit '''F2''' (Service Mode)
 
 ==Rock Climber (rclimb_3)==
- To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
- Move pointer to INIT with '''C''', then press '''1'''.
- Hold Cancel '''Z''' for 5 seconds while counter counts down.
- When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
+Move pointer to INIT with '''C''', then press '''1'''.
+Hold Cancel '''Z''' for 5 seconds while counter counts down.
+When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Roll Fruit==
 Turn on "BK DOOR" and "SERVICE MODE" Dips to '''ON'''.  Hold '''9'''+'''0''' then reset the machine '''F3''' to enter Total Parameters screen.  Use '''0''' to select "Initialization".  Hold '''9''' until the game finishes the countdown from 5.  When complete, turn Dips mentioned above to '''OFF''' and restart MAME if needed.
@@ -612,17 +612,17 @@ The first time you run the game, an ERROR appears because the NVRAM needs initia
 Once you see the warning message, press Reset (F3).
 
 ==Sigma Poker 2000==
- Turn ON the Supervisor Key '''0'''.
- Press HOLD 5 ('''B''') 3 times to enter Page 4 of setup of the supervisor menu.
- Use HOLD 3 ('''C''') to scroll and highlight "Clear All Informations".
- Keep HOLD 1 ('''Z''') pressed until you see the screen refresh.
- Turn OFF the Supervisor Key '''0'''.
+Turn ON the Supervisor Key '''0'''.
+Press HOLD 5 ('''B''') 3 times to enter Page 4 of setup of the supervisor menu.
+Use HOLD 3 ('''C''') to scroll and highlight "Clear All Informations".
+Keep HOLD 1 ('''Z''') pressed until you see the screen refresh.
+Turn OFF the Supervisor Key '''0'''.
 
 ==Sigma Poker==
- Turn ON the Operator Key '''9'''.
- Hold down the DOOR Key '''O'''.
- When you see the operator mode, hit '''9''' again.
- Restart or reboot.
+Turn ON the Operator Key '''9'''.
+Hold down the DOOR Key '''O'''.
+When you see the operator mode, hit '''9''' again.
+Restart or reboot.
 
 ==Simpsons Bowling==
 To initialize the EEPROM, hold down test switch '''F2''' and press reset '''F3''' once. Do not let go of '''F2''' until you see a message that says "Initializing EEPROM".
@@ -750,10 +750,10 @@ The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Chec
 The first time you run the game, the EEPROM 13B shows as BAD in the RAM/ROM CHECK. Hold down the test switch '''F2''' until you see the message "TEST... COMPLETE".
 
 ==Videomat==
- Turn ON Operator Key '''9'''.
- Hit the DOOR key '''O'''.
- After a moment, the Operator Mode will appear.
- Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
+Turn ON Operator Key '''9'''.
+Hit the DOOR key '''O'''.
+After a moment, the Operator Mode will appear.
+Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
 
 ==Violent Storm==
 The first time you run the game, the EEPROM 13B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
