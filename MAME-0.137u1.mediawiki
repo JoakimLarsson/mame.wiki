@@ -58,9 +58,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[David Haywood]] improved text layer in LE2:
 ** Set display enable to be ON by default.  LE2 doesn't turn it on until after the test screens, which would seem to indicate that the register should default to on, otherwise they're always invisible.
-** Added a kludge to use the right palette for the text layer in LE2, I haven't checked, but I wonder if this could also be related to internal defaults for the mixer chip which the game doesn't change.
-This allows you to see the ram/rom tests anyway, which is better than
-an invisible startup..
+** Added a kludge to use the right palette for the text layer in LE2, I haven't checked, but I wonder if this could also be related to internal defaults for the mixer chip which the game doesn't change. This allows you to see the ram/rom tests anyway, which is better than an invisible startup.
 
 * [[R. Belmont]] provided 680x0 FPU updates:
 ** Rewritten to use SoftFloat instead of unportable native FP math.
@@ -131,11 +129,9 @@ an invisible startup..
 
 * [[Fabio Priuli]] enabled saves states in pass.c (everything was already saved).
 
-* [[Fabio Priuli]] reworked OAM drawing routines, implemented correct range over
-and time over flags (sprite limits), implemented FirstSprite priority in snes.c.
+* [[Fabio Priuli]] reworked OAM drawing routines, implemented correct range over and time over flags (sprite limits), implemented FirstSprite priority in snes.c.
 
-* [[Fabio Priuli]] moved more variables to driver data class and
-refactored/cleaned up some code in snes.c.
+* [[Fabio Priuli]] moved more variables to driver data class and refactored/cleaned up some code in snes.c.
 
 * [[David Haywood]] provided NamcoS21 cleanups:
 ** Added default NVRAM to Cybersled.
@@ -190,10 +186,9 @@ refactored/cleaned up some code in snes.c.
 
 * [[Lord Nightmare]] imported the same implementation of moon war proto's spinner to moon war 2; works much more smoothly now.
 
-* [[Lord Nightmare]] fixed very minor occasional glitches in moonwar/moonwara/moonwarp spinners caused by IPT_DIAL crossing the 0x00<->0xFF border. Added conditional Hyperflip button to moonwar, only seems present in upright mode? (in cocktail mode the same input is used by player 2 for a
-different button).
+* [[Lord Nightmare]] fixed very minor occasional glitches in moonwar/moonwara/moonwarp spinners caused by IPT_DIAL crossing the 0x00<->0xFF border. Added conditional Hyperflip button to moonwar, only seems present in upright mode? (in cocktail mode the same input is used by player 2 for a different button).
 
-* [[Lord Nightmare]] implemented many of the dipswitches for moonwarp, and re-add the color test mode to frenzy; Cocktail/upright select is still missing from moonwarp, though I managed to trigger cocktail mode a few times by accident. Needs code study to see what it actually depends on. The p2 controls are separate in cocktail mode.
+* [[Lord Nightmare]] implemented many of the dipswitches for moonwarp, and re-add the color test mode to frenzy; Cocktail/upright select is still missing rom moonwarp, though I managed to trigger cocktail mode a few times by accident. Needs code study to see what it actually depends on. The p2 controls are separate in cocktail mode.
 
 * [[Angelo Salese]] fixed for good trasparency issues in Three Dealers Casino House.
 
