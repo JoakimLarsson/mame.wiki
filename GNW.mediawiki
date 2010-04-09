@@ -792,6 +792,9 @@ Dsp56k CPU emulation needs to be completed.  Network interface needs to be worke
 == [http://mamedev.org/source/src/mame/drivers/pntnpuzl.c.html pntnpuzl] ==
 Skeleton-ish.
 
+== [http://mamedev.org/source/src/mame/drivers/poker72.c.html poker72] ==
+Preliminary driver for an unknown poker game.
+
 == [http://mamedev.org/source/src/mame/drivers/progolf.c.html progolf] ==
 ''' progolfa ''' -
 
