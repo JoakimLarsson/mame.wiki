@@ -717,6 +717,8 @@ Most games show something and some are playable, but emulation is still incomple
 
 ''' kog ''' - Bootleg with different protection.
 
+''' ms5pcb ''' - Missing program ROMs dump.
+
 == [http://mamedev.org/source/src/mame/drivers/neptunp2.c.html neptunp2] ==
 Skeleton driver. Missing GFX ROMs dump.
 
