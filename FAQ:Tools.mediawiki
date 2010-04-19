@@ -7,14 +7,13 @@ ldplayer is an optional utility that simply plays the audio and video from laser
 
 ==Can I use chdman to put a CHD file back onto a hard disk?==
 ==How do I use ldplayer?==
-First off, you build it the same way you build MAME, but add '''tools''' as a final option on the command line. '''make tools''' on Windows, for example.
-This will build all the tools that MAME has, including ldplayer
+First, you need to build the application.  This is done by the command:  '''make TARGET=ldplayer'''.
 
 Secondly, while ldplayer uses the same default inipath as MAME, it looks for ldplayer.ini instead of mame.ini.  To preserve your video and other options, make a copy of your mame.ini file named ldplayer.ini.
 
 Next, go to your MAME ROMs folder and make a copy of cubeqst.zip (the ROMs for Cube Quest).  Rename them as pr8210.zip.
 
-Finally, run ldplayer like this: ldplayer pr8210 -rompath c:\path\to\pr8210.zip;c:\path\to\chd\to\play
+Finally, run ldplayer like this: '''ldplayer pr8210 -rompath c:\path\to\pr8210.zip;c:\path\to\chd\to\play'''
 
 Note that the first path is the full path to the pr8210.zip file and the second is the full path to the laserdisc CHD file you wish to play.  There is a semicolon - ; - between them.
 
