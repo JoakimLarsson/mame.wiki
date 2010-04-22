@@ -272,9 +272,7 @@ Missing banckswitching, inputs, ..
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
 ''' jolycdab ''' - Unknown reason. Need to investigate more deeply.
 
-''' royalcdc ''' - Encrypted. Seems to use an epoxy block with CPU + extras (ICs, TTL, etc) to manage the encryption.
-
-''' royalcdp ''' - Encrypted. Seems to use an epoxy block with CPU + extras (ICs, TTL, etc) to manage the encryption.
+''' royalcrdf, royalcrdp ''' - Encrypted. Seems to use an epoxy block with CPU + extras (ICs, TTL, etc) to manage the encryption.
 
 ''' jokercrd ''' - Totaly encrypted. This game use a Funworld custom CPU.
 
