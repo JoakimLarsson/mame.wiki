@@ -233,13 +233,7 @@ Probably missing color PROMs dump.
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
 ''' bigdeal, bigdealb, jolycdat ''' - Each game needs its own bipolar PROM dump.
 
-''' funquiz ''' - Needs proper banking, and both graphics and bipolar PROM redumps.
-
-''' jokercrd ''' - Marked as wrong colors.
-
-''' royalcdc''' - Marked as wrong colors.
-
-''' saloon ''' - Marked as wrong colors.
+''' royalcrdc''' - Marked as impefect graphics.
 
 == [http://mamedev.org/source/src/mame/drivers/fuukifg3.c.html fuukifg3] ==
 Raster effects are imperfect: bad frames when lots of new sprites.
