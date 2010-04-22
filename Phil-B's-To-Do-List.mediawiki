@@ -1,13 +1,14 @@
 (Not ordered by priority!)
 
 == Doing ==
-*Konami M2
+Nowt
 
 == To Do ==
 *Hyper Neo Geo 64 sound emulation
 *Great Guns/Mazer Blazer
 *Metal Maniax
 *Freedom Fighter
+*Turret Tower
 *QS1000 wavetable chip (Eolith games)
 *Imagetek 15000 sound chip (Rabbit)
 *Maygay MV1 hardware (needs upd7759/MC68681 fixes)
@@ -16,6 +17,7 @@
 *Taito Power-JC (Operation Tiger)
 *Taito Type Zero (Landing High Japan)
 *Taito Air
+*Virtuality SU1000
 *Virtuality SU2000
 *Virtuality SU3000
 
