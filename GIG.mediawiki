@@ -878,7 +878,7 @@ Some graphics glitches which could probaby be fixed by fully merging video with 
 Wrong colors (4bpp tiles and 3bpp palette?). Some problems with the ball sprite (maybe it's something else in real machine , not sprite).
 
 == [http://mamedev.org/source/src/mame/drivers/vsnes.c.html vsnes] ==
-''' jajamaru, machridr, machridrj, platoon, tkoboxng, vsslalom, vstetris ''' - GFX glitches / color problems due to mapper / PPU emulation problems.
+''' machridr, machridrj, vsslalom ''' - GFX glitches due to mapper / PPU emulation problems.
 
 == [http://mamedev.org/source/src/mame/drivers/wgp.c.html wgp] ==
 Video hardware emulation needs lot of work (see top of driver for detailed notes).
