@@ -579,9 +579,6 @@ Need discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
 ''' m_oldtmr ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/mpu4drvr.c.html mpu4drvr] ==
-''' crmaze, crmazea, crmazeb, mating, matinga, skiltrek, timemchn, turnover, vgpoker ''' - Sound isn't hooked up yet.
-
 == [http://mamedev.org/source/src/mame/drivers/mpu5.c.html mpu5] ==
 Skeleton driver. Sound system is unknown.
 
