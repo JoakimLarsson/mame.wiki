@@ -1118,7 +1118,7 @@ Recently demoted to not working status.
 ''' defndjeu, tornado2 ''' - Bad dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/wldarrow.c.html wldarrow] ==
-''' mdrawpkr ''' -
+''' mdrawpkr, mdrawpkra ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
 ''' wwfsstaj ''' - Bad dump.
