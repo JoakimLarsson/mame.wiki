@@ -131,6 +131,8 @@ Missing coins and timer due to unemulated Amtel MCU.
 == [http://mamedev.org/source/src/mame/drivers/champbas.c.html champbas] ==
 ''' champbb2a ''' - Incomplete dump.
 
+''' champbb2j ''' - Slightly different hardware?
+
 == [http://mamedev.org/source/src/mame/drivers/chihiro.c.html chihiro] ==
 Skeleton driver. Needs Xbox hardware emulation.
 
