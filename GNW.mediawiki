@@ -136,9 +136,6 @@ Missing coins and timer due to unemulated Amtel MCU.
 == [http://mamedev.org/source/src/mame/drivers/chihiro.c.html chihiro] ==
 Skeleton driver. Needs Xbox hardware emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/cinemat.c.html cinemat] ==
-''' spaceftr ''' - A rom needs redump.
-
 == [http://mamedev.org/source/src/mame/drivers/cliffhgr.c.html cliffhgr] ==
 ''' goaltogo ''' - Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.
 
