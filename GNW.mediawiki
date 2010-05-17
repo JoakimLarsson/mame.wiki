@@ -1034,6 +1034,9 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 == [http://mamedev.org/source/src/mame/drivers/thoop2.c.html thoop2] ==
 Unemulated protection device with internal rom and suicide capabilities (DS5002FP).
 
+== [http://mamedev.org/source/src/mame/drivers/timeplt.c.html timeplt] ==
+''' chkun ''' - Runs on slightly different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/timetrv.c.html timetrv] ==
 Needs laserdisc dump. Laserdisc player models used by this game are unemulated.
 
