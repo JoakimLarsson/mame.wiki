@@ -8,7 +8,7 @@ As of MAME 0.139, devices are implemented using a collection of C++ classes. In 
 
 =Basic Concepts=
 
-Every device in the project is built up out of two classes: a device-specific '''configuration class''' (derived from the '''device_config''' class) and a device-specific '''runtime class''' (derived from the '''device_t''' class). 
+Every device in the project is built up out of two classes: a device-specific ''configuration class'' (derived from the '''device_config''' class) and a device-specific ''runtime class'' (derived from the '''device_t''' class). 
 
 The configuration class is responsible for encapsulating the device's configuration. The base '''device_config''' class automatically supports several core configuration properties, such as a short string '''tag''' to identify the device instance, and a '''clock''' value which represents the input clock to the device. All device-specific configuration classes must be derived from the '''device_config''' class at their root.
 
