@@ -947,6 +947,9 @@ Cabinet test PCB with no sound hardware?
 == [http://mamedev.org/source/src/mame/drivers/thayers.c.html thayers] ==
 Needs converting of the SSI-263 to a sound device and laserdisc audio.
 
+== [http://mamedev.org/source/src/mame/drivers/timeplt.c.html timeplt] ==
+''' chkun ''' - Needs Toshiba TC8830F sound chip emulation.
+
 == [http://mamedev.org/source/src/mame/drivers/timetrv.c.html timetrv] ==
 Missing laserdisc audio.
 
