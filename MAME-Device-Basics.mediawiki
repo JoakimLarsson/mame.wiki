@@ -56,7 +56,7 @@ In the case where validity checks are performed, the device-specific configurati
 
 ==Runtime==
 
-When the time comes to create a running machine object and start up the devices, MAME will take the device list contained in the machine configuration and rip through it to allocate the runtime devices. The mechanism for allocating a runtime device is to call the device-specific configuration class's '''device_alloc''' method, whose job is simply to auto_alloc an instance of the device-specific runtime class. This method is a required override.
+When the time comes to create a running machine object and start up the devices, MAME will take the device list contained in the machine configuration and rip through it to allocate the runtime devices. The mechanism for allocating a runtime device is to call the device-specific configuration class's '''device_alloc'''() method, whose job is simply to auto_alloc an instance of the device-specific runtime class. This method is a required override.
 
 (more later)
 
