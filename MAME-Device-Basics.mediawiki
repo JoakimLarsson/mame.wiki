@@ -78,11 +78,45 @@ In addition to these basic interfaces, there are several other key times when a 
 
 =Configuring Devices=
 
-* Static configs
-* Inline configs
+Device configuration comes in two flavors, static configuration and inline configuration. The decision as to which to use is fairly arbitrary -- and in fact both can be used at the same time! The example from the Lifecycle of a Device chapter demonstrates the use of both types of configuration:
 
-=Interfaces in Detail=
+ static MACHINE_DRIVER_START( pacman )
+     MDRV_CPU_ADD("maincpu", Z80, MASTER_CLOCK/6)
+     MDRV_CPU_PROGRAM_MAP(pacman_map)    // inline configuration
+     ...
+     MDRV_SCREEN_ADD("screen", RASTER)
+     MDRV_SCREEN_FORMAT(BITMAP_FORMAT_INDEXED16) // inline configuration
+     ...
+     MDRV_SOUND_ADD("namco", NAMCO, MASTER_CLOCK/6/32)
+     MDRV_SOUND_CONFIG(namco_config)            // static configuration
+     MDRV_SOUND_ROUTE(ALL_OUTPUTS, "mono", 1.0) // AND inline configuration
+ MACHINE_DRIVER_END
 
-* 
+Let's start by examining how static configuration work, as they are the simplest to understand. A static configuration is simply a single pointer to a constant structure, defined by the game driver, and expressed via the token stream as an MCONFIG_TOKEN_DEVICE_CONFIG token, followed by a pointer to the structure.
 
-= Best Practices=
+Within a machine driver configuration, a static configuration is specified by a MDRV_DEVICE_CONFIG() macro. Certain devices and device types might also provide aliases to this, like the MDRV_SOUND_CONFIG() macro above. If you look at the pacman.c driver, you'll see the configuration structure:
+
+ static const namco_interface namco_config =
+ {
+     3,			/* number of voices */
+     0			/* stereo */
+ };
+
+When a driver specifies a static configuration, the pointer is extracted from the token stream and deposited into the void pointer '''m_static_config''', stored by the '''device_config''' base class. The driver-specific configuration class can then consume this pointer when its '''device_config_complete'''() method is called, or it can leave it around for the device itself to consume when it is later instantiated (see the Best Practices section for recommendations on how to cleanly consume the static configuration).
+
+
+
+=Standard Interfaces=
+
+* Execute
+* Memory
+* State
+* NVRAM
+* Disassembly
+* Sound
+
+=Custom Interface=
+
+=A Basic Example=
+
+=Best Practices=
