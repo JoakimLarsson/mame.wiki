@@ -66,6 +66,16 @@ After the devices are all allocated and started, MAME makes one more pass throug
 
 Finally, when the emulation is complete, all the devices are destructed. Note that there is no separation between stopping and destruction, as there is between starting and allocation. This means that your device's destructor is responsible for cleaning up any allocations or other side-effects created during the device's lifetime, excepting those allocated via the '''auto_alloc''' macros, which are automatically destroyed shortly afterwards.
 
+In addition to these basic interfaces, there are several other key times when a device is notified. Device-specific hooks are provided for each of these situations, so a simple override is all that is needed to react:
+
+* Prior to saving the state of the system, all the devices are notified. This takes the place of registering handlers via '''state_save_register_presave'''() as was done previously. To hook this, simple override the '''device_pre_save'''() method.
+
+* Similarly, immediately after loading a saved state, all devices are notified. Device-specific classes hook this via the '''device_post_load'''() method.
+
+* If the emulation is started with the debugger enabled, there is a hook '''device_debug_setup'''() which is called to allow device-specific classes to register additional functions or other information with the debugger.
+
+* Finally, if the clock of a device is changed, a notification is sent via the '''device_clock_changed'''() method. This is necessary because most clock management is handled generically in the base '''device_t''' class.
+
 =Configuring Devices=
 
 * Static configs
