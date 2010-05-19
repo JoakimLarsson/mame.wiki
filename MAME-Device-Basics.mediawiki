@@ -58,7 +58,13 @@ In the case where validity checks are performed, the device-specific configurati
 
 When the time comes to create a running machine object and start up the devices, MAME will take the device list contained in the machine configuration and rip through it to allocate the runtime devices. The mechanism for allocating a runtime device is to call the device-specific configuration class's '''device_alloc'''() method, whose job is simply to auto_alloc an instance of the device-specific runtime class. This method is a required override.
 
-(more later)
+Once the entire set of devices has been allocated, MAME will once again run through the list of devices one by one and request them to start. If a device has device-specific work to do at startup (such as allocating memory or consuming configuration information), it can override the '''device_start'''() method to do so. If a device has a dependency upon another device being started, and that other device isn't ready yet, you can throw a '''device_missing_dependencies''' exception from within the '''device_start''' function and you will be re-queued to the end of the initialization order.
+
+An important thing to note is the explicit separation between allocation and startup. All the devices are allocated first, and then all of them are started. The intention is that most of the hard work is done at start time, leaving the class constructor mostly the job of ensuring all local variables are initialized to sane values.
+
+After the devices are all allocated and started, MAME makes one more pass through them all to reset them. As with startup, a device-specific class can override the '''device_reset'''() method to hook into this notification. Unlike startup, which occurs exactly once, a reset may happen multiple times throughout a device's existence. In addition to the first call at startup, all devices are also implicitly reset when a soft or hard reset is performed by the user, or when a driver explicitly calls the device's '''reset'''() method.
+
+Finally, when the emulation is complete, all the devices are destructed. Note that there is no separation between stopping and destruction, as there is between starting and allocation. This means that your device's destructor is responsible for cleaning up any allocations or other side-effects created during the device's lifetime, excepting those allocated via the '''auto_alloc''' macros, which are automatically destroyed shortly afterwards.
 
 =Configuring Devices=
 
