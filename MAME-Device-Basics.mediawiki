@@ -104,7 +104,31 @@ Within a machine driver configuration, a static configuration is specified by a 
 
 When a driver specifies a static configuration, the pointer is extracted from the token stream and deposited into the void pointer '''m_static_config''', stored by the '''device_config''' base class. The driver-specific configuration class can then consume this pointer when its '''device_config_complete'''() method is called, or it can leave it around for the device itself to consume when it is later instantiated (see the Best Practices section for recommendations on how to cleanly consume the static configuration).
 
+Inline configurations, by contrast, don't require an external structure. Instead, all the information needed to configure the device is specified inline via the machine configuration macros. The way this works is that the base '''device_config''' class has a small array '''m_inline_data'''[] of 64-bit values, which can be populated via the MCONFIG_TOKEN_DEVICE_INLINE_DATA* tokens. Each token specifies an index in the array, along with a 16-bit, 32-bit, or 64-bit data value to be stored there.
 
+The raw macros used to emit the tokens that specify inline data look like this:
+
+ MDRV_DEVICE_INLINE_DATA16(index, data)
+ MDRV_DEVICE_INLINE_DATA32(index, data)
+ MDRV_DEVICE_INLINE_DATA64(index, data)
+
+Note that the size (16, 32, 64) reflects the number of bits needed to hold the maximum data value. Regardless of the size specified here, the '''m_inline_data'''[] array is always an array of 64-bit values. Care should be used if a signed value is truncated to 16 bits via the MDRV_DEVICE_INLINE_DATA16() macro. When extracting the result from the '''m_inline_data'''[] array, it needs to be explicitly sign-extended.
+
+The indexes that map which data is stored in which entry in the inline data array should be defined as a public enumeration within the device-specific configuration class. This keeps the global namespace less polluted and ensures no overlapping of indices.
+
+In all cases, it is recommended that devices using inline data define nicer, more descriptive macros for specifying that data, rather than encouraging the user to operate with raw data and indexes. These custom macros can allow for more compact specification of the data, and can even be combined with the device's custom MDRV_DEVICE_ADD() macro to further simplify things for the user. Here's an example:
+
+ #define MDRV_SPEAKER_ADD(_tag, _x, _y, _z) \
+     MDRV_DEVICE_ADD(_tag, SPEAKER, 0) \
+     MDRV_DEVICE_INLINE_DATA32(speaker_device_config::INLINE_X, (_x) * (double)(1 << 24)) \
+     MDRV_DEVICE_INLINE_DATA32(speaker_device_config::INLINE_Y, (_y) * (double)(1 << 24)) \
+     MDRV_DEVICE_INLINE_DATA32(speaker_device_config::INLINE_Z, (_z) * (double)(1 << 24))
+
+In this case, a single line in the machine configuration:
+
+ MDRV_SPEAKER_ADD("center", 0.0, 0.0, 1.0)
+
+not only adds the device but also specifies all of its required parameters inline. (Note that because the parameters are floating-point values, they are converted to 8.24 fixed point first, since only integral values can be stored in the inline data array.)
 
 =Standard Interfaces=
 
