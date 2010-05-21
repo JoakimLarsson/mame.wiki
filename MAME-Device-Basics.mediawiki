@@ -132,6 +132,59 @@ In this case, a single line in the machine configuration:
 
 not only adds the device but also specifies all of its required parameters inline. (Note that because the parameters are floating-point values, they are converted to 8.24 fixed point first, since only integral values can be stored in the inline data array.)
 
-=A Basic Example=
+=Example #1: Simple Device with Static Configuration=
+
+For this example, we will define a new device that uses a static configuration. Drivers using this device will need to declare a static const instance of the '''example1_device_config_data''' struct below and specify a pointer to that struct as part of the machine configuration.
+
+Starting with the header file, we first define what the '''example1_device_config_data''' struct looks like:
+
+ struct example1_device_config_data
+ {
+     int           m_device_integer_data;
+     const char *  m_device_string_data;
+ };
+
+This structure can contain pretty much anything. However, it is very important that the struct be a "plain old data" (or POD) type. This means that there should be no constructor and no virtual methods. The reason for this is that there are thousands of drivers defined in the system, and if each of them defined a static const structure like this that needed to execute its constructor on startup, it would adversely impact the overall startup time of the emulator. So just don't do it.
+
+Next, we define the device configuration class:
+
+ class example1_device_config : public device_config, 
+                                public example1_device_config_data
+ {
+     DISABLE_COPYING(example1_device_config );
+
+     friend class example1_device;
+
+ public:
+     // construction/destruction
+     example1_device_config(const machine_config &mconfig, device_type type, const char *tag, const device_config *owner, UINT32 clock);
+     virtual ~example1_device_config();
+
+     // allocators
+     static device_config *static_alloc_device_config(const machine_config &mconfig, const char *tag, const device_config *owner, UINT32 clock);
+     virtual device_t *alloc_device(running_machine &machine, const device_config &config) const;
+
+     // basic information getters
+     virtual const char *name() const { return "Example Device 1"; }
+
+     // device-level overrides
+     virtual void device_config_complete();
+     virtual bool device_validity_check(const game_driver &driver) const;
+
+     // add accessors for any device-specific config that might be needed publically
+
+ protected:
+     // internal state
+ };
+
+Ok, there is a lot of good and subtle information here. Let's walk through the declaration step by step:
+
+* First thing to note is that the class is defined as inheriting from both '''device_config''' and '''example1_device_config_data''' (our static configuration structure). While it is not strictly necessary, it is convenient to do so because the members of the '''example1_device_config_data''' struct effectively become members of the device configuration class, making them easier to access without extra indirection. Making this work also implies copying the user provided data up into your configuration class, which is done later in the '''device_config_complete''' method.
+
+* Next you see the DISABLE_COPYING macro; this just defines a standard copy constructor and copy operator as private so that you can't accidentally assign a device and implicitly make a copy (which would be bad)
+
+* You'll see we added '''example1_device''' as a friend class. In general, it is recommended to keep your configuration state private/protected, but allow the associated device to have free access to it by friending it. If external code needs to query your configuration directly, just add simple accessors to the configuration state (the need for this should be rare).
+
+(more later)
 
 =Best Practices=
