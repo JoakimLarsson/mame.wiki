@@ -22,6 +22,8 @@ The device-specific runtime class, which is required to derive from '''device_t'
 
 =Lifecycle of a Device=
 
+This section aims to describe the two core device classes and how they are used by the system.
+
 ==Configuration==
 
 Machine configurations in MAME are represented by a tokenizing mechanism wrapped by macros. A typical machine driver looks something like this (having removed some of the irrelevant details):
