@@ -19,11 +19,11 @@ One more thing. Keep in mind that coding conventions are like religion: they are
 
 == Naming ==
 * function, method, and variable names are named using the <code>lower_under_convention</code>
-* static member functions should have a static_ prefix (e.g., static_timer_callback)
+* static member functions should have a static_ prefix (e.g., <code>static_timer_callback</code>)
 * member variables within a class should have a standard prefix, as follows:
-** normal variables should have an m_ prefix (e.g., m_device, m_config, etc)
-** static members should have an s_ prefix (e.g., s_device_table)
-** static constant members should have a k_ prefix (e.g., k_maximum_items)
+** normal variables should have an m_ prefix (e.g., <code>m_device</code>, <code>m_config</code>, etc)
+** static members should have an s_ prefix (e.g., <code>s_device_table</code>)
+** static constant members should have a k_ prefix (e.g., <code>k_maximum_items</code>)
 * macros, enum items, and #defined constants should be named using the <code>ALL_CAPS_UNDER_CONVENTION</code>
 * constants which are part of a group should have a common prefix; example: <code>enum { ADDRESS_SPACE_PROGRAM, ADDRESS_SPACE_DATA, ADDRESS_SPACE_IO };</code>
 * prefer descriptive variable names (<code>sampnum</code>, <code>memoffset</code>) over single-letter names (<code>i</code>, <code>j</code>)
