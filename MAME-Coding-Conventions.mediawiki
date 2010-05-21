@@ -51,6 +51,7 @@ One more thing. Keep in mind that coding conventions are like religion: they are
 * ''don't'' make comparisons against boolean values explicit: <code>val = (a == b); if (val)...</code>
 
 == Language conventions ==
+* prefer references over pointers, using pointers primarily in situations where NULL is a valid option
 * use '''static''' and '''const''' keywords aggressively where appropriate
 * create typedefs for function pointers; example: <code>typedef void (*my_callback_func)(UINT32 param);</code>
 * make calls through function pointers explicit &mdash; example: <code>(*funcptr)(a, b)</code>
