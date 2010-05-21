@@ -151,7 +151,7 @@ Next, we define the device configuration class:
  class example1_device_config : public device_config, 
                                 public example1_device_config_data
  {
-     DISABLE_COPYING(example1_device_config );
+     DISABLE_COPYING(example1_device_config);
  
      friend class example1_device;
  
@@ -169,14 +169,15 @@ Next, we define the device configuration class:
      // basic information getters
      virtual const char *name() const { return "Example Device 1"; }
  
-     // device-level overrides
-     virtual void device_config_complete();
-     virtual bool device_validity_check(const game_driver &driver) const;
- 
      // add accessors for any device-specific config that might be needed publically
  
  protected:
+     // device-level overrides
+     virtual void device_config_complete();
+     virtual bool device_validity_check(const game_driver &driver) const;
+
      // internal state
+     int        m_additional_state;
  };
 
 Ok, there is a lot of good and subtle information here. Let's walk through the declaration step by step:
