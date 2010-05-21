@@ -132,17 +132,6 @@ In this case, a single line in the machine configuration:
 
 not only adds the device but also specifies all of its required parameters inline. (Note that because the parameters are floating-point values, they are converted to 8.24 fixed point first, since only integral values can be stored in the inline data array.)
 
-=Standard Interfaces=
-
-* Execute
-* Memory
-* State
-* NVRAM
-* Disassembly
-* Sound
-
-=Custom Interface=
-
 =A Basic Example=
 
 =Best Practices=
