@@ -55,7 +55,8 @@ One more thing. Keep in mind that coding conventions are like religion: they are
 * create typedefs for function pointers; example: <code>typedef void (*my_callback_func)(UINT32 param);</code>
 * make calls through function pointers explicit &mdash; example: <code>(*funcptr)(a, b)</code>
 * wherever possible, use '''enum''' instead of a macro
-* wherever possible, use '''INLINE''' functions instead of macros
+* wherever possible, use '''inline''' functions instead of macros
+* wherever possible, use templates instead of macros
 * macros that look like functions should be wrapped with <code>do { &lt;macrobody&gt; } while (0)</code>
 
 == Variables ==
