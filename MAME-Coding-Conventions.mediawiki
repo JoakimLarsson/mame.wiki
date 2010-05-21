@@ -30,9 +30,9 @@ One more thing. Keep in mind that coding conventions are like religion: they are
 * never use the prefix "my" for anything; it's not "myobject", just use "object"
 
 == Comments ==
-* comments in the non-OSD parts of the code should all be <code>/* C-style comments */</code>
-* comments in the OSD-specific parts of the code may be <code>// C++-style comments</code> (and are in the Windows code)
+* comments in the code are preferred to be <code>// C++-style comments</code>, though <code>/* standard C-style comments */</code> are still very common
 * each function should have a comment preceding it that briefly describes what that function does
+* each file should begin with a header that includes information about the licensing of that file; if no licensing information is given, the standard MAME license is assumed
 
 == Spacing ==
 * a space should be used between binary and trinary operators &mdash; example: <code>a + b / 2</code>
