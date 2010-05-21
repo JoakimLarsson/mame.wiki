@@ -19,7 +19,7 @@ The following is a list of documents describing the internal workings (core) of 
 * [[Address Maps]]
 
 == Core Internals ==
-* [[MAME Devices]]
+* [[MAME Device Basics]]
 ** [[All About Devices]] (out of date)
 * [[Timers and timing]]
 * [[Filters and streams in the MAME Sound System]]
