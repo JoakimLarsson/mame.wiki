@@ -18,18 +18,15 @@ With that in mind, below is an outline some of the key coding conventions curren
 One more thing. Keep in mind that coding conventions are like religion: they are often strongly-held beliefs with little factual justification to back them up. You may disagree with them. Heck, even I disagree with a few of them. But they are the conventions that are used. Deal with it.
 
 == Naming ==
-* function and variable names are named using the <code>lower_under_convention</code>
-* macros and constants are named using the <code>ALL_CAPS_UNDER_CONVENTION</code>
+* function, method, and variable names are named using the <code>lower_under_convention</code>
+* member variables within a class should have a standard prefix, as follows:
+** normal variables should have an m_ prefix (e.g., m_device, m_config, etc)
+** static members should have an s_ prefix (e.g., s_device_table)
+** static constant members should have a k_ prefix (e.g., k_maximum_items)
+* macros, enum items, and #defined constants should be named using the <code>ALL_CAPS_UNDER_CONVENTION</code>
 * constants which are part of a group should have a common prefix; example: <code>enum { ADDRESS_SPACE_PROGRAM, ADDRESS_SPACE_DATA, ADDRESS_SPACE_IO };</code>
 * prefer descriptive variable names (<code>sampnum</code>, <code>memoffset</code>) over single-letter names (<code>i</code>, <code>j</code>)
-* union and struct names should begin with a leading underscore, and should all be typed to an unprefixed name before their definition:
- typedef struct _mystruct mystruct;
- struct _mystruct { };
- typedef union _myunion myunion;
- union _myunion { };
-* named enum names should also begin with a leading underscore, but should be typed to an unprefixed name ''after'' their definition:
- enum _myenum { };
- typedef enum _myenum myenum;
+* never use the prefix "my" for anything; it's not "myobject", just use "object"
 
 == Comments ==
 * comments in the non-OSD parts of the code should all be <code>/* C-style comments */</code>
