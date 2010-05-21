@@ -1,0 +1,10 @@
+=Standard Interfaces=
+
+* Execute
+* Memory
+* State
+* NVRAM
+* Disassembly
+* Sound
+
+=Custom Interface=
