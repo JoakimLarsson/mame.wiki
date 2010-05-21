@@ -19,6 +19,7 @@ One more thing. Keep in mind that coding conventions are like religion: they are
 
 == Naming ==
 * function, method, and variable names are named using the <code>lower_under_convention</code>
+* static member functions should have a static_ prefix (e.g., static_timer_callback)
 * member variables within a class should have a standard prefix, as follows:
 ** normal variables should have an m_ prefix (e.g., m_device, m_config, etc)
 ** static members should have an s_ prefix (e.g., s_device_table)
