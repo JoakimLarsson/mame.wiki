@@ -152,27 +152,29 @@ Next, we define the device configuration class:
                                 public example1_device_config_data
  {
      DISABLE_COPYING(example1_device_config );
-
+ 
      friend class example1_device;
-
+ 
  public:
      // construction/destruction
-     example1_device_config(const machine_config &mconfig, device_type type, const char *tag, const device_config *owner, UINT32 clock);
+     example1_device_config(const machine_config &mconfig, device_type type, const char *tag,
+             const device_config *owner, UINT32 clock);
      virtual ~example1_device_config();
-
+ 
      // allocators
-     static device_config *static_alloc_device_config(const machine_config &mconfig, const char *tag, const device_config *owner, UINT32 clock);
+     static device_config *static_alloc_device_config(const machine_config &mconfig, 
+             const char *tag, const device_config *owner, UINT32 clock);
      virtual device_t *alloc_device(running_machine &machine, const device_config &config) const;
-
+ 
      // basic information getters
      virtual const char *name() const { return "Example Device 1"; }
-
+ 
      // device-level overrides
      virtual void device_config_complete();
      virtual bool device_validity_check(const game_driver &driver) const;
-
+ 
      // add accessors for any device-specific config that might be needed publically
-
+ 
  protected:
      // internal state
  };
