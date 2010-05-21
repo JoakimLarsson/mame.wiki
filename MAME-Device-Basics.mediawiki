@@ -175,7 +175,7 @@ Next, we define the device configuration class:
      // device-level overrides
      virtual void device_config_complete();
      virtual bool device_validity_check(const game_driver &driver) const;
-
+ 
      // internal state
      int        m_additional_state;
  };
