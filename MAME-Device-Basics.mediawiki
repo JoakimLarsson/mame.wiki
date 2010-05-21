@@ -6,7 +6,7 @@ Devices are important because they provide clean hooks into the MAME system. The
 
 As of MAME 0.139, devices are implemented using a collection of C++ classes. In order to provide the flexibility necessary to describe the sorts of devices in MAME, the device model relies heavily on the ''multiple inheritance'' feature of C++ to extend devices with one or more ''device interfaces''.
 
-=Basic Concepts=
+=Core Concepts=
 
 Every device in the project is built up out of two classes: a device-specific ''configuration class'' (derived from the '''device_config''' class) and a device-specific ''runtime class'' (derived from the '''device_t''' class). 
 
