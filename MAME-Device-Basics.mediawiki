@@ -153,10 +153,10 @@ Next, we define the device configuration class:
  {
      friend class example1_device;
  
- public:
      // construction/destruction
      example1_device_config(const machine_config &mconfig, device_type type, const char *tag,
              const device_config *owner, UINT32 clock);
+ public:
      virtual ~example1_device_config();
  
      // allocators
@@ -184,6 +184,83 @@ Ok, there is a lot of good and subtle information here. Let's walk through the d
 
 * Next you'll see we added '''example1_device''' as a friend class. In general, it is recommended to keep your configuration state private/protected, but allow the associated device to have free access to it by friending it. If external code needs to query your configuration directly, just add simple accessors to the configuration state (the need for this should be rare).
 
-(more later)
+* The constructor for the configuration class is kept private. The only way to allocate a new instance of a device configuration is via the static method '''static_alloc_device_config'''(). The parameters passed to the constructor in this example are the ones that need to be passed onto the base '''device_config''' class.
+
+* Note that the destructor is virtual. If you fail to do this you will end up partially destructing objects.
+
+Walking through the methods defined in this class one by one, most of them are fairly simple and straightforward. First, the constructor:
+
+ example1_device_config::example1_device_config(const machine_config &mconfig, const char *tag, 
+                 const device_config *owner, UINT32 clock)
+     : device_config(mconfig, static_alloc_device_config, tag, owner, clock),
+       m_additional_state(0)
+ {
+ }
+
+As you can see, most of the parameters just pass through to the base class. But be sure to initialize all configuration member variables here to ensure they get proper values. We could initialize the members of the '''example1_device_config_data''' class here as well, but we'll wait until the configuration step is complete.
+
+Next, the destructor:
+
+ example1_device_config::~example1_device_config()
+ {
+ }
+
+If we had allocated memory in the constructor or elsewhere during configuration, now would be the time to free it. This example doesn't do that, so our destructor is empty.
+
+Next up is the static device configuration allocator:
+
+ device_config *example1_device_config::static_alloc_device_config(const machine_config &mconfig, 
+                 const char *tag, const device_config *owner, UINT32 clock)
+ {
+     return global_alloc(example1_device_config(mconfig, tag, owner, clock));
+ }
+
+This function is required to be present, as the pointer to this function is used to identify the device type. Given just this function pointer, a configuration object can be constructed, and from there, the device can be created. Note that we need to use '''global_alloc''' here because the running_machine has not yet be created (and in fact never may be). Also note that we return a pointer to the base '''device_config''' class here, since the machine configuration only knows about the base classes.
+
+The device allocator function follows, and it is also required:
+
+ device_t *example1_device_config::alloc_device(running_machine &machine) const
+ {
+     return auto_alloc(&machine, example1_device(machine, *this));
+ }
+
+In contrast to the configuration allocator, which is static and uses '''global_alloc''', the device allocator is a virtual method that uses '''auto_alloc''' in order to allocate the device and assign its memory to the provided running machine. When we construct the actual device object, we pass the machine through along with a reference to ourself so that the newly created device can have access to our configuration information.
+
+Once all the device configurations have been created and populated, the '''device_config_complete''' method is called. We override it here to set up our inherited copy of the static configuration structure:
+
+ void example1_device_config::device_config_complete()
+ {
+     // copy static configuration if present
+     if (m_static_config != NULL)
+         *static_cast<example1_device_config_data *>(this) =
+                        *reinterpret_cast<const example1_device_config_data *>(m_static_config);
+ 
+     // otherwise, initialize it to defaults
+     else
+     {
+         m_device_integer_data = DEFAULT_INT_VALUE;
+         m_device_string_data = NULL;
+     }
+ }
+
+In the case where the user specified a pointer to a static configuration data structure, we copy it into ourselves. We use static_cast to find the pointer to where the inherited state lives within our structure and then copy the data pointed to by '''m_static_config'''. If no configuration data was provided, we take this opportunity to initialize the inherited configuration structure to default values.
+
+Finally, if the device wishes to provide stronger validation of data -- verified both when starting a game as well as when running MAME with the -validate option -- it can ovverride the '''device_validity_check''' method:
+
+ bool example1_device_config::device_validity_check(const game_driver &driver) const
+ {
+     bool error = false;
+ 
+     // sanity check configuration
+     if (m_device_integer_value < 0)
+     {
+          mame_printf_error("%s: %s device '%s' has invalid integer parameter\n", 
+                            driver.source_file, driver.name, tag());
+          error = true;
+     }
+     return error;
+ }
+
+This method should examing the configuration data, output friendly errors and warnings, and return true if a fatal error was detected.
 
 =Best Practices=
