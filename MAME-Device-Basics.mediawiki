@@ -156,9 +156,8 @@ Next, we define the device configuration class:
      // construction/destruction
      example1_device_config(const machine_config &mconfig, device_type type, const char *tag,
              const device_config *owner, UINT32 clock);
- public:
-     virtual ~example1_device_config();
  
+ public:
      // allocators
      static device_config *static_alloc_device_config(const machine_config &mconfig, 
              const char *tag, const device_config *owner, UINT32 clock);
@@ -184,9 +183,9 @@ Ok, there is a lot of good and subtle information here. Let's walk through the d
 
 * Next you'll see we added '''example1_device''' as a friend class. In general, it is recommended to keep your configuration state private/protected, but allow the associated device to have free access to it by friending it. If external code needs to query your configuration directly, just add simple accessors to the configuration state (the need for this should be rare).
 
-* The constructor for the configuration class is kept private. The only way to allocate a new instance of a device configuration is via the static method '''static_alloc_device_config'''(). The parameters passed to the constructor in this example are the ones that need to be passed onto the base '''device_config''' class.
+* If the configuration requires a destructor, then you will either need to 
 
-* Note that the destructor is virtual. If you fail to do this you will end up partially destructing objects.
+* The constructor for the configuration class is kept private. The only way to allocate a new instance of a device configuration is via the static method '''static_alloc_device_config'''(). The parameters passed to the constructor in this example are the ones that need to be passed onto the base '''device_config''' class.
 
 Walking through the methods defined in this class one by one, most of them are fairly simple and straightforward. First, the constructor:
 
@@ -198,14 +197,6 @@ Walking through the methods defined in this class one by one, most of them are f
  }
 
 As you can see, most of the parameters just pass through to the base class. But be sure to initialize all configuration member variables here to ensure they get proper values. We could initialize the members of the '''example1_device_config_data''' class here as well, but we'll wait until the configuration step is complete.
-
-Next, the destructor:
-
- example1_device_config::~example1_device_config()
- {
- }
-
-If we had allocated memory in the constructor or elsewhere during configuration, now would be the time to free it. This example doesn't do that, so our destructor is empty.
 
 Next up is the static device configuration allocator:
 
