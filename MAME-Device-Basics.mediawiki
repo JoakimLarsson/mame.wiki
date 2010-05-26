@@ -134,7 +134,7 @@ not only adds the device but also specifies all of its required parameters inlin
 
 =Example #1: Simple Device with Static Configuration=
 
-This example is broken into two subsections, describing the configuration class and then the runtime class.
+This example is broken into four subsections, describing the configuration structure, the configuration class, the device configuration macros, and then finally the runtime class itself.
 
 ==Static Configuration Structure==
 
