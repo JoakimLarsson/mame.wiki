@@ -265,7 +265,7 @@ Now we need to declare how to reference the device from a machine configuration.
  MDRV_DEVICE_ADD("tag", DEVICE_TYPE, device_clock)
  MDRV_DEVICE_REPLACE("tag", DEVICE_TYPE, device_clock)
 
-So the first thing we need to define is our ALL_CAPS DEVICE_TYPE. As mentiond previously, the device type is simply a pointer to the static '''static_alloc_device_config'''() method, so it should be defined like so:
+So the first thing we need to define is our ALL_CAPS DEVICE_TYPE. As mentioned previously, the device type is simply a pointer to the static '''static_alloc_device_config'''() method, so it should be defined like so:
 
  static const device_type EXAMPLE1 = example1_device_config::static_alloc_device_config;
 
