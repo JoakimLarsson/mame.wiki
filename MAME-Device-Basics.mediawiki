@@ -134,6 +134,10 @@ not only adds the device but also specifies all of its required parameters inlin
 
 =Example #1: Simple Device with Static Configuration=
 
+This example is broken into two subsections, describing the configuration class and then the runtime class.
+
+==Static Configuration Structure==
+
 For this example, we will define a new device that uses a static configuration. Drivers using this device will need to declare a static const instance of the '''example1_device_config_data''' struct below and specify a pointer to that struct as part of the machine configuration.
 
 Starting with the header file, we first define what the '''example1_device_config_data''' struct looks like:
@@ -145,6 +149,8 @@ Starting with the header file, we first define what the '''example1_device_confi
  };
 
 This structure can contain pretty much anything. However, it is very important that the struct be a "plain old data" (or POD) type. This means that there should be no constructor and no virtual methods. The reason for this is that there are thousands of drivers defined in the system, and if each of them defined a static const structure like this that needed to execute its constructor on startup, it would adversely impact the overall startup time of the emulator. So just don't do it.
+
+==Configuration Class==
 
 Next, we define the device configuration class:
 
@@ -182,8 +188,6 @@ Ok, there is a lot of good and subtle information here. Let's walk through the d
 * First thing to note is that the class is defined as inheriting from both '''device_config''' and '''example1_device_config_data''' (our static configuration structure). While it is not strictly necessary, it is convenient to do so because the members of the '''example1_device_config_data''' struct effectively become members of the device configuration class, making them easier to access without extra indirection. Making this work also implies copying the user provided data up into your configuration class, which is done later in the '''device_config_complete''' method.
 
 * Next you'll see we added '''example1_device''' as a friend class. In general, it is recommended to keep your configuration state private/protected, but allow the associated device to have free access to it by friending it. If external code needs to query your configuration directly, just add simple accessors to the configuration state (the need for this should be rare).
-
-* If the configuration requires a destructor, then you will either need to 
 
 * The constructor for the configuration class is kept private. The only way to allocate a new instance of a device configuration is via the static method '''static_alloc_device_config'''(). The parameters passed to the constructor in this example are the ones that need to be passed onto the base '''device_config''' class.
 
@@ -253,5 +257,103 @@ Finally, if the device wishes to provide stronger validation of data -- verified
  }
 
 This method should examing the configuration data, output friendly errors and warnings, and return true if a fatal error was detected.
+
+==Configuration Macros==
+
+Now we need to declare how to reference the device from a machine configuration. This is done via special tokenizing macros:
+
+ MDRV_DEVICE_ADD("tag", DEVICE_TYPE, device_clock)
+ MDRV_DEVICE_REPLACE("tag", DEVICE_TYPE, device_clock)
+
+So the first thing we need to define is our ALL_CAPS DEVICE_TYPE. As mentiond previously, the device type is simply a pointer to the static '''static_alloc_device_config'''() method, so it should be defined like so:
+
+ static const device_type EXAMPLE1 = example1_device_config::static_alloc_device_config;
+
+Although this is all that is required at a minimum, in general it is considered a good idea to provide your own set of MDRV macros that are specific to your device. By defining our macros, we can more precisely guide the user to ensure all data is properly specified. Let's say for example that our static configuration is required (i.e., it is invalid to not specify anything). Using the raw macros, a driver writer would declare an instance of our device like this:
+
+ MDRV_DEVICE_ADD("tag", EXAMPLE1, 0)
+ MDRV_DEVICE_CONFIG(local_structure)
+
+Given this, you can see that it would be easy to forget the second line and leave a device with no configuration data. Also, the user is forced to specify a dummy clock, even though our device doesn't need one. Instead, let's define our own macro for adding an EXAMPLE1 device, like so:
+
+ #define MDRV_EXAMPLE1_ADD(_tag, _config) \
+     MDRV_DEVICE_ADD(_tag, EXAMPLE1, 0) \
+     MDRV_DEVICE_CONFIG(_config)
+
+and then the equivalent declaration becomes:
+
+ MDRV_EXAMPLE1_ADD("tag", local_structure)
+
+By doing this, we get to provide a cleaner interface for declaration, and at the same time we ensure that a required parameter is specified.
+
+==Runtime Class==
+
+Next we move on to the runtime device class:
+
+ class example1_device : public device_t
+ {
+     friend class example1_device_config;
+ 
+     // construction/destruction
+     example1_device(running_machine &machine, const example1_device_config &config);
+ 
+ public:
+     // any publically acessible interfaces needed for runtime
+ 
+ protected:
+     // device-level overrides (none are required, but these are common)
+     virtual void device_start();
+     virtual void device_reset();
+ 
+     // internal device state goes here
+     const example1_device_config &m_config;
+     int                           m_device_state;
+ };
+
+Going through the class definition, there are some similar patterns to the corresponding device configuration class:
+
+* Again, we derive from a common base class, in this case the '''device_t''' class. However, unlike the configuration class, we just have simple single inheritance here, since we don't need the '''example1_device_config_data''' struct.
+
+* We make our configuration class our friend, just as they made us their friend. Really, you should imagine these two classes as two halves of the entire device.
+
+* As with the configuration class, our constructor is kept private. A device should only be allocated via the corresponding configuration class's '''alloc_device'''() method. Since our configuration class is our friend, it can still allocate us.
+
+* There are no standard methods that need to be public in the runtime device. However, it is quite likely you will need some in order to interact with it (read/write handlers fall into this category, for example).
+
+* This example overrides two device-specific notification methods, one which is called at device start time (after all devices are constructed), and one which is called at reset time. These are optional, though common, to override.
+
+* At the bottom you'll see a reference to our configuration class. This is kept to enable easy access to the configuration data.
+
+Looking at each of the methods above in a little detail, we first encounter the constructor:
+
+ example1_device::example1_device(running_machine &machine, const example1_device_config &config)
+     : device_t(machine, config),
+       m_config(config),
+       m_device_state(0)
+ {
+ }
+
+Here we initialize our parent class by passing down the reference to the running_machine and our configuration. We also stash a reference to our configuration into the m_config variable for later use, and we reset all our internal state variables to something well-defined. Note that we don't generally do much initialization in the constructor; that work is preferred to live in the '''device_start'''() method.
+
+Speaking of which...
+
+ example1_device::device_start()
+ {
+     // initialize state from configuration
+     // locate any other devices
+     //    if other devices not ready, throw device_missing_dependencies()
+     // register for any save state
+ }
+
+Okay, not much meat in the implementation above, but there are a number of things expected of a device during '''device_start'''() time, including consumption of the configuration, identification of related devices, and set up for save states. If a related device is located (at this point all devices are constructed) but it hasn't yet been started, you can throw a '''device_missing_dependencies'''() exception and your '''device_start'''() will be queued to the end of the list to be called again later.
+
+Similarly,
+
+ example1_device::device_reset()
+ {
+     // reset internal state to well-defined values
+ }
+
+the '''device_reset'''() method is there to enable resetting a device's state in the event of a requested reset.
 
 =Best Practices=
