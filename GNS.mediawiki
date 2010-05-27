@@ -971,7 +971,7 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 == [http://mamedev.org/source/src/mame/drivers/toaplan2.c.html toaplan2] ==
 ''' batsugun, batsuguna, batsugunsp, dogyuun, dogyuunk, grindstm, grindstm, kbash, vfive ''' - No or partial sound because of missing sound MCU dump, probably NEC V25+ based.
 
-''' ghox, ghoxj, tekipaki ''' - No sound because of missing sound MCU dump. Chip is protected. It's a QFP80 Hitachi HD647180. Whopeee misses the dump too, but is currently using one from a bootleg.
+''' ghox, ghoxj, tekipaki, whoopee ''' - No sound because of missing sound MCU dump. Chip is protected. It's a QFP80 Hitachi HD647180. Whopeee misses the dump too, but is currently using one from a bootleg.
 
 == [http://mamedev.org/source/src/mame/drivers/toki.c.html toki] ==
 ''' jujub ''' - In this bootleg sound hardware seems to have been slightly modified, the coins are handled ok, but there is no music and bad sfx.
