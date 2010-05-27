@@ -732,7 +732,7 @@ Missing protection simulation.
 ''' tpoker2 ''' - Missing 68705 MCU dump / simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/nss.c.html nss] ==
-Menu system difficult to make sense of.
+Menu system is only partially understood.
 
 == [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
 Driver is still in preliminary status.
