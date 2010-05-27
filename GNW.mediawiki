@@ -1050,7 +1050,9 @@ Needs laserdisc dump. Laserdisc player models used by this game are unemulated.
 ''' ssridersb ''' - Bootleg on different hardware. Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/toaplan2.c.html toaplan2] ==
-''' fixeight ''' - Protection MCU supplies background data. 
+''' batsugun and clones, dogyuun and clones ''' - Dual VDP mixing is broken.
+
+''' fixeight ''' - Protection MCU supplies background data.
 
 == [http://mamedev.org/source/src/mame/drivers/tokyocop.c.html tokyocop] ==
 Skeleton driver. PC hardware.
