@@ -52,7 +52,7 @@ A device configuration class that inherits from '''device_config_execute_interfa
                                 public device_config_execute_interface
  {
      // normal device stuff here
-
+ 
  protected:
      // device_config_execute_interface overrides
      virtual UINT32 execute_clocks_to_cycles(UINT32 clocks) const;
@@ -71,7 +71,25 @@ The '''execute_input_lines'''() override should simply return the number of sync
 
 Finally, the '''execute_default_irq_vector'''() override should return the default integer vector that is implicitly specified when signalling an input line without explicitly providing a vector.
 
+Moving on to the device class:
 
+ class example2_device : public device_t,
+                         public device_execute_interface
+ {
+     // normal device stuff here
+ 
+ protected:
+     // device_execute_interface overrides
+     virtual INT32 execute_run(INT32 cycles);
+     virtual void execute_burn(INT32 cycles);
+     virtual void execute_set_input(int linenum, int state);
+ };
+
+The most important (and only required) override here is '''execute_run'''() which is called whenever the device is scheduled for execution. It is passed the number of cycles (not clocks) to execute, and when it is finished, it should return the number of cycles that were executed.
+
+The optional override '''execute_burn'''() is called if the device execution is suspended for any reason, but cycles are consumed. This is generally used to support internal running clocks or other things which need to keep track of how many cycles executed.
+
+Finally, the '''execute_set_input'''() override is called whenever a synchronized input is changed. Internally, the execute interface accepts synchronized input change requests, queues them, and then calls this override at the appropriate time to ensure the state is updated in sync with all other executing devices.
 
 ==Memory==
 
