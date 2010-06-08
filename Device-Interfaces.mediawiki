@@ -40,11 +40,47 @@ Details on the interfaces and their requirements are given in the sections below
 
 =Standard Interfaces=
 
-* Execute
-* Memory
-* State
-* NVRAM
-* Disassembly
-* Sound
+This section has descriptions of each of the standard device interfaces.
+
+==Execute==
+
+The execute interface enables a device to participate in the standard device scheduling. The scheduler makes a list of all devices with execute interfaces, and then iterates through them, assigning each a timeslice and requesting the device to execute. The execute interface also provides mechanisms for interrupt signalling and synchronization, allowing the device to participate properly in the execution of the aggregate system.
+
+A device configuration class that inherits from '''device_config_execute_interface''' can optionally override several methods that describe how the device executes:
+
+ class example2_device_config : public device_config,
+                                public device_config_execute_interface
+ {
+     // normal device stuff here
+
+ protected:
+     // device_config_execute_interface overrides
+     virtual UINT32 execute_clocks_to_cycles(UINT32 clocks) const;
+     virtual UINT32 execute_cycles_to_clocks(UINT32 cycles) const;
+     virtual UINT32 execute_min_cycles() const;
+     virtual UINT32 execute_max_cycles() const;
+     virtual UINT32 execute_input_lines() const;
+     virtual UINT32 execute_default_irq_vector() const;
+ };
+
+The first two overrides provide methods that translate from clocks to cycles and vice-versa. A '''clock''' is defined as a single cycle of the input clock to the device. A '''cycle''' is defined as an internal unit used by the device when executing. By default, it is assumed that 1 clock == 1 cycle. However, if your device has an internal clock divider or multiplier, these methods should be overridden to do the math and return the proper numbers.
+
+The middle two overrides should simply return the minimum and maximum number of cycles that any given execution step in your device may take. For example, if you are describing a CPU whose fastest instruction takes 2 cycles and whose slowest instruction takes 10 cycles, you would override these two methods to return the values 2 and 10, respectively. Note that these numbers are in cycles, not clocks. If not provided, these values both default to 1 cycle.
+
+The '''execute_input_lines'''() override should simply return the number of synchronized input lines attached to the device. By default, this is 0.
+
+Finally, the '''execute_default_irq_vector'''() override should return the default integer vector that is implicitly specified when signalling an input line without explicitly providing a vector.
+
+
+
+==Memory==
+
+==State==
+
+==NVRAM==
+
+==Disassembly==
+
+==Sound==
 
 =Custom Interface=
