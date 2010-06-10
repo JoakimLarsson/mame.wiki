@@ -111,7 +111,7 @@ A device configuration class that inherits from '''device_config_memory_interfac
  protected:
      // device_config_memory_interface overrides
      const address_space_config *space_config(int spacenum = 0) const;
-
+ 
      // address space configurations
      address_space_config   m_program_space;
      address_space_config   m_io_space;
