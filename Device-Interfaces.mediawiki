@@ -44,7 +44,11 @@ This section has descriptions of each of the standard device interfaces.
 
 ==Execute==
 
-The execute interface enables a device to participate in the standard device scheduling. The scheduler makes a list of all devices with execute interfaces, and then iterates through them, assigning each a timeslice and requesting the device to execute. The execute interface also provides mechanisms for interrupt signalling and synchronization, allowing the device to participate properly in the execution of the aggregate system.
+The execute interface enables a device to participate in the standard device scheduling. The scheduler makes a list of all devices with execute interfaces, and then iterates through them, assigning each a timeslice and requesting the device to execute. 
+
+The execute interface also provides mechanisms for interrupt signalling and synchronization, allowing the device to participate properly in the execution of the aggregate system. 
+
+Finally, the configuration portion of the execute interface automatically supports the MDRV_DEVICE_DISABLE() configuration tokens, which allow an executable device to exist in a configuration but prevents it from event being scheduled.
 
 A device configuration class that inherits from '''device_config_execute_interface''' can optionally override several methods that describe how the device executes:
 
@@ -92,6 +96,70 @@ The optional override '''execute_burn'''() is called if the device execution is 
 Finally, the '''execute_set_input'''() override is called whenever a synchronized input is changed. Internally, the execute interface accepts synchronized input change requests, queues them, and then calls this override at the appropriate time to ensure the state is updated in sync with all other executing devices.
 
 ==Memory==
+
+The memory interface allows to a device to own one or more address spaces. These address spaces are detected by the memory system and automatically allocated at startup time. Memory interfaces are most commonly used for CPU cores, though any device that accesses memory out over a bus should ideally use an address space for those accesses so that bank switching or other mechanisms can be implemented to act upon reads/writes to that address space.
+
+The configuration portion of the memory interface automatically supports the MDRV_DEVICE_ADDRESS_MAP() configuration tokens. These allow an address map to be expressed in a driver, which the memory system turns into an address space at startup.
+
+A device configuration class that inherits from '''device_config_memory_interface''' is required to override a method that returns an '''adress_space_config''' pointer for a given address space index:
+
+ class example3_device_config : public device_config,
+                                public device_config_memory_interface
+ {
+     // normal device stuff here
+ 
+ protected:
+     // device_config_memory_interface overrides
+     const address_space_config *space_config(int spacenum = 0) const;
+
+     // address space configurations
+     address_space_config   m_program_space;
+     address_space_config   m_io_space;
+ };
+
+The ''space_config''' override accepts a space index and returns a pointer to an '''adress_space_config''' object. In general, the configuration of the address space is fixed for a device, so it is typical to just embed these objects and initialize them in the constructor. For example:
+
+ example3_device_config::example3_device_config(const machine_config &mconfig, const char *tag, 
+         const device_config *owner, UINT32 clock)
+     : device_config(mconfig, static_alloc_device_config, tag, owner, clock),
+       device_config_memory_interface(mconfig, *this),
+       m_program_space("program", ENDIANNESS_LITTLE, 32, 32, 0, 32, 12),
+       m_io_space("data", ENDIANNESS_LITTLE, 32, 16)
+ {
+ }
+
+This creates a "program" memory space that is 32-bit little-endian with a 32-bit address bus, a 32-bit logical address space, and 12-bit pages; and a "data" memory space that is also 32-bit little-endian with a 16-bit address bus.
+
+Given this, then the '''space_config''' looks like:
+
+ const address_space_config *space_config(int spacenum) const
+ {
+     if (spacenum == AS_PROGRAM)
+         return &m_program_space;
+     else if (spacenum == AS_IO)
+         return &m_io_space;
+     else
+         return NULL;
+ }
+
+Moving on to the device class:
+
+ class example2_device : public device_t,
+                         public device_memory_interface
+ {
+     // normal device stuff here
+ 
+ protected:
+     // device_execute_interface overrides
+     virtual bool memory_translate(int spacenum, int intention, offs_t &address);
+     virtual bool memory_read(int spacenum, offs_t offset, int size, UINT64 &value);
+     virtual bool memory_write(int spacenum, offs_t offset, int size, UINT64 value);
+     virtual bool memory_readop(offs_t offset, int size, UINT64 &value);
+ };
+
+All of these methods are optional. For devices that support virtual address spaces (e.g., address translation), you will want to override the '''memory_translate'''() method which allows you to transform logical addresses to physical addresses, or return false if there is no mapping for the provided address.
+
+The remaining three overrides are primarily for debugging, and allow the device a chance to act on reads, writes, and opcode reads before they are passed to the memory system. Return true if your method handled the operation to prevent it from being passed on.
 
 ==State==
 
