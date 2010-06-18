@@ -519,8 +519,6 @@ Annoying VDP-like chip controlling access to video devices.  Commands not fully 
 == [http://mamedev.org/source/src/mame/drivers/ltcasino.c.html ltcasino] ==
 ''' ltcasinn ''' - Missing inputs.
 
-== [http://mamedev.org/source/src/mame/drivers/luckgrln.c.html luckgrln] ==
-
 == [http://mamedev.org/source/src/mame/drivers/lucky74.c.html lucky74] ==
 ''' lucky74a ''' -  The program ROM seems incomplete or encrypted in some smart way.
 
