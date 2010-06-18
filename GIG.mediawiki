@@ -21,6 +21,8 @@ GFX decode and fix color decode routines need to be fixed.
 
 ''' sflush ''' - Maybe missing a color PROM dump.
 
+''' vortex ''' - Slightly different color hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/ace.c.html ace] ==
 Colors are imperfect and there's a graphics ROM which is currently unused by the driver.
 
