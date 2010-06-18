@@ -592,6 +592,9 @@ EGA/CGA/VGA emulation uses the bare minimum for these games,there are still many
 == [http://mamedev.org/source/src/mame/drivers/pingpong.c.html pingpong] ==
 ''' cashquiz ''' - Incomplete dump.
 
+== [http://mamedev.org/source/src/mame/drivers/pinkiri8.c.html pinkiri8] ==
+Current blocker is the video emulation i/o ports, it looks somewhat exotic. Colors are wrong.
+
 == [http://mamedev.org/source/src/mame/drivers/pktgaldx.c.html pktgaldx] ==
 ''' pktgaldxb ''' - There are GFX glitches in background of girls after each level.
 
