@@ -402,6 +402,9 @@ Protection: needs dumping or simulating PIC.
 == [http://mamedev.org/source/src/mame/drivers/hng64.c.html hng64] ==
 The I/O CPU is a protected MCU.  There is some thought that the games uses this as a protection device. See driver notes for in depth todo/status report.
 
+== [http://mamedev.org/source/src/mame/drivers/homedata.c.html homedata] ==
+''' mirderby ''' - Preliminary driver.
+
 == [http://mamedev.org/source/src/mame/drivers/hornet.c.html hornet] ==
 Driver is still in preliminary status. Most games show something and/or are somewhat playable. 
 
@@ -607,9 +610,6 @@ Skeleton driver. Extremely complex prototype hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/miniboy7.c.html miniboy7] ==
 Bad dumps, pretty much no information available other than the dump, missing color prom.
-
-== [http://mamedev.org/source/src/mame/drivers/mirderby.c.html mirderby] ==
-Preliminary driver. Hardware is similar to homedata.c.
 
 == [http://mamedev.org/source/src/mame/drivers/missile.c.html missile] ==
 ''' mcombat, mcombata ''' - Bootlegs on different hardware.
