@@ -27,6 +27,9 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/flstory.c.html flstory] ==
 ''' onna34ra, onna34ro ''' - Better simulation / dump of the M68705 MCU.
 
+== [http://mamedev.org/source/src/mame/drivers/galivan.c.html galivan] ==
+''' ninjemak and clones ''' - Likely missing MCU emulation/simulation for displaying text layer for Ninja Emaki. There is no text displayed when you enter Service Mode when there should be.
+
 == [http://mamedev.org/source/src/mame/drivers/goindol.c.html goindol] ==
 ''' goindol, goindolk, goindolu ''' - Currently protection is simulated with rom patches.
 
