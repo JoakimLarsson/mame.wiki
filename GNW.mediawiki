@@ -709,7 +709,7 @@ Most games show something and some are playable, but emulation is still incomple
 Skeleton driver. Missing GFX ROMs dump.
 
 == [http://mamedev.org/source/src/mame/drivers/nightgal.c.html nightgal] ==
-Missing protection simulation.
+''' ngalsumr, sexygal, sweetgal ''' - Missing protection simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
 ''' dphl, dphla, dphljp, drhl, gtipoker, kimbldhl, smshilo ''' - Missing interrupts for I8080 CPU.
