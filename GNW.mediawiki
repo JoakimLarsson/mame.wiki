@@ -767,7 +767,7 @@ PC hardware.
 PC hardware. Possible CPU core bugs.
 
 == [http://mamedev.org/source/src/mame/drivers/pinkiri8.c.html pinkiri8] ==
-Skeleton driver. Missing MCU dump.
+Current blocker is the video emulation i/o ports, it looks somewhat exotic.
 
 == [http://mamedev.org/source/src/mame/drivers/plygonet.c.html plygonet] ==
 Dsp56k CPU emulation needs to be completed.  Network interface needs to be worked out.
