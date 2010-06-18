@@ -484,7 +484,7 @@ Sound hardware isn't hooked up yet.
 DAC emulation can be improved by adding the missing signals for decay etc. (see schematics).
 
 == [http://mamedev.org/source/src/mame/drivers/luckgrln.c.html luckgrln] ==
-Sound hardware isn't hooked up yet.
+Sound chip type is unknown.
 
 == [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
 ''' firebarr ''' - Sound hook up isn't correct yet.
