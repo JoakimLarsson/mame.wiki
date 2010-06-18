@@ -145,7 +145,7 @@ Various graphics problems. There's an exhaustive TODO on top of the driver.
 AGA emulation is missing some features.
 
 == [http://mamedev.org/source/src/mame/drivers/dacholer.c.html dacholer] ==
-''' dacholer, kickboy ''' - Missing color PROMs dumps.
+''' dacholer ''' - Missing color PROMs dump.
 
 == [http://mamedev.org/source/src/mame/drivers/darkhors.c.html darkhors] ==
 ''' darkhors ''' - Needs fixing of the disalignment between sprites and tilemap (gap in the fence) during play, without breaking the other screens, which are fine.
