@@ -466,9 +466,6 @@ Needs better understanding of the master/slave communications, better EEPROM and
 == [http://mamedev.org/source/src/mame/drivers/jangou.c.html jangou] ==
 ''' luckygrl ''' - Encrypted program roms.
 
-== [http://mamedev.org/source/src/mame/drivers/janshi.c.html janshi] ==
-Main CPU is an HD647180X0P6 with 16K EPROM internal rom, which isn't dumped (might need decapping).
-
 == [http://mamedev.org/source/src/mame/drivers/jokrwild.c.html jokrwild] ==
 Missing random number generator, inputs and sound.
 
