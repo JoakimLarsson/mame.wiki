@@ -381,6 +381,8 @@ Sound isn't correctly hooked up yet.
 Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/homedata.c.html homedata] ==
+''' mirderby ''' - Preliminary driver.
+
 ''' mjikaga ''' - Sound sfxs don't work. CPU communication issue?
 
 == [http://mamedev.org/source/src/mame/drivers/homerun.c.html homerun] ==
@@ -554,9 +556,6 @@ Sound system implementation isn't 100% accurate yet.
 
 == [http://mamedev.org/source/src/mame/drivers/miniboy7.c.html miniboy7] ==
 Sound hardware is unknown.
-
-== [http://mamedev.org/source/src/mame/drivers/mirderby.c.html mirderby] ==
-Preliminary driver. Hardware is similar to homedata.c.
 
 == [http://mamedev.org/source/src/mame/drivers/missb2.c.html missb2] ==
 The Sound NMI and/or Interrupts aren't likely to be right. The Sound CPU starts writing to unusual memory ports - either because the NMI/Interrupt timing is out, or the sheer fact that the Sound CPU code is rather poorly written, so it may be normal behaviour. Also, the OKI M6295 seems to be playing the wrong samples, however the current OKI M6295 sound ROM dump is bad.
