@@ -552,6 +552,9 @@ Graphics system emulation is lacking some features.
 == [http://mamedev.org/source/src/mame/drivers/nbmj8900.c.html nbmj8900] ==
 ''' ohpaipee ''' - 
 
+== [http://mamedev.org/source/src/mame/drivers/nightgal.c.html nightgal] ==
+''' ngtbunny, nightgal, royalngt, royalqn ''' - Blitter isn't fully implemented yet. Charles MacDonald wrote technical notes about it.
+
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 ''' hachamf ''' - Marked as imperfect graphics. No further note.
 
