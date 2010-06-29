@@ -8,7 +8,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Aaron Giles]]
 * [[AGEMAME]]
 * [[alien_mame]]
-* [[Andrei Welburn]]
+* [[Andrew Welburn]]
 * [[Angelo Salese]]
 * [[Atari Ace]]
 * [[Brian Troha]]
@@ -24,7 +24,6 @@ The known contributors for this version are, in alphabetical order:
 * [[Tafoid]]
 * [[The Dumping Union]]
 * [[Tomasz Slanina]]
-
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
