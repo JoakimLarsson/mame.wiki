@@ -1,0 +1,115 @@
+== Release Date ==
+MAME 0.131u4 was released on 4 June 2009.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andrew Welburn]]
+* [[Angelo Salese]]
+* [[Brian Troha]]
+* [[Corrado Tomaselli]]
+* [[Curt Coder]]
+* [[Enik Land]]
+* [[Fabio Priuli]]
+* [[Incog]]
+* [[Irongiant]]
+* [[MooglyGuy]]
+* [[Olivier Galibert]]
+* [[Palindrome]]
+* [[ShimaPong]]
+* [[smf]]
+* [[Smitdogg]]
+* [[Tafoid]]
+* [[Team Europe]]
+* [[The Dumping Union]]
+* [[Tormod]]
+* [[Yasuhiro Ogawa]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Enik Land]] fixed megadrive PAL refresh rate (for MESS).
+
+* [[Fabio Priuli]] simplified megadriv.c input reading.
+
+* [[Angelo Salese]] fixed NMI firing in Goal 92 (same sound hook-up as Euro League).
+
+* [[Fabio Priuli]] replaced almost all remaining cpu* [[num]] occurrences in src/mame/ with tags.
+
+* [[Fabio Priuli]] converted Dallas DS1302 RTC to a device.
+
+* [[ShimaPong]] fixed coin issue in sqixr1.
+
+* [[Brian Troha]] updated Intruder & Moon Base roms with PCB locations.
+
+* [[Brian Troha]] corrected some rom names & added some PCB locations to pipedrm. Added dipswitch locations.
+
+* [[Brian Troha]] corrected dipswitches in Konami's Wizz Quiz and added dipswitch locations.
+
+* [[Angelo Salese]] and [[Yasuhiro Ogawa]] provided significant improvements to the Super Crowns Golf video. Also hooked up inputs and DIP switches.
+
+* [[Olivier Galibert]] decrypted Mirax main program roms.
+
+* [[Aaron Giles]] cleaned up Namco 5xxx docs, listing both MB88xx pin IDs and Namco custom IDs where appropriate.
+
+* [[Aaron Giles]] added clocks to the Namco 06xx in anticipation of improved device interconnection.
+
+* [[Aaron Giles]] added new file devtempl.h which can be used to generate the DEVICE_GET_INFO function. Updated all the Namco I/O devices to use this, along with the 6821pia and voodoo.
+
+* [[Aaron Giles]] updated galaga driver to use computed video timing.
+
+* [[Fabio Priuli]] added configuration settings and analog adjusters to xml output (see e.g. mario or crbaloon). Also, added port categories for MESS.
+
+* [[Smitdogg]] and [[The Dumping Union]] corrected BPROM names, added PCB location and documented the BPROM type for Moon Base.
+
+* [[Brian Troha]] and [[The Dumping Union]] corrected rom names for Wing Shooting Championship and added documentation of the new game features of v2.00. 
+
+* [[Fabio Priuli]] converted DS1302 to use devtemplate.
+
+* [[Fabio Priuli]] converted ADC083x converters to be MAME devices.
+
+* [[Fabio Priuli]] converted Fujitsu MB3773 to be a MAME device.
+
+* [[Fabio Priuli]] converted NEC uPD4701 to be a MAME device.
+
+* [[Olivier Galibert]] updated Tekken Tag Tournament Japanese versions: Mark the in-practice undumped roms as NO_DUMP. The versions used in the source were from where from the export version and they're incompatible with the japanese program roms.
+
+* [[Fabio Priuli]] converted ADC1213x converters to be MAME devices.
+
+* [[Fabio Priuli]] converted RP5H01 to be a MAME device.
+
+* [[Tafoid]] added DIP Locations and verified defaults for Speed Rumbler/Rush and Crash (using Speed Rumbler manual).
+
+* [[Olivier Galibert]] fixed digitalker mode 2.
+
+* [[Fabio Priuli]] partially converted NEC uPD4990A RTC to be a MAME device. Moved clock init to device_start.
+
+* [[MooglyGuy]] added CPU core for the Manchester Small-Scale Experimental Machine (SSEM) from 1948.
+
+* [[Brian Troha]] updated the dipswitches and listed the dipswitches in the hvyunit driver.
+
+* [[Brian Troha]] added documentation about the Galaxian bootleg hardware known as Artic Multi-System.
+
+* [[Curt Coder]] added alternate read/write handlers to the Z80 PIO implementation.
+
+* [[Fabio Priuli]] converted Motorola 6840PTM to be a MAME device.
+
+* [[Palindrome]] fixed VIA address map in 86 Lions.
+
+* [[Andrew Welburn]] fixed ROM filenames of CVS Hunchback and Logger.
+
+* [[Corrado Tomaselli]] verified clocks and corrected 6502 cpu speed on "the deep". 
+
+== Game Support ==
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/offroadc4 Off Road Challenge v1.63]
+* [http://maws.mameworld.info/maws/romset/tm5kca Touchmaster 5000 (v7.10 California)]
+* [http://maws.mameworld.info/maws/romset/tm7keval Touchmaster 7000 (v8.1X Evaluation)]
+* [http://maws.mameworld.info/maws/romset/buckyaa Bucky O'Hare (ver AA)]
+* [http://maws.mameworld.info/maws/romset/sf2ebbl Street Fighter II - The World Warrior (World 910214, TAB Austria bootleg)]
+
+
+[[Category:Releases 2009]]
