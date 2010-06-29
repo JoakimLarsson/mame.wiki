@@ -1,0 +1,126 @@
+== Release Date ==
+MAME 0.132u3 was released on 2 July 2009.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andy Welburn]]
+* [[Angelo Salese]]
+* [[Atari Ace]]
+* [[Brian Troha]]
+* [[Corrado Tomaselli]]
+* [[Curt Coder]]
+* [[David Haywood]]
+* [[Dirk Best]]
+* [[Firewave]]
+* [[Gatinho]]
+* [[Gerald (COY)]]
+* [[Guru]]
+* [[Mariusz Wojcieszek]]
+* [[Mamesick]]
+* [[mNyz49s8]]
+* [[Mr Goodwraith]]
+* [[Phil Bennett]]
+* [[R. Belmont]]
+* [[smf]]
+* [[Smitdogg]]
+* [[stephh]]
+* [[Team Europe]]
+* [[Team Japump]]
+* [[The Dumping Union]]
+* [[Wilbert Pol]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Angelo Salese]] updated mlanding: fixed sub CPU reset line, fixed main-to-sound CPUs comms, added PORT_TOGGLE for the inputs and fixed color banking. Fixed analog inputs. Added DSP and background graphics.
+
+* [[Guru]] added redumped sample ROMs to Hang Pilot.
+
+* [[smf]] mapped Player 2 Start in Salary Man Champ.
+
+* [[smf]] marked all beatmania iidx games as not working.
+
+* [[Phil Bennett]] updated mlanding: fixed foreground framebuffer graphics.
+
+* [[Mariusz Wojcieszek]] fixed AGA display window start and stop (fixes startup screen and lsrquiz & lsrquiz2 missing graphics).
+
+* [[Brian Troha]] added PCB location to several rom sets in the asteroid.c driver.
+
+* [[Wilbert Pol]] added TMS0980 cpu core.
+
+* [[Angelo Salese]] provided mc68hc11 improvements:
+** Added STX DIR, STY DIR opcodes.
+** Fixed a bug with TAP opcode.
+** Fixed internal RAM/internal I/O start-up state.
+** Fixed the I/O system by changing the has_io flag with a has_extended_io flag (switch between 0x40 and 0x100 I/O registers).The latter is used by the Taito JC HC11 CPU only at the current time.
+** Fixed a register r/w to allow Skeet Shooter to put some gfxs.
+
+* [[Curt Coder]] added default monochrome amber and green palettes.
+
+* [[Team Japump]] redumped m1 ROM of minasan.
+
+* [[R. Belmont]] updated the PPCDRC: fix flags on STWCX and fix FMULS to use the correct registers.
+
+* [[David Haywood]] provided some improvements to the unkch romsets.
+
+* [[Phil Bennett]] fixed Model 3 Real3D DMA source addressing.
+
+* [[Angelo Salese]] fixed a graphic bug with Saboten Bombers.
+
+* [[R. Belmont]] fixed magtruck to use the alternate EEPROM.
+
+* [[smf]] updated drummania 2nd mix and 2nd mix power up ver chds.
+
+* [[Gerald (COY)]] and [[The Dumping Union]] added latest US BIOS to the Naomi driver. Added EPR-21577G, version 1.70.
+
+* [[David Haywood]] added kludges to get racin force / open golf past the initial check screens with the TMS emulation enabled.
+
+* [[Dirk Best]] fixed an assert when using the 80188 CPU.
+
+* [[Corrado Tomaselli]] verified/changed clocks on Black Heart.
+
+* [[R. Belmont]] provided Model 3 driver updates:
+** Interrupt controller improved.
+** Fixed chip IDs for magtruck and von254g.
+** Various notes for working out additional issues.
+
+* [[Atari Ace]] and [[Aaron Giles]] removed old drawgfx APIs after converting the remaining drivers to the new ones.
+
+* [[Phil Bennett]] updated the PPCDRC: Generate some FPSCR flags.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/hyperbbc Hyper Bishi Bashi Champ (2 sets)]
+* [http://maws.mameworld.info/maws/romset/bassang2 Bass Angler 2 (GE865 VER. JAA)]
+* [http://maws.mameworld.info/maws/romset/lsrquiz Laser Quiz]
+* [http://maws.mameworld.info/maws/romset/lasstixx Laser Strixx 2]
+* [http://maws.mameworld.info/maws/romset/lsrquiz2 Laser Quiz 2]
+* [http://maws.mameworld.info/maws/romset/mgnumber Magic Number]
+* [http://maws.mameworld.info/maws/romset/mgprem11 Magic Premium]
+
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/ejsakura12 E-Jan Sakurasou (v1.2)]
+* [http://maws.mameworld.info/maws/romset/bldyror2 Bloody Roar 2 (World)]
+* [http://maws.mameworld.info/maws/romset/sbasketb Super Basketball (version I, encrypted)]
+* [http://maws.mameworld.info/maws/romset/suprlocoa Super Locomotive (Rev.A)]
+* [http://maws.mameworld.info/maws/romset/mario Mario Bros. (US, Revision F)]
+* [http://maws.mameworld.info/maws/romset/samsho4k Pae Wang Jeon Seol / Legend of Warrior (Korean censored)]
+* [http://maws.mameworld.info/maws/romset/fruitbun Fruits & Bunny (clone of Country Girl)]
+* [http://maws.mameworld.info/maws/romset/lostwrldo Lost World (older)]
+* [http://maws.mameworld.info/maws/romset/cactus Cactus (clone of Saboten Bombers)]
+* [http://maws.mameworld.info/maws/romset/ssgbl Sunset Riders (bootleg of Megadrive version)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://maws.mameworld.info/maws/romset/mjprivat Mahjong Shiseikatsu]
+* [http://maws.mameworld.info/maws/romset/skeetsht Skeet Shot]
+* [http://maws.mameworld.info/maws/romset/magtruck Magical Truck Adventure]
+
+
+[[Category:Releases 2009]]
