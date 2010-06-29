@@ -13,7 +13,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Brian Troha]]
 * [[Corrado Tomaselli]]
 * [[D. Alves]]
-* [[David Haywood]
+* [[David Haywood]]
 * [[Dr. Decapitator]]
 * [[Fabio Priuli]]
 * [[Guru]]
@@ -45,9 +45,8 @@ The known contributors for this version are, in alphabetical order:
 * [[Tormod]]
 * [[Uki]]
 * [[Wilbert Pol]]
-* [[Xander]]*
+* [[Xander]]
 * [[Yasuhiro Ogawa]]
-
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
