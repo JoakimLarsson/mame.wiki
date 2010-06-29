@@ -1,0 +1,82 @@
+== Release Date ==
+MAME 0.132 was released on 8 June 2009.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[AGEMAME]]
+* [[alien_mame]]
+* [[Andrei Welburn]]
+* [[Angelo Salese]]
+* [[Atari Ace]]
+* [[Brian Troha]]
+* [[Corrado Tomaselli]]
+* [[Fabio Priuli]]
+* [[Fujix]]
+* [[Guru]]
+* [[Marshmellow]]
+* [[MooglyGuy]]
+* [[Olivier Galibert]]
+* [[Palindrome]]
+* [[smf]]
+* [[Tafoid]]
+* [[The Dumping Union]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Angelo Salese]] fixed colors in the Aristocrat Mark-IV driver.
+
+* [[Angelo Salese]] hooked up 2nd player mahjong panel in mjkjidai.
+
+* [[smf]] hooked up watchdog in twinkle.c so test mode exits.
+
+* [[Angelo Salese]] fixed for good the colors in 86 Lions.
+
+* [[Olivier Galibert]] fixed address line swapping in Mirax.
+
+* [[Tomasz Slanina]] fixed rom 2 decryption in Mirax.
+
+* [[Angelo Salese]] improved the video emulation in Mirax.
+
+* [[MooglyGuy]] fixed a minor typo in the SSEM debugging features.
+
+* [[Tafoid]] and [[Fujix]] fixed a number of year listings known to be unknown or incorrect the current MAME source. The source for these changes come from the book: Arcade TV Game List (Edition: Domestic and Overseas, 1971 - 2005).
+
+* [[Brian Troha]] updated ghosteo driver with information out of eolith.c about QS1000 and added the sample rom, with a note about it NOT being dumped from this PCB but is a common sample rom used by Eolith.
+
+* [[Marshmellow]] fixed minor cycle counting inaccuracy in Z80 core.
+
+* [[Aaron Giles]] added the concept of device contracts. A contract is a well-defined set of interfaces supported by a device, and identified by a unique string identifier. A device may support any number of contracts, described in a list via the DEVICE_CONTRACT_LIST* macros. The purpose of contracts is to provide a means for devices to expose a standard set of interfaces to other parts of the system. For example, the PCI device should expose a contract that includes functions for configuration register access, and 32-bit I/O. Then any device with a PCI interface should implement the PCI contract, so that the PCI bus device can route things appropriately.
+
+* [[Aaron Giles]] removed the MDRV_<devtype>_REMOVE macros. A simple DEVICE_REMOVE works now that device types are not needed.
+
+* [[Corrado Tomaselli]] verified clocks on Samurai Aces pcb.
+
+* [[Atari Ace]] added missing static and const qualifiers throughout the source.
+
+* [[Atari Ace]] changed several internal interfaces to be more consistent, namely (1) passing device_config as a const always, (2) passing running_machine as a non-const always, (3) eliminating running_machine where possible, (4) passing machine/device first, and (5) preferring (screen, bitmap, cliprect) over (machine, bitmap, cliprect) when all are needed for rendering.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/mirax Mirax]
+* [http://maws.mameworld.info/maws/romset/suprgolf Super Crowns Golf]
+* [http://maws.mameworld.info/maws/romset/jockeyc Jockey Club]
+
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/shadfrcej Shadow Force (Japan Version 3)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://maws.mameworld.info/maws/romset/eforest Enchanted Forest]
+* [http://maws.mameworld.info/maws/romset/janputer Janputer]
+* [http://maws.mameworld.info/maws/romset/dolphntr Dolphin Treasure]
+
+
+[[Category:Releases 2009]]
