@@ -167,8 +167,7 @@ The known contributions for this version are, in the order specified in the what
 
 '''New clones added'''
 * [http://maws.mameworld.info/maws/romset/exctsccrj Exciting Soccer (Japan)]
-* [http://maws.mameworld.info/maws/romset/megat4st Super Megatouch IV Tournament Edition 
-  (9255-51-01 ROB, Standard version)]
+* [http://maws.mameworld.info/maws/romset/megat4st Super Megatouch IV Tournament Edition (9255-51-01 ROB, Standard version)]
 * [http://maws.mameworld.info/maws/romset/pitfight7 Pit Fighter (rev 7)]
 * [http://maws.mameworld.info/maws/romset/chasehqu Chase H.Q. (US)]
 * [http://maws.mameworld.info/maws/romset/crushbl2 Crush Roller (bootleg?)]
