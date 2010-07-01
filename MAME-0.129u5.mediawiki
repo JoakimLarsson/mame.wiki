@@ -1,0 +1,161 @@
+== Release Date ==
+MAME 0.129u5 was released on 26 February 2009.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andrew Gardner]]
+* [[Andrew Welburn]]
+* [[Angelo Salese]]
+* [[Atari Ace]]
+* [[Brian Troha]]
+* [[Chris Hardy]]
+* [[Christophe Jaillet]]
+* [[Corrado Tomaselli]]
+* [[couriersud]]
+* [[David Haywood]]
+* [[Derrick Renaud]]
+* [[Dirk Best]]
+* [[f205v]]
+* [[Fabio Priuli]]
+* [[Guru]]
+* [[Gyrovision]]
+* [[Heihachi_73]]
+* [[incog]]
+* [[James Wallace]]
+* [[Nathan Woods]]
+* [[Olivier Galibert]]
+* [[Phil Bennett]]
+* [[Roberto Fresca]]
+* [[robiza]]
+* [[smf]]
+* [[Smitdogg]]
+* [[Sonikos]]
+* [[Stefan Lindberg]]
+* [[Tomasz Slanina]]
+* [[Uki]]
+* [[Yasuhiro Ogawa]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+* [[Angelo Salese]] fixed Pachi Fever ADPCM test regression.
+
+* [[Nathan Woods]] added ATTR_NOTNULL to DAC sound calls.
+
+* [[Chris Hardy]] decrypted new opcodes for Fire Barrel.
+
+* [[Angelo Salese]] fixed regressed rowscroll effect for Fire Barrel.
+
+* [[Angelo Salese]] corrected gfx bitplane for Astro Wars.
+
+* [[Nathan Woods]] device-ized the SID code.
+
+* [[Phil Bennett]] and [[Guru]] provided Apache 3 improvements:
+** Experimental road layer emulation (currently disabled).
+** Fixed text layer alignment.
+** Corrected CPU clock frequencies.
+** Fixed YM-2151 volume.
+** Added road stripe PROM.
+
+* [[couriersud]] removed earom from bzone.
+
+* [[robiza]] impemented CRCL command in hd63484 (used in skattv test mode).
+
+* [[couriersud]] added save state support to tomcat, tempest, quantum, asteroid, bwidow, mhavoc, omegrace.
+
+* [[couriersud]] device-ified the Atari mathbox.
+
+* [[couriersud]] device-ified the Atari vector generators.
+
+* [[couriersud]] added register SXFER (0x05) to the 53c810 - Nothing more. This reg determines SCSI transfer speeds. scud / scuda now fatalerror with writes to reg # 0x70.
+
+* [[Olivier Galibert]] added mtonic decryption.
+
+* [[Tomasz Slanina]] and [[Angelo Salese]] provided color prom to Cow Race.
+
+* [[smf]] added a quick hack to delay installing the spu dma handler until the first write to the spu as driver init is now called after the devices are created.
+
+* [[couriersud]] added discrete filtering and fixing to bking.c.
+
+* [[David Haywood]] added some missing robadv2 sets to sfbonus.c.
+
+* [[Phil Bennett]] partially fixed asurabld/asurabus sound regression.
+
+* [[couriersud]] verified XTAL and divisors for rocnrope in schematics.
+
+* [[Angelo Salese]] added a debug viewer for the blitter-based gfxs in the itgambl3.c.
+
+* [[Angelo Salese]] added a debug viewer for the blitter-based gfxs in the itgambl2.c.
+
+* [[Aaron Giles]] renamed a number of commonly-used but confusing device tags. The plan is to move away from generic names like "main" to names that capture the device type as well. This will allow searches for devices to be based on tags alone. Added validity checks to prevent the continuance of this pattern and to ensure that all devices have unique tags, regardless of type. Changes:
+** CPU/"main" -> "maincpu"
+** CPU/"audio" -> "audiocpu"
+** CPU/"sound" -> "soundcpu"
+** SCREEN/main -> "screen" (since it's the only one)
+** SPEAKER/"left" -> "lspeaker"
+** SPEAKER/"right" -> "rspeaker"
+** SCREEN/"left" -> "lscreen"
+** SCREEN/"right" -> "rscreen"
+** SCREEN/"middle" -> "mscreen"
+** SCREEN/"center" -> "cscreen"
+
+* [[Brian Troha]] corrected rom names in tnzs.c for older TNZS sets.
+
+* [[David Haywood]] hooked up the reel background colour writes to cherry master / new fruit bonus '96 etc.
+
+* [[Angelo Salese]] fixed rom loading in secretab.
+
+* [[James Wallace]] added BellFruit Scorpion 1, Bellfruit System 85, Maygay M1B and Maygay M2 systems from AGEMAME. MPU4 Mechanical improvements have been made, making mpu4.c the mechanical driver, and mpu4drvr the non-mechanical one. This only leaves JPM impact (mechanical skeleton), Maygay M2 and MPU3 (mechanical skeleton) to be ported from the AGEMAME codebase. There's also been a cleanup sweep on Scorpion2, we were declaring too many versions of the same function, and the reel drawing code had stopped working. Both of these are now fixed.
+
+* [[David Haywood]] improved note about cherry master girl display.
+
+* [[Derrick Renaud]] updated M79-Ambush - Added Discrete sounds, fixed DIPs and added Self Test Lamp Output.
+
+* [[Sonikos]] fixed oki frequency in galhustl.
+
+* [[Christophe Jaillet]] optimized the rendering loop in mcatadv.
+
+* [[Atari Ace]] added missing static qualifiers to the code.
+
+* [[Smitdogg]] added correct ROMs for Super Triv III.
+
+* [[Fabio Priuli]] fixed mjelctrn DSW read handler to agree with new tags.
+
+* [[Dirk Best]] added support for the /PC output pin to the CIA emulation.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/macha Monoshiri Quiz Osyaberi Macha]
+* [http://maws.mameworld.info/maws/romset/galpans3 Gals Panic S3]
+* [http://maws.mameworld.info/maws/romset/kingdrby King Derby]
+* [http://maws.mameworld.info/maws/romset/makaijan Makaijan]
+
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/pitbossa The Pit Boss (set 4)]
+* [http://maws.mameworld.info/maws/romset/apache3a Apache 3 (Kana Corporation license)]
+* [http://maws.mameworld.info/maws/romset/gslgr94j Great Sluggers 94 (Japan)]
+* [http://maws.mameworld.info/maws/romset/ddungeon Dangerous Dungeons (The Game Room) (newer?)]
+* [http://maws.mameworld.info/maws/romset/automat Automat (bootleg of Robocop)]
+* [http://maws.mameworld.info/maws/romset/pepp0043 10's or Better]
+* [http://maws.mameworld.info/maws/romset/suprheli Super Heli (Super Cobra bootleg)]
+* [http://maws.mameworld.info/maws/romset/tnzso The New Zealand Story (World, old version, older pcb)]
+* [http://maws.mameworld.info/maws/romset/pipedrm Pipe Dream (World)]
+* [http://maws.mameworld.info/maws/romset/vball U.S. Championship V'ball (US)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://maws.mameworld.info/maws/romset/grtesoro Gran Tesoro?]
+* [http://maws.mameworld.info/maws/romset/hvyunit Heavy Unit (3 sets)]
+* [http://maws.mameworld.info/maws/romset/kungfur Kung-Fu Roushi]
+* [http://maws.mameworld.info/maws/romset/dmdtouch Diamond Touch (E - 30-06-97, Local)]
+* [http://maws.mameworld.info/maws/romset/adonis Adonis (A - 25-05-98, NSW/ACT)]
+* [http://maws.mameworld.info/maws/romset/supjolly Super Jolly]
+
+
+[[Category:Releases 2009]]
