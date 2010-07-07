@@ -73,6 +73,10 @@ The first time you run the game, the EEPROM N2 shows as BAD in the RAM/ROM Check
 
 With this and some other multiplayer games, the default number of players for a cabinet is two &mdash; even if the program supports more.  You can usually set these settings with a dip switch assignment or adjusting an option in the Service Mode (Using '''F2''' to enter and exit).
 
+==Carnevil==
+'''GUN CALIBRATION''' - Use '''F2''' to enter Service mode.  When the "Carnevil Main Menu" comes up, use the volume keys '''-''' and '''=''' to navigate yourself to the second option "Gun Calibration", then press F2 to select.
+Follow the on-screen cues, aiming Left Top and Lower Left for each gun, shooting at the X targets.  When complete, navigate to "Exit" in the menu, them press '''F2''' to exit Service mode and return to the game.
+
 ==Championship Bowling==
 The first time you run the game, an ERROR appears because the NVRAM needs initializing. To proceed, just press '''1''' (P1 Start).
 
