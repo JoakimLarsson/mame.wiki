@@ -914,7 +914,7 @@ Preliminary driver.
 ''' leader ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/slapfght.c.html slapfght] ==
-''' alcon, slapfigh, slapfigha ''' - Undumped 68705 protection MCU.
+''' slapfigha ''' - Undumped 68705 protection MCU.
 
 == [http://mamedev.org/source/src/mame/drivers/sms.c.html sms] ==
 ''' trvhanga ''' - Missing questions roms.
