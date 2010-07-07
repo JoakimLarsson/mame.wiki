@@ -821,9 +821,6 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/segald.c.html segald] ==
 Needs laserdisc sound and discrete sound hardware emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/segas16a.c.html segas16a] ==
-''' fantzonep ''' - Sound rom is encrypted.
-
 == [http://mamedev.org/source/src/mame/drivers/segas16b.c.html segas16b] ==
 ''' tturf ''' - One of the sound roms isn't dumped.
 
