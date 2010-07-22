@@ -507,6 +507,8 @@ Boom, Thud, Shot discrete sounds need more accurate emulation.
 ''' bbmanw, bbmanwj, bomblord, newapunk ''' - Samples are not played.
 
 == [http://mamedev.org/source/src/mame/drivers/m92.c.html m92] ==
+''' mysticrib ''' - Cheaply produced Korean board, has original chips, but lacks any proper labels. Uses older revision sound program that doesn't work in MAME right now.
+
 ''' psoldier, ssoldier ''' - Shortly into the fight, the sound CPU enters a tight loop, continuously writing to the status port and with interrupts disabled.
 
 == [http://mamedev.org/source/src/mame/drivers/macs.c.html macs] ==
