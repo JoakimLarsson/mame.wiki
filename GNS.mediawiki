@@ -160,8 +160,7 @@ Sound hardware isn't correctly hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/comebaby.c.html comebaby] ==
 Skeleton driver for PC hardware. Sound hardware isn't hooked up yet.
 
-== [http://mamedev.org/source/src/mame/drivers/coolpool.c.html coolpool] ==
-''' amerdart, amerdart2 ''' - Missing TMS32015 internal ROM dump.
+
 
 == [http://mamedev.org/source/src/mame/drivers/coolridr.c.html coolridr] ==
 Skeleton driver. Sound hardware isn't hooked up yet.
