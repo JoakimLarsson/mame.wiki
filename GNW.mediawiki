@@ -183,7 +183,7 @@ Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap k
 ''' redeartn ''' - Missing nocd bios dump.
 
 == [http://mamedev.org/source/src/mame/drivers/crystal.c.html crystal] ==
-''' officeye, topbladv ''' - Lacking protection simulation.
+''' officeye, topbladv ''' - Protection PICs have been dumped but there isn't a pic16c727 core yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
 GFX roms in black 'blobs' (Dox working on it)
