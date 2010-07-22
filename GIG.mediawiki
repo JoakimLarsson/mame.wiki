@@ -288,7 +288,7 @@ All games in the driver have wrong colors.
 
 ''' kkojnoli ''' - Colors aren't perfect. There are some unused PROMs.
 
-''' magical, mtonic ''' - Color PROMs aren't dumped.
+''' magical, magicala, mtonic ''' - Color PROMs aren't dumped.
 
 ''' nfb96a, nfb96b ''' - Color PROMS might be mismatched.
 
