@@ -99,7 +99,7 @@ Missing terminal roms. Sound banking could be wrong.
 Protection problems?
 
 == [http://mamedev.org/source/src/mame/drivers/blackt96.c.html blackt96] ==
-Tilemap decoding is wrong. The audio PIC needs decapping / simulation.
+Tilemap decoding is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/btime.c.html btime] ==
 ''' tisland ''' - Needs to be decrypted.
