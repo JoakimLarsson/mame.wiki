@@ -348,7 +348,7 @@ You can use '''F1''' to proceed through all the configuration screens, stopping 
 The first time you run the game, the EEPROM 28B shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Laser Ghost==
-Press mouse button to start the gun adjustment of the left gun. Fire with mouse on both 'flash points' and press '''F2''' to exit.
+Press mouse button to start the gun adjustment of the left gun. Fire with mouse on both 'flash points' and press '''F2''' to exit.  You can adjust the other guns by using Player 2 and Player 3 fire buttons and, like the first place, shooting the 'flash points'.
 
 ==Lethal Enforcers==
 The first time you run the game, the game might complain with the message:  '''Version Error''' or similar.  You must hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine.  After a short wait, contining to hold '''F2''', the game should say "EEPROM INITIALIZE COMPLETE".
