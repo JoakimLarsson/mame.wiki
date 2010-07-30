@@ -492,6 +492,9 @@ Video hardware emulation is lacking many features.
 == [http://mamedev.org/source/src/mame/drivers/mpoker.c.html mpoker] ==
 Color system isn't understood (no bipolar PROMs in the system). It needs a reference.
 
+== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
+''' connect4 ''' - uses incandescent lamps to make a display grid, need better timing to make this work
+
 == [http://mamedev.org/source/src/mame/drivers/mpu4drvr.c.html mpu4drvr] ==
 ''' dealem ''' - occasional black tiles seem odd compared to video (http://youtube.com/watch?v=p0bJYxaCBao)
 
