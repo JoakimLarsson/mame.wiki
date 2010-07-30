@@ -1,7 +1,7 @@
 (Not ordered by priority!)
 
 == Doing ==
-Nowt
+Something exciting...
 
 == To Do ==
 *Hyper Neo Geo 64 sound emulation
