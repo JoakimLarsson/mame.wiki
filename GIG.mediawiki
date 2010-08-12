@@ -65,6 +65,9 @@ Problems with the Konami logo: in the original the outline is drawn, then there'
 
 ''' roadblstc1, roadblstcg ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/atarisy4.c.html atarisy4] ==
+Video implementation is not complete yet and some roms aren't present.
+
 == [http://mamedev.org/source/src/mame/drivers/battlera.c.html battlera] ==
 Priorities aren't 100 correct. Only necessary features of the PC-Engine video hardware are implemented: not all PC-Engine video features are used by games in this driver.
 
