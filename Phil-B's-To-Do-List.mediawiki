@@ -1,10 +1,16 @@
 (Not ordered by priority!)
 
 == Doing ==
-Something exciting...
+?
 
-== To Do ==
+== To do ==
+(Let me know if you want to tackle any of these)
+
+*Konami M2 hardware
+*Magic the Gathering: Armageddon
+*Acclaim ADSP sound board (Batman Forever, NBA Jam Extreme)
 *Hyper Neo Geo 64 sound emulation
+*Funky Ball
 *Great Guns/Mazer Blazer
 *Metal Maniax
 *Freedom Fighter
@@ -22,6 +28,7 @@ Something exciting...
 *Virtuality SU3000
 
 == Done ==
+*Atari System IV hardware
 *Microprose 3D Hardware
 *Buggy Boy
 *JPM System 5 + Video II Hardware
