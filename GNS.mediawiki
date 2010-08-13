@@ -236,9 +236,6 @@ Needs KS0164 sound chip emulation.
 == [http://mamedev.org/source/src/mame/drivers/dorachan.c.html dorachan] ==
 Needs discrete sound hardware emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/dotrikun.c.html dotrikun] ==
-Cabinet test PCB with no sound hardware?
-
 == [http://mamedev.org/source/src/mame/drivers/dribling.c.html dribling] ==
 Needs discrete sound hardware emulation.
 
