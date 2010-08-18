@@ -80,14 +80,10 @@ The known contributions for this version are, in the order specified in the what
 * [[ShimaPong]] and [[Miodrag Milanovic]] fixed image device error handling.
 
 * [[Aaron Giles]] defined new class driver_data_t, which all driver_data classes must derive from. Updated all class definitions to inherit from the new class, and to call it in the constructor. Also changed the alloc() signature to return a driver_data_t pointer instead of a void *. Renamed and hid machine-driver_data as machine->m_driver_data. Added a new templatized method machine->driver_data<class> which returns a properly downcast'ed version of the driver data. Updated all code which looked like this:
-
-  mydriver_state *state = (mydriver_state *)machine->driver_data;
-
-to this:
-
-  mydriver_state *state = machine->driver_data<mydriver_state>();
-
-The new function does a downcast<> which in debug builds dynamically verifies that you're actually casting to the right type.
+** mydriver_state *state = (mydriver_state *)machine->driver_data;
+** to this:
+** mydriver_state *state = machine->driver_data<mydriver_state>();
+** The new function does a downcast<> which in debug builds dynamically verifies that you're actually casting to the right type.
 
 * [[Aaron Giles]] changed atarigen_state to be a base class from which all the related Atari drivers derive their state from.
 
@@ -147,7 +143,6 @@ The new function does a downcast<> which in debug builds dynamically verifies th
 * [[ranger_lennier]] updated video/astrocde.c: Limited the number of timers potentially produced by astrocade_trigger_lightpen().
 
 * [[Brian Troha]] updated cps1.c: Set correct B-Board mapper for "resale" kits. This fixes missing graphics in Area 88 (Japan Resale).
-
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
