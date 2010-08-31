@@ -267,9 +267,6 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 == [http://mamedev.org/source/src/mame/drivers/firebeat.c.html firebeat] ==
 Driver is incomplete. Missing MIDI card emulation, video emulation problems..
 
-== [http://mamedev.org/source/src/mame/drivers/firetrap.c.html firetrap] ==
-''' firetrapj ''' - The japanese version has different protection which isn't emulated.
-
 == [http://mamedev.org/source/src/mame/drivers/fortecar.c.html fortecar] ==
 Missing banckswitching, inputs, ..
 
