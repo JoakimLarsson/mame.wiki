@@ -421,6 +421,9 @@ Driver is still in preliminary status. Most games show something and/or are some
 
 ''' terabrst, terabrsta ''' - Missing gun emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/hotstuff.c.html hotstuff] ==
+Preliminary driver.
+
 == [http://mamedev.org/source/src/mame/drivers/hshavoc.c.html hshavoc] ==
 Genesis hardware, but uses a PIC to control state based encryption.  All the code that matches the Megadrive version has been decrypted, but the extra code (startup code, coins etc.) appears to have some annoying extra encryption.
 
