@@ -249,7 +249,7 @@ Needs QDSP QS1000 sound chip emulation.
 Analog drums/cymbals are missing. The bassline is imperfect. This is just the square wave output of the 5232 at the moment. It should go through analog stages. Needs proper emulation of the 8155 on the sound board. Missing implementation of the low-pass filters on the DAC output. The purpose of the sound PROM is unclear. From the schematics, it seems it should influence the MSM5232 clock. However, even removing it from the board doesn't seem to affect the sound.
 
 == [http://mamedev.org/source/src/mame/drivers/ertictac.c.html ertictac] ==
-Sound hardware isn't hookep up yet. Guesses are provided on top of driver.
+Sound is currently ugly in both games, recognizable but still nowhere near perfection.
 
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
 Missing laserdisc sound.
