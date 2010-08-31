@@ -1,6 +1,9 @@
 __NOTOC__
 This page is designed to allow for a quick look over all the drivers with a GAME_UNEMULATED_PROTECTION flag (but still working) by giving, as much as possible, an idea on the amount of effort needed to fix them.
 
+== [http://mamedev.org/source/src/mame/drivers/alpha68k.c.html alpha68k] ==
+''' sbasebal ''' - MCU simulation is incomplete. See driver for notes.
+
 == [http://mamedev.org/source/src/mame/drivers/armedf.c.html armedf] ==
 ''' kodure, legion, legiono, terraf, terrafa, terrafu ''' - Needs better simulation or decap of the MCU / blitter.
 
