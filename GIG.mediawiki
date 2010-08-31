@@ -199,9 +199,6 @@ Priorities aren't perfect.
 == [http://mamedev.org/source/src/mame/drivers/dmndrby.c.html dmndrby] ==
 There are some remaining graphics issues and colors are imperfect.
 
-== [http://mamedev.org/source/src/mame/drivers/dooyong.c.html dooyong] ==
-''' flytiger ''' - Layer2 palette bank.
-
 == [http://mamedev.org/source/src/mame/drivers/dwarfd.c.html dwarfd] ==
 Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't completely understood.
 
