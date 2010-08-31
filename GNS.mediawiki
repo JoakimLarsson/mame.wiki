@@ -985,6 +985,8 @@ Sound is hooked up according to schematics, but it sounds horrible. It's suppose
 == [http://mamedev.org/source/src/mame/drivers/trackfld.c.html trackfld] ==
 ''' hyprolymb ''' - Bootleg with different sound hardware, which isn't correctly hooked up yet.
 
+''' yeartf ''' - Bootleg / conversion kit with different sound hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/triforce.c.html triforce] ==
 Gamecube sound system isn't emulated yet.
 
