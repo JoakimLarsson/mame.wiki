@@ -1026,7 +1026,7 @@ Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c2
 
 ''' dendeg, dendegx, dendeg2, dendeg2x ''' - Hang / crash, various palette/textures problems. 
 
-''' landgear ''' - Crashes, analog inputs don't work in-game.
+''' landgear ''' - analog inputs don't work in-game.
 
 == [http://mamedev.org/source/src/mame/drivers/taitopjc.c.html taitopjc] ==
 Skeleton driver. Requires TLCS-900 CPU core to make progress.
