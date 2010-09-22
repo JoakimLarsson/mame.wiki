@@ -673,7 +673,7 @@ A complete mystery. The existing dumps are 100% confirmed. Test mode works. All 
 Skeleton driver. PlayStation2 hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos10.c.html namcos10] ==
-Incomplete dumps.
+Incomplete dumps.  Hardware has very strange protection.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos11.c.html namcos11] ==
 ''' souledgea, souledge1, souledge1j ''' - Random draw list corruption.
