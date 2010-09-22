@@ -135,7 +135,7 @@ Imperfect hopper emulation.
 ''' bagmanf ''' - Botleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/cdi.c.html cdi] ==
-According to the author, doesn't work for unknown reasons.
+Suffers from incomplete simulation of the SLAVE and CDIC MCUs.  Decapping would help.
 
 == [http://mamedev.org/source/src/mame/drivers/cham24.c.html cham24] ==
 Missing coins and timer due to unemulated Amtel MCU.
