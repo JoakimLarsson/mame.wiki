@@ -50,7 +50,7 @@ Program ROMs need to be decrypted and CPU is custom / unidentified.
 ''' ar_dart2 ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/aristmk4.c.html aristmk4] ==
-''' eforest, topgear ''' -
+''' eforest ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/aristmk5.c.html aristmk5] ==
 Skeleton driver. Needs better Acorn Archimedes hardware emulation.
