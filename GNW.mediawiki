@@ -305,7 +305,7 @@ Missing banckswitching, inputs, ..
 
 ''' grtesoro ''' - Unemulated protection device with internal rom and suicide capabilities (DS5002FP). Badly dumped program roms.
 
-== [http://mamedev.org/source/src/mame/drivers/gal3.c.html gal3] ==
+== [http://mamedev.org/source/src/mame/drivers/gaiden.c.html gaiden] ==
 ''' mastninj ''' - Sprites, sound and y-scroll need fixing.
 
 == [http://mamedev.org/source/src/mame/drivers/gal3.c.html gal3] ==
@@ -355,6 +355,9 @@ Uses a fairly recent ARM based chip.  Almost a skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/glass.c.html glass] ==
 Unemulated protection device with internal rom and suicide capabilities (DS5002FP).
+
+== [http://mamedev.org/source/src/mame/drivers/goldngam.c.html goldngam] ==
+Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/goldnpkr.c.html goldnpkr] ==
 ''' royale, royale ''' - 
