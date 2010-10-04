@@ -533,6 +533,14 @@ Hit the DOOR key '''O'''.
 After a moment, the Operator Mode will appear.
 Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if needed.
 
+==Poker Master (Tony Poker) Hack==
+In order to run, you need to turn all dips off, then turn on the following:
+ (DIP1) 1,3,4
+ (DIP2) 2,7
+ (DIP3) 3
+ (DIP4) 5
+ (DIP5) 3,6,7,8
+
 ==Pontoon==
 The first time you run the game, it will ask for you to "Call Attendant". Press key service key '''0''' to proceed.
 
