@@ -618,7 +618,7 @@ Sound isn't hooked up yet.
 
 ''' checkmat ''' - Needs breadboarding to get noise/filter frequencies.
 
-''' gmissile, gunfight, m4, phantom2, seawolf ''' - Need discrete sound hardware emulation instead of samples.
+''' gmissile, gunfight, gunfighto, m4, phantom2, seawolf, seawolfo ''' - Need discrete sound hardware emulation instead of samples.
 
 == [http://mamedev.org/source/src/mame/drivers/namcofl.c.html namcofl] ==
 Namco C352 sound chip emulation isn't 100% correct yet.
