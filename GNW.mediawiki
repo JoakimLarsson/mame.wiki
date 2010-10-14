@@ -364,6 +364,8 @@ Unemulated protection device with internal rom and suicide capabilities (DS5002F
 Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/goldnpkr.c.html goldnpkr] ==
+''' falcnwldb ''' - Has a second encrypted CPU.
+
 ''' royale, royale ''' - 
 
 ''' witchcde ''' - 
