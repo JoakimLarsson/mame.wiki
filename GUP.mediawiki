@@ -40,6 +40,9 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 == [http://mamedev.org/source/src/mame/drivers/goindol.c.html goindol] ==
 ''' goindol, goindolk, goindolu ''' - Currently protection is simulated with rom patches.
 
+== [http://mamedev.org/source/src/mame/drivers/goldnpkr.c.html goldnpkr] ==
+''' falcnwlda ''' - Epoxy block.
+
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
 ''' josvolly ''' - Missing MCU dump.
 
