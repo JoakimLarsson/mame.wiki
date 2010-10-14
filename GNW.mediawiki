@@ -70,6 +70,9 @@ All of these games suffer from some advanced protection that affects them in dif
 
 ''' rrreveng ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/avt.c.html avt] ==
+Needs better memory map, reversing of the IO port R/W, PIO / CTC / daisy-chain interrupts and inputs.
+
 == [http://mamedev.org/source/src/mame/drivers/badlands.c.html badlands] ==
 ''' badlandb ''' - This bootleg runs on heavily modified hardware and needs a redump of 2 roms.
 
