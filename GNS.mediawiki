@@ -124,6 +124,9 @@ Sound hardware is hooked up but game isn't working yet.
 == [http://mamedev.org/source/src/mame/drivers/cball.c.html cball] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/cdi.c.html cdi] ==
+The CDI sound hardware isn't 100% emulated yet.
+
 == [http://mamedev.org/source/src/mame/drivers/cheekyms.c.html cheekyms] ==
 Sound hardware emulation is incomplete.
 
