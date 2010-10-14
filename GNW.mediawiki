@@ -247,6 +247,9 @@ Electrocoin on snk hardware.  Needs better video emulation. Enters service mode 
 == [http://mamedev.org/source/src/mame/drivers/drw80pkr.c.html drw80pkr] ==
 Driver shows something, but emulation is still incomplete. I8039 based CPU with CRTC6845 video and AY8910 sound.
 
+== [http://mamedev.org/source/src/mame/drivers/dualgame.c.html dualgame] ==
+Preliminary driver.
+
 == [http://mamedev.org/source/src/mame/drivers/dwarfd.c.html dwarfd] ==
 ''' qc, quarterh and clones ''' - Missing laserdisc dumps.
 
