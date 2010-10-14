@@ -43,9 +43,6 @@ Laserdisc games. They all work in theory, but are waiting for a good quality las
 == [http://mamedev.org/source/src/mame/drivers/amaticmg.c.html amaticmg] ==
 Program ROMs need to be decrypted and CPU is custom / unidentified.
 
-== [http://mamedev.org/source/src/mame/drivers/ampoker2.c.html ampoker2] ==
-''' piccolop ''' - Ends in an infinite loop.
-
 == [http://mamedev.org/source/src/mame/drivers/arcadia.c.html arcadia] ==
 ''' ar_dart2 ''' - Bad dump.
 
