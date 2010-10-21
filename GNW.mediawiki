@@ -587,6 +587,9 @@ Missing emulation of the Philips CD-i system.
 == [http://mamedev.org/source/src/mame/drivers/magictg.c.html magictg] ==
 Skeleton driver. Bad dump?
 
+== [http://mamedev.org/source/src/mame/drivers/magtouch.c.html magtouch] ==
+Preliminary driver.
+
 == [http://mamedev.org/source/src/mame/drivers/malzak.c.html malzak] ==
 ''' malzak, malzak2 ''' - Sprite collision detection doesn't fully work.
 
