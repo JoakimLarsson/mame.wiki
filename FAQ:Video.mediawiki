@@ -4,7 +4,7 @@ Yes, MAME can be used with real arcade monitors, and using such a monitor will g
 
 For the use of MAME on a TV screen, you need a video card that provides TV-out support. The picture quality will be lower than a monitor, however many people have reported good results because most raster games in MAME run at low resolutions. If you use a TV connection, using S-Video, Component, or RGB Scart inputs will often lead to better results than composite or RF inputs.
 
-For some examples of what MAME looks on a computer monitor, an arcade monitor and a TV screen, see [http://www.oscarcontrols.com/monitors.shtml this monitor output comparison] courtesy of [http://www.oscarcontrols.com/ Oscar Controls].
+For some examples of what MAME looks on a computer monitor, an arcade monitor and a TV screen, see [http://mirrors.arcadecontrols.com/OscarControls/monitors.shtml this monitor output comparison] courtesy of [http://mirrors.arcadecontrols.com/OscarControls/ Oscar Controls].
 
 ==Can I play vector games on a vector monitor?==
 Indeed you can. With the [http://www.zektor.com/zvg/ Zektor's Vector Generator], you can use a special DOS-only version of MAME on a suitable vector monitor or Vectrex game console.
