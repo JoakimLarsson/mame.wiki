@@ -16,7 +16,7 @@ Emulating any system can be a daunting task, even to experienced software engine
 * A guide on how to port MAME to other systems.
 * A pipe.
 
-== Writing It ==
+== Structures ==
 
 === Source Structure ===
 
