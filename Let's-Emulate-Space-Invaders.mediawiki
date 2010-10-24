@@ -59,8 +59,3 @@ Some drivers may involve other subsystems, such as timers and devices, but they 
 === ROM Layouts ===
 
 === Game Definition ===
-
-== The Topics ==
-* [[Part 1]]: Writing the disassembler
-* [[Part 2]]: Writing the CPU core
-* [[Part 3]]: Writing the driver
