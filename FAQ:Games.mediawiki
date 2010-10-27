@@ -658,6 +658,10 @@ The first time you run the game, an ERROR appears because the NVRAM needs initia
 ==Sengoku Mahjong [BET]==
 Once you see the warning message, press Reset (F3).
 
+==Shadow Dancer==
+Reset Scores:
+Enter Test Mode using '''F2'''.  Select "Backup Ram Clear", choose and select "Yes", hitting '''F2''' to confirm.  Exit or restart MAME.
+
 ==Sigma Poker 2000==
 Turn ON the Supervisor Key '''0'''.
 Press HOLD 5 ('''B''') 3 times to enter Page 4 of setup of the supervisor menu.
