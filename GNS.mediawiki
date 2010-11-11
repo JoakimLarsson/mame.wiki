@@ -175,7 +175,7 @@ Skeleton driver. Sound hardware isn't hooked up yet.
 Missing emulation of the 1412M2 protection chip, used by the sound CPU.
 
 == [http://mamedev.org/source/src/mame/drivers/copsnrob.c.html copsnrob] ==
-Needs discrete sound hardware emulation.
+Discrete sound hardware is partially emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/cosmic.c.html cosmic] ==
 Need proper sound hardware emulation instead of samples.
