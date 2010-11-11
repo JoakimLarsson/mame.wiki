@@ -199,7 +199,7 @@ Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap k
 GFX roms in black 'blobs' (Dox working on it)
 
 == [http://mamedev.org/source/src/mame/drivers/cubocd32.c.html cubocd32] ==
-''' odeontw2 ''' -
+''' odeontw2 ''' - Inputs don't seem to work.
 
 == [http://mamedev.org/source/src/mame/drivers/cybertnk.c.html cybertnk] ==
 Sprite emulation is incorrect (very likely that it can do zooming), road emulation, tilemap scrolling, color banking, inputs dont't seem to work in game.
