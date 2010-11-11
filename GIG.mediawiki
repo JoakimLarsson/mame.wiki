@@ -397,6 +397,9 @@ Colors are wrong (tile_index in tilemap needs to be adjusted).
 == [http://mamedev.org/source/src/mame/drivers/liberate.c.html liberate] ==
 ''' prosport, prosporta ''' - Marked as imperfect graphics. No further note in the driver.
 
+== [http://mamedev.org/source/src/mame/drivers/lkage.c.html lkage] ==
+''' bygone ''' - 
+
 == [http://mamedev.org/source/src/mame/drivers/lordgun.c.html lordgun] ==
 ''' lordgun ''' - In the 3rd leg of the ship stage, sometimes part of a far jetboat is drawn above a nearer sub (both sprites). But this is correct considering both priorities and sprite list positions. Original game bug? Wrong colors for tilemap 0 in the 2nd leg of the last stage (where some sprite priority bugs happen too). In the jungle level, final enemy, tilemap 0 does not scroll. It may have wrong priority, or may need to be disabled, even though it is used by enemies to hide, so it's probably just odd but right after all.
 
