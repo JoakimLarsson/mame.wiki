@@ -443,6 +443,9 @@ The first time you run the game, it will say 'DEFAULT ADJUSTMENTS RESTORED'. Pre
 ==NBA Hangtime / NBA Maximum Hangtime==
 When the game is running, hit '''F2''' to get to the internal service menu.  Hit '''F2''' again to "close" the service switch so that you won't get stuck in the menu.  Now, navigate to the "Volume Adjust" option (following the directions provided) and adjust the volume.  It's best to keep the volume no more than 80-90% filled as it might cause your sound to be overdriven and crackle.  When adjusted, simply exit the menu.
 
+==Pac-Slot==
+You will need to restart MAME twice at the DIP SW READ ERROR and BACKUP MEMORY ERROR screen before you are allowed to play.
+
 ==Phantom Pays==
 Make sure "Audit Key" and "Jackpot Key" are lit up. (Leftmost buttons in layout at bottom of screen).  Use K (audit) and J (jackpot) to do this.  If you are unable to light both of these up, restart MAME and try again.
 Press Z + X + C simultaneously ( Reset + Aux + Memtest ).  You'll see a number show up for the value "RF/AMT" if done correctly. After this value is set, return to the game by taking off the K and J keys.
@@ -782,6 +785,9 @@ The first time you run the game, the EEPROM 17F shows as BAD in the RAM/ROM Chec
 ==Time Crisis==
 <B>Gunsight Adjustment:</B>
 Hit '''9''' (Service SW) + '''F2''' (Test SW) to enter gun calibration.  Hit '''LEFT ALT''' two times then aim for the target, using '''LEFT ALT''' to shoot, lining up your shot.  Test to see that the target is aligned then hit '''9''' (Service SW) and then '''F2''' (Test SW) to write NVRAM and return to game.  It's suggested you fully restart the game after this step as there is sometimes left over target graphics from procedure.
+
+==Tobikose! Jumpman==
+You will need to restart MAME twice at the DIP SW READ ERROR and BACKUP MEMORY ERROR screen before you are allowed to play.
 
 ==Tokimeki Memorial Taisen Puzzle-dama==
 The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
