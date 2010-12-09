@@ -412,6 +412,8 @@ Preliminary driver.
 Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/ilpag.c.html ilpag] ==
+''' cjffruit ''' - SOund MCU with undumped internal rom.
+
 ''' ilpag ''' - Sound is composed by a DAC (MP7524 is an 8-bit DAC), but the MCU seems to control the sound writes.
 
 ''' steaser ''' - Sound is composed by an OkiM6295, controlled by the sub MCU.
