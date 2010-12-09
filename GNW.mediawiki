@@ -748,7 +748,7 @@ Most games show something and some are playable, but emulation is still incomple
 ''' ms5pcb ''' - Missing program ROMs dump.
 
 == [http://mamedev.org/source/src/mame/drivers/neoprint.c.html neoprint] ==
-Needs implementation remaining video features and sound interface.  Inputs are bare bones and need extra work. Needs simulation of the printer/camera devices, lamps. Upd4990a returns 4 years less than expected.
+Needs implementation of the remaining video features and sound interface.  Inputs are bare bones and need extra work. Needs simulation of the printer/camera devices, lamps. Upd4990a returns 4 years less than expected.
 
 == [http://mamedev.org/source/src/mame/drivers/neptunp2.c.html neptunp2] ==
 Skeleton driver. Missing GFX ROMs dump.
