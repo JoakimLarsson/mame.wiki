@@ -1,0 +1,211 @@
+== Release Date ==
+MAME 0.140u2 was released on 7 December 2010.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Aaron Giles]]
+* [[Andreas Naive]]
+* [[Andrew Welburn]]
+* [[Angelo Salese]]
+* [[Anonymous]]
+* [[ANY]]
+* [[Arzeno Fabrice]]
+* [[Atari Ace]]
+* [[Barry Rodewald]]
+* [[Bicycle Repair Man]]
+* [[cacis]]
+* [[Cah4e3]]
+* [[Charles MacDonald]]
+* [[Curt Coder]]
+* [[D. Beneke]]
+* [[David Haywood]]
+* [[ElBarto]]
+* [[f205v]]
+* [[gamerfan]]
+* [[Gerald (COY)]]
+* [[Gerrit Volkenborn]]
+* [[Gilles Fetis]]
+* [[Gnoppi]]
+* [[Guru]]
+* [[Hans Ostermeyer]]
+* [[Heywood Floyd]]
+* [[Irongiant]]
+* [[JackC]]
+* [[john666]]
+* [[Kevin Eshbach]]
+* [[Layne]]
+* [[Luca Elia]]
+* [[M.A.S.H.]]
+* [[M. David]]
+* [[Mariusz Wojcieszek]]
+* [[Miodrag Milanovic]]
+* [[N. Francfort]]
+* [[qmc2]]
+* [[R. Belmont]]
+* [[robcfg]]
+* [[Smitdogg]]
+* [[stephh]]
+* [[Tafoid]]
+* [[Team CPS-1]]
+* [[TerryMasters]]
+* [[The Dumping Union]]
+* [[Tim Lindner]]
+* [[Wilbert Pol]]
+* [[xDisciplex]]
+* [[zozo]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[Mariusz Wojcieszek]] fixed problems with i2cmem. Cubo CD32 games now save and load settings properly.
+
+* [[Tafoid]] cleaned up many duplicate inputs and fixed others in a number of drivers.
+
+* [[R. Belmont]] updated the SDL port: Support -uifont for using arbitrary TrueType fonts on Linux/BSD builds. This takes full pathname/filename to the font, and the name can have styles appended as in Windows: [b] for bold, [i] for italic, [s] for strikethrough, and [u] for underlined.  Fonts are rendered at a size of 120 points and scaled down by the core, which looks superb on high-res displays.  (Liberation Sans that comes with most recent distros looks really good). Warning: Linux/BSD builds now require SDL_ttf 2.x. On Fedora the required package names are "SDL_ttf" and "SDL_ttf-devel".
+
+* [[Gilles Fetis]] updated the tms7000 core: Corrected two opcodes: typo in inv_b and JPZ was wrong in official TI document.
+
+* [[R. Belmont]] updated the SDL port: -uifont now can also look up system font families like Windows.
+
+* [[Atari Ace]] took some driver_device classes that cover multiple drivers and split them so that each driver gets their own driver_device class. In most cases, these drivers got entangled because of audio/mcu code that was shared between multiple drivers:
+** espial/marineb/zodiak - common code duplicated
+** m52/m57/m58/m62/travrusa - common code in audio/irem.c
+** junofrst/pooyan/rallyx/rocnrope/timeplt/tutankm - common code in audio/timeplt.c
+** hyperspt/sbasketb/trackfld/yiear - common code in audio/trackfld and audio/hyprolyb.c
+** 40love/bking/buggychl/msisaac - common code in machine/buggychl.c
+
+* [[Tim Lindner]] updated the SDL port: OS X support for –uifont.
+
+* [[R. Belmont]] and [[Barry Rodewald]] updated the SDL port: Build fixes for Ubuntu, -uifont non-ASCII rendering fix.
+
+* [[Wilbert Pol]] updated the SDL port: Mac compile warning fix.
+
+* [[Miodrag Milanovic]] added bare bones irq support to V810 CPU.
+
+* [[Andreas Naive]] updated Naomi's M2/M3 decryption. On the fly decryption of Virtua Striker III is now possible.
+
+* [[Miodrag Milanovic]] fixed interrupt handing in V810 core and flag position in PCW.
+
+* [[Tim Lindner]] and [[R. Belmont]] updated the SDL port: add ptty (*IX/OS X) and sockets (all SDL builds) capability.
+
+* [[Tafoid]] added Button 3 to the original Yie Ar Kung-Fu boardsets. While not shown in manual, there is function for these buttons and the emulation should account for this possibility. Mapping is off by default.
+
+* [[Team CPS-1]] provided CPS-1 updates:
+** Added The King of Dragons (World 910805) and set as new parent.
+** Minor cleanups and fixes.
+** Added Mega Man: The Power Battle (CPS1, USA 951006) and set as new parent.
+** Fixed slammast, slammastu labels, added D-Board PALs and pcb infos.
+** mercs -> mercsr1, mercsua -> mercs
+** Added Street Fighter II: The World Warrior (World 910228).
+** Added missing notes about roms sockets to megaman
+** Confirmed B-Board # for forgottnua, willowje, cawingu, fixed their labels where wrong and added pcb infos to video\cps1.c.
+** Removed incorrect roms relationship between parent/clones in ffightj, ffightj1, ffightj2 and cawingj.
+** Minor cleanups and fixes
+
+* [[D. Beneke]], [[M. David]], [[Smitdogg]] and [[The Dumping Union]] replaced smgolfb with correct dump.
+
+
+* [[Miodrag Milanovic]] provided MESS fixes:
+** Fixed issue with image empty slot.
+** Default for writeconfig is now 0 for MESS since it is not needed anymore.
+** Fixed handling of mounted devices on hard reset.
+** Unified some emuopts code, and removed ifdefs.
+
+* [[The Dumping Union]] corrected several rom names in the Sega System32 driver. Most notably the correct revision for Spider-man & Golden Axe II US sets.
+
+* [[Angelo Salese]] hooked up MSM5205 sample playback routines to Rougien, disabled by default because sample start write handler is still a mystery.
+
+* [[Andreas Naive]] updated Naomi/Naomi2 M2/M3 encryption.
+
+* [[Aaron Giles]] fixed F4 shortcut so it explicitly labels the address as a number by preceding it with "0x". This allows F4 to work properly, for example, on the 68000 stepping to address a6, which also happens to be a register name.
+
+* [[Andreas Naive]] provided more updates to Naomi/Naomi2 M2/M3 decryption.
+
+* [[Andrew Welburn]] and [[Angelo Salese]] added proper sample playback in Rougien.
+
+* [[Aaron Giles]] split the screen device into a separate module. Converted global video routines into a video_manager. Moved video manager initialization earlier in startup.
+
+* [[Curt Coder]] allowed the use of either decimal or hexadecimal values for <dataarea> size, <rom> size, and <rom> offset in software lists.
+
+* [[qmc2]] and [[R. Belmont]] fixed array bounds problems found by GCC 4.5.x.
+
+* [[ElBarto]] fixed BSD compile.
+
+* [[Hans Ostermeyer]] updated the m680x0 core: Many FPU and PMMU fixes and enhancements.
+
+* [[Hans Ostermeyer]] provided various device fixes/enhancements :
+** mc146818: Add UTC mode, various enhancements and fixes.
+** 68681: Fixes for loopback mode.
+** 6840ptm: Status register update fixes.
+** pic8259: IRQ semantics fixes.
+** 8237dma: Added memory-to-memory transfers
+
+* [[Team CPS-1]] provided a CPS-3 update:
+** Added JoJo's Venture USA bios rom CD version.
+** Reordered some CPS sets per release date in mamedriv.c.
+** Minor cleanups and fixes.
+
+* [[M.A.S.H.]] updated the Space Stranger overlay layout by adding the overlay for the Upright version, which looks different to the Cocktail.
+
+* [[Gerrit Volkenborn]] added support for Karateco's "Super Double" to the goldnpkr driver.
+
+* [[David Haywood]] improved PGM Video RAM mirroring.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/pacslot Pac-Slot]
+* [http://maws.mameworld.info/maws/romset/superdbl Super Double (French)]
+
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/kod The King of Dragons (World 910805)]
+* [http://maws.mameworld.info/maws/romset/megaman Mega Man: The Power Battle (CPS1, USA 951006)]
+* [http://maws.mameworld.info/maws/romset/sf2ee Street Fighter II: The World Warrior (World 910228)]
+* [http://maws.mameworld.info/maws/romset/ssi Super Space Invaders '91]
+* [http://maws.mameworld.info/maws/romset/megat3cb Megatouch III (9255-20-06 ROD, California version)]
+* [http://maws.mameworld.info/maws/romset/megat4b Megatouch IV (9255-40-01 ROB, Standard version)]
+* [http://maws.mameworld.info/maws/romset/megat4s Super Megatouch IV (9255-41-01 ROG, Standard version)]
+* [http://maws.mameworld.info/maws/romset/mkprot4 Mortal Kombat (prototype, rev 4.0 07/14/92)]
+* [http://maws.mameworld.info/maws/romset/mk2r11 Mortal Kombat II (rev L1.1)]
+* [http://maws.mameworld.info/maws/romset/bucaner Buccaneer]
+* [http://maws.mameworld.info/maws/romset/jungleby Jungle Boy]
+* [http://maws.mameworld.info/maws/romset/ddp2101 Bee Storm - DoDonpachi II (ver 101)]
+* [http://maws.mameworld.info/maws/romset/ssriders2 Sunset Riders 2 (bootleg)]
+* [http://maws.mameworld.info/maws/romset/buckrogn2 Buck Rogers: Planet of Zoom (not encrypted, set 2)]
+* [http://maws.mameworld.info/maws/romset/timekill121 Time Killers (v1.21)]
+* [http://maws.mameworld.info/maws/romset/dogyuunt Dogyuun (test location version)]
+* [http://maws.mameworld.info/maws/romset/megat2ca Pit Boss Megatouch II 9255-10-01 R0E]
+* [http://maws.mameworld.info/maws/romset/jojo JoJo's Venture (USA 990108)]
+* [http://maws.mameworld.info/maws/romset/jojoa JoJo's Venture (USA 981202)]
+* [http://maws.mameworld.info/maws/romset/mshuttle2 Moon Shuttle (US? set 2)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://maws.mameworld.info/maws/romset/vonot Virtual On Oratorio Tangram M.S.B.S. ver5.66 2000 Edition]
+* [http://maws.mameworld.info/maws/romset/ringout Ringout 4x4]
+* [http://maws.mameworld.info/maws/romset/inunoos Inu no Osanpo]
+* [http://maws.mameworld.info/maws/romset/kingrt66 King of Route 66]
+* [http://maws.mameworld.info/maws/romset/barbball Barroom Baseball (prototype)]
+* [http://maws.mameworld.info/maws/romset/samba2k Samba de Amigo ver. 2000]
+* [http://maws.mameworld.info/maws/romset/derbyo2k Derby Owner's Club 2000]
+* [http://maws.mameworld.info/maws/romset/shootplm Shootout Pool Medal]
+* [http://maws.mameworld.info/maws/romset/dcrown Dream Crown]
+* [http://maws.mameworld.info/maws/romset/xtom3d X Tom 3D]
+* [http://maws.mameworld.info/maws/romset/npcartv1 NeoPrint V1]
+* [http://maws.mameworld.info/maws/romset/wldkicks World Kicks]
+* [http://maws.mameworld.info/maws/romset/shaktamb Shakatto Tambourine Cho Powerup Chu]
+* [http://maws.mameworld.info/maws/romset/dirtypig Dirty Pigskin Football]
+* [http://maws.mameworld.info/maws/romset/outr2st Outrun 2 Special Tours]
+* [http://maws.mameworld.info/maws/romset/crtaxihr Crazy Taxi High Roller]
+* [http://maws.mameworld.info/maws/romset/rrvac Ridge Racer V Arcade Battle]
+* [http://maws.mameworld.info/maws/romset/scptour Smash Court Pro Tournament]
+* [http://maws.mameworld.info/maws/romset/cjffruit Funny Fruit (Version 1.13)]
+* [http://maws.mameworld.info/maws/romset/dw2v100x Dragon World II (ver. 100X, Export)]
+
+
+[[Category:Releases 2010]]
