@@ -669,6 +669,9 @@ AICA emulation / hook up isn't 100% yet.
 == [http://mamedev.org/source/src/mame/drivers/nbmj8688.c.html nbmj8688] ==
 ''' barline ''' - Wrong NMI enable trigger, causing wrong sample pitch (and sometimes crashes when you soft reset).
 
+== [http://mamedev.org/source/src/mame/drivers/neoprint.c.html neoprint] ==
+Sound interface isn't implemented yet
+
 == [http://mamedev.org/source/src/mame/drivers/neptunp2.c.html neptunp2] ==
 Skeleton driver. Sound hook-up is preliminary.
 
