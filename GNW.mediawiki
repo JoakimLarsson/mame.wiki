@@ -1175,6 +1175,9 @@ Extensive TODO list on top of driver.
 == [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
 ''' wwfsstaj ''' - Bad dump.
 
+== [http://mamedev.org/source/src/mame/drivers/xtom3d.c.html xtom3d] ==
+Skeleton driver. PC hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
 ''' bam2 ''' - Lacks music (which streams from a hard disk under the control of an H8/3644 MCU).
 
