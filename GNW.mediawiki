@@ -79,6 +79,9 @@ Needs better memory map, reversing of the IO port R/W, PIO / CTC / daisy-chain i
 == [http://mamedev.org/source/src/mame/drivers/badlands.c.html badlands] ==
 ''' badlandb ''' - This bootleg runs on heavily modified hardware and needs a redump of 2 roms.
 
+== [http://mamedev.org/source/src/mame/drivers/bartop52.c.html bartop52] ==
+Coins and timer were handled by Bartop system bios. Since bios dump is not available, regular Atari 5200 bios is used and game is marked as not working. Game cart is also marked as bad dump as it is done in "console style", i.e. one file for all game data.
+
 == [http://mamedev.org/source/src/mame/drivers/bfcobra.c.html bfcobra] ==
 ''' beeline ''' - Missing floppy disk image.
 
