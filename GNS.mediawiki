@@ -566,6 +566,11 @@ Sound hardware hook up isn't correct yet.
 == [http://mamedev.org/source/src/mame/drivers/megasys1.c.html megasys1] ==
 ''' edfbl ''' - Bootleg on different hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/mermaid.c.html mermaid] ==
+''' mermaid, yachtn ''' - These game have a ROM for sample playback, needs identifying and hooking up.
+
+''' rougien ''' - It's not known where the "alien whistle" sample is supposed to play.
+
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
 ''' puzzlet ''' - The game does not write to the OKI sound chip (probably the timers don't work properly).
 
