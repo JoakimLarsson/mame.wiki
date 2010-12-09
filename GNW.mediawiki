@@ -1098,6 +1098,8 @@ Needs laserdisc dump. Laserdisc player models used by this game are unemulated.
 == [http://mamedev.org/source/src/mame/drivers/tmnt.c.html tmnt] ==
 ''' ssridersb ''' - Bootleg on different hardware. Bad dump.
 
+''' ssriders2 ''' - Bootleg on different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/toaplan2.c.html toaplan2] ==
 ''' fixeight ''' - Protection MCU supplies background data.
 
