@@ -1108,6 +1108,9 @@ Sound system is guessed.
 == [http://mamedev.org/source/src/mame/drivers/wolfpack.c.html wolfpack] ==
 Missing discrete sound emulation and (undumped) audio cassette.
 
+== [http://mamedev.org/source/src/mame/drivers/xtom3d.c.html xtom3d] ==
+Skeleton driver. PC hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/yunsung8.c.html yunsung8] ==
 Sound emulation isn't fully accurate.
 
