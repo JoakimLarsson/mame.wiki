@@ -773,6 +773,9 @@ The game will automatically ask you to calibrate the guns when you start the gam
 
 As for the light gun, the short answer is no. A longer answer is that the game didn't actually have a light gun &mdash; it had analog joysticks mounted as guns, allowing for constant tracking updates and continuous trigger. To do both the tracking and trigger with a proper light gun is not viable for most lightguns. Try to use mouse or trackball control, or analog joystick with this game.
 
+==The Couples==
+If you get a screen which says "PUSH ANY SWITCH", hold down arrow (default controller down) to access game.
+
 ==The Electric Yo-Yo==
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
