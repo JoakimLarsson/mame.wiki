@@ -5,7 +5,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' sbasebal ''' - MCU simulation is incomplete. See driver for notes.
 
 == [http://mamedev.org/source/src/mame/drivers/armedf.c.html armedf] ==
-''' kodure, legion, legiono, terraf, terrafa, terrafu ''' - Needs better simulation or decap of the MCU / blitter.
+''' kodure, legion, terraf, terrafa, terrafu ''' - Needs better simulation or decap of the MCU / blitter.
 
 == [http://mamedev.org/source/src/mame/drivers/atarig42.c.html atarig42] ==
 ''' roadriot ''' - ASIC65 for Road Riot not quite perfect.
