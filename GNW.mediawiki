@@ -318,7 +318,7 @@ Missing banckswitching, inputs, ..
 
 ''' snowboar, snowboara ''' - Unemulated protection device (Lattice IspLSI 1016-80LJ)
 
-''' grtesoro ''' - Unemulated protection device with internal rom and suicide capabilities (DS5002FP). Badly dumped program roms.
+''' grtesoro, grtesoro4 ''' - Unemulated protection device with internal rom and suicide capabilities (DS5002FP). grtesoro also has badly dumped program roms.
 
 == [http://mamedev.org/source/src/mame/drivers/gaiden.c.html gaiden] ==
 ''' mastninj ''' - Sprites, sound and y-scroll need fixing.
