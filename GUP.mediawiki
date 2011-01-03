@@ -32,7 +32,7 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 ''' birdtry ''' - Better simulation / dump of the i8751 MCU.
 
 == [http://mamedev.org/source/src/mame/drivers/flstory.c.html flstory] ==
-''' onna34ra, onna34ro ''' - Better simulation / dump of the M68705 MCU.
+''' onna34ra, onna34ro, rumba ''' - Better simulation / dump of the M68705 MCU.
 
 == [http://mamedev.org/source/src/mame/drivers/galivan.c.html galivan] ==
 ''' ninjemak and clones ''' - Likely missing MCU emulation/simulation for displaying text layer for Ninja Emaki. There is no text displayed when you enter Service Mode when there should be.
