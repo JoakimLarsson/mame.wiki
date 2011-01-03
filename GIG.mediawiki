@@ -153,6 +153,9 @@ AGA emulation is missing some features.
 == [http://mamedev.org/source/src/mame/drivers/dacholer.c.html dacholer] ==
 ''' dacholer ''' - Missing color PROMs dump.
 
+== [http://mamedev.org/source/src/mame/drivers/dai3wksi.c.html dai3wksi] ==
+The BG colour calculation is not understood.
+
 == [http://mamedev.org/source/src/mame/drivers/darkhors.c.html darkhors] ==
 ''' darkhors ''' - Needs fixing of the disalignment between sprites and tilemap (gap in the fence) during play, without breaking the other screens, which are fine.
 
