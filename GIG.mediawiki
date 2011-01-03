@@ -394,6 +394,9 @@ Colors are wrong (tile_index in tilemap needs to be adjusted).
 == [http://mamedev.org/source/src/mame/drivers/lastduel.c.html lastduel] ==
 ''' ledstorm2 ''' - GFX ROMs are marked as bad.
 
+== [http://mamedev.org/source/src/mame/drivers/legionna.c.html legionna] ==
+''' denjinmk ''' - It has minor gfx glitches (wrong backplane color in later levels) and uses an unemulated DMA brightness mode (no fade in/out effects for this at the moment).
+
 == [http://mamedev.org/source/src/mame/drivers/lethal.c.html lethal] ==
 'External' rowscroll not hooked up correctly (1st attract level, highscores). There possibly are some priority issues / sprite placement issues.
 
