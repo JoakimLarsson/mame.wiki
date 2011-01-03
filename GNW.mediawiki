@@ -270,6 +270,9 @@ Driver shows something, but emulation is still incomplete. I8039 based CPU with 
 == [http://mamedev.org/source/src/mame/drivers/epos.c.html epos] ==
 ''' catapult, revenger ''' - Bad dumps.
 
+== [http://mamedev.org/source/src/mame/drivers/esd16.c.html esd16] ==
+''' mchampdxb ''' - Graphics ROMs aren't dumped.
+
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
 Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
