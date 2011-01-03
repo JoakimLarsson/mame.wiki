@@ -374,6 +374,10 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/goldnpkr.c.html goldnpkr] ==
 ''' falcnwldb ''' - Has a second encrypted CPU.
 
+''' pokerdub ''' - Missing one program ROM.
+
+''' pokerduc ''' - Encrypted.
+
 ''' royale, royale ''' - 
 
 ''' witchcde ''' - 
