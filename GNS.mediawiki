@@ -246,9 +246,6 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/dribling.c.html dribling] ==
 Needs discrete sound hardware emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/dualgame.c.html dualgame] ==
-Preliminary driver.
-
 == [http://mamedev.org/source/src/mame/drivers/embargo.c.html embargo] ==
 Needs discrete sound hardware emulation.
 
