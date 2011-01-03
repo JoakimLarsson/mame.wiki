@@ -295,6 +295,9 @@ The starfield is wrong.
 == [http://mamedev.org/source/src/mame/drivers/gei.c.html gei] ==
 All games in the driver have wrong colors.
 
+== [http://mamedev.org/source/src/mame/drivers/goldnkpr.c.html goldnpkr] ==
+''' ngoldb ''' - Some GFX ROMs are badly dumped.
+
 == [http://mamedev.org/source/src/mame/drivers/goldstar.c.html goldstar] ==
 ''' carb2002, carb2003 ''' - Color PROMs dumps are bad.
 
