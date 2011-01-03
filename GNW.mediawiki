@@ -846,10 +846,11 @@ Unknown PC hardware.
 == [http://mamedev.org/source/src/mame/drivers/quizpun2.c.html quizpun2] ==
 It uses an unknown DIP40 device for protection, that supplies the address to jump to (same as mosaic.c) and handles the EEPROM.
 
+== [http://mamedev.org/source/src/mame/drivers/r2dx_v33.c.html r2dx_v33] ==
+''' nzerotea, r2dx_v33 ''' - Complex Seibu COP3 protection + banking (probably linked to the protection) + sprites incompletely decrypted.
+
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
 ''' raiden2, raidndx, zeroteam, xsedae and clones ''' - Complex Seibu COP2 protection + banking (probably linked to the protection) + sprites incompletely decrypted.
-
-''' nzerotea, r2dx_v33 ''' - Complex Seibu COP3 protection + banking (probably linked to the protection) + sprites incompletely decrypted.
 
 == [http://mamedev.org/source/src/mame/drivers/rbmk.c.html rbmk] ==
 Possibly missing MCU dump.
