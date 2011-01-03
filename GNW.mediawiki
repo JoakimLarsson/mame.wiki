@@ -806,7 +806,7 @@ PC hardware.
 
 ''' drgw3 and clones ''' - DMA protection device non correctly emulated.
 
-''' ddp2 and clones, ddp 3 and clones, dmnfrnt, dmnfrnta, dw2001, espgal, ket and clones, kov, kov115, kovj, kovplus, kovplusa, kov2p, kov2p205, kovlsjb, kovlsjba, kovlsqh2, kovshp, oldsplus, puzlstar, puzzli2, py2k2, svg, theglad, theglada ''' - Need internal rom of IGS027A.
+''' ddp2 and clones, dmnfrnt, dmnfrnta, dw2001, kov, kov115, kovj, kovplus, kovplusa, kov2p, kov2p205, kovlsjb, kovlsjba, kovlsqh2, kovshp, oldsplus, puzlstar, puzzli2, py2k2, svg, theglad, theglada ''' - Need internal rom of IGS027A.
 
 ''' orleg2 ''' - Runs on pgm2 hardware.
 
