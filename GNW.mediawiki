@@ -451,9 +451,6 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/hshavoc.c.html hshavoc] ==
 Genesis hardware, but uses a PIC to control state based encryption.  All the code that matches the Megadrive version has been decrypted, but the extra code (startup code, coins etc.) appears to have some annoying extra encryption.
 
-== [http://mamedev.org/source/src/mame/drivers/hvyunit.c.html hvyunit] ==
-Protection simulation is incomplete. The MCU was recently decapped.
-
 == [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
 ''' gp98 ''' - Bad dump.
 
