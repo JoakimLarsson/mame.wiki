@@ -419,7 +419,7 @@ Colors aren't correctly decoded.
 Colors are close to screenshots for IPM Invader. The other games have not been verified.
 
 == [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
-Graphics glitches in all games.
+''' wpksoc and clone ''' - Graphics glitches due to some unimplemented features.
 
 == [http://mamedev.org/source/src/mame/drivers/m62.c.html m62] ==
 ''' battroad ''' - Game marked as imperfect colors. battroad_char_net_info is a complete guesswork.
