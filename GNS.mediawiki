@@ -477,6 +477,9 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/hyperspt.c.html hyperspt] ==
 ''' hypersptb ''' - Bootleg with different hardware. Has ADPCM via MSM5205 instead of VLM.
 
+== [http://mamedev.org/source/src/mame/drivers/icecold.c.html icecold] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
 ''' gp98 ''' - Sound hardware isn't correctly hooked up yet.
 
@@ -485,6 +488,9 @@ Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
 Sound hardware isn't hooked up yet.
+
+== [http://mamedev.org/source/src/mame/drivers/inder.c.html inder] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
 Sound hardware isn't hooked up yet.
@@ -501,8 +507,14 @@ Missing laserdisc sound.
 == [http://mamedev.org/source/src/mame/drivers/jokrwild.c.html jokrwild] ==
 Sound hardware isn't hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/jp.c.html jp] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/jubilee.c.html jubilee] ==
 Preliminary driver.
+
+== [http://mamedev.org/source/src/mame/drivers/jvh.c.html jvh] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/kickgoal.c.html kickgoal] ==
 Missing PIC dumps. The kickgoal sound rom is also bad.
@@ -512,6 +524,9 @@ Possibly missing discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/kingpin.c.html kingpin] ==
 Sound chip (AY-3-8912) isn't hooked up yet.
+
+== [http://mamedev.org/source/src/mame/drivers/kissproto.c.html kissproto] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
 Sound hardware isn't correctly hooked up yet.
@@ -567,6 +582,9 @@ Sound hardware isn't hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/looping.c.html looping] ==
 DAC emulation can be improved by adding the missing signals for decay etc. (see schematics).
 
+== [http://mamedev.org/source/src/mame/drivers/ltd.c.html ltd] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/luckgrln.c.html luckgrln] ==
 Sound chip type is unknown.
 
@@ -589,9 +607,7 @@ Boom, Thud, Shot discrete sounds need more accurate emulation.
 ''' bbmanw, bbmanwj, bomblord, newapunk ''' - Samples are not played.
 
 == [http://mamedev.org/source/src/mame/drivers/m92.c.html m92] ==
-''' mysticrib ''' - Cheaply produced Korean board, has original chips, but lacks any proper labels. Uses older revision sound program that doesn't work in MAME right now.
-
-''' psoldier, ssoldier ''' - Shortly into the fight, the sound CPU enters a tight loop, continuously writing to the status port and with interrupts disabled.
+''' mysticrib ''' - Cheaply produced Korean board, has original chips, but lacks any proper labels. Uses older revision sound program that only partially works in MAME right now.
 
 == [http://mamedev.org/source/src/mame/drivers/macs.c.html macs] ==
 ''' cultname, kisakaeh, kisakaen ''' - ST016 hook up / emulation isn't perfect yet.
@@ -631,6 +647,9 @@ Sound hardware hook up isn't correct yet.
 == [http://mamedev.org/source/src/mame/drivers/megasys1.c.html megasys1] ==
 ''' edfbl ''' - Bootleg on different hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/mephisto.c.html mephisto] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/mermaid.c.html mermaid] ==
 ''' mermaid, yachtn ''' - These game have a ROM for sample playback, needs identifying and hooking up.
 
@@ -644,6 +663,9 @@ Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/micro3d.c.html micro3d] ==
 Sound system implementation isn't 100% accurate yet.
+
+== [http://mamedev.org/source/src/mame/drivers/micropin.c.html micropin] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/midqslvr.c.html midqslvr] ==
 Skeleton driver. PC hardware.
@@ -681,6 +703,9 @@ Skeleton driver. Sound system is unknown.
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
 Sound system isn't correctly hooked up yet (Amiga custom + Ensoniq ES5503).
 
+== [http://mamedev.org/source/src/mame/drivers/mrgame.c.html mrgame] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 Z80 - YMF271 comms aren't 100% correct yet.
 
@@ -703,6 +728,9 @@ Sound isn't hooked up yet.
 ''' checkmat ''' - Needs breadboarding to get noise/filter frequencies.
 
 ''' gmissile, gunfight, gunfighto, m4, phantom2, seawolf, seawolfo ''' - Need discrete sound hardware emulation instead of samples.
+
+== [http://mamedev.org/source/src/mame/drivers/n8080.c.html n8080] ==
+''' helifire, helifirea ''' - 
 
 == [http://mamedev.org/source/src/mame/drivers/namcofl.c.html namcofl] ==
 Namco C352 sound chip emulation isn't 100% correct yet.
@@ -759,6 +787,9 @@ Discrete motor/skid sounds are not 100% correct.
 
 ''' vandykeb ''' - Undumped PIC controls sound.
 
+== [http://mamedev.org/source/src/mame/drivers/nsm.c.html nsm] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/nsmpoker.c.html nsmpoker] ==
 Preliminary driver.
 
@@ -809,6 +840,9 @@ PC hardware. Sound isn't hooked up yet.
 
 ''' tetriskr ''' - Needs "buzzer" plus identifying if there's any kind of sound chip on it.
 
+== [http://mamedev.org/source/src/mame/drivers/peyper.c.html peyper] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
 Sound system hook up isn't 100% correct yet (Z80 + ICS WaveFront ICS2115V Wavetable Midi Synthesizer).
 
@@ -823,6 +857,18 @@ Sound hardware isn't hooked up yet (YM2203).
 
 == [http://mamedev.org/source/src/mame/drivers/pitnrun.c.html pitnrun] ==
 Needs discrete sound hardware emulation.
+
+== [http://mamedev.org/source/src/mame/drivers/play_1.c.html play_1] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/play_2.c.html play_2] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/play_3.c.html play_3] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/play_5.c.html play_5] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/playmark.c.html playmark] ==
 ''' hrdtimes, hrdtimesa, wbeachvl, wbeachvl2 ''' - Missing PIC dump.
@@ -855,10 +901,7 @@ Skeleton driver (PC hardware).
 Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 
 == [http://mamedev.org/source/src/mame/drivers/r2dx_v33.c.html r2dx_v33] ==
-Sounf hardware isn't correctly hooked up yet.
-
-== [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
-''' raidndx and clones ''' - Sound hook-up isn't correct yet.
+Sound hardware isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/rallyx.c.html rallyx] ==
 ''' commsega ''' - The first time you kill a soldier, the music stops. When you die the music restarts and won't stop a second time.
@@ -890,11 +933,47 @@ Needs discrete sound hardware emulation for sound effects.
 == [http://mamedev.org/source/src/mame/drivers/rotaryf.c.html rotaryf] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/rowamet.c.html rowamet] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 ''' jansou ''' - Game doesn't work due to missing program rom, thus sound emulaton can't be tested.
 
 == [http://mamedev.org/source/src/mame/drivers/rungun.c.html rungun] ==
 All games are marked as imperfect sound. Incorrect hook up of the Konami 054539 PCM sound chip?
+
+== [http://mamedev.org/source/src/mame/drivers/s11.c.html s11] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/s11a.c.html s11a] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/s11b.c.html s11b] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/s11c.c.html s11c] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/s3.c.html s3] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/s4.c.html s4] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/s6.c.html s6] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/s6a.c.html s6a] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/s7.c.html s7] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/s8.c.html s8] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/s9.c.html s9] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/safarir.c.html safarir] ==
 Needs discrete sound hardware emulation instead of samples.
@@ -951,6 +1030,9 @@ All SPI games suffer from incomplete Yamaha YMF271-F sound chip emulation.
 == [http://mamedev.org/source/src/mame/drivers/sigmab52.c.html sigmab52] ==
 Preliminary driver. Sound isn't hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/sleic.c.html sleic] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
 SNES sound emulation isn't perfect yet.
 
@@ -973,6 +1055,9 @@ Needs hook up of the SN76477s.
 == [http://mamedev.org/source/src/mame/drivers/spiders.c.html spiders] ==
 Missing filters emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/spinb.c.html spinb] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
 ''' funystrp, puckpepl, rebus, roldfrog, roldfroga ''' - Sound isn't hookep up yet.
 
@@ -993,6 +1078,12 @@ Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/ssv.c.html ssv] ==
 ''' srmp7 ''' - Needs interrupts by the sound chip (not properly hooked up yet). Kludged to work.
+
+== [http://mamedev.org/source/src/mame/drivers/st_mp100.c.html st_mp100] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/st_mp200.c.html st_mp200] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/stactics.c.html stactics] ==
 Needs discrete sound hardware emulation.
@@ -1026,6 +1117,9 @@ The board seems to contain a discrete sound portion which needs to be emulated.
 == [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
 Most games in the driver lack / have incomplete sound. Needs support for custom sound HW used by the various bootlegs.
 
+== [http://mamedev.org/source/src/mame/drivers/taito.c.html taito] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/taito_f3.c.html taito_f3] ==
 ''' ridingf, ridingfj, ridingfu ''' - Sound doesn't work in this game.
 
@@ -1051,6 +1145,9 @@ Needs discrete sound emulation instead of samples.
 
 == [http://mamedev.org/source/src/mame/drivers/tattack.c.html tattack] ==
 Sound isn't hooked up (probably discrete).
+
+== [http://mamedev.org/source/src/mame/drivers/techno.c.html techno] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/tgtpanic.c.html tgtpanic] ==
 Cabinet test PCB with no sound hardware?
