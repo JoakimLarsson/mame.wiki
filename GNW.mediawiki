@@ -463,6 +463,12 @@ Preliminary driver.
 
 ''' unkch1, unkch2, unkch3, unkch4 ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/gp_1.c.html gp_1] ==
+Skeleton driver. Poker games.
+
+== [http://mamedev.org/source/src/mame/drivers/gp_2.c.html gp_2] ==
+Skeleton driver. Poker games.
+
 == [http://mamedev.org/source/src/mame/drivers/gpworld.c.html gpworld] ==
 Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
@@ -472,6 +478,21 @@ Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc
 == [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
 Driver is still in preliminary status. Most games show something and/or are somewhat playable.
 
+== [http://mamedev.org/source/src/mame/drivers/gts1.c.html gts1] ==
+Skeleton driver. Poker games.
+
+== [http://mamedev.org/source/src/mame/drivers/gts3.c.html gts3] ==
+Skeleton driver. Poker games.
+
+== [http://mamedev.org/source/src/mame/drivers/gts80.c.html gts80] ==
+Skeleton driver. Poker games.
+
+== [http://mamedev.org/source/src/mame/drivers/gts80a.c.html gts80a] ==
+Skeleton driver. Poker games.
+
+== [http://mamedev.org/source/src/mame/drivers/gts80b.c.html gts80b] ==
+Skeleton driver. Poker games.
+
 == [http://mamedev.org/source/src/mame/drivers/guab.c.html guab] ==
 ''' crisscrs ''' - Missing disk image dump.
 
@@ -480,6 +501,9 @@ Driver is still in preliminary status. Most games show something and/or are some
 
 == [http://mamedev.org/source/src/mame/drivers/gunpey.c.html gunpey] ==
 Complex video chip, supports compressed graphics formats etc. Skeleton driver, work has been done, but no good progress made.
+
+== [http://mamedev.org/source/src/mame/drivers/hankin.c.html hankin] ==
+Skeleton driver. Poker games.
 
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
 ''' harddriv1 ''' -
