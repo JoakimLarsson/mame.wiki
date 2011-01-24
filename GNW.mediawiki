@@ -1281,9 +1281,6 @@ Needs laserdisc dump. Laserdisc player models used by this game are unemulated.
 
 ''' ssriders2 ''' - Bootleg on different hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/toaplan2.c.html toaplan2] ==
-''' fixeight ''' - Protection MCU supplies background data.
-
 == [http://mamedev.org/source/src/mame/drivers/tokyocop.c.html tokyocop] ==
 Skeleton driver. PC hardware.
 
@@ -1310,6 +1307,9 @@ Preliminary driver. TODO:  Sound (IDE DMA, finish communications), DVD, Harddriv
 
 == [http://mamedev.org/source/src/mame/drivers/vcombat.c.html vcombat] ==
 Partially working driver.  Most of the memory maps for all four CPUs are complete.
+
+== [http://mamedev.org/source/src/mame/drivers/vd.c.html vd] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/vega.c.html vega] ==
 Rom dump is probably bad.
@@ -1344,17 +1344,56 @@ Recently demoted to not working status.
 == [http://mamedev.org/source/src/mame/drivers/wheelfir.c.html wheelfir] ==
 Extensive TODO list on top of driver.
 
+== [http://mamedev.org/source/src/mame/drivers/white_mod.c.html white_mod] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/whitestar.c.html whitestar] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/wico.c.html wico] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/williams.c.html williams] ==
 ''' defndjeu, tornado2 ''' - Bad dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/wldarrow.c.html wldarrow] ==
 ''' mdrawpkr, mdrawpkra ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/wpc_95.c.html wpc_95] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/wpc_an.c.html wpc_an] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/wpc_dcs.c.html wpc_dcs] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/wpc_dot.c.html wpc_dot] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/wpc_flip1.c.html wpc_flip1] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/wpc_flip2.c.html wpc_flip2] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/wpc_s.c.html wpc_s] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
 ''' wwfsstaj ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/xtom3d.c.html xtom3d] ==
 Skeleton driver. PC hardware.
+
+== [http://mamedev.org/source/src/mame/drivers/zac_1.c.html zac_1] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/zac_2.c.html zac_2] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/zac_proto.c.html zac_proto] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
 ''' bam2 ''' - Lacks music (which streams from a hard disk under the control of an H8/3644 MCU).
