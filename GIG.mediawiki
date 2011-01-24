@@ -330,6 +330,9 @@ All games in the driver need tilemap scrolling/rotation/zooming or whatever effe
 == [http://mamedev.org/source/src/mame/drivers/halleys.c.html halleys] ==
 All games suffer from the many missing features of the blitter emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/n8080.c.html n8080] ==
+''' helifire, helifirea ''' - 
+
 == [http://mamedev.org/source/src/mame/drivers/holeland.c.html holeland] ==
 ''' crzrally and clones ''' - Missing high bit of sprite X coordinate? (see round 2 and 3 of attract mode).
 
