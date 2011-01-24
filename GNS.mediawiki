@@ -1171,8 +1171,6 @@ Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
 ''' fireshrk and clones, vimana and clones ''' - No sound because of missing sound MCU dump. Chip is protected. It's a QFP80 Hitachi HD647180.
 
 == [http://mamedev.org/source/src/mame/drivers/toaplan2.c.html toaplan2] ==
-''' batsugun, batsuguna, batsugunsp, dogyuun, dogyuunk, grindstm, grindstm, kbash, vfive ''' - No or partial sound because of missing sound MCU dump, probably NEC V25+ based.
-
 ''' ghox, ghoxj, tekipaki, whoopee ''' - No sound because of missing sound MCU dump. Chip is protected. It's a QFP80 Hitachi HD647180. Whopeee misses the dump too, but is currently using one from a bootleg.
 
 == [http://mamedev.org/source/src/mame/drivers/toki.c.html toki] ==
