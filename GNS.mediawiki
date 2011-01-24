@@ -33,6 +33,12 @@ Sound emulation is completely lacking.
 == [http://mamedev.org/source/src/mame/drivers/alg.c.html alg] ==
 Missing laserdisc sound.
 
+== [http://mamedev.org/source/src/mame/drivers/allied.c.html allied] ==
+Pinball games. Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/alvg.c.html alvg] ==
+Pinball games. Skeleton driver.
+
 == [http://mamedev.org/source/src/mame/drivers/amaticmg.c.html amaticmg] ==
 Sound hardware hook up is commented out until program ROMs are properly decrypted and CPU is identified.
 
@@ -55,6 +61,18 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/astrof.c.html astrof] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/atari_s1.c.html atari_s1] ==
+Pinball games. Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/atari_s2.c.html atari_s2] ==
+Pinball games. Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/atari_s3.c.html atari_s3] ==
+Pinball games. Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/atvtrack.c.html atvtrack] ==
+Skeleton driver.
+
 == [http://mamedev.org/source/src/mame/drivers/battlera.c.html battlera] ==
 There seems to be a bug with a stuck note from the YM2203 FM channel at the start of scene 3 and near the ending when your characters are flying over a forest in a helicopter.
 
@@ -72,6 +90,9 @@ Sound isn't correctly hooked up (DAC/Custom + 6840 Timer).
 
 == [http://mamedev.org/source/src/mame/drivers/bigstrkb.c.html bigstrkb] ==
 Sound hardware isn't correctly hooked up yet.
+
+== [http://mamedev.org/source/src/mame/drivers/bingo.c.html bingo] ==
+Pinball games. Skeleton driver. 
 
 == [http://mamedev.org/source/src/mame/drivers/bingor.c.html bingor] ==
 Driver is preliminary, sound hook up can't be verified.
@@ -109,11 +130,29 @@ Support for the 7630's controlling the sound chip outputs (bass/treble, volume) 
 == [http://mamedev.org/source/src/mame/drivers/buster.c.html buster] ==
 Sound hardware isn't hooked up yet (AY8910).
 
+== [http://mamedev.org/source/src/mame/drivers/by17.c.html by17] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/by35.c.html by35] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/by6803.c.html by6803] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/by68701.c.html by68701] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/byvid.c.html byvid] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/cabal.c.html cabal] ==
 ''' cabalbl ''' - Bootleg with different sound hardware, which isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/calchase.c.html calchase] ==
 PC hardware. Sound hardware isn't hooked up yet.
+
+== [http://mamedev.org/source/src/mame/drivers/capcom.c.html capcom] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/carpolo.c.html carpolo] ==
 Needs discrete sound hardware emulation.
@@ -187,9 +226,6 @@ Need proper sound hardware emulation instead of samples.
 == [http://mamedev.org/source/src/mame/drivers/crbaloon.c.html crbaloon] ==
 Discrete sound hardware emulation isn't 100% correct yet.
 
-== [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
-Sound hardware isn't hooked up yet (YM2151 and ym3931 seibu custom cpu).
-
 == [http://mamedev.org/source/src/mame/drivers/cubocd32.c.html cubocd32] ==
 Cubo CD32 sound hardware isn't 100% correctly emulated / hooked up yet.
 
@@ -214,6 +250,18 @@ Sound hook up isn't 100% correct (Z80 + 2 x AY-3-8910).
 ''' animaljr, animaljrs ''' - Sound ROM needs redump.
 
 ''' quizchq, quizchq1 ''' - Some samples are played at the wrong pitch.
+
+== [http://mamedev.org/source/src/mame/drivers/de_1.c.html de_1] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/de_2.c.html de_2] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/de_3.c.html de_3] ==
+Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/de_3b.c.html de_3b] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/deniam.c.html deniam] ==
 ''' logicpr2 ''' - OKIM6295 ROM has four banks, but the game seems to only use 0 and 1.
@@ -279,6 +327,9 @@ Sound hardware hook up isn't 100% correct yet.
 == [http://mamedev.org/source/src/mame/drivers/fitfight.c.html fitfight] ==
 Sound hardware isn't correctly hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/flicker.c.html flicker] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/flower.c.html flower] ==
 There are some hanging notes.
 
@@ -296,6 +347,9 @@ Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/fuukifg3.c.html fuukifg3] ==
 ''' asurabus ''' - Sounds seem to loop forever.
+
+== [http://mamedev.org/source/src/mame/drivers/g627.c.html g627] ==
+Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/gal3.c.html gal3] ==
 Skeleton driver. Sound hardware isn't hooked up yet.
