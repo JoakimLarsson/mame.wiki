@@ -1308,9 +1308,6 @@ Skeleton driver.
 == [http://mamedev.org/source/src/mame/drivers/twinkle.c.html twinkle] ==
 Preliminary driver. TODO:  Sound (IDE DMA, finish communications), DVD, Harddrive, 16seg led font.
 
-== [http://mamedev.org/source/src/mame/drivers/vamphalf.c.html vamphalf] ==
-''' mrkicker ''' - Hyperstone core bugs.
-
 == [http://mamedev.org/source/src/mame/drivers/vcombat.c.html vcombat] ==
 Partially working driver.  Most of the memory maps for all four CPUs are complete.
 
