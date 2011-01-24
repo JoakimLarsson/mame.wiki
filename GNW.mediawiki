@@ -37,8 +37,14 @@ Skeleton driver.  Todo: "Almost everything."
 == [http://mamedev.org/source/src/mame/drivers/alg.c.html alg] ==
 Laserdisc games. They all work in theory, but are waiting for a good quality laserdisc dump.
 
+== [http://mamedev.org/source/src/mame/drivers/allied.c.html allied] ==
+Pinball games. Skeleton driver.
+
 == [http://mamedev.org/source/src/mame/drivers/alpha68k.c.html alpha68k] ==
 ''' goldmedb ''' - It uses a 68705 in place of the Alpha controller.
+
+== [http://mamedev.org/source/src/mame/drivers/alvg.c.html alvg] ==
+Pinball games. Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/amaticmg.c.html amaticmg] ==
 Program ROMs need to be decrypted and CPU is custom / unidentified.
@@ -62,7 +68,16 @@ Hardware differences from the base Acorn Archimedes are not fully understood yet
 ''' tenpindx ''' - This game used a physical hockey puck which the player slid down the bowling alley. Sensors on the other end picked up the location and velocity of the puck and simulated the pin behavior. Requires simulation of this input interface in order to be considered working.
 
 == [http://mamedev.org/source/src/mame/drivers/astrocorp.c.html astrocorp] ==
-''' winbingo, winbingoa, zoo ''' - These games need decryption.
+''' westvent, winbingo, winbingoa, zoo ''' - These games need decryption.
+
+== [http://mamedev.org/source/src/mame/drivers/atari_s1.c.html atari_s1] ==
+Pinball games. Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/atari_s2.c.html atari_s2] ==
+Pinball games. Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/atari_s3.c.html atari_s3] ==
+Pinball games. Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/atarigx2.c.html atarigx2] ==
 All of these games suffer from some advanced protection that affects them in different ways. Through some magic accesses in memory, data can be decrypted using some special key sequences that are not entirely understood. It might be possible to find all possible data sources, run them through the decryption process on the real PCB, and then encode that information in the driver, but it is tedious work at best. Below is the status of each game:
@@ -72,6 +87,9 @@ All of these games suffer from some advanced protection that affects them in dif
 ''' spclords ''' - Has had some of its data decrypted, which is why the palette during attract mode looks ok. But in game there are many problems lurking.
 
 ''' rrreveng ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/atvtrack.c.html atvtrack] ==
+Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/avt.c.html avt] ==
 Needs better memory map, reversing of the IO port R/W, PIO / CTC / daisy-chain interrupts and inputs.
@@ -99,13 +117,19 @@ Driver under heavy construction.
 Driver imported from AgeMame.
 
 == [http://mamedev.org/source/src/mame/drivers/bigfghtr.c.html bigfghtr] ==
-Protection MCUs need decapping / simulation. 
+Protection MCUs need decapping / simulation.
+
+== [http://mamedev.org/source/src/mame/drivers/bingo.c.html bingo] ==
+Pinball games. Skeleton driver. 
 
 == [http://mamedev.org/source/src/mame/drivers/bingoc.c.html bingoc] ==
 Missing terminal roms. Sound banking could be wrong. 
 
 == [http://mamedev.org/source/src/mame/drivers/bingor.c.html bingor] ==
 Protection problems?
+
+== [http://mamedev.org/source/src/mame/drivers/bishjan.c.html bishjan] ==
+''' mtrain ''' - Decryption is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/blackt96.c.html blackt96] ==
 Tilemap decoding is wrong.
