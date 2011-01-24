@@ -83,6 +83,9 @@ Blitter emulation is incomplete.
 == [http://mamedev.org/source/src/mame/drivers/bishi.c.html bishi] ==
 K056832 chip emulation lacks per-tile priority.
 
+== [http://mamedev.org/source/src/mame/drivers/bishjan.c.html bishjan] ==
+''' xplan ''' - Rogue tiles are left on the screen.
+
 == [http://mamedev.org/source/src/mame/drivers/blitz68k.c.html blitz68k] ==
 Blitter emulation is missing some features.
 
