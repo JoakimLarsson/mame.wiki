@@ -395,6 +395,8 @@ Sound hardware isn't 100% correctly hooked up yet.
 Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/goldstar.c.html goldstar] ==
+''' ''' magoddsc, magoddsd ''' - Custom encrypted CPU block.
+
 ''' mtonic, unkch1, unkch2, unkch3, unkch4 ''' - Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/gottlieb.c.html gottlieb] ==
