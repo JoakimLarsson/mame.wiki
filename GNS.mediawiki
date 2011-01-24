@@ -427,6 +427,24 @@ Sound banking isn't 100% correct.
 == [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
 Sound hardware isn't 100% correctly hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/gts1.c.html gts1] ==
+Skeleton driver. Poker games.
+
+== [http://mamedev.org/source/src/mame/drivers/gts3.c.html gts3] ==
+Skeleton driver. Poker games.
+
+== [http://mamedev.org/source/src/mame/drivers/gts80.c.html gts80] ==
+Skeleton driver. Poker games.
+
+== [http://mamedev.org/source/src/mame/drivers/gts80a.c.html gts80a] ==
+Skeleton driver. Poker games.
+
+== [http://mamedev.org/source/src/mame/drivers/gts80b.c.html gts80b] ==
+Skeleton driver. Poker games.
+
+== [http://mamedev.org/source/src/mame/drivers/hankin.c.html hankin] ==
+Skeleton driver. Poker games.
+
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
 ''' hdrivair, hdrivairp, strtdriv ''' - These prototypes use different sound hardware which needs to be hooked up.
 
