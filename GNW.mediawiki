@@ -443,11 +443,19 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/goldstar.c.html goldstar] ==
 ''' cb3c ''' - Bad dump.
 
+''' cb3d ''' - 
+
+''' chryangl ''' -
+
 ''' cmast92 ''' - Graphics ROMs aren't dumped yet.
 
 ''' cmasterbv, cmv4a ''' - Missing switch between normal and "stealth" game.
 
-''' jkrmast, pkrmast, prkmasta ''' - Incomplete dumps and probably encrypted.
+''' jkrmast, luckylad ''' - Encrytped.
+
+''' magoddsc, magoddsd ''' - Custom encrypted CPU block.
+
+''' pkrmast, prkmasta ''' - Incomplete dumps and probably encrypted.
 
 ''' mtonic ''' - Unidentified CPU.
 
