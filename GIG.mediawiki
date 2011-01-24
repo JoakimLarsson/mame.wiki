@@ -445,7 +445,7 @@ Colors are close to screenshots for IPM Invader. The other games have not been v
 Tilemap zoom is wrong, see title screen (misplaced) and level 2 boss (background scrolls faster than sprites). It should use VIDEO_RGB_DIRECT for alpha blending to work, but tilemap_draw_roz() doesn't support it. Sprite zoom on quizmoon title screen isn't right. Priorities (Sprites & Backgrounds) - see quizmoon attract mode.
 
 == [http://mamedev.org/source/src/mame/drivers/madalien.c.html madalien] ==
-An effect is missing: when you shoot an enemy in the dark, the whole screen lights up. Basically the headlights fill the whole screen.
+''' madaliena ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/magicfly.c.html magicfly] ==
 The palette system needs to be understood.
