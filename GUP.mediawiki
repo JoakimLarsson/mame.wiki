@@ -8,7 +8,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 ''' kodure, legion, terraf, terrafa, terrafu ''' - Needs better simulation or decap of the MCU / blitter.
 
 == [http://mamedev.org/source/src/mame/drivers/atarig42.c.html atarig42] ==
-''' roadriot ''' - ASIC65 for Road Riot not quite perfect.
+''' roadriot, roadrioto''' - ASIC65 for Road Riot not quite perfect.
 
 == [http://mamedev.org/source/src/mame/drivers/atarigt.c.html atarigt] ==
 ''' primrage, primrage20 ''' - Are pretty close, but not quite perfect. There are some sprite offsetting issues still and I'm not 100% sure the gameplay is all there. 
