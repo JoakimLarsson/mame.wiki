@@ -600,4 +600,10 @@ The pages mostly are wiki-ized versions of each version's whatsnew.txt, with hyp
 :* [[MAME 0.140u2]]
 :* [[MAME 0.140u3]]
 * [[MAME 0.141]]
+
+|width=20%|
+
+=== 2011 ===
+:* [[MAME 0.141u1]]
+
 |}
