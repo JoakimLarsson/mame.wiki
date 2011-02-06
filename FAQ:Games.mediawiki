@@ -121,6 +121,9 @@ Hold down '''9''' Service and tap '''F2''' TEST key until you see an INITIALIZIN
 ==Cyber Sled==
 Set DSW2 (Test Mode) DIP to ON.  Reset machine '''F3''' while holding the Service Button/Coin 3 '''7'''.  A screen titled "Volume Adjust" will appear.  Exit game or shut off Test Mode DIP.  The controls should be automatically aligned, allowing proper movement in-game and in the service menus.
 
+==Dark Horse (Bootleg)==
+The game only works with a single coin setup.  Hold '''9''' (Service 1) then tap '''F3''' to reset the game into service menu.  Enter Configuration Menu by hitting '''CTRL'''.  Using '''1''' (P1 Start), move the highlight to COIN HOPPER and use '''CTRL''' to change to SINGLE.  Hit '''9''' to SAVE, using '''1''' to confirm.  Reset or reboot machine.
+
 ==Dark Horse Legend==
 The first time you run the game, it will go through a special initialization procedure. This can be quite lengthy. Let it complete all the way before exiting MAME and you will not have to do it again!
 
