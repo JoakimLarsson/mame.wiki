@@ -30,7 +30,7 @@ Turn OFF the Operator Key '''9''' to allow play, resetting with '''F3''' if need
 The first time you run the game, an ERROR appears because the NVRAM needs initializing. Press F2 + F3 to enter TEST MODE. Exit with F2.
 
 ==Animal Catch==
-Hold '''F2''' to enter Service Mode while booting or after resetting.  Use '''F2''' to select the option "3. Set Mode", then hit '''CTRL'''.  Using F2, keep scrolling the options until you hit "RAM CLEAR".  HOLD '''CTRL''' key down until you see the screen display "OK".  Tap '''F3''' to reboot.
+Hold '''F2''' to enter Service Mode while booting or after resetting.  Use '''F2''' to select the option "3. Set Mode", then hit '''CTRL'''.  Using '''F2''', keep scrolling the options until you hit "RAM CLEAR".  HOLD '''CTRL''' key down until you see the screen display "OK".  Tap '''F3''' to reboot.
 
 ==Apple 10==
 To initialize NVRAM, Hold ESTATISTICA '''9''' and MANAGEMENT '''0''' then press RESET '''F3'''.  When you see "RAM-INIZIALIZZATA!", release all keys.
