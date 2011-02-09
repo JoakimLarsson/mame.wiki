@@ -298,7 +298,7 @@ When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
 
 ==Itazura Monkey==
 NOTE:  This game has terrible response to keys, so this will take patience
-Hold '''F2''' to enter Service Mode while booting or after resetting.  Use '''F2''' to select the option "3. Set Mode", then hit '''CTRL'''.  Using F2, keep scrolling the options until you hit "RAM CLEAR".  HOLD '''CTRL''' key down until you see the screen display "OK".  Tap '''F3''' to reboot.
+Hold '''F2''' to enter Service Mode while booting or after resetting.  Use '''F2''' to select the option "3. Set Mode", then hit '''CTRL'''.  Using '''F2''', keep scrolling the options until you hit "RAM CLEAR".  HOLD '''CTRL''' key down until you see the screen display "OK".  Tap '''F3''' to reboot.
 
 ==Jockey Club==
 At start-up, hit '''9''' (Reset SW).  The game should then boot correctly.
