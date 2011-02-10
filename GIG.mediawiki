@@ -711,6 +711,8 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 == [http://mamedev.org/source/src/mame/drivers/seta2.c.html seta2] ==
 ''' deerhunt and clones, wschamp and clone ''' - Offset tilemap sprite during demo.
 
+''' funcube2, funcube4 ''' -
+
 ''' grdians ''' - The map screen after the character selection needs zooming. There is a global zoom register that should affect the background map and the level picture but not the frontmost frame. This latter should use color 7ff (the last one) and ignore the individual color codes in the tiles data. Zooming is also used briefly in pengbros.
 
 ''' myangel ''' - Some gfx at the end of the game (rays just before fireworks, and the border during the wedding) have wrong colors. You can see the rays red, green and yellow because that's how the palette is preinitialized by MAME, but the game never sets up those palette entries. The game selects color depth "1", whose meaning is uncertain, and color code 0 so there doesn't seem to be a way to point to a different section of palette RAM. There are glitches in the bg horizontal scroll in the wedding sequence at the end of the game. It looks like "scrollx" should be delayed one frame wrt "xoffs".
