@@ -724,6 +724,9 @@ No sound chip has been confirmed to exist on the PCB.
 == [http://mamedev.org/source/src/mame/drivers/murogmbl.c.html murogmbl] ==
 Sound isn't hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/mw18w.c.html mw18w] ==
+Mechanical game. Needs discrete sound emulation.
+
 == [http://mamedev.org/source/src/mame/drivers/mw8080bw.c.html mw8080bw] ==
 ''' 280zzzap, lagunar ''' - Need discrete sound hardware emulation.
 
