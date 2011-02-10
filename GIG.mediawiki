@@ -544,6 +544,8 @@ Video emulation lacks some graphical effects (ROZ, ..).
 == [http://mamedev.org/source/src/mame/drivers/namcos11.c.html namcos11] ==
 GPU/GTE aren't completely emulated.
 
+''' souledgea, souledge1, souledge1j ''' - Random draw list corruption.
+
 == [http://mamedev.org/source/src/mame/drivers/namcos12.c.html namcos12] ==
 GPU/GTE aren't completely emulated.
 
