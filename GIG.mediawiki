@@ -438,9 +438,6 @@ Colors are close to screenshots for IPM Invader. The other games have not been v
 == [http://mamedev.org/source/src/mame/drivers/m62.c.html m62] ==
 ''' battroad ''' - Game marked as imperfect colors. battroad_char_net_info is a complete guesswork.
 
-== [http://mamedev.org/source/src/mame/drivers/m90.c.html m90] ==
-''' quizf1 ''' - Some graphics glitches.
-
 == [http://mamedev.org/source/src/mame/drivers/m92.c.html m92] ==
 ''' leaguemn, nbbatman ''' - Raster effects don't work properly.
 
