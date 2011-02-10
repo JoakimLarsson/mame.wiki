@@ -366,9 +366,6 @@ Current color implementation is incorrect.
 == [http://mamedev.org/source/src/mame/drivers/jalmah.c.html jalmah] ==
 Back layer pens look ugly in some circumstances (i.e. suchipi when you win, mjzoomin when coined up).
 
-== [http://mamedev.org/source/src/mame/drivers/jantotsu.c.html jantotsu] ==
-Some video hardware features aren't understood. See notes on top of driver.
-
 == [http://mamedev.org/source/src/mame/drivers/jchan.c.html jchan] ==
 There are some priority issues.
 
