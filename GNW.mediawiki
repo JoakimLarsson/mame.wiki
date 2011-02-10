@@ -239,9 +239,6 @@ Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap k
 == [http://mamedev.org/source/src/mame/drivers/cps2.c.html cps2] ==
 ''' gigamn2 ''' - A bootleg which runs on different hardware. Dump is incomplete.
 
-== [http://mamedev.org/source/src/mame/drivers/cps3.c.html cps3] ==
-''' redeartn ''' - Missing nocd bios dump.
-
 == [http://mamedev.org/source/src/mame/drivers/crystal.c.html crystal] ==
 ''' officeye, topbladv ''' - Protection PICs have been dumped but there isn't a pic16c727 core yet.
 
