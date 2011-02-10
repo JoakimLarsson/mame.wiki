@@ -805,6 +805,9 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 ''' f1superb ''' - The road is always rendered as straight. The game has a road layer and extra roms for it. There is an unknown maths DSP for protection.
 
+== [http://mamedev.org/source/src/mame/drivers/mw18w.c.html mw18w] ==
+Mechanical game. Needs artwork and lamps and sensors hook up.
+
 == [http://mamedev.org/source/src/mame/drivers/namcops2.c.html namcops2] ==
 Skeleton driver. PlayStation2 hardware.
 
