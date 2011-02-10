@@ -819,11 +819,13 @@ Incomplete dumps.  Hardware has very strange protection.
 
 ''' mdhorse ''' - DMA problems.
 
-''' tektagtb, tektagtc ''' - Incomplete dump.
-
 ''' sws2000 ''' - DMA problems.
 
 ''' sws2001 ''' - DMA problems.
+
+''' tektagtb, tektagtc ''' - Incomplete dump.
+
+''' truckk ''' - I/O board is not understood. Detailed notes on top of driver.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos21.c.html namcos21] ==
 ''' aircombj, aircombu ''' - No polygons displayed.
