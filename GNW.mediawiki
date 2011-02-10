@@ -1125,7 +1125,7 @@ Laserdisc hardware.  Has a small list of TODO items that could be looked at prio
 Preliminary driver. SNES based.
 
 == [http://mamedev.org/source/src/mame/drivers/sigmab52.c.html sigmab52] ==
-Preliminary driver.
+''' haekaka, pyenaget, tdoboon ''' - Need proper banking / memory map.
 
 == [http://mamedev.org/source/src/mame/drivers/skeetsht.c.html skeetsht] ==
 Preliminary driver.
