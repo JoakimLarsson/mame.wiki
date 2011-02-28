@@ -1147,6 +1147,9 @@ Skeleton driver. Pinball games.
 
 ''' rebus ''' - Another protected Microhard game.
 
+== [http://mamedev.org/source/src/mame/drivers/ssfindo.c.html ssfindo] ==
+''' tetfight ''' - 
+
 == [http://mamedev.org/source/src/mame/drivers/st_mp100.c.html st_mp100] ==
 Skeleton driver. Pinball games.
 
