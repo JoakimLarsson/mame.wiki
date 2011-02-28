@@ -1027,9 +1027,6 @@ All SPI games suffer from incomplete Yamaha YMF271-F sound chip emulation.
 
 ''' sokonuke ''' - Sound is imperfect.
 
-== [http://mamedev.org/source/src/mame/drivers/sigmab52.c.html sigmab52] ==
-''' animalc, haekaka, itazuram, pyenaget, tdoboon ''' - Need a MSM9810 core.
-
 == [http://mamedev.org/source/src/mame/drivers/sleic.c.html sleic] ==
 Skeleton driver. Pinball games.
 
