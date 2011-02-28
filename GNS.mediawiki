@@ -285,9 +285,6 @@ Needs KS0164 sound chip emulation.
 == [http://mamedev.org/source/src/mame/drivers/docastle.c.html docastle] ==
 ''' asoccer, idsoccera ''' - Different sound rom causes bad sound, is the rom bad or is it the sound system implementation instead?
 
-== [http://mamedev.org/source/src/mame/drivers/dooyong.c.html dooyong] ==
-''' gulfstrm, gulfstrmm, pollux, polluxa, polluxa2 ''' - Port A of both of the YM2203 is constantly read and stored in memory - function unknown.
-
 == [http://mamedev.org/source/src/mame/drivers/dorachan.c.html dorachan] ==
 Needs discrete sound hardware emulation.
 
