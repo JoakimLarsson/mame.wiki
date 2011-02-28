@@ -713,6 +713,8 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 
 ''' myangel2 ''' - Before each level, the background image is shown with completely wrong colors. It corrects itself when the level starts.
 
+''' reelquak ''' - Needs an x offset for tilemap sprites. There are one frame glitches in the reels scroll.
+
 ''' trophyh ''' - Mame hangs for around 15 seconds every now and then, at scene changes. This is probably due to a couple of frames with an odd or corrupt sprites list, taking a long time to render.
 
 ''' turkhunt ''' -
