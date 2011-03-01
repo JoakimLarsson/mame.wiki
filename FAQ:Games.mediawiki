@@ -245,6 +245,9 @@ Hold Service 1 '''9''' then press '''F2''' to enter Service Mode.  Shoot at the 
 ==GTI Club==
 To re-initialize the EEPROM, hold down the test switch '''F2''' and tap reset '''F3''' once. Do not let go of '''F2''' until you see a message that says 'Initializing EEPROM'. 
 
+==Hae Hae Ka Ka==
+Hold '''F2''' to enter Service Mode while booting or after resetting.  Use '''F2''' to select the option "3. Set Mode", then hit '''9 (Service)'''.  Using '''F2''', keep scrolling the options until you hit "RAM CLEAR".  HOLD '''9''' key down until you see the screen display "OK".  Tap '''F3''' to reboot.
+
 ==Hang Pilot==
 To re-initialize the EEPROM, hold down the test switch '''F2''' and tap reset '''F3''' once. Do not let go of '''F2''' until you see a message that says 'Initializing EEPROM'. 
 
@@ -583,6 +586,9 @@ To calibrate the steering, Hold down service '''9''' and tap test '''F2'''. Exit
 ==Pull Tabs==
 Simply restart the game after "DATA ERROR" appears to create proper NVRAM.
 
+==Pye-nage Taikai==
+Hold '''F2''' to enter Service Mode while booting or after resetting.  Use '''F2''' to select the option "3. Set Mode", then hit '''CTRL'''.  Using '''F2''', keep scrolling the options until you hit "RAM CLEAR".  HOLD '''CTRL''' key down until you see the screen display "OK".  Tap '''F3''' to reboot.
+
 ==Qix==
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
 
@@ -757,6 +763,9 @@ To initialize the game, turn Service Mode ON '''F2''' and press reset '''F3'''.
 Move pointer to INIT with '''C''', then press '''1'''.
 Hold Cancel '''Z''' for 5 seconds while counter counts down.
 When complete, turn Service Mode OFF with '''F2''' and restart or reboot.
+
+==Taihou de Doboon==
+Hold '''F2''' to enter Service Mode while booting or after resetting.  Use '''F2''' to select the option "3. Set Mode", then hit '''9 (Service)'''.  Using '''F2''', keep scrolling the options until you hit "RAM CLEAR".  HOLD '''9''' key down until you see the screen display "OK".  Tap '''F3''' to reboot.
 
 ==Taisen Puzzle-dama==
 The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Check. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
