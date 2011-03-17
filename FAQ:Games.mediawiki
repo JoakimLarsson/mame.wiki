@@ -818,6 +818,11 @@ The first time you run the game, the EEPROM 22D shows as BAD in the RAM/ROM Chec
 Make sure "Audit Key" and "Jackpot Key" are lit up. (Leftmost buttons in layout at bottom of screen).  Use K (audit) and J (jackpot) to do this.  If you are unable to light both of these up, restart MAME and try again.
 Press Z + X + C simultaneously ( Reset + Aux + Memtest ).  You'll see a number show up for the value "RF/AMT" if done correctly. After this value is set, return to the game by taking off the K and J keys.
 
+==Top Gunner/Vertigo==
+First Time Setup:
+Press '''1''' Start to continue to calibration.  Following the directions on screen using the directional and the '''CTRL''' Fire key to confirm the directions.  When the game tells you "YOKE/THROTTLE Calibration Error:", choose IGNORE and press '''ALT''' Shield.  Press start for "FACTORY SETTINGS".
+Press '''1''' Start the next 3 times when prompted on screen.  The game should then proceed to title screen.
+
 ==Tortuga Family==
 Press and hold Service 1 + 2 (Keys '''0''' + '''9'''), then press Reset '''F3'''. When you see "RAM-INIZIALIZZATA!", release.
 
