@@ -289,7 +289,7 @@ The known contributions for this version are, in the order specified in the what
 * [http://maws.mameworld.info/maws/romset/aust300 Austin Powers (3.00)]
 * [http://maws.mameworld.info/maws/romset/aust201 Austin Powers (2.01)]
 * [http://maws.mameworld.info/maws/romset/mav_400 Maverick (Display Rev. 4.00)]
-* [http://maws.mameworld.info/maws/romset/ctcheese Cut The Cheese (Redemption)[]
+* [http://maws.mameworld.info/maws/romset/ctcheese Cut The Cheese (Redemption)]
 * [http://maws.mameworld.info/maws/romset/ctchzdlx Cut The Cheese Deluxe (Redemption)]
 * [http://maws.mameworld.info/maws/romset/nightr20 Night Rider (rev. 21)]
 * [http://maws.mameworld.info/maws/romset/eballd14 Eight Ball Deluxe (rev. 14)]
