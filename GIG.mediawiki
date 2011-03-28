@@ -71,7 +71,7 @@ Video implementation is not complete yet and some roms aren't present.
 Priorities aren't 100 correct. Only necessary features of the PC-Engine video hardware are implemented: not all PC-Engine video features are used by games in this driver.
 
 == [http://mamedev.org/source/src/mame/drivers/battlex.c.html battlex] ==
-Missing starfield.
+Missing starfield. Background tile colors are wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/bbusters.c.html bbusters] ==
 ''' bbusters, bbustersu ''' - Priority problems. Moreover, the emulation completely misses the huge zombie that jumps out during the attract demo right before the text story text comes in. When you hear the the high pitch "zing" sound, there should be a zombie nearly the entire size of the screen.
