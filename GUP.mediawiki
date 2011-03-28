@@ -31,6 +31,9 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 == [http://mamedev.org/source/src/mame/drivers/dec0.c.html dec0] ==
 ''' birdtry ''' - Better simulation / dump of the i8751 MCU.
 
+== [http://mamedev.org/source/src/mame/drivers/dec32.c.html deco32] ==
+''' fghthist and clones ''' - Simulation of the protection device is incomplete.
+
 == [http://mamedev.org/source/src/mame/drivers/flstory.c.html flstory] ==
 ''' onna34ra, onna34ro, rumba ''' - Better simulation / dump of the M68705 MCU.
 
