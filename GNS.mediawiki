@@ -1033,6 +1033,8 @@ All SPI games suffer from incomplete Yamaha YMF271-F sound chip emulation.
 
 ''' sokonuke ''' - Sound is imperfect.
 
+''' thunderlbl ''' - Bootleg with different sound hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/sleic.c.html sleic] ==
 Skeleton driver. Pinball games.
 
