@@ -123,7 +123,7 @@ AGA emulation is missing some features.
 ''' bullsdrt ''' - Wrong colors.
 
 == [http://mamedev.org/source/src/mame/drivers/chinagat.c.html chinagat] ==
-''' chinagat ''' - GFX roms aren't dumped.
+''' chinagat, saiyugou ''' - GFX roms aren't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/cidelsa.c.html cidelsa] ==
 ''' draco ''' - Colors aren't perfect yet.
