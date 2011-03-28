@@ -98,7 +98,7 @@ The color PROM is dumped, but colors are slightly off.
 Long list of video emulation flaws on top of driver file.
 
 == [http://mamedev.org/source/src/mame/drivers/carjmbre.c.html carjmbre] ==
-''' carjmbre ''' - Colours are wrong: sprites and characters are only using one of the proms.
+''' carjmbre ''' - Colors look wrong, maybe address bitswap?
 
 == [http://mamedev.org/source/src/mame/drivers/caswin.c.html caswin] ==
 Cherry-type subgames appear to have wrong graphics alignment.
