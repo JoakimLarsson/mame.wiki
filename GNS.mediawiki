@@ -1063,9 +1063,6 @@ Missing filters emulation.
 == [http://mamedev.org/source/src/mame/drivers/spinb.c.html spinb] ==
 Skeleton driver. Pinball games.
 
-== [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
-''' funystrp, puckpepl, rebus, roldfrog, roldfroga ''' - Sound isn't hookep up yet.
-
 == [http://mamedev.org/source/src/mame/drivers/srmp6.c.html srmp6] ==
 NiLe chipo emulation / hook up isn't perfect yet.
 
