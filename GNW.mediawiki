@@ -53,7 +53,13 @@ Program ROMs need to be decrypted and CPU is custom / unidentified.
 ''' ar_dart2 ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/aristmk4.c.html aristmk4] ==
-''' eforest ''' -
+''' arcwins, cgold2, eforest, fhunter, fhuntera ''' - These US-based games require note acceptor and printer support.
+
+''' clkwise ''' - Needs redump of the program ROMs.
+
+''' gldnpkr, wildone ''' - They have a problem where the second branch condition is always true.
+
+''' gtroppo ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/aristmk5.c.html aristmk5] ==
 Hardware differences from the base Acorn Archimedes are not fully understood yet.
