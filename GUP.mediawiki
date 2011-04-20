@@ -63,6 +63,9 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 == [http://mamedev.org/source/src/mame/drivers/msisaac.c.html msisaac] ==
 ''' msisaac ''' - Missing M68705 MCU dump.
 
+== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
+Protection PAL "characteriser" isn't emulated properly.
+
 == [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
 ''' ncv2, ncv2j ''' -
 
