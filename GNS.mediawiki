@@ -30,6 +30,9 @@ Sound emulation is completely lacking.
 == [http://mamedev.org/source/src/mame/drivers/alg.c.html alg] ==
 Missing laserdisc sound.
 
+== [http://mamedev.org/source/src/mame/drivers/alien.c.html alien] ==
+Skeleton driver (SH4 based system).
+
 == [http://mamedev.org/source/src/mame/drivers/allied.c.html allied] ==
 Pinball games. Skeleton driver.
 
