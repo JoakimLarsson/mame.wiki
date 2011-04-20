@@ -34,6 +34,9 @@ Skeleton driver.  Todo: "Almost everything."
 == [http://mamedev.org/source/src/mame/drivers/alg.c.html alg] ==
 Laserdisc games. They all work in theory, but are waiting for a good quality laserdisc dump.
 
+== [http://mamedev.org/source/src/mame/drivers/alien.c.html alien] ==
+Skeleton driver (SH4 based system).
+
 == [http://mamedev.org/source/src/mame/drivers/allied.c.html allied] ==
 Pinball games. Skeleton driver.
 
