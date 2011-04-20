@@ -1072,6 +1072,9 @@ Missing filters emulation.
 == [http://mamedev.org/source/src/mame/drivers/spinb.c.html spinb] ==
 Skeleton driver. Pinball games.
 
+== [http://mamedev.org/source/src/mame/drivers/spoker.c.html spoker] ==
+'''3super8''' - Roms are badly dumped.
+
 == [http://mamedev.org/source/src/mame/drivers/srmp6.c.html srmp6] ==
 NiLe chipo emulation / hook up isn't perfect yet.
 
