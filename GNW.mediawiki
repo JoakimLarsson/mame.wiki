@@ -194,6 +194,9 @@ Imperfect hopper emulation.
 General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC MCUs.  Decapping would help.
 ''' quizard, quizrr41, quizrr42 '' - The protection hasn't been completely beaten yet.
 
+== [http://mamedev.org/source/src/mame/drivers/cesclass.c.html cesclass] ==
+Skeleton driver.
+
 == [http://mamedev.org/source/src/mame/drivers/cham24.c.html cham24] ==
 Missing coins and timer due to unemulated Amtel MCU.
 
