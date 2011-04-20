@@ -172,6 +172,9 @@ Cubo CD32 sound hardware isn't 100% correctly emulated / hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/cdi.c.html cdi] ==
 The CDI sound hardware isn't 100% emulated yet.
 
+== [http://mamedev.org/source/src/mame/drivers/cesclass.c.html cesclass] ==
+Skeleton driver.
+
 == [http://mamedev.org/source/src/mame/drivers/cheekyms.c.html cheekyms] ==
 Sound hardware emulation is incomplete.
 
