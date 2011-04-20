@@ -707,6 +707,9 @@ Driver is still preliminary. Sound is partially hooked up but isn't working.
 Need discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
+Needs discrete sound hardware emulation.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
 ''' m_oldtmr ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/mpu5.c.html mpu5] ==
