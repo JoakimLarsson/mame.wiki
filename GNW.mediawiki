@@ -732,6 +732,8 @@ Mainly just need the inputs hooked up, which are mapped to the parallel port via
 == [http://mamedev.org/source/src/mame/drivers/megasys1.c.html megasys1] ==
 ''' edfbl, monkelf ''' - Bootleg on different hardware.
 
+'''stdragona ''' - GFX are scrambled.
+
 == [http://mamedev.org/source/src/mame/drivers/megatech.c.html megatech] ==
 Incorrect behavior at time out and there are some sms based games which aren't yet fully supported.
 
