@@ -123,9 +123,6 @@ Driver under heavy construction.
 == [http://mamedev.org/source/src/mame/drivers/bfmsys85.c.html bfmsys85] ==
 Driver imported from AgeMame.
 
-== [http://mamedev.org/source/src/mame/drivers/bigfghtr.c.html bigfghtr] ==
-Protection MCUs need decapping / simulation.
-
 == [http://mamedev.org/source/src/mame/drivers/bingo.c.html bingo] ==
 Pinball games. Skeleton driver. 
 
