@@ -1056,6 +1056,23 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
 ''' pzlestar''' - MSX2 based hardware. Memory banking is wrong.
 
+== [http://mamedev.org/source/src/mame/drivers/saturn.c.html saturn] ==
+''' decathlt ''' - Funky DMA/decompression protection (reads gfx data via protection chip, descramble / decompress? scrambled registers).
+
+''' decathlt, decathlto, elandore, ffreveng, twcup98 ''' - Protection. astrass suffers from it too, but it's kludged to work. 
+
+''' findlove ''' - Controls broken.
+
+''' finlarch, smleague ''' - Randomly hang / crash. They work with a ridiculous MDRV_INTERLEAVE number, might need strict SH-2 synching.
+
+''' magzun, techbowl, micrombc ''' - I/O errors.
+
+''' nclubv3, pclub2, pclub3, pclubpok, stress ''' - Unemulated printer.
+
+''' sfish2, sfish2j ''' - CD handling broken.  Needs MPEG decoder.
+
+''' vfremix ''' - Texture upload issues in some cases, see source.
+
 == [http://mamedev.org/source/src/mame/drivers/savquest.c.html savquest] ==
 Skeleton driver.
 
@@ -1190,23 +1207,6 @@ Incomplete frankendump.
 
 == [http://mamedev.org/source/src/mame/drivers/strnskil.c.html strnskil] ==
 ''' banbam, pettanp ''' - Protection MCU.. seems to be a data (or code?) ROM for it tho.
-
-== [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
-''' decathlt ''' - Funky DMA/decompression protection (reads gfx data via protection chip, descramble / decompress? scrambled registers).
-
-''' decathlt, decathlto, elandore, ffreveng, twcup98 ''' - Protection. astrass suffers from it too, but it's kludged to work. 
-
-''' findlove ''' - Controls broken.
-
-''' finlarch, smleague ''' - Randomly hang / crash. They work with a ridiculous MDRV_INTERLEAVE number, might need strict SH-2 synching.
-
-''' magzun, techbowl, micrombc ''' - I/O errors.
-
-''' nclubv3, pclub2, pclub3, pclubpok, stress ''' - Unemulated printer.
-
-''' sfish2, sfish2j ''' - CD handling broken.  Needs MPEG decoder.
-
-''' vfremix ''' - Texture upload issues in some cases, see source.
 
 == [http://mamedev.org/source/src/mame/drivers/subsino.c.html subsino] ==
 ''' mtrainnv ''' Subsino sold a "Settings/Clear ROM" for some released titles. These devices are *extremely* expensive (and ultra rare, only sold to big casino corporations), and should be placed in the empty socket to fix a dead board due to NVRAM corruption. A version of Magic Train running on subsino.c (unlike mtrain, which is needed to match this program ROM.
