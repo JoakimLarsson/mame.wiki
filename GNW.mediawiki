@@ -234,9 +234,6 @@ Skeleton driver. Game runs on a Pentium (I/II/III?) class machine running Window
 == [http://mamedev.org/source/src/mame/drivers/coolridr.c.html coolridr] ==
 Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap korean rip-off of Outrunners (suspected to be recompiled from the same code ;p). CPU comms don't make sense, interrupts don't make sense.. somebody mentioned that the SH1 has 'extra' features, but according to dox it's plain sh1, and the sh2 core should be 100% backwards compatible. it SHOULD be possible to get this working, or at least doing something more and would be a good / interesting project for somebody.
 
-== [http://mamedev.org/source/src/mame/drivers/cop01.c.html cop01] ==
-''' mightguy ''' - Protection not emulated.
-
 == [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
 ''' captcommb, dinohunt, dinopic, dinopic2, knightsb, punipic, punipic2, punipic3, sf2m1, sf2m3, sf2mdt ''' - Bootlegs which run on different hardware, which needs to be correctly implemented.
 
