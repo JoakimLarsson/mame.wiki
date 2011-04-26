@@ -218,7 +218,7 @@ Skeleton driver for PC hardware. Sound hardware isn't hooked up yet.
 Skeleton driver. Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cop01.c.html cop01] ==
-Missing emulation of the 1412M2 protection chip, used by the sound CPU.
+Missing emulation of the 1412M2 protection chip, used by the sound CPU. This is probably an extra CPU (program rom is the ic2 one), presumably with data / address line scrambling.
 
 == [http://mamedev.org/source/src/mame/drivers/copsnrob.c.html copsnrob] ==
 Discrete sound hardware is partially emulated.
