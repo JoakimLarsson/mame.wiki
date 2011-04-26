@@ -1144,7 +1144,7 @@ Laserdisc hardware.  Has a small list of TODO items that could be looked at prio
 
 ''' fb6s1, fb6s2, fb6s3 ''' - Missing reel graphics.
 
-''' fbdeluxe, funriver, funriverv, spooky, version4 ''' - Incomplete dump.
+''' fb3g, fbdeluxe, funriver, funriverv, getrich, spooky, version4 and clones''' - Incomplete dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/sfcbox.c.html sfcbox] ==
 Preliminary driver. SNES based.
