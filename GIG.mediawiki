@@ -48,9 +48,6 @@ Graphics are decoded but only 2 bitplanes are hooked up.
 == [http://mamedev.org/source/src/mame/drivers/argus.c.html argus] ==
 Driver has accurate description of the video emulation's inaccuracies.
 
-== [http://mamedev.org/source/src/mame/drivers/armedf.c.html armedf] ==
-''' kodure, legion, terraf, terrafa, terrafu ''' - Need decapping and emulation or simulation of the mcu / blitter.
-
 == [http://mamedev.org/source/src/mame/drivers/asterix.c.html asterix] ==
 Problems with the Konami logo: in the original the outline is drawn, then there's a slight delay of 1 or 2 seconds, then it fills from the top to the bottom with the colour, including the word "Konami".
 
