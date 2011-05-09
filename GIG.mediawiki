@@ -45,6 +45,9 @@ Probably only missing laserdisc dumps.
 == [http://mamedev.org/source/src/mame/drivers/amaticmg.c.html amaticmg] ==
 Graphics are decoded but only 2 bitplanes are hooked up.
 
+== [http://mamedev.org/source/src/mame/drivers/amiga.c.html amiga] ==
+Driver moved from MESS to MAME, since there were arcade games based on this system. Graphics emulation is missing some features.
+
 == [http://mamedev.org/source/src/mame/drivers/argus.c.html argus] ==
 Driver has accurate description of the video emulation's inaccuracies.
 
