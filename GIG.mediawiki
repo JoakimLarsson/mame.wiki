@@ -240,6 +240,9 @@ Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't complet
 == [http://mamedev.org/source/src/mame/drivers/ettrivia.c.html ettrivia] ==
 ''' strvmstr ''' - Color PROMs dumps are bad.
 
+== [http://mamedev.org/source/src/mame/drivers/expro02.c.html expro02] ==
+''' fantasia ''' - GFX glitches.
+
 == [http://mamedev.org/source/src/mame/drivers/fastlane.c.html fastlane] ==
 Colors don't seem 100% accurate.
 
@@ -537,6 +540,9 @@ All games are marked as imperfect graphics. No further note in the driver.
 
 ''' metamrph and clones ''' - Intro needs alpha blended sprites.
 
+== [http://mamedev.org/source/src/mame/drivers/n64.c.html n64] ==
+Driver moved from MESS to MAME, since there were arcade games based on this system. GFX emulation is missing some features.
+
 == [http://mamedev.org/source/src/mame/drivers/namcofl.c.html namcofl] ==
 ''' speedrcr ''' - Some GFX glitches.
 
@@ -582,6 +588,9 @@ Graphics system emulation is lacking some features.
 
 == [http://mamedev.org/source/src/mame/drivers/neoprint.c.html neoprint] ==
 Needs implementation of the remaining video features. Needs simulation of the printer/camera devices, lamps.
+
+== [http://mamedev.org/source/src/mame/drivers/nes.c.html nes] ==
+Driver moved from MESS to MAME, since there were arcade games based on this system. GFX emulation is missing some features.
 
 == [http://mamedev.org/source/src/mame/drivers/nightgal.c.html nightgal] ==
 ''' ngtbunny, nightgal, royalngt, royalqn ''' - Blitter isn't fully implemented yet. Charles MacDonald wrote technical notes about it.
@@ -646,6 +655,9 @@ Some sprite issues and palette system isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/progolf.c.html progolf] ==
 Map display is (almost) correct but color pens aren't.
+
+== [http://mamedev.org/source/src/mame/drivers/psx.c.html psx] ==
+GFX emulation is missing some features.
 
 == [http://mamedev.org/source/src/mame/drivers/pturn.c.html pturn] ==
 Palette decoding isn't perfect.
@@ -747,6 +759,9 @@ Color decoding isn't fully understood.
 == [http://mamedev.org/source/src/mame/drivers/sliver.c.html sliver] ==
 There's a chip which does hardware jpeg decompression which isn't currently emulated. Some transparency problems in some stages.
 
+== [http://mamedev.org/source/src/mame/drivers/snes.c.html snes] ==
+GFX emulation is missing some features.
+
 == [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
 Snes video emulation isn't perfect yet.
 
@@ -803,6 +818,9 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 
 == [http://mamedev.org/source/src/mame/drivers/subsino.c.html subsino] ==
 ''' tisub ''' - Missing color PROMs dump.
+
+== [http://mamedev.org/source/src/mame/drivers/superwng.c.html superwng] ==
+Missing color PROM dump.
 
 == [http://mamedev.org/source/src/mame/drivers/suprgolf.c.html suprgolf] ==
 Some weird framebuffer vertical gaps with some object, namely the green and the
@@ -878,7 +896,7 @@ In 16x16 tile mode, the offset into tileram doesn't neccessarily align to 16x16 
 Palette decoding isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/tsamurai.c.html tsamurai] ==
-''' nunchaku, vsgongf, yamagchi ''' - Colors aren't 100% accurate. Screenshots from the real thing might help.
+Colors aren't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/tugboat.c.html tugboat] ==
 Score display is kludged and looks wrong and colors may not be 100% accurate.
