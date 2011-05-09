@@ -835,6 +835,9 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 ''' f1superb ''' - The road is always rendered as straight. The game has a road layer and extra roms for it. There is an unknown maths DSP for protection.
 
+== [http://mamedev.org/source/src/mame/drivers/msx.c.html msx] ==
+''' vg8000, vg8010, vg8010f, cx5m, cx5m128, cx5m2, yis503m, expert20, hotbit20, cx7m, cx7m128, hbf1, hbf12 ''' Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation of these clones is stil preliminary.
+
 == [http://mamedev.org/source/src/mame/drivers/mw18w.c.html mw18w] ==
 Mechanical game. Needs artwork and lamps and sensors hook up.
 
@@ -894,6 +897,9 @@ Needs implementation of the remaining video features and sound interface.  Input
 
 == [http://mamedev.org/source/src/mame/drivers/neptunp2.c.html neptunp2] ==
 Skeleton driver. Missing GFX ROMs dump.
+
+== [http://mamedev.org/source/src/mame/drivers/ng_aes.c.html ng_aes] ==
+''' neocd, neocdz ''' - Missing CD-ROM controller emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/nightgal.c.html nightgal] ==
 ''' ngalsumr, sexygal, sweetgal ''' - Missing protection simulation.
@@ -993,6 +999,9 @@ Preliminary driver for an unknown poker game.
 
 == [http://mamedev.org/source/src/mame/drivers/psattack.c.html psattack] ==
 Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/psx.c.html psx] ==
+Problems with memory cards and controllers.
 
 == [http://mamedev.org/source/src/mame/drivers/psychic5.c.html psychic5] ==
 ''' bombsa ''' - Bad dump.
@@ -1142,6 +1151,9 @@ Laserdisc hardware.  Has a small list of TODO items that could be looked at prio
 
 ''' f1lap ''' - Protection + Needs a minimum of 2 boards. 
 
+== [http://mamedev.org/source/src/mame/drivers/segasms.c.html segasms] ==
+''' smssdisp ''' Slightly different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/segaxbd.c.html segaxbd] ==
 ''' gprider ''' - Program roms not dumped.
 
@@ -1181,6 +1193,9 @@ Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/sms.c.html sms] ==
 ''' trvhanga ''' - Missing questions roms.
+
+== [http://mamedev.org/source/src/mame/drivers/snes.c.html snes] ==
+''' snesbsx, snesst ''' - Additional hardware isn't emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
 ''' endless ''' - Game isn't correctly decrypted yet.
