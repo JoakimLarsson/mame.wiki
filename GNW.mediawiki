@@ -17,6 +17,15 @@ Driver moved from MESS to MAME, since there were arcade games based on the 3DO. 
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' modelr ''' - Some issues with inputs and the shifter emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/a3000.c.html a3000] ==
+Driver moved from MESS to MAME, since there were arcade games based on the Amiga 3000. Emulation is stil preliminary.
+
+== [http://mamedev.org/source/src/mame/drivers/a310.c.html a310] ==
+Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation is stil preliminary.
+
+== [http://mamedev.org/source/src/mame/drivers/a7000.c.html a7000] ==
+Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation is stil preliminary.
+
 == [http://mamedev.org/source/src/mame/drivers/acefruit.c.html acefruit] ==
 ''' acefruit ''' - Inputs aren't fully understood. The real title of the game is unknown.
 
@@ -48,6 +57,9 @@ Pinball games. Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/amaticmg.c.html amaticmg] ==
 Program ROMs need to be decrypted and CPU is custom / unidentified.
+
+== [http://mamedev.org/source/src/mame/drivers/ami1200.c.html ami1200] ==
+Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation is stil preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/arcadia.c.html arcadia] ==
 ''' ar_dart2 ''' - Bad dump.
@@ -88,6 +100,9 @@ Pinball games. Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/atari_s3.c.html atari_s3] ==
 Pinball games. Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/atari400.c.html atari400] ==
+''' a1200xl, a600xl, a65xe, a65xea, a130xe, a800xe, xegs ''' - Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation of these clones is stil preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/atarigx2.c.html atarigx2] ==
 All of these games suffer from some advanced protection that affects them in different ways. Through some magic accesses in memory, data can be decrypted using some special key sequences that are not entirely understood. It might be possible to find all possible data sources, run them through the decryption process on the real PCB, and then encode that information in the driver, but it is tedious work at best. Below is the status of each game:
@@ -182,6 +197,9 @@ Some bad/incomplete dumps and some hardware features are not correctly emulated.
 == [http://mamedev.org/source/src/mame/drivers/capcom.c.html capcom] ==
 Skeleton driver. Pinball games.
 
+== [http://mamedev.org/source/src/mame/drivers/cavesh3.c.html cavesh3] ==
+Skeleton placeholder driver.
+
 == [http://mamedev.org/source/src/mame/drivers/cb2001.c.html cb2001] ==
 Encrypted CPU.
 
@@ -193,7 +211,7 @@ Imperfect hopper emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/cdi.c.html cdi] ==
 General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC MCUs.  Decapping would help.
-''' quizard, quizrr41, quizrr42 '' - The protection hasn't been completely beaten yet.
+''' quizard, quizrr40, quizrr41, quizrr42 '' - The protection hasn't been completely beaten yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cesclass.c.html cesclass] ==
 Skeleton driver.
@@ -263,6 +281,9 @@ Needs decap or simulation of the 2 MCUs (8741).
 
 == [http://mamedev.org/source/src/mame/drivers/dblewing.c.html dblewing] ==
 Protection simulation is pretty advanced, but still incomplete.
+
+== [http://mamedev.org/source/src/mame/drivers/dc.c.html dc] ==
+Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation is stil preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
 ''' quizchq, quizchql ''' -
