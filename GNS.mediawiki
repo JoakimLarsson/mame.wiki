@@ -4,6 +4,9 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/39in1.c.html 39in1] ==
 Preliminary sound support only.
 
+== [http://mamedev.org/source/src/mame/drivers/3do.c.html 3do] ==
+Driver moved from MESS to MAME, since there were arcade games based on the 3DO. Emulation is stil preliminary.
+
 == [http://mamedev.org/source/src/mame/drivers/4roses.c.html 4roses] ==
 Skeleton driver.
 
