@@ -148,21 +148,21 @@ The known contributions for this version are, in the order specified in the what
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
-* [http://maws.mameworld.info/maws/romset/majorpkr Chequered Flag]
-* [http://maws.mameworld.info/maws/romset/witchryl Super Wing]
+* [http://maws.mameworld.info/maws/romset/chqflag Chequered Flag]
+* [http://maws.mameworld.info/maws/romset/superwng Super Wing]
 
 
 '''New clones added'''
-* [http://maws.mameworld.info/maws/romset/sscopec Witch Card (German, WC3050, 27-4-94)]
+* [http://maws.mameworld.info/maws/romset/witchcdi Witch Card (German, WC3050, 27-4-94)]
 
 
 '''New games marked as GAME_NOT_WORKING'''
-* [http://maws.mameworld.info/maws/romset/racingj2 Quizard Rainbow 4.0]
-* [http://maws.mameworld.info/maws/romset/thrilldae Frank 'n' Stein (unencrypted)]
-* [http://maws.mameworld.info/maws/romset/alien Mahjong Maina - Kairakukan he Youkoso]
-* [http://maws.mameworld.info/maws/romset/hrclass The Nanpa]
-* [http://maws.mameworld.info/maws/romset/ccclass Cospure Tengoku 7 - Super Co-gal Grandprix]
-* [http://maws.mameworld.info/maws/romset/tsclass Fudol]
+* [http://maws.mameworld.info/maws/romset/quizrr40 Quizard Rainbow 4.0]
+* [http://maws.mameworld.info/maws/romset/m_frkstn Frank 'n' Stein (unencrypted)]
+* [http://maws.mameworld.info/maws/romset/mjmania Mahjong Maina - Kairakukan he Youkoso]
+* [http://maws.mameworld.info/maws/romset/thenanpa The Nanpa]
+* [http://maws.mameworld.info/maws/romset/cspureh7 Cospure Tengoku 7 - Super Co-gal Grandprix]
+* [http://maws.mameworld.info/maws/romset/fudol Fudol]
 
 
 [[Category:Releases 2011]]
