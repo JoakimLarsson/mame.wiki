@@ -59,6 +59,9 @@ Problems with the Konami logo: in the original the outline is drawn, then there'
 
 ''' spaceintj ''' - Color PROM is marked as bad dump (same PROM as spaceint).
 
+== [http://mamedev.org/source/src/mame/drivers/atari400.c.html atari400] ==
+''' a800xl, a800xlp ''' - Driver moved from MESS to MAME, since there were arcade games based on this system. Graphics emulation of these clones is missing some features.
+
 == [http://mamedev.org/source/src/mame/drivers/atarisy1.c.html atarisy1] ==
 ''' indytempc ''' - Sprite / playfield flipping issues.
 
