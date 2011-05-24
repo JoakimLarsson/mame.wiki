@@ -18,12 +18,6 @@ Unknown writes and reads.
 
 ''' astropal, ballbomb, cosmo, darthvdr, desterth, galactic, grescue, intruder, invadpt2, invrvnge, invrvngea, lrescue, lupin3, lupin3a, moonbase, moonbasea, rollingc, schasercv, sflush, shuttlei, sicv, sisv, sisv2, skylove, spacmiss, spcewars, spacewr3, steelwkr, vortex, yosakdon, yosakdona ''' - Need discrete sound emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/a3000.c.html a3000] ==
-Driver moved from MESS to MAME, since there were arcade games based on the Amiga 3000. Emulation is still preliminary.
-
-== [http://mamedev.org/source/src/mame/drivers/a7000.c.html a7000] ==
-Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation is still preliminary.
-
 == [http://mamedev.org/source/src/mame/drivers/ace.c.html ace] ==
 Needs discrete sound emulation.
 
@@ -759,9 +753,6 @@ Mechanical game. Needs discrete sound emulation.
 
 ''' gmissile, gunfight, gunfighto, m4, phantom2, seawolf, seawolfo ''' - Need discrete sound hardware emulation instead of samples.
 
-== [http://mamedev.org/source/src/mame/drivers/n64.c.html n64] ==
-Driver moved from MESS to MAME, since there were arcade games based on this system. Sound emulation isn't perfect yet.
-
 == [http://mamedev.org/source/src/mame/drivers/n8080.c.html n8080] ==
 ''' helifire, helifirea ''' - 
 
@@ -868,10 +859,6 @@ PC hardware. Sound isn't hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
 PC hardware. Sound isn't hooked up yet.
 
-== [http://mamedev.org/source/src/mame/drivers/pce.c.html pce] ==
-Driver moved from MESS to MAME, since there were arcade games based on this system. Sound emulation isn't perfect yet.
-
-
 == [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
 ''' filetto ''' - Needs "buzzer" PC sound plus the UM5100 sound chip, might be connected to the prototyping card.
 
@@ -924,9 +911,6 @@ Sound CPU (TMS5200) isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/ppmast93.c.html ppmast93] ==
 Sound system hook up isn't 100% correct yet.
-
-== [http://mamedev.org/source/src/mame/drivers/psx.c.html psx] ==
-Sound emulation is missing some features.
 
 == [http://mamedev.org/source/src/mame/drivers/quakeat.c.html quakeat] ==
 Skeleton driver (PC hardware).
@@ -1073,9 +1057,6 @@ All SPI games suffer from incomplete Yamaha YMF271-F sound chip emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/sleic.c.html sleic] ==
 Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/snes.c.html snes] ==
-Sound emulation is missing some features.
 
 == [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
 SNES sound emulation isn't perfect yet.
