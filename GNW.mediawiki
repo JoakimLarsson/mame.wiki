@@ -17,15 +17,6 @@ Driver moved from MESS to MAME, since there were arcade games based on the 3DO. 
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' modelr ''' - Some issues with inputs and the shifter emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/a3000.c.html a3000] ==
-Driver moved from MESS to MAME, since there were arcade games based on the Amiga 3000. Emulation is stil preliminary.
-
-== [http://mamedev.org/source/src/mame/drivers/a310.c.html a310] ==
-Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation is stil preliminary.
-
-== [http://mamedev.org/source/src/mame/drivers/a7000.c.html a7000] ==
-Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation is stil preliminary.
-
 == [http://mamedev.org/source/src/mame/drivers/acefruit.c.html acefruit] ==
 ''' acefruit ''' - Inputs aren't fully understood. The real title of the game is unknown.
 
@@ -58,9 +49,6 @@ Pinball games. Skeleton driver.
 == [http://mamedev.org/source/src/mame/drivers/amaticmg.c.html amaticmg] ==
 Program ROMs need to be decrypted and CPU is custom / unidentified.
 
-== [http://mamedev.org/source/src/mame/drivers/ami1200.c.html ami1200] ==
-Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation is stil preliminary.
-
 == [http://mamedev.org/source/src/mame/drivers/arcadia.c.html arcadia] ==
 ''' ar_dart2 ''' - Bad dump.
 
@@ -77,6 +65,9 @@ Driver moved from MESS to MAME, since there were arcade games based on this syst
 
 == [http://mamedev.org/source/src/mame/drivers/aristmk5.c.html aristmk5] ==
 Hardware differences from the base Acorn Archimedes are not fully understood yet.
+
+== [http://mamedev.org/source/src/mame/drivers/arkanoid.c.html arkanoid] ==
+''' brixian ''' - Undumped 68705 MCU.
 
 == [http://mamedev.org/source/src/mame/drivers/armedf.c.html armedf] ==
 ''' kozure ''' - Time over doesn't kill the player. BTANB?
@@ -100,9 +91,6 @@ Pinball games. Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/atari_s3.c.html atari_s3] ==
 Pinball games. Skeleton driver.
-
-== [http://mamedev.org/source/src/mame/drivers/atari400.c.html atari400] ==
-''' a1200xl, a600xl, a65xe, a65xea, a130xe, a800xe, xegs ''' - Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation of these clones is stil preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/atarigx2.c.html atarigx2] ==
 All of these games suffer from some advanced protection that affects them in different ways. Through some magic accesses in memory, data can be decrypted using some special key sequences that are not entirely understood. It might be possible to find all possible data sources, run them through the decryption process on the real PCB, and then encode that information in the driver, but it is tedious work at best. Below is the status of each game:
@@ -282,9 +270,6 @@ Needs decap or simulation of the 2 MCUs (8741).
 == [http://mamedev.org/source/src/mame/drivers/dblewing.c.html dblewing] ==
 Protection simulation is pretty advanced, but still incomplete.
 
-== [http://mamedev.org/source/src/mame/drivers/dc.c.html dc] ==
-Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation is stil preliminary.
-
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
 ''' quizchq, quizchql ''' -
 
@@ -336,6 +321,9 @@ Laserdisc games. Work in theory, but are waiting for a good quality laserdisc du
 
 == [http://mamedev.org/source/src/mame/drivers/dmndrby.c.html dmndrby] ==
 Electrocoin on snk hardware.  Needs better video emulation. Enters service mode while attract mode is running.
+
+== [http://mamedev.org/source/src/mame/drivers/dreamwld.c.html dreamwld] ==
+''' baryon ''' - Protection data not yet extracted.
 
 == [http://mamedev.org/source/src/mame/drivers/drw80pkr.c.html drw80pkr] ==
 Driver shows something, but emulation is still incomplete. I8039 based CPU with CRTC6845 video and AY8910 sound.
@@ -630,6 +618,9 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/jpmimpct.c.html jpmimpct] ==
 ''' m_tbirds ''' - Mechanical game imported from AGEMAME.
 
+== [http://mamedev.org/source/src/mame/drivers/jpmimpct.c.html jpmsys5] ==
+''' m_popeye ''' - Mechanical game.
+
 == [http://mamedev.org/source/src/mame/drivers/jubilee.c.html jubilee] ==
 Preliminary driver. Needs better memory map, correct video RAM offset, CRT controller hook up.
 
@@ -835,9 +826,6 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 ''' f1superb ''' - The road is always rendered as straight. The game has a road layer and extra roms for it. There is an unknown maths DSP for protection.
 
-== [http://mamedev.org/source/src/mame/drivers/msx.c.html msx] ==
-''' vg8000, vg8010, vg8010f, cx5m, cx5m128, cx5m2, yis503m, expert20, hotbit20, cx7m, cx7m128, hbf1, hbf12 ''' Driver moved from MESS to MAME, since there were arcade games based on this system. Emulation of these clones is stil preliminary.
-
 == [http://mamedev.org/source/src/mame/drivers/mw18w.c.html mw18w] ==
 Mechanical game. Needs artwork and lamps and sensors hook up.
 
@@ -897,9 +885,6 @@ Needs implementation of the remaining video features and sound interface.  Input
 
 == [http://mamedev.org/source/src/mame/drivers/neptunp2.c.html neptunp2] ==
 Skeleton driver. Missing GFX ROMs dump.
-
-== [http://mamedev.org/source/src/mame/drivers/ng_aes.c.html ng_aes] ==
-''' neocd, neocdz ''' - Missing CD-ROM controller emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/nightgal.c.html nightgal] ==
 ''' ngalsumr, sexygal, sweetgal ''' - Missing protection simulation.
@@ -999,9 +984,6 @@ Preliminary driver for an unknown poker game.
 
 == [http://mamedev.org/source/src/mame/drivers/psattack.c.html psattack] ==
 Skeleton driver.
-
-== [http://mamedev.org/source/src/mame/drivers/psx.c.html psx] ==
-Problems with memory cards and controllers.
 
 == [http://mamedev.org/source/src/mame/drivers/psychic5.c.html psychic5] ==
 ''' bombsa ''' - Bad dump.
@@ -1151,9 +1133,6 @@ Laserdisc hardware.  Has a small list of TODO items that could be looked at prio
 
 ''' f1lap ''' - Protection + Needs a minimum of 2 boards. 
 
-== [http://mamedev.org/source/src/mame/drivers/segasms.c.html segasms] ==
-''' smssdisp ''' Slightly different hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/segaxbd.c.html segaxbd] ==
 ''' gprider ''' - Program roms not dumped.
 
@@ -1193,9 +1172,6 @@ Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/sms.c.html sms] ==
 ''' trvhanga ''' - Missing questions roms.
-
-== [http://mamedev.org/source/src/mame/drivers/snes.c.html snes] ==
-''' snesbsx, snesst ''' - Additional hardware isn't emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
 ''' endless ''' - Game isn't correctly decrypted yet.
@@ -1368,6 +1344,9 @@ Partially working driver.  Most of the memory maps for all four CPUs are complet
 
 == [http://mamedev.org/source/src/mame/drivers/vd.c.html vd] ==
 Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/vectrex.c.html vectrex] ==
+''' raaspec ''' - Timings and mandatory artwork missing.
 
 == [http://mamedev.org/source/src/mame/drivers/vega.c.html vega] ==
 Rom dump is probably bad.
