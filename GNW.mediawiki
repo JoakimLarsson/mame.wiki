@@ -1196,7 +1196,7 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' atamanot ''' - Preliminary driver.
 
-''' dcrown ''' - Slightly different hardware.
+''' dcrown, dcrowna ''' - Slightly different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' mayjinsn ''' -
