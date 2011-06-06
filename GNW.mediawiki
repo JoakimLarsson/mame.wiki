@@ -887,7 +887,7 @@ Skeleton driver. Missing GFX ROMs dump.
 ''' ngalsumr, sexygal, sweetgal ''' - Missing protection simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
-''' dphl, dphla, dphljp, drhl, gtipoker, kimbldhl, smshilo ''' - Missing interrupts for I8080 CPU.
+''' dphl, dphla, dphljp, drhl, gtipoker, kimbldhl, newhilop, smshilo ''' - Missing interrupts for I8080 CPU.
 
 ''' bjpoker, kimblz80, noraut3a, noraut3b, norautu, norautua, norautub, pma ''' - 
 
