@@ -662,6 +662,9 @@ Need priority handling (e.g during the intro, there are two black bands in the b
 == [http://mamedev.org/source/src/mame/drivers/redclash.c.html redclash] ==
 Colors are unverified (some screenshots are needed). Some graphical problems.
 
+== [http://mamedev.org/source/src/mame/drivers/rltennis.c.html rltennis] ==
+Various gfx glitches here and there, mostly related to wrong size of data.
+
 == [http://mamedev.org/source/src/mame/drivers/roul.c.html roul] ==
 Palette and blitter command 0x00 need verifying.
 
