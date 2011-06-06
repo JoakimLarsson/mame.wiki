@@ -322,9 +322,6 @@ Laserdisc games. Work in theory, but are waiting for a good quality laserdisc du
 == [http://mamedev.org/source/src/mame/drivers/dmndrby.c.html dmndrby] ==
 Electrocoin on snk hardware.  Needs better video emulation. Enters service mode while attract mode is running.
 
-== [http://mamedev.org/source/src/mame/drivers/dreamwld.c.html dreamwld] ==
-''' baryon ''' - Protection data not yet extracted.
-
 == [http://mamedev.org/source/src/mame/drivers/drw80pkr.c.html drw80pkr] ==
 Driver shows something, but emulation is still incomplete. I8039 based CPU with CRTC6845 video and AY8910 sound.
 
