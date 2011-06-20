@@ -778,8 +778,6 @@ Skeleton driver. PC hardware.
 == [http://mamedev.org/source/src/mame/drivers/midzeus.c.html midzeus] ==
 ''' crusnexo, thegrid and clones ''' - These Zeus II-based games use a proprietary 3D graphics chip that has no available documentation.
 
-''' mk4b ''' - Early revision probably working on early revision hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/miniboy7.c.html miniboy7] ==
 Bad dumps, pretty much no information available other than the dump, missing color prom.
 
