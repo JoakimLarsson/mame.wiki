@@ -250,6 +250,8 @@ Skeleton driver. Uses SH2 + SH1, 68k etc. Dual screen game, plays like a cheap k
 ''' gigamn2 ''' - A bootleg which runs on different hardware. Dump is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/crystal.c.html crystal] ==
+''' donghaer ''' - Protection PIC hasn't been dumped yet.
+
 ''' officeye, topbladv ''' - Protection PICs have been dumped but there isn't a pic16c727 core yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
