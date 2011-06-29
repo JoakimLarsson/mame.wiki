@@ -1375,9 +1375,6 @@ Needs 6840PTM hook-up, I/Os and sound emulation.
 == [http://mamedev.org/source/src/mame/drivers/vsnes.c.html vsnes] ==
 ''' suprmriobl, suprmriobl2 ''' - Bootleg with extra Z80.
 
-== [http://mamedev.org/source/src/mame/drivers/warpsped.c.html warpsped] ==
-Preliminary driver, being worked on.
-
 == [http://mamedev.org/source/src/mame/drivers/wgp.c.html wgp] ==
 Recently demoted to not working status.
 
