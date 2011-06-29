@@ -169,7 +169,7 @@ The known contributions for this version are, in the order specified in the what
 * [http://maws.mameworld.info/maws/romset/mk4b Mortal Kombat 4 (version 1.0)]
 
 
-‘’’New clones added’’’
+'''New clones added'''
 * [http://maws.mameworld.info/maws/romset/heatbrle Heated Barrel (Electronic Devices license)]
 * [http://maws.mameworld.info/maws/romset/albatross Albatross (US clone of Super Crowns Golf)]
 * [http://maws.mameworld.info/maws/romset/tekken3ja Tekken 3 (Japan, TET1/VER.A)]
