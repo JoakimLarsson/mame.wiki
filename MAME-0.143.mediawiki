@@ -75,7 +75,7 @@ The known contributions for this version are, in the order specified in the what
 * [http://maws.mameworld.info/maws/romset/warpsped Warp Speed (prototype)]
 
 
-’’’New clones added’’’
+'''New clones added'''
 * [http://maws.mameworld.info/maws/romset/terrafj Terra Force (Japan)]
 * [http://maws.mameworld.info/maws/romset/offroadc5 Off Road Challenge (v1.50)]
 * [http://maws.mameworld.info/maws/romset/sf2uc Street Fighter II: The World Warrior (USA 910306)]
