@@ -48,6 +48,9 @@ Sound hardware hook up is commented out until program ROMs are properly decrypte
 == [http://mamedev.org/source/src/mame/drivers/aristmk5.c.html aristmk5] ==
 Skeleton driver. Sound hardware hook up can't be verified.
 
+== [http://mamedev.org/source/src/mame/drivers/aristmk6.c.html aristmk6] ==
+Skeleton driver. System is SH4 based.
+
 == [http://mamedev.org/source/src/mame/drivers/arkanoid.c.html arkanoid] ==
 ''' hexa ''' - Keeps writing 0x3f to register 0x07 of the AY8910, to read the input ports. This causes clicks in the music since the output channels are continuously disabled and reenabled.
 
