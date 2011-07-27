@@ -1226,7 +1226,7 @@ Skeleton driver. Pinball games.
 ''' tripdraw ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
-Incomplete frankendump.
+Missing hard disk dump. Hardware is similar to Tetris Plus 2.
 
 == [http://mamedev.org/source/src/mame/drivers/strnskil.c.html strnskil] ==
 ''' banbam, pettanp ''' - Protection MCU.. seems to be a data (or code?) ROM for it tho.
