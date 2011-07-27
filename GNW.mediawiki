@@ -829,7 +829,7 @@ Most games fail to boot, giving the CPU a 'WAIT' instruction then sitting there;
 Mechanical games imported from AGEMAME.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4vid.c.html mpu4vid] ==
-The TODO in the driver mentions: Correctly implement characteriser protection for each game. Fix meter sense error when coining up in Team Challenge - different cabinet. Improve AVDC implementation, adding split-screen interrupts (needed for mid-screen palette changes). Hook up OKIM6376 sound in The Mating Game. Get the BwB games running - They have a slightly different 68k memory map. The 6850 is at e00000 and the 6840 is at e01000. Find out what causes the games to reset in service mode (see jump taken at CPU1:c8e8).
+Needs correct implementation of characteriser protection for each game. BwB games need more work: They have a slightly different 68k memory map. The 6850 is at e00000 and the 6840 is at e01000; they appear to hang on the handshake with the MPU4 board. Needs finding out what causes the games to hang/reset in service mode: probably down to AVDC interrupt timing, there seem to be a number of race conditions re: masks that need sorting out with proper blank handling, etc. Currently using a scanline timer to drive an approximation of the SCN2674 scanline logic, but this is perhaps better served as a proper device. Deal 'Em lockouts vary on certain cabinets (normally connected to AUX2, but not there?). Deal 'Em has bad tiles (apostrophe, logo, bottom corner), black should actually be transparent to give black on green.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu5.c.html mpu5] ==
 Skeleton driver.
