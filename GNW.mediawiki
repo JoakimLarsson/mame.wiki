@@ -828,7 +828,7 @@ Most games fail to boot, giving the CPU a 'WAIT' instruction then sitting there;
 == [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
 Mechanical games imported from AGEMAME.
 
-== [http://mamedev.org/source/src/mame/drivers/mpu4drvr.c.html mpu4drvr] ==
+== [http://mamedev.org/source/src/mame/drivers/mpu4vid.c.html mpu4vid] ==
 The TODO in the driver mentions: Correctly implement characteriser protection for each game. Fix meter sense error when coining up in Team Challenge - different cabinet. Improve AVDC implementation, adding split-screen interrupts (needed for mid-screen palette changes). Hook up OKIM6376 sound in The Mating Game. Get the BwB games running - They have a slightly different 68k memory map. The 6850 is at e00000 and the 6840 is at e01000. Find out what causes the games to reset in service mode (see jump taken at CPU1:c8e8).
 
 == [http://mamedev.org/source/src/mame/drivers/mpu5.c.html mpu5] ==
