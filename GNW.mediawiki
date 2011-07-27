@@ -621,7 +621,7 @@ Missing random number generator, inputs and sound.
 Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/jpmimpct.c.html jpmimpct] ==
-''' m_tbirds ''' - Mechanical game imported from AGEMAME.
+The mechanical games aren't emulated yet.
 
 == [http://mamedev.org/source/src/mame/drivers/jpmimpct.c.html jpmsys5] ==
 ''' m_popeye ''' - Mechanical game.
