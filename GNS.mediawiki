@@ -735,8 +735,8 @@ Sound comms are working but emulation isn't perfect yet.
 == [http://mamedev.org/source/src/mame/drivers/mpoker.c.html mpoker] ==
 Need discrete sound hardware emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
-Needs discrete sound hardware emulation.
+== [http://mamedev.org/source/src/mame/drivers/mpu3.c.html mpu3] ==
+Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
 ''' m_oldtmr ''' -
