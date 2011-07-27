@@ -540,6 +540,17 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/jpmimpct.c.html jpmimpct] ==
 The mechanical games aren't emulated yet.
 
+== [http://mamedev.org/source/src/mame/drivers/jpmmps.c.html jpmmps] ==
+Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/jpms80.c.html jpms80] ==
+Skeleton driver.
+
+== [http://mamedev.org/source/src/mame/drivers/jpmsys5.c.html jpmsys5] ==
+The mechanical games aren't emulated yet.
+
+''' cashcade ''' - Incomplete dump? Shows a loading error.
+
 == [http://mamedev.org/source/src/mame/drivers/jubilee.c.html jubilee] ==
 Preliminary driver.
 
