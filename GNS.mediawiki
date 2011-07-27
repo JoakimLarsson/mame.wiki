@@ -739,7 +739,7 @@ Need discrete sound hardware emulation.
 Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
-''' m_oldtmr ''' -
+Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu5.c.html mpu5] ==
 Skeleton driver. Sound system is unknown.
