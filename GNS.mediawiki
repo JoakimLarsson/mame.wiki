@@ -27,6 +27,9 @@ Sound emulation is completely lacking.
 == [http://mamedev.org/source/src/mame/drivers/aces1.c.html aces1] ==
 Skeleton driver for fruit machine games.
 
+== [http://mamedev.org/source/src/mame/drivers/acesp.c.html acesp] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/aerofgt.c.html aerofgt] ==
 ''' aerfboot, aerfboo2, pspikesc ''' - Bootlegs with slightly different sound hardware.
 
