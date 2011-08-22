@@ -63,6 +63,9 @@ Skeleton driver. System is SH4 based.
 == [http://mamedev.org/source/src/mame/drivers/astinvad.c.html astinvad] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/astrafr.c.html astrafr] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
 ''' demndrgn ''' - Audio board isn't emulated yet.
 
@@ -102,6 +105,15 @@ Sound isn't correctly hooked up (DAC/Custom + 6840 Timer).
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc2.c.html bfm_sc2] ==
 ''' quintond, quintono, quintoon ''' - Sound ROM needs redumping, the one currently used is suspiciously similar to qos.
+
+== [http://mamedev.org/source/src/mame/drivers/bfm_sc4.c.html bfm_sc4] ==
+Skeleton driver for fruit machine games.
+
+== [http://mamedev.org/source/src/mame/drivers/bfm_sc5.c.html bfm_sc5] ==
+Skeleton driver for fruit machine games.
+
+== [http://mamedev.org/source/src/mame/drivers/bgt.c.html bgt] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/bigstrkb.c.html bigstrkb] ==
 Sound hardware isn't correctly hooked up yet.
@@ -321,6 +333,9 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/dribling.c.html dribling] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/ecoinfr.c.html ecoinfr] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/embargo.c.html embargo] ==
 Needs discrete sound hardware emulation.
 
@@ -379,7 +394,7 @@ Skeleton driver. PC hardware.
 ''' gogomile, gogomilej ''' - M6295 banking is incorrect (the story sequence should have speech).
 
 == [http://mamedev.org/source/src/mame/drivers/fuukifg3.c.html fuukifg3] ==
-''' asurabus ''' - Sounds seem to loop forever.
+YMF278B and YMF262 are hooked up in an awkward way (real chip has YMF262 integrated).
 
 == [http://mamedev.org/source/src/mame/drivers/g627.c.html g627] ==
 Skeleton driver. Pinball games.
@@ -741,6 +756,9 @@ Sound comms are working but emulation isn't perfect yet.
 == [http://mamedev.org/source/src/mame/drivers/mpoker.c.html mpoker] ==
 Need discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/mpu2.c.html mpu2] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/mpu3.c.html mpu3] ==
 Sound hardware isn't hooked up yet.
 
@@ -926,6 +944,9 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/playmark.c.html playmark] ==
 ''' hrdtimes, hrdtimesa, wbeachvl, wbeachvl2 ''' - Missing PIC dump.
 
+== [http://mamedev.org/source/src/mame/drivers/pluto5.c.html pluto5] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/pntnpuzl.c.html pntnpuzl] ==
 Sound system isn't hooked up yet.
 
@@ -940,6 +961,9 @@ Sound CPU (TMS5200) isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/ppmast93.c.html ppmast93] ==
 Sound system hook up isn't 100% correct yet.
+
+== [http://mamedev.org/source/src/mame/drivers/proconn.c.html proconn] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/quakeat.c.html quakeat] ==
 Skeleton driver (PC hardware).
@@ -1154,6 +1178,9 @@ Discrete sound hardware is emulated, but still needs proper emulation of the MC3
 == [http://mamedev.org/source/src/mame/drivers/starwars.c.html starwars] ==
 ''' tomcatsw ''' - Sound roms aren't dumped.
 
+== [http://mamedev.org/source/src/mame/drivers/stellafr.c.html stellafr] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
 Music roms / hard disks arent't dumped.
 
@@ -1276,6 +1303,9 @@ The tone played by the jamma if board is not emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/ultrsprt.c.html ultrsprt] ==
 Sound cpu irqs generation is unknown and very prone to get broken (i.e. if 4G and 2G returns as bad in POST screen). Sound is lagged, reason is probably the same.
+
+== [http://mamedev.org/source/src/mame/drivers/unkpcp.c.html unkpcp] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/upscope.c.html upscope] ==
 Amiga sound emulation isn't perfect yet.
