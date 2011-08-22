@@ -86,6 +86,9 @@ Skeleton driver. System is SH4 based.
 == [http://mamedev.org/source/src/mame/drivers/artmagic.c.html artmagic] ==
 ''' nova ''' - Runs on different hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/astrafr.c.html astrafr] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
 ''' tenpindx ''' - This game used a physical hockey puck which the player slid down the bowling alley. Sensors on the other end picked up the location and velocity of the puck and simulated the pin behavior. Requires simulation of this input interface in order to be considered working.
 
@@ -128,15 +131,25 @@ Coins and timer were handled by Bartop system bios. Since bios dump is not avail
 ''' inquiztr ''' - Missing floppy disk image.
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc1.c.html bfm_sc1] ==
-Driver under heavy construction.
+Fruit machine games. Driver is in the early stages.
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc2.c.html bfm_sc2] ==
 ''' m_bcgslm, m_brkfst and clones, m_bfocus, m_cpeno1, m_luvjob ''' - Mechanical games imported from AgeMame.
+The fruit machine games don't work either.
 
-''' quintond ''' - Missing emulation of RS232 data  link device (see BACTA Datapak specs for more info).
+''' quintond ''' - Missing emulation of RS232 data link device (see BACTA Datapak specs for more info).
+
+== [http://mamedev.org/source/src/mame/drivers/bfm_sc4.c.html bfm_sc4] ==
+Skeleton driver for fruit machine games.
+
+== [http://mamedev.org/source/src/mame/drivers/bfm_sc5.c.html bfm_sc5] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/bfmsys85.c.html bfmsys85] ==
 Driver imported from AgeMame.
+
+== [http://mamedev.org/source/src/mame/drivers/bgt.c.html bgt] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/bingo.c.html bingo] ==
 Pinball games. Skeleton driver. 
@@ -344,6 +357,9 @@ Driver shows something, but emulation is still incomplete. I8039 based CPU with 
 
 == [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
 ''' majrjhdx, tenkai2b, tenkaid ''' - Missing dump of the internal rom of the TMP91640.
+
+== [http://mamedev.org/source/src/mame/drivers/ecoinfr.c.html ecoinfr] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/epos.c.html epos] ==
 ''' catapult, revenger ''' - Bad dumps.
@@ -828,6 +844,9 @@ Preliminary driver. Possibly missing a rom.
 == [http://mamedev.org/source/src/mame/drivers/moo.c.html moo] ==
 ''' moobl ''' - Bootleg on different hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/mpu2.c.html mpu2] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/mpu3.c.html mpu3] ==
 Most games fail to boot, giving the CPU a 'WAIT' instruction then sitting there; some complain about Characterizer (protection) and then do the same; a few boot to show light displays with no LED text; some display misaligned LED text; many run VERY slowly, even when the CPU is inactive (inefficient MAME timer system overhead?).
 
@@ -993,6 +1012,9 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/play_5.c.html play_5] ==
 Skeleton driver. Pinball games.
 
+== [http://mamedev.org/source/src/mame/drivers/pluto5.c.html pluto5] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/plygonet.c.html plygonet] ==
 Dsp56k CPU emulation needs to be completed.  Network interface needs to be worked out.
 
@@ -1001,6 +1023,9 @@ Skeleton-ish.
 
 == [http://mamedev.org/source/src/mame/drivers/poker72.c.html poker72] ==
 Preliminary driver for an unknown poker game.
+
+== [http://mamedev.org/source/src/mame/drivers/proconn.c.html proconn] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/progolf.c.html progolf] ==
 ''' progolfa ''' -
@@ -1231,6 +1256,9 @@ Skeleton driver. Pinball games.
 
 ''' tripdraw ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/stellafr.c.html stellafr] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
 Missing hard disk dump. Hardware is similar to Tetris Plus 2.
 
@@ -1364,6 +1392,9 @@ Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/twinkle.c.html twinkle] ==
 Preliminary driver. TODO:  Sound (IDE DMA, finish communications), DVD, Harddrive, 16seg led font.
+
+== [http://mamedev.org/source/src/mame/drivers/unkpcp.c.html unkpcp] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/vcombat.c.html vcombat] ==
 Partially working driver.  Most of the memory maps for all four CPUs are complete.
