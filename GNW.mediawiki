@@ -25,6 +25,9 @@ Driver moved from MESS to MAME, since there were arcade games based on the 3DO. 
 == [http://mamedev.org/source/src/mame/drivers/aces1.c.html aces1] ==
 Skeleton driver for fruit machine games.
 
+== [http://mamedev.org/source/src/mame/drivers/acesp.c.html acesp] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/acommand.c.html acommand] ==
 ''' acommand ''' - Inputs aren't fully understood.
 
@@ -58,7 +61,7 @@ Program ROMs need to be decrypted and CPU is custom / unidentified.
 == [http://mamedev.org/source/src/mame/drivers/aristmk4.c.html aristmk4] ==
 ''' 86lions ''' - Runs on earlier, slightly different hardware.
 
-''' arcwins, cgold2, eforest, fhunter, fhuntera ''' - These US-based games require note acceptor and printer support.
+''' cgold2, fhunter, fhuntera ''' - These US-based games require note acceptor and printer support.
 
 ''' clkwise ''' - Needs redump of the program ROMs.
 
