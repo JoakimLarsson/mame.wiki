@@ -1160,6 +1160,9 @@ Skeleton driver.
 == [http://mamedev.org/source/src/mame/drivers/sbugger.c.html sbugger] ==
 ''' sbugger ''' - Bad dump, different revision to working set. 
 
+== [http://mamedev.org/source/src/mame/drivers/scobra.c.html scobra] ==
+''' rescueb ''' - Bootleg on different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/scramble.c.html scramble] ==
 ''' conquer ''' - Bad dump.
 
