@@ -707,6 +707,9 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/maygayep.c.html maygayep] ==
 Skeleton driver for mechanical games.
 
+== [http://mamedev.org/source/src/mame/drivers/maygaysw.c.html maygaysw] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/maygayv1.c.html maygayv1] ==
 Sound hardware hook up isn't correct yet.
 
