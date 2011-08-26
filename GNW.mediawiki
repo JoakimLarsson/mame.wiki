@@ -792,6 +792,7 @@ Skeleton driver for mechanical games.
 Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/maygayv1.c.html maygayv1] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/mazerbla.c.html mazerbla] ==
 Uses a custom video controller which isn't fully understood.  Mazer Blazer appears to use an MM54104 'Digitalker' speech IC, however, the two speech ROMs are undumped.
@@ -848,6 +849,9 @@ Bad dumps, pretty much no information available other than the dump, missing col
 
 == [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
 Almost working. Needs better communications, among other minor improvements.
+
+== [http://mamedev.org/source/src/mame/drivers/mmm.c.html mmm] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/model1.c.html model1] ==
 ''' swa, wingwar, wingwara ''' - Guesswork incomplete on the math copro dsp functions and program impossible to dump.
