@@ -1298,6 +1298,9 @@ Missing hard disk dump. Hardware is similar to Tetris Plus 2.
 == [http://mamedev.org/source/src/mame/drivers/subsino.c.html subsino] ==
 ''' mtrainnv ''' Subsino sold a "Settings/Clear ROM" for some released titles. These devices are *extremely* expensive (and ultra rare, only sold to big casino corporations), and should be placed in the empty socket to fix a dead board due to NVRAM corruption. A version of Magic Train running on subsino.c (unlike mtrain, which is needed to match this program ROM.
 
+== [http://mamedev.org/source/src/mame/drivers/summit.c.html summit] ==
+Needs inputs, prom decode, sound, artwork (lamps), probably some irq masking and the like.
+
 == [http://mamedev.org/source/src/mame/drivers/suna8.c.html suna8] ==
 ''' brickzn, brickzn3, sparkman, starfigh ''' - Protection / encryption (custom CPU modules containing Z80 + encryption logic).
 
