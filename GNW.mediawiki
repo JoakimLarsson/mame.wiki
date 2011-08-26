@@ -459,6 +459,8 @@ In need of laserdisc dump. Skeleton driver.
 
 ''' tenspot ''' - Menu isn't working yet.
 
+''' theendb ''' - Bootleg on slightly different hardware.
+
 ''' warofbugg ''' - Bootleg on slightly different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/galivan.c.html galivan] ==
