@@ -765,6 +765,9 @@ The Sound NMI and/or Interrupts aren't likely to be right. The Sound CPU starts 
 == [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
 Sound is nowhere near perfect, mode 5 causes "sound cpu error" for whatever reason.
 
+== [http://mamedev.org/source/src/mame/drivers/mmm.c.html mmm] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/model1.c.html model1] ==
 ''' swa ''' - Missing MPEG music, due to patent restrictions.
 
