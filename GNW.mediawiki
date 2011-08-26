@@ -617,8 +617,6 @@ All games but sdmg2 and mgdh suffer from incomplete protection simulation.
 
 ''' tarzan, tarzana, starzan ''' - Incomplete dumps.
 
-''' tjsb ''' Sprites decryption is incomplete.
-
 == [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
 Main program / boot code in (currently undumpable) MCU.
 
