@@ -584,6 +584,9 @@ The mechanical games aren't emulated yet.
 
 ''' cashcade ''' - Incomplete dump? Shows a loading error.
 
+== [http://mamedev.org/source/src/mame/drivers/jpmsys7.c.html jpmsys7] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/jubilee.c.html jubilee] ==
 Preliminary driver.
 
