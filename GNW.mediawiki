@@ -1256,6 +1256,9 @@ Skeleton driver. Pinball games.
 
 ''' rebus ''' - Another protected Microhard game.
 
+== [http://mamedev.org/source/src/mame/drivers/splus.c.html splus] ==
+Driver imported from Agemame. Needs modernisation.
+
 == [http://mamedev.org/source/src/mame/drivers/spoker.c.html spoker] ==
 '''3super8''' - Roms are badly dumped.
 
