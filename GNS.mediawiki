@@ -115,9 +115,6 @@ Skeleton driver for fruit machine games.
 == [http://mamedev.org/source/src/mame/drivers/bfm_swp.c.html bfm_swp] ==
 Skeleton driver for fruit machine games.
 
-== [http://mamedev.org/source/src/mame/drivers/bfmsys83.c.html bfmsys83] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/bgt.c.html bgt] ==
 Skeleton driver for fruit machine games.
 
