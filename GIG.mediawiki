@@ -833,7 +833,7 @@ Sprite offset control hasn't been found.
 Video hardware needs a lot of work. Detailed list of problems in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/taitojc.c.html taitojc] ==
-''' sidebs, sidebs2, sidebs2j ''' - 3D graphics system isn't fully implemented.
+3D graphics system isn't fully implemented.
 
 == [http://mamedev.org/source/src/mame/drivers/tatsumi.c.html tatsumi] ==
 Video hardware is extremely complex. Detailed list of problems on top of driver.
