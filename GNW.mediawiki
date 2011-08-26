@@ -484,6 +484,9 @@ Preliminary driver. Hardware is PC-Engine based.
 == [http://mamedev.org/source/src/mame/drivers/glass.c.html glass] ==
 Unemulated protection device with internal rom and suicide capabilities (DS5002FP).
 
+== [http://mamedev.org/source/src/mame/drivers/globalfr.c.html globalfr] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/goldngam.c.html goldngam] ==
 Preliminary driver.
 
