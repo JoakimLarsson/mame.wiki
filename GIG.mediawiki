@@ -674,9 +674,6 @@ Missing dual monitor support. Sprite palettes are not entirely right. ROZ update
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
 ''' sexyboom ''' - 
 
-== [http://mamedev.org/source/src/mame/drivers/saturn.c.html saturn] ==
-Video emulation is lacking some features / the video system isn't completely understood. Detailed list of problems in the driver.
-
 == [http://mamedev.org/source/src/mame/drivers/sbugger.c.html sbugger] ==
 ''' sbuggera ''' - Wrong colors: it looks like there's direct color mapping. Bits from attribute ram connected to r/g/b outputs without use of color prom or color table.
 
@@ -800,6 +797,9 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' koikois, mayjinsn ''' - Marked as imperfect graphics, no further note.
+
+== [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
+Video emulation is lacking some features / the video system isn't completely understood. Detailed list of problems in the driver.
 
 == [http://mamedev.org/source/src/mame/drivers/subsino.c.html subsino] ==
 ''' tisub ''' - Missing color PROMs dump.
