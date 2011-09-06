@@ -257,6 +257,9 @@ Skeleton driver.
 
 ''' gekitsui, zerotrgt ''' - Need better ROZ layer implementation.
 
+== [http://mamedev.org/source/src/mame/drivers/cobra.c.html cobra] ==
+Complicated Konami 3D hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/coinmstr.c.html coinmstr] ==
 Incomplete protection simulation.
 
