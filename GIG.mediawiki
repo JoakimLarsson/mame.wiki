@@ -146,6 +146,9 @@ Driver is still in preliminary status.
 == [http://mamedev.org/source/src/mame/drivers/corona.c.html corona] ==
 ''' re800v3 ''' - Color PROM needs redump.
 
+== [http://mamedev.org/source/src/mame/drivers/cps2.c.html cps2] ==
+''' gigamn2 ''' - A bootleg with a different layer offset.
+
 == [http://mamedev.org/source/src/mame/drivers/cps3.c.html cps3] ==
 Various graphics problems. There's an exhaustive TODO on top of the driver.
 
