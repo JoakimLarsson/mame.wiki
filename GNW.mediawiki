@@ -363,6 +363,15 @@ Driver shows something, but emulation is still incomplete. I8039 based CPU with 
 == [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
 ''' majrjhdx, tenkai2b, tenkaid ''' - Missing dump of the internal rom of the TMP91640.
 
+== [http://mamedev.org/source/src/mame/drivers/ecoinf1.c.html ecoinf1] ==
+Skeleton driver for fruit machine games.
+
+== [http://mamedev.org/source/src/mame/drivers/ecoinf2.c.html ecoinf2] ==
+Skeleton driver for fruit machine games.
+
+== [http://mamedev.org/source/src/mame/drivers/ecoinf3.c.html ecoinf3] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/ecoinfr.c.html ecoinfr] ==
 Skeleton driver for fruit machine games.
 
