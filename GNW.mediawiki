@@ -759,9 +759,6 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/m72.c.html m72] ==
 ''' lohtb ''' - The bootleg hardware is different to the original hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/m92.c.html m92] ==
-''' ppan ''' - Bootleg on different hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/m107.c.html m107] ==
 ''' kftgoal, wpksoc ''' - Missing EEPROM hook-up.
 
