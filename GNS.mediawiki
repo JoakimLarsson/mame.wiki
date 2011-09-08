@@ -579,6 +579,9 @@ Missing laserdisc sound.
 == [http://mamedev.org/source/src/mame/drivers/jalmah.c.html jalmah] ==
 ''' daireika, mjzoomin, urashima ''' - Sound banking needs fixing. It's protection-related for the first version of the MCU (should be somewhere on the work ram/shared ram).
 
+== [http://mamedev.org/source/src/mame/drivers/jeutel.c.html jeutel] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/jokrwild.c.html jokrwild] ==
 Sound hardware isn't hooked up yet.
 
