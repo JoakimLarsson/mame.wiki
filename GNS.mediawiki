@@ -342,6 +342,15 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/dribling.c.html dribling] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/ecoinf1.c.html ecoinf1] ==
+Skeleton driver for fruit machine games.
+
+== [http://mamedev.org/source/src/mame/drivers/ecoinf2.c.html ecoinf2] ==
+Skeleton driver for fruit machine games.
+
+== [http://mamedev.org/source/src/mame/drivers/ecoinf3.c.html ecoinf3] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/ecoinfr.c.html ecoinfr] ==
 Skeleton driver for fruit machine games.
 
