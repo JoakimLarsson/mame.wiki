@@ -656,6 +656,9 @@ Needs better understanding of the master/slave communications, better EEPROM and
 == [http://mamedev.org/source/src/mame/drivers/jangou.c.html jangou] ==
 ''' luckygrl ''' - Encrypted program roms.
 
+== [http://mamedev.org/source/src/mame/drivers/jeutel.c.html jeutel] ==
+Skeleton driver. Pinball games.
+
 == [http://mamedev.org/source/src/mame/drivers/jokrwild.c.html jokrwild] ==
 Missing random number generator, inputs and sound.
 
