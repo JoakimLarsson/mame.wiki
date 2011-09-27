@@ -181,6 +181,8 @@ Priorities aren't perfect.
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
 ''' funkyfig ''' - Scrolling and priorities problems.
 
+''' momotaro ''' - Protection + different blitter commands shuffling.
+
 ''' nettoqc ''' - Marked as imperfect colors.
 
 ''' quiz365, quiz365t ''' - Marked as imperfect graphics.
