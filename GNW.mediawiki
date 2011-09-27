@@ -926,12 +926,6 @@ Incomplete dumps.  Hardware has very strange protection.
 == [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
 ''' airco22b ''' - boots but missing sprite clear DMA?
 
-''' alpin2ra ''' - issues with step lock.
-
-''' cybrcomm ''' -
-
-''' ridgera2 and clones''' - They POST but don't start.
-
 ''' tokyowar ''' - missing sprite clear DMA? Or protection?
 
 == [http://mamedev.org/source/src/mame/drivers/namcos23.c.html namcos23] ==
