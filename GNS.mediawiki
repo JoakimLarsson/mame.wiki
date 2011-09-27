@@ -1182,6 +1182,9 @@ NiLe chipo emulation / hook up isn't perfect yet.
 == [http://mamedev.org/source/src/mame/drivers/ssfindo.c.html ssfindo] ==
 Audio CPU isn't emulated yet (QDSP).
 
+== [http://mamedev.org/source/src/mame/drivers/sshot.c.html sshot] ==
+Needs discrete sound hardware emulation.
+
 == [http://mamedev.org/source/src/mame/drivers/ssingles.c.html ssingles] ==
 Some sounds are missing: at least two of the unused roms contain samples (unknown format, perhaps adpcm).
 
