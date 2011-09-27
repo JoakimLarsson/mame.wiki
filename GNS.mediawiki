@@ -1238,6 +1238,9 @@ Discrete sound hardware emulation is incomplete (missing sonar sound).
 == [http://mamedev.org/source/src/mame/drivers/summit.c.html summit] ==
 Sound hardware isn't hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/sumt8035.c.html sumt8035] ==
+Sound hardware isn't hooked up yet.
+
 == [http://mamedev.org/source/src/mame/drivers/suprridr.c.html suprridr] ==
 The board seems to contain a discrete sound portion which needs to be emulated.
 
