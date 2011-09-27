@@ -303,6 +303,8 @@ Needs decap or simulation of the 2 MCUs (8741).
 Protection simulation is pretty advanced, but still incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
+''' momotaro ''' - Protection + different blitter commands shuffling.
+
 ''' quizchq, quizchql ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/ddragon.c.html ddragon] ==
