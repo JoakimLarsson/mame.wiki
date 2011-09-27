@@ -225,6 +225,9 @@ Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't complet
 
 ''' shpeng ''' - Color PROMs dumps are bad.
 
+== [http://mamedev.org/source/src/mame/drivers/eolith.c.html eolith] ==
+''' candy ''' VRAM erasing doesn't work properly in this game with the logic used in eolith_vram_w.  There are various screens, such as the how to play screen and high score screen where you can see graphics which should have been erased.  It has been verified that these get erased correctly on the real hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/epos.c.html epos] ==
 ''' dealer, igmo ''' - Missing color PROMs dumps.
 
