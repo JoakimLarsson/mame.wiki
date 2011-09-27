@@ -723,7 +723,7 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 == [http://mamedev.org/source/src/mame/drivers/seta2.c.html seta2] ==
 ''' deerhunt and clones, wschamp and clone ''' - Offset tilemap sprite during demo.
 
-''' funcube2, funcube4 ''' -
+''' funcube2, funcube3, funcube4 ''' -
 
 ''' grdians ''' - The map screen after the character selection needs zooming. There is a global zoom register that should affect the background map and the level picture but not the frontmost frame. This latter should use color 7ff (the last one) and ignore the individual color codes in the tiles data. Zooming is also used briefly in pengbros.
 
