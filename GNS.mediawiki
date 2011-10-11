@@ -1443,6 +1443,9 @@ Sound emulation isn't fully accurate.
 == [http://mamedev.org/source/src/mame/drivers/wldarrow.c.html wldarrow] ==
 Sound system is guessed.
 
+== [http://mamedev.org/source/src/mame/drivers/wms.c.html wms] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/wolfpack.c.html wolfpack] ==
 Missing discrete sound emulation and (undumped) audio cassette.
 
