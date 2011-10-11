@@ -726,6 +726,9 @@ Incomplete protection simulation.
 == [http://mamedev.org/source/src/mame/drivers/konamim2.c.html konamim2] ==
 Preliminary driver, needs overall better emulation of the M2 system.
 
+== [http://mamedev.org/source/src/mame/drivers/konendev.c.html konendev] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/kongambl.c.html kongambl] ==
 Skeleton driver for mostly unknown hardware.
 
