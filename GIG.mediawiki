@@ -245,6 +245,9 @@ Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't complet
 == [http://mamedev.org/source/src/mame/drivers/expro02.c.html expro02] ==
 ''' fantasia ''' - GFX glitches.
 
+== [http://mamedev.org/source/src/mame/drivers/famibox.c.html famibox] ==
+Screen modulation (before time out) is not emulated.
+
 == [http://mamedev.org/source/src/mame/drivers/fastlane.c.html fastlane] ==
 Colors don't seem 100% accurate.
 
