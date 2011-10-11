@@ -37,7 +37,7 @@ Starfield emulation is guessed and likely incorrect.
 Color decoding might be ímperfect. Some unknown sprite attributes.
 
 == [http://mamedev.org/source/src/mame/drivers/aleck64.c.html aleck64] ==
-''' mtetrisc, starsldr, vivdolls ''' - N64 video emulation is lacking some features.
+''' doncdoon, hipai, kurufev, mtetrisc, srmvs, starsldr, twrshaft, vivdolls ''' - N64 video emulation is lacking some features.
 
 == [http://mamedev.org/source/src/mame/drivers/alg.c.html alg] ==
 Probably only missing laserdisc dumps.
