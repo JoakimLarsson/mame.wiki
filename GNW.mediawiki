@@ -1505,6 +1505,9 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/wldarrow.c.html wldarrow] ==
 ''' mdrawpkr, mdrawpkra ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/wms.c.html wms] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/wpc_95.c.html wpc_95] ==
 Skeleton driver. Pinball games.
 
