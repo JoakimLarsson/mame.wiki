@@ -110,29 +110,29 @@ The known contributions for this version are, in the order specified in the what
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
-* * [[http://maws.mameworld.info/maws/romset/pepsiman PEPSI Man]]
-* * [[http://maws.mameworld.info/maws/romset/ucytokyu Uchuu Tokkyuu Medalian]]
-* * [[http://maws.mameworld.info/maws/romset/funcube3 Funcube 3]]
-* * [[http://maws.mameworld.info/maws/romset/famibox FamicomBox]]
+* [http://maws.mameworld.info/maws/romset/pepsiman PEPSI Man]
+* [http://maws.mameworld.info/maws/romset/ucytokyu Uchuu Tokkyuu Medalian]
+* [http://maws.mameworld.info/maws/romset/funcube3 Funcube 3]
+* [http://maws.mameworld.info/maws/romset/famibox FamicomBox]
 
 
 '''New clones added'''
-* * [[http://maws.mameworld.info/maws/romset/junglekas Jungle King (alternate sound)]]
-* * [[http://maws.mameworld.info/maws/romset/zerogunaj Zero Gunner (Japan, Model 2A)]]
-* * [[http://maws.mameworld.info/maws/romset/lastbrnxu Last Bronx (USA, Revision A)]]
-* * [[http://maws.mameworld.info/maws/romset/viprp1ua Viper Phase 1 (USA, New Version, set 2)]]
-* * [[http://maws.mameworld.info/maws/romset/vigilantu2 Vigilante (US) - Rev. G]]
-* * [[http://maws.mameworld.info/maws/romset/crusnexoc Cruis'n Exotica v1.0]]
-* * [[http://maws.mameworld.info/maws/romset/nbajamtn NBA Jam T.E. Nani Edition (rev 5.2 8/11/95)]]
-* * [[http://maws.mameworld.info/maws/romset/murogemb Muroge Monaco (set 3)]]
-* * [[http://maws.mameworld.info/maws/romset/butasan Butasan - Pig's & Bomber's (Japan, English)]]
-* * [[http://maws.mameworld.info/maws/romset/aquajacku Aqua Jack (US)]]
+* [http://maws.mameworld.info/maws/romset/junglekas Jungle King (alternate sound)]
+* [http://maws.mameworld.info/maws/romset/zerogunaj Zero Gunner (Japan, Model 2A)]
+* [http://maws.mameworld.info/maws/romset/lastbrnxu Last Bronx (USA, Revision A)]
+* [http://maws.mameworld.info/maws/romset/viprp1ua Viper Phase 1 (USA, New Version, set 2)]
+* [http://maws.mameworld.info/maws/romset/vigilantu2 Vigilante (US) - Rev. G]
+* [http://maws.mameworld.info/maws/romset/crusnexoc Cruis'n Exotica v1.0]
+* [http://maws.mameworld.info/maws/romset/nbajamtn NBA Jam T.E. Nani Edition (rev 5.2 8/11/95)]
+* [http://maws.mameworld.info/maws/romset/murogemb Muroge Monaco (set 3)]
+* [http://maws.mameworld.info/maws/romset/butasan Butasan - Pig's & Bomber's (Japan, English)]
+* [http://maws.mameworld.info/maws/romset/aquajacku Aqua Jack (US)]
 
 
 '''New games marked as GAME_NOT_WORKING'''
-* * [[http://maws.mameworld.info/maws/romset/cmast97 Cherry Master '97]]
-* * [[http://maws.mameworld.info/maws/romset/metalman Metalman]]
-* * [[http://maws.mameworld.info/maws/romset/pimbal Pimbal (Pinball 3000)]]
+* [http://maws.mameworld.info/maws/romset/cmast97 Cherry Master '97]
+* [http://maws.mameworld.info/maws/romset/metalman Metalman]
+* [http://maws.mameworld.info/maws/romset/pimbal Pimbal (Pinball 3000)]
 
 
 [[Category:Releases 2011]]
