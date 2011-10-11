@@ -1,0 +1,138 @@
+== Release Date ==
+MAME 0.143u7 was released on 11 October 2011.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+* [[Andrew Welburn]]
+* [[Arzeno Fabrice]]
+* [[Bat Country Entertainment]]
+* [[Bensonrad]]
+* [[Brian Troha]]
+* [[Corrado Tomaselli]]
+* [[Curt Coder]]
+* [[David Haywood]]
+* [[ElBarto]]
+* [[EMMA Italian Dumping Team]]
+* [[Fat Arnold]]
+* [[Guru]]
+* [[hap]]
+* [[Huygens]]
+* [[Johnboy]]
+* [[Luca Elia]]
+* [[Mamesick]]
+* [[Mariusz Wojcieszek]]
+* [[O. Galibert]]
+* [[Peter Sealy]]
+* [[PinMAME]]
+* [[R. Belmont]]
+* [[R. Mucciarelli]]
+* [[Roberto Fresca]]
+* [[Roberto Zandona']]
+* [[Ryan Holtz]]
+* [[Sandro Ronco]]
+* [[ShouTime]]
+* [[Team Europe]]
+* [[TerryMasters]]
+* [[The Dumping Union]]
+* [[Tormod]]
+* [[Wilbert Pol]]
+* [[Yasuhiro Ogawa]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+*[[Roberto Fresca]] provided a major rewrite of umipoker and saiyukip input system. Added missing inputs, fixing structure. Added button- lamps support and layout to saiyukip, coin counters and complete documented outputs to both games. Also reworked the DIP switches structure to match what the test mode shows, with their respective DIP locations.
+
+* [[Roberto Fresca]] provided complete DIP switches & DIP locations for Umi de Poker and Slot Poker Saiyuki.
+
+* [[Roberto Fresca]] and [[Team Europe]] added Cherry Master '97 PCB layout.
+
+* [[ElBarto]] provided a fix for systems where getc() is a #define rather than a function.
+
+* [[ElBarto]] updated the neogeo driver: Fixed game saving.
+
+* [[Roberto Zandona']] fixed text ram banking in butasan.
+
+* [[Roberto Zandona']] fixed screen size and zoom in blswhstl.
+
+* [[Curt Coder]] exposed the Z80 DART interrupt vector to non-Z80 users.
+
+* [[Peter Sealy]] improved inputs and added some TLB notes in the Aleck64 driver.
+
+* [[Sandro Ronco]] updated the m68000 core. - Fix for MINGW compiler optimization.
+
+* [[Roberto Fresca]] updated the Big10 driver: Fixed default DIP switches and DIP locations.
+
+* [[Ryan Holtz]] and [[Bat Country Entertainment]] fixed all HLSL stability issues except visible crease.
+
+* [[Curt Coder]] fixed Z80DART FIFO starting index.
+
+* [[O. Galibert]] update the m68k core: Activated trace emulation and fixed it.
+
+* [[O. Galibert]] updated the m68000 core: Avoided a case when dropping the irq mask just after taking a auto-acked interrupt would cause a spurious irq.
+
+* [[O. Galibert]] updated the m68000 core: Reset the double-bus/address-error flag where appropriate to avoid halting on consecutive but not linked exceptions.
+
+* [[R. Belmont]] updated the m68k core: preliminary support for ColdFire family and MCF5206E.
+
+* [[hap]] updated namcos22.c: Fixed or improved polygon fade, high priority polygons, texture c-mode, sprite seaming, textlayer alpha/shadow, DSP external memory addressmask, and some other smaller issues.
+
+* [[R. Belmont]] updated the sh3/4 core: fixed big-endian mode.
+
+* [[Mariusz Wojcieszek]] hooked up touch screen to Odeon Twister 2.
+
+* [[Huygens]] fixed incorrect masking of register writes on ay-3-8914, fixes wrong envelope amplitude on games which use hardware enveloping on Intellivision (Thunder Castle, etc).
+
+* [[Guru]] added complete dump for sfish2
+
+* [[hap]] updated namcos22.c: Fixed or improved tokyowar sprite garbage, sprites in alpinesa alpinr2a/b and cybrcycc, sprite x/y flipping, sprite delta x/y, texture c-mode (again), and some z priority issues.
+
+* [[Wilbert Pol]] updated tms9928a.c: Fixed colission detection regression.
+
+* [[R. Belmont]] updated the m68k core: preliminary 68040 MMU implementation.
+
+* [[Roberto Fresca]] figured out the sound system of Muroge Monaco and clones. It's a Delta-Sigma DAC (1-bit/Bitstream), driven by the bit 3 of the output port 0x7000.
+
+* [[Roberto Fresca]] fixed the graphics decode of Las Vegas.
+
+* [[Johnboy]] added correct P1 and M1 for Neo Mr. Do and made some documentation updates in the Neo-Geo driver.
+
+* [[Sandro Ronco]] updated intelfsh.c in order to support AMD 29F080 chip.
+
+* [[hap]] updated namcos23.c: added gun input to Time Crisis 2.
+
+* [[David Haywood]] did further major organization, documentation and reordering of numerous (about 2500) gambling / Fruit machine titles covering multiple systems.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* * [[http://maws.mameworld.info/maws/romset/pepsiman PEPSI Man]]
+* * [[http://maws.mameworld.info/maws/romset/ucytokyu Uchuu Tokkyuu Medalian]]
+* * [[http://maws.mameworld.info/maws/romset/funcube3 Funcube 3]]
+* * [[http://maws.mameworld.info/maws/romset/famibox FamicomBox]]
+
+
+'''New clones added'''
+* * [[http://maws.mameworld.info/maws/romset/junglekas Jungle King (alternate sound)]]
+* * [[http://maws.mameworld.info/maws/romset/zerogunaj Zero Gunner (Japan, Model 2A)]]
+* * [[http://maws.mameworld.info/maws/romset/lastbrnxu Last Bronx (USA, Revision A)]]
+* * [[http://maws.mameworld.info/maws/romset/viprp1ua Viper Phase 1 (USA, New Version, set 2)]]
+* * [[http://maws.mameworld.info/maws/romset/vigilantu2 Vigilante (US) - Rev. G]]
+* * [[http://maws.mameworld.info/maws/romset/crusnexoc Cruis'n Exotica v1.0]]
+* * [[http://maws.mameworld.info/maws/romset/nbajamtn NBA Jam T.E. Nani Edition (rev 5.2 8/11/95)]]
+* * [[http://maws.mameworld.info/maws/romset/murogemb Muroge Monaco (set 3)]]
+* * [[http://maws.mameworld.info/maws/romset/butasan Butasan - Pig's & Bomber's (Japan, English)]]
+* * [[http://maws.mameworld.info/maws/romset/aquajacku Aqua Jack (US)]]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* * [[http://maws.mameworld.info/maws/romset/cmast97 Cherry Master '97]]
+* * [[http://maws.mameworld.info/maws/romset/metalman Metalman]]
+* * [[http://maws.mameworld.info/maws/romset/pimbal Pimbal (Pinball 3000)]]
+
+
+[[Category:Releases 2011]]
