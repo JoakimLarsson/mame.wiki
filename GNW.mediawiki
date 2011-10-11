@@ -95,6 +95,9 @@ Skeleton driver for fruit machine games.
 == [http://mamedev.org/source/src/mame/drivers/astrocorp.c.html astrocorp] ==
 ''' westvent, winbingo, winbingoa, zoo ''' - These games need decryption.
 
+== [http://mamedev.org/source/src/mame/drivers/astropc.c.html astropc] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/atari_s1.c.html atari_s1] ==
 Pinball games. Skeleton driver.
 
@@ -113,6 +116,9 @@ All of these games suffer from some advanced protection that affects them in dif
 
 ''' rrreveng ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/atronic.c.html atronic] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/atvtrack.c.html atvtrack] ==
 Skeleton driver.
 
@@ -124,6 +130,9 @@ Needs better memory map, reversing of the IO port R/W, PIO / CTC / daisy-chain i
 
 == [http://mamedev.org/source/src/mame/drivers/bartop52.c.html bartop52] ==
 Coins and timer were handled by Bartop system bios. Since bios dump is not available, regular Atari 5200 bios is used and game is marked as not working. Game cart is also marked as bad dump as it is done in "console style", i.e. one file for all game data.
+
+== [http://mamedev.org/source/src/mame/drivers/belatra.c.html belatra] ==
+Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/bfcobra.c.html bfcobra] ==
 ''' beeline ''' - Missing floppy disk image.
