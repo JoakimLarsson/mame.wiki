@@ -398,6 +398,9 @@ Skeleton driver for fruit machine games.
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
 Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
+== [http://mamedev.org/source/src/mame/drivers/extrema.c.html extrema] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/famibox.c.html famibox] ==
 NES based skeleton driver.
 
