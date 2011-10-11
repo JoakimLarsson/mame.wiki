@@ -87,7 +87,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Huygens]] fixed incorrect masking of register writes on ay-3-8914, fixes wrong envelope amplitude on games which use hardware enveloping on Intellivision (Thunder Castle, etc).
 
-* [[Guru]] added complete dump for sfish2
+* [[Guru]] added complete dump for sfish2.
 
 * [[hap]] updated namcos22.c: Fixed or improved tokyowar sprite garbage, sprites in alpinesa alpinr2a/b and cybrcycc, sprite x/y flipping, sprite delta x/y, texture c-mode (again), and some z priority issues.
 
@@ -106,7 +106,6 @@ The known contributions for this version are, in the order specified in the what
 * [[hap]] updated namcos23.c: added gun input to Time Crisis 2.
 
 * [[David Haywood]] did further major organization, documentation and reordering of numerous (about 2500) gambling / Fruit machine titles covering multiple systems.
-
 
 == Game Support ==
 '''New games added or promoted from NOT_WORKING status'''
