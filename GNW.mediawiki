@@ -492,6 +492,9 @@ Kaneko protection MCU with internal rom, managing CPU comms.  Decap should possi
 == [http://mamedev.org/source/src/mame/drivers/gamecstl.c.html gamecstl] ==
 'Modern' PC Hardware running a MAME bootleg.
 
+== [http://mamedev.org/source/src/mame/drivers/gamtor.c.html gamtor] ==
+Skeleton driver for fruit machine games.
+
 == [http://mamedev.org/source/src/mame/drivers/getrivia.c.html getrivia] ==
 ''' jokpokera ''' -
 
