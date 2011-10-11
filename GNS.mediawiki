@@ -200,7 +200,7 @@ Skeleton driver for unknown fruit machine hardware.
 ''' gaia, theroes ''' - Sound cuts out occasionally.
 
 == [http://mamedev.org/source/src/mame/drivers/cavesh3.c.html cavesh3] ==
-Skeleton placeholder driver.
+The sound chip isn't emulated yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cb2001.c.html cb2001] ==
 Sound hardware is hooked up but game isn't working yet.
