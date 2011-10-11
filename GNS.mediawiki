@@ -840,9 +840,6 @@ Z80 - YMF271 comms aren't 100% correct yet.
 == [http://mamedev.org/source/src/mame/drivers/munchmo.c.html munchmo] ==
 There are some sustained sounds when there should be silence.
 
-== [http://mamedev.org/source/src/mame/drivers/murogem.c.html murogem] ==
-No sound chip has been confirmed to exist on the PCB.
-
 == [http://mamedev.org/source/src/mame/drivers/murogmbl.c.html murogmbl] ==
 Sound isn't hooked up yet.
 
