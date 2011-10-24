@@ -629,6 +629,9 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/jvh.c.html jvh] ==
 Skeleton driver. Pinball games.
 
+== [http://mamedev.org/source/src/mame/drivers/kas89.c.html kas89] ==
+Some events sound louder than others.
+
 == [http://mamedev.org/source/src/mame/drivers/kickgoal.c.html kickgoal] ==
 Missing PIC dumps. The kickgoal sound rom is also bad.
 
