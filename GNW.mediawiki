@@ -1228,6 +1228,9 @@ Skeleton driver.
 
 ''' zingzipbl ''' - Bootleg on different hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/seta2.c.html seta2] ==
+''' namcostr ''' - Bad dump.
+
 == [http://mamedev.org/source/src/mame/drivers/sfbonus.c.html sfbonus] ==
 ''' amclink ''' - "Game" function unknown.
 
