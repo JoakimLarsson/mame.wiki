@@ -1216,6 +1216,9 @@ Laserdisc hardware.  Has a small list of TODO items that could be looked at prio
 
 ''' f1lap ''' - Protection + Needs a minimum of 2 boards. 
 
+== [http://mamedev.org/source/src/mame/drivers/segajw.c.html segajw] ==
+Skeleton driver.
+
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
 ''' inttoote ''' - Unemulated protection.
 
