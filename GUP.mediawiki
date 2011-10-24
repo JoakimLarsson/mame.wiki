@@ -72,7 +72,7 @@ Protection PAL "characteriser" isn't emulated properly.
 ''' hachamf ''' - MCU simulation *might* be wrong/incorrect.
 
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
-''' alibaba ''' - Mistery items in Ali Baba don't work correctly because of protection.
+''' alibaba, alibabab ''' - Mistery items in Ali Baba don't work correctly because of protection.
 
 == [http://mamedev.org/source/src/mame/drivers/segas16a.c.html segas16a] ==
 ''' dumpmtmt, quartet, quarteta ''' - i8751 MCU dumps needed: the MCUs clearly do more than what we are simulating.
