@@ -520,7 +520,9 @@ Preliminary driver.
 
 ''' pokerduc ''' - Encrypted.
 
-''' royale, royale ''' - 
+''' royale, royale ''' -
+
+''' witchcdk ''' - A rom is corrupt.
 
 == [http://mamedev.org/source/src/mame/drivers/goldstar.c.html goldstar] ==
 ''' cb3c ''' - Bad dump.
