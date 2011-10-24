@@ -579,6 +579,9 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
 Sound hardware isn't hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/igspc.c.html igspc] ==
+Skeleton driver (PC hardware).
+
 == [http://mamedev.org/source/src/mame/drivers/inder.c.html inder] ==
 Skeleton driver. Pinball games.
 
