@@ -462,9 +462,6 @@ Tilemap zoom is wrong, see title screen (misplaced) and level 2 boss (background
 == [http://mamedev.org/source/src/mame/drivers/madalien.c.html madalien] ==
 ''' madaliena ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/magicfly.c.html magicfly] ==
-The palette system needs to be understood.
-
 == [http://mamedev.org/source/src/mame/drivers/malzak.c.html malzak] ==
 Playfield graphics may be banked.
 
