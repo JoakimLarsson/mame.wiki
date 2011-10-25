@@ -1229,7 +1229,7 @@ Skeleton driver.
 ''' zingzipbl ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/seta2.c.html seta2] ==
-''' namcostr ''' - Bad dump.
+''' namcostr ''' - Bad dump. The game has mechanical parts.
 
 == [http://mamedev.org/source/src/mame/drivers/sfbonus.c.html sfbonus] ==
 ''' amclink ''' - "Game" function unknown.
