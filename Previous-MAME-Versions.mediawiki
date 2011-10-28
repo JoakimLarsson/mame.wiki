@@ -624,4 +624,5 @@ The pages mostly are wiki-ized versions of each version's whatsnew.txt, with hyp
 :* [[MAME 0.143u6]]
 :* [[MAME 0.143u7]]
 :* [[MAME 0.143u8]]
+:* [[MAME 0.143u9]]
 |}
