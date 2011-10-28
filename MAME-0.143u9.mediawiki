@@ -1,0 +1,34 @@
+== Release Date ==
+MAME 0.143u9 was released on 27 October 2011.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[Alex Jackson]]
+* [[Angelo Salese]]
+* [[f205v]]
+* [[kanikani]]
+* [[ShouTime]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[kanikani]] fixed listing of switches used by gambling games.
+
+* [[Angelo Salese]] hooked up MC6845 to Laser Base.
+
+* [[Angelo Salese]] and [[Tomasz Slanina]] hooked up PIT to Laser Base.
+
+* [[Alex Jackson]] changed some of the default mappings for analog controls in order to fix various input-fighting bugs (including, but not limited to, MT#4394 and MT#4509). Reverted the u8 change to analog joystick handling--it only partially solved the problem it was meant to fix, it introduced new issues in return, and generally made the code more complicated for little benefit.
+
+* [[f205v]] improved game documentation to Naomi / Triforce / Chihiro HW.
+
+
+== Game Support ==
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/ bsharkjjs Battle Shark (Japan, Joystick)]
