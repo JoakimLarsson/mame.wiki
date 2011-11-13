@@ -141,7 +141,7 @@ Now let's look at each section:
 </ul>
 Let me explain that now.  ALL arcade games through the 21st century ran on a standard arcade monitor, with a 4:3 ratio, just like old CRT monitors.  Vertical games simply rotated the monitor 90 degrees.  No matter what resoloution an arcade PCB runs internally, it is expected to be stretched out to a 4:3 monitor (e.g. 320x240; 640x480, etc.).  So if you want to calculate the screen ratio CORRECTLY:
 <ul>
-<li>The width divided by the height on a horizontal game equals 1.25.
+<li>The width divided by the height on a horizontal game equals 1.33.
 <li>The width divided by the height on a vertical game equals 0.75.
 </ul>
 The other note I'd like to make is that on 99% of arcade games, the borders of the bezel did not touch the border of the monitor.  In fact, most games had an internal black plastic bezel between the monitor and the external artwork, and actually had quite a bit of space between the monitor and the artwork.  On official artwork, I try to make the game screen as big as possible within the bezel window. But, you'll notice that, except for a few select games, the screen doesn't touch the artwork.
