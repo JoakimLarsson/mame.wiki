@@ -1,0 +1,110 @@
+== Release Date ==
+MAME 0.144 was released on 13 November 2011.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[Alex Jackson]]
+* [[Angelo Salese]]
+* [[Arzeno Fabrice]]
+* [[B. Munger]]
+* [[Brian Troha]]
+* [[Carl]]
+* [[Charles MacDonald]]
+* [[Curt Coder]]
+* [[D. Edwardson]]
+* [[David Haywood]]
+* [[f205v]]
+* [[gp-lee]]
+* [[Guru]]
+* [[hap]]
+* [[J. Kretschmer]]
+* [[kanikani]]
+* [[Kevin Eshbach]]
+* [[Krusty]]
+* [[Mariusz Wojcieszek]]
+* [[Michael Zapf]]
+* [[O. Galibert]]
+* [[Phil Bennett]]
+* [[Quantum Leaper]]
+* [[R. Belmont]]
+* [[R. Weidinger]]
+* [[Roberto Zandona']]
+* [[Smitdogg]]
+* [[SPS]]
+* [[Tafoid]]
+* [[The Dumping Union]]
+* [[Tormod]]
+* [[Yohji]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[Tafoid]] fixed up the flicky and clones (system1.c) Dip Switches after a fair amount of playtesting. Also, added some specific set notes related to oddness/differences observed.
+ 
+* [[Alex Jackson]] and [[kanikani]] started an input ports cleanup in the Toaplan drivers:
+** Removed some unused macros from toaplipt.h.
+** Fixed polarity of DIPLOCATIONs in toaplan2.c.
+** Added some missing inputs.
+
+* [[Michael Zapf]] fixed tms99xx STCR command.
+
+* [[Roberto Zandona']] updated xmultipl: fixed tilemaps offsets.
+
+* [[Carl]] updated the SDL port: Add TAP/TUN networking capability and shell script for Configuration.
+
+* [[Alex Jackson]] added some common country and language names to the default strings, and removed some unused and/or redundant strings.
+
+* [[O. Galibert]] provided various improvement to Amiga FDC system.
+
+* [[O. Galibert]] and [[SPS]] updated ipf: Describe the remaining fields.
+
+* [[R. Belmont]] rewrote NCR539x SCSI emulation from scratch.
+
+* [[Alex Jackson]] and [[kanikani]] provided more Toaplan input fixes:
+** Added DIPLOCATIONs and missing inputs to twincobr.c, wardner.c, toaplan2.c.
+** Added information about ingame test/debug features to comments in toaplan2.c.
+** Unified toaplan2.c inputs with the other Toaplan drivers.
+
+* [[David Haywood]] converted neogeo MVS driver to use software lists in preparation for multislot support.
+
+* [[Alex Jackson]] updated neogeo.c: fixed kof98 on non-Windows builds.
+
+* [[Angelo Salese]] added per-channel volume control to ES5505/ES5506 sound chip, and hooked it up to the Taito F3 driver.
+
+* [[Angelo Salese]] added a preliminary ES5510 DSP DRAM input/output latches support in Taito F3 driver, fixes sound in Ring Rage and Riding Fight.
+
+* [[Angelo Salese]], [[Phil Bennett]] and [[Charles MacDonald]] implemented FRC hook-up to Sega System 24 HW, fixes missing SFXs to Bonanza Bros.
+
+* [[Curt Coder]] updated the 6522VIA: Implemented CA2 pulse output mode, and output interrupt state only when it changes.
+
+* [[Curt Coder]] updated the 6532RIOT: Output interrupt state only when it changes.
+
+* [[Arzeno Fabrice]] updated the hikaru driver: added 0.84 BIOS.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/dirtdash Dirt Dash]
+* [http://maws.mameworld.info/maws/romset/galgame Galaxy Game]
+
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/kotm2p King of the Monsters 2 - The Next Thing (prototype)]
+* [http://maws.mameworld.info/maws/romset/alienfnt Alien Front (Rev T)]
+* [http://maws.mameworld.info/maws/romset/hotd2p House of the Dead 2 (prototype)]
+* [http://maws.mameworld.info/maws/romset/18wheels 18 Wheeler (Rev. A)]
+* [http://maws.mameworld.info/maws/romset/zeroteamd Zero Team (set 5, Korea, Dream Soft license)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://maws.mameworld.info/maws/romset/gunbalina Gunbalina (GNN1 Ver.A)]
+* [http://maws.mameworld.info/maws/romset/acheartf Arcana Heart Full]
+* [http://maws.mameworld.info/maws/romset/mbaa Melty Blood Actress Again]
+
+
+[[Category:Releases 2011]]
