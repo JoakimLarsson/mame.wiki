@@ -125,7 +125,7 @@ The known contributions for this version are, in the order specified in the what
 * [http://maws.mameworld.info/maws/romset/pepper27 Pepper II - Version 7]
 * [http://maws.mameworld.info/maws/romset/jjsquawkb2 J. J. Squawkers (bootleg, Blandia Conversion)]
 * [http://maws.mameworld.info/maws/romset/wbeachvl3 World Beach Volleyball (set 3)]
-* [http://maws.mameworld.info/maws/romset/pang3 Pang! 3 (Euro 950511)]
+* [http://maws.mameworld.info/maws/romset/pang3r1 Pang! 3 (Euro 950511)]
 * [http://maws.mameworld.info/maws/romset/brapboysu B.Rap Boys Special (US)]
 * [http://maws.mameworld.info/maws/romset/fortecrd Forte Card (Spanish)]
 * [http://maws.mameworld.info/maws/romset/spiker2 Spiker (2 sets)]
