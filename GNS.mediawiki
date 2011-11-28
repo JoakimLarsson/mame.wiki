@@ -338,6 +338,9 @@ Skeleton driver.
 == [http://mamedev.org/source/src/mame/drivers/dgpix.c.html dgpix] ==
 Needs KS0164 sound chip emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/discoboy.c.html discoboy] ==
+ADPCM has sound volume issues, it's either too loud or too quiet.
+
 == [http://mamedev.org/source/src/mame/drivers/dkong.c.html dkong] ==
 ''' pestplce ''' - Currently using dkongjr sound hardware emulation.
 
