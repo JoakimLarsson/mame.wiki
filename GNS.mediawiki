@@ -1171,7 +1171,7 @@ All SPI games suffer from incomplete Yamaha YMF271-F sound chip emulation.
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
 ''' crazyfgt ''' - Level 2 interrupt should probably be triggered by the 3812 but sound tends to die that way.
 
-''' jjsquawk, jjsquawkb ''' - Player's shot sound is missing (not requested to X1-010?). Many sounds are wrong since MAME 0.62.
+''' jjsquawk, jjsquawkb, jjsquawkb2 ''' - Player's shot sound is missing (not requested to X1-010?). Many sounds are wrong since MAME 0.62.
 
 ''' sokonuke ''' - Sound is imperfect.
 
