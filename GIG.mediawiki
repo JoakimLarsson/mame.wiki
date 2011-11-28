@@ -196,7 +196,7 @@ Priorities aren't perfect.
 == [http://mamedev.org/source/src/mame/drivers/deco32.c.html deco32] ==
 ''' dragngun, tattass, tattassa ''' - Tattoo Assassins & Dragongun use an unemulated chip (Ace/Jack) for special blending effects. It's exact effect is unclear.
 
-''' lockload, lockloadu ''' - Marked as imperfect graphics.
+''' gunhard, lockload, lockloadu ''' - Marked as imperfect graphics.
 
 ''' nslasher, nslasherj, nslashers ''' - Marked as imperfect graphics.
 
