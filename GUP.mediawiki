@@ -4,6 +4,8 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 == [http://mamedev.org/source/src/mame/drivers/alpha68k.c.html alpha68k] ==
 ''' sbasebal ''' - MCU simulation is incomplete. See driver for notes.
 
+''' sstingry ''' - Super Stingray MCU irq controls timer speed, needs the MCU to be hooked up.
+
 == [http://mamedev.org/source/src/mame/drivers/atarig42.c.html atarig42] ==
 ''' roadriot, roadrioto''' - ASIC65 for Road Riot not quite perfect.
 
