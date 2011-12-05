@@ -1309,9 +1309,6 @@ Skeleton driver for fruit machine games.
 == [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
 Missing hard disk dump. Hardware is similar to Tetris Plus 2.
 
-== [http://mamedev.org/source/src/mame/drivers/strnskil.c.html strnskil] ==
-''' banbam, pettanp ''' - Protection MCU.. seems to be a data (or code?) ROM for it tho.
-
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 ''' decathlt ''' - Funky DMA/decompression protection (reads gfx data via protection chip, descramble / decompress? scrambled registers).
 
