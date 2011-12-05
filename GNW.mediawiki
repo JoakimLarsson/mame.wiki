@@ -1447,6 +1447,9 @@ Very strange, may be missing a rom, schematics available.
 == [http://mamedev.org/source/src/mame/drivers/triforce.c.html triforce] ==
 Skeleton driver. Needs Gamecube emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/trucocl.c.html trucocl] ==
+You can't coin-up after first game over.
+
 == [http://mamedev.org/source/src/mame/drivers/trvmadns.c.html trvmadns] ==
 Random hangs, probably due to incorrect question banking.
 
