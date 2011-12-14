@@ -31,4 +31,4 @@ The known contributions for this version are, in the order specified in the what
 
 == Game Support ==
 '''New clones added'''
-* [http://maws.mameworld.info/maws/romset/ bsharkjjs Battle Shark (Japan, Joystick)]
+* [http://maws.mameworld.info/maws/romset/bsharkjjs Battle Shark (Japan, Joystick)]
