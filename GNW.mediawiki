@@ -242,7 +242,7 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 ''' quizard, quizrr40, quizrr41, quizrr42 '' - The protection hasn't been completely beaten yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cesclass.c.html cesclass] ==
-Skeleton driver.
+Needs custom layout for dual LCDs, artwork and lamps position needed to make progresses, U43 and U44 bad in Trap Shoot Classic, games are incredibly sluggish, irq sources are unknown, Trap Shoot Classic runs on a single LCD, needs mod.
 
 == [http://mamedev.org/source/src/mame/drivers/cham24.c.html cham24] ==
 Missing coins and timer due to unemulated Amtel MCU.
