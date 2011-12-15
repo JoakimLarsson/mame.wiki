@@ -1,0 +1,67 @@
+== Release Date ==
+MAME 0.144u3 was released on 14 December 2011.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[Angelo Salese]]
+* [[boredstu]]
+* [[Chad]]
+* [[Corrado Tomaselli]]
+* [[f205v]]
+* [[hap]]
+* [[Kevin Eshbach]]
+* [[Lord Nightmare]]
+* [[Mariusz Wojcieszek]]
+* [[Robotype]]
+* [[Tafoid]]
+* [[Team CPS-1]]
+* [[Tomasz Slanina]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[Angelo Salese]] added video, sound and basic i/o to the CES Classic driver, games are currently sort of playable.
+
+* [[Angelo Salese]] completely removed deprecat.h and partial frame irq hacks from the core. Full list of drivers changed by this can be found at http://mamedev.emulab.it/kale/fast/files/deprecat_removal.zip.
+
+* [[Angelo Salese]] converted Sliver to RAMDAC device.
+
+* [[Lord Nightmare]] and [[Angelo Salese]] added ay8910_reset_w() function, used by Joyful Road / Munch Mobile for resetting the AYs on-the-fly. Fixes substained sounds in the aforementioned game.
+
+* [[Chad]] put an handling error where filenames are too long.
+
+* [[Tomasz Slanina]] fixed IRQ and NMI generation in Joyful Road driver according to schematics.
+
+* [[Team CPS-1]]: provided a CPS-1 update:
+** Added LWCHR.3A, ST22B.1A, STF29.1A, TK22B.1A, VA24B.1A, YI24B.1A PALs.
+** Fixed wofch to use proper EPROM TK2(CH)_07.9A since the previous dump was found to be bad.
+** [[Corrado Tomaselli]] fixed wof, wofa, wofj, wofch ROMs labels and locations, added Q-Sound PALs and pcb infos.
+** [[Corrado Tomaselli]] updated captcomm and clones: CCPRG.11D marked as NO_DUMP, the one dumped was CCPRG1.11D.
+** Fixed dinoj, punisherj ROMs labels and locations, added Q-Sound PALs.
+** Fixed sfzch, sfzbch GFX and sound ROMs labels and locations.
+** Minor cleanups and fixes.
+
+* [[Angelo Salese]] converted Paint & Puzzle driver to use proper VGA core.
+
+* [[f205v]] and [[Corrado Tomaselli]] provided PROM dump for Birdiy.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/keith Keith Courage In Alpha Zones]
+* [http://maws.mameworld.info/maws/romset/aliencr Alien Crush]
+* [http://maws.mameworld.info/maws/romset/paclandp Pac-Land (United Amusements PC Engine)]
+
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/exzisust Exzisus (TAD License)]
+* [http://maws.mameworld.info/maws/romset/guzzlers Guzzler (Swimmer Conversion)]
+* [http://maws.mameworld.info/maws/romset/wof Warriors of Fate 921031 ETC]
+
+
+[[Category:Releases 2011]]
