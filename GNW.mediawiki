@@ -767,9 +767,6 @@ Needs implementation of the remaining video features and sound interface.  Input
 == [http://mamedev.org/source/src/mame/drivers/neptunp2.c.html neptunp2] ==
 Skeleton driver. Missing GFX ROMs dump.
 
-== [http://mamedev.org/source/src/mame/drivers/nexus3d.c.html nexus3d] ==
-Skeleton driver. ARM based hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/nightgal.c.html nightgal] ==
 ''' ngalsumr, sexygal, sweetgal ''' - Missing protection simulation.
 
