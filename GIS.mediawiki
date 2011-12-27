@@ -20,6 +20,7 @@ Fruit machine hardware. M68000 based.
 Fruit machine hardware. Possibly PC based.
 
 == [http://mamedev.org/source/src/mame/drivers/atari_s1.c.html atari_s1] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/atronic.c.html atronic] ==
 
