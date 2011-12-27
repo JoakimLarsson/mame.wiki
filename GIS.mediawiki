@@ -67,10 +67,13 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/de_2.c.html de_2] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/de_3.c.html de_3] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/de_3b.c.html de_3b] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/dfruit.c.html dfruit] ==
 
@@ -79,34 +82,45 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/extrema.c.html extrema] ==
 
 == [http://mamedev.org/source/src/mame/drivers/flicker.c.html flicker] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/funkball.c.html funkball] ==
 
 == [http://mamedev.org/source/src/mame/drivers/g627.c.html g627] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/globalfr.c.html globalfr] ==
 
 == [http://mamedev.org/source/src/mame/drivers/gp_1.c.html gp_1] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/gp_2.c.html gp_2] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/gts1.c.html gts1] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/gts3.c.html gts3] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/gts80.c.html gts80] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/gts80a.c.html gts80a] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/gts80b.c.html gts80b] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/hankin.c.html hankin] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/hazelgr.c.html hazelgr] ==
 
 == [http://mamedev.org/source/src/mame/drivers/igspc.c.html igspc] ==
 
 == [http://mamedev.org/source/src/mame/drivers/inder.c.html inder] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
 
@@ -117,8 +131,10 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/itgamble.c.html itgamble] ==
 
 == [http://mamedev.org/source/src/mame/drivers/jeutel.c.html jeutel] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/jp.c.html jp] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/jpmmps.c.html jpmmps] ==
 
@@ -127,18 +143,22 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/jpmsys7.c.html jpmsys7] ==
 
 == [http://mamedev.org/source/src/mame/drivers/jvh.c.html jvh] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/lastbank.c.html lastbank] ==
 
 == [http://mamedev.org/source/src/mame/drivers/ltd.c.html ltd] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/maygayep.c.html maygayep] ==
 
 == [http://mamedev.org/source/src/mame/drivers/maygaysw.c.html maygaysw] ==
 
 == [http://mamedev.org/source/src/mame/drivers/mephisto.c.html mephisto] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/micropin.c.html micropin] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/midqslvr.c.html midqslvr] ==
 
@@ -149,20 +169,26 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/mpu5.c.html mpu5] ==
 
 == [http://mamedev.org/source/src/mame/drivers/mrgame.c.html mrgame] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/namcops2.c.html namcops2] ==
 
 == [http://mamedev.org/source/src/mame/drivers/nexus3d.c.html nexus3d] ==
 
 == [http://mamedev.org/source/src/mame/drivers/peyper.c.html peyper] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/play_1.c.html play_1] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/play_2.c.html play_2] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/play_3.c.html play_3] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/play_5.c.html play_5] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/pluto5.c.html pluto5] ==
 
@@ -177,46 +203,65 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
 
 == [http://mamedev.org/source/src/mame/drivers/rowamet.c.html rowamet] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s11.c.html s11] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s11a.c.html s11a] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s11b.c.html s11b] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s11c.c.html s11c] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s3.c.html s3] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s4.c.html s4] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s6.c.html s6] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s6a.c.html s6a] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s7.c.html s7] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s8.c.html s8] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s9.c.html s9] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/sleic.c.html sleic] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/spectra.c.html spectra] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/spinb.c.html spinb] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/st_mp100.c.html st_mp100] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/st_mp200.c.html st_mp200] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/stellafr.c.html stellafr] ==
 
 == [http://mamedev.org/source/src/mame/drivers/sumt8035.c.html sumt8035] ==
 
 == [http://mamedev.org/source/src/mame/drivers/taito.c.html taito] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/techno.c.html techno] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/tokyocop.c.html tokyocop] ==
 
@@ -229,35 +274,48 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/unkpcp.c.html unkpcp] ==
 
 == [http://mamedev.org/source/src/mame/drivers/vd.c.html vd] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/vega.c.html vega] ==
 
 == [http://mamedev.org/source/src/mame/drivers/vp101.c.html vp101] ==
 
 == [http://mamedev.org/source/src/mame/drivers/white_mod.c.html white_mod] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wico.c.html wico] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wms.c.html wms] ==
 
 == [http://mamedev.org/source/src/mame/drivers/wpc_95.c.html wpc_95] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wpc_an.c.html wpc_an] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wpc_dcs.c.html wpc_dcs] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wpc_dot.c.html wpc_dot] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wpc_flip1.c.html wpc_flip1] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wpc_flip2.c.html wpc_flip2] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wpc_s.c.html wpc_s] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/xtom3d.c.html xtom3d] ==
 
 == [http://mamedev.org/source/src/mame/drivers/zac_1.c.html zac_1] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/zac_2.c.html zac_2] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/zac_proto.c.html zac_proto] ==
+Pinball hardware.
