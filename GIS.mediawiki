@@ -5,6 +5,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 Fruit machine hardware. Z80 based?
 
 == [http://mamedev.org/source/src/mame/drivers/acesp.c.html acesp] ==
+Fruit machine hardware. HD6301 based.
 
 == [http://mamedev.org/source/src/mame/drivers/allied.c.html allied] ==
 
