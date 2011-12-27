@@ -43,6 +43,7 @@ Bingo hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/by35.c.html by35] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/by6803.c.html by6803] ==
 
