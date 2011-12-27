@@ -257,9 +257,6 @@ Driver doesn't work. Sound hook up can't be verified.
 == [http://mamedev.org/source/src/mame/drivers/destroyr.c.html destroyr] ==
 Needs discrete sound hardware emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/dfruit.c.html dfruit] ==
-Skeleton driver.
-
 == [http://mamedev.org/source/src/mame/drivers/dgpix.c.html dgpix] ==
 Needs KS0164 sound chip emulation.
 
