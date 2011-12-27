@@ -52,6 +52,7 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/byvid.c.html byvid] ==
+Video / pinball combo.
 
 == [http://mamedev.org/source/src/mame/drivers/capcom.c.html capcom] ==
 
