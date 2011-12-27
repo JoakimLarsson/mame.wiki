@@ -22,12 +22,6 @@ Driver moved from MESS to MAME, since there were arcade games based on the 3DO. 
 
 ''' starspnr ''' - Most likely needs a redump of the program ROMs.
 
-== [http://mamedev.org/source/src/mame/drivers/aces1.c.html aces1] ==
-Skeleton driver for fruit machine games.
-
-== [http://mamedev.org/source/src/mame/drivers/acesp.c.html acesp] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/acommand.c.html acommand] ==
 ''' acommand ''' - Inputs aren't fully understood.
 
@@ -43,14 +37,8 @@ Laserdisc games. They all work in theory, but are waiting for a good quality las
 == [http://mamedev.org/source/src/mame/drivers/alien.c.html alien] ==
 Skeleton driver (SH4 based system).
 
-== [http://mamedev.org/source/src/mame/drivers/allied.c.html allied] ==
-Pinball games. Skeleton driver.
-
 == [http://mamedev.org/source/src/mame/drivers/alpha68k.c.html alpha68k] ==
 ''' goldmedb ''' - It uses a 68705 in place of the Alpha controller.
-
-== [http://mamedev.org/source/src/mame/drivers/alvg.c.html alvg] ==
-Pinball games. Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/amaticmg.c.html amaticmg] ==
 Program ROMs need to be decrypted and CPU is custom / unidentified.
@@ -86,20 +74,11 @@ Skeleton driver. System is SH4 based.
 == [http://mamedev.org/source/src/mame/drivers/artmagic.c.html artmagic] ==
 ''' nova ''' - Runs on different hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/astrafr.c.html astrafr] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
 ''' tenpindx ''' - This game used a physical hockey puck which the player slid down the bowling alley. Sensors on the other end picked up the location and velocity of the puck and simulated the pin behavior. Requires simulation of this input interface in order to be considered working.
 
 == [http://mamedev.org/source/src/mame/drivers/astrocorp.c.html astrocorp] ==
 ''' westvent, winbingo, winbingoa, zoo ''' - These games need decryption.
-
-== [http://mamedev.org/source/src/mame/drivers/astropc.c.html astropc] ==
-Skeleton driver for fruit machine games.
-
-== [http://mamedev.org/source/src/mame/drivers/atari_s1.c.html atari_s1] ==
-Pinball games. Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/atari_s2.c.html atari_s2] ==
 Pinball games. Skeleton driver.
@@ -116,14 +95,11 @@ All of these games suffer from some advanced protection that affects them in dif
 
 ''' rrreveng ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/atronic.c.html atronic] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/atvtrack.c.html atvtrack] ==
 Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/avt.c.html avt] ==
-Needs better memory map, reversing of the IO port R/W, PIO / CTC / daisy-chain interrupts and inputs.
+Needs CTC and daisy-chain.
 
 == [http://mamedev.org/source/src/mame/drivers/badlands.c.html badlands] ==
 ''' badlandb ''' - This bootleg runs on heavily modified hardware and needs a redump of 2 roms.
@@ -131,16 +107,10 @@ Needs better memory map, reversing of the IO port R/W, PIO / CTC / daisy-chain i
 == [http://mamedev.org/source/src/mame/drivers/bartop52.c.html bartop52] ==
 Coins and timer were handled by Bartop system bios. Since bios dump is not available, regular Atari 5200 bios is used and game is marked as not working. Game cart is also marked as bad dump as it is done in "console style", i.e. one file for all game data.
 
-== [http://mamedev.org/source/src/mame/drivers/belatra.c.html belatra] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/bfcobra.c.html bfcobra] ==
 ''' beeline ''' - Missing floppy disk image.
 
 ''' inquiztr ''' - Missing floppy disk image.
-
-== [http://mamedev.org/source/src/mame/drivers/bfm_sc1.c.html bfm_sc1] ==
-Fruit machine games. Driver is in the early stages.
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc2.c.html bfm_sc2] ==
 ''' m_bcgslm, m_brkfst and clones, m_bfocus, m_cpeno1, m_luvjob ''' - Mechanical games imported from AgeMame.
@@ -148,26 +118,8 @@ The fruit machine games don't work either.
 
 ''' quintond ''' - Missing emulation of RS232 data link device (see BACTA Datapak specs for more info).
 
-== [http://mamedev.org/source/src/mame/drivers/bfm_sc4.c.html bfm_sc4] ==
-Skeleton driver for fruit machine games.
-
-== [http://mamedev.org/source/src/mame/drivers/bfm_sc5.c.html bfm_sc5] ==
-Skeleton driver for fruit machine games.
-
-== [http://mamedev.org/source/src/mame/drivers/bfm_swp.c.html bfm_swp] ==
-Skeleton driver for fruit machine games.
-
-== [http://mamedev.org/source/src/mame/drivers/bfmsys83.c.html bfmsys83] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/bfmsys85.c.html bfmsys85] ==
 Driver imported from AgeMame.
-
-== [http://mamedev.org/source/src/mame/drivers/bgt.c.html bgt] ==
-Skeleton driver for fruit machine games.
-
-== [http://mamedev.org/source/src/mame/drivers/bingo.c.html bingo] ==
-Pinball games. Skeleton driver. 
 
 == [http://mamedev.org/source/src/mame/drivers/bingoc.c.html bingoc] ==
 Missing terminal roms. Sound banking could be wrong. 
@@ -195,21 +147,6 @@ There is an undumped 68705 MCU.
 == [http://mamedev.org/source/src/mame/drivers/buster.c.html buster] ==
 Skeleton driver.
 
-== [http://mamedev.org/source/src/mame/drivers/by17.c.html by17] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/by35.c.html by35] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/by6803.c.html by6803] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/by68701.c.html by68701] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/byvid.c.html byvid] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/cabaret.c.html cabaret] ==
 Not fully playable beacuse of some pitfalls.
 
@@ -218,12 +155,6 @@ PC hardware needs more work.
 
 == [http://mamedev.org/source/src/mame/drivers/calomega.c.html calomega] ==
 Some bad/incomplete dumps and some hardware features are not correctly emulated.
-
-== [http://mamedev.org/source/src/mame/drivers/capcom.c.html capcom] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/castle.c.html castle] ==
-Skeleton driver for unknown fruit machine hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/cavesh3.c.html cavesh3] ==
 ''' mmmbanc ''' - Needs touch screen support.
@@ -299,9 +230,6 @@ GFX roms in black 'blobs' (Dox working on it)
 == [http://mamedev.org/source/src/mame/drivers/cubocd32.c.html cubocd32] ==
 ''' odeontw2 ''' - Inputs don't seem to work.
 
-== [http://mamedev.org/source/src/mame/drivers/cupidon.c.html cupidon] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/cybertnk.c.html cybertnk] ==
 Needs improved sprite emulation, road emulation, tilemap scrolling, color banking, inputs dont't seem to work in game.
 
@@ -325,18 +253,6 @@ Protection simulation is pretty advanced, but still incomplete.
 == [http://mamedev.org/source/src/mame/drivers/ddz.c.html ddz] ==
 ''' ddz ''' - Skeleton driver. Hardware similar to crystal.c. Roms appear to be encrypted / scrambled.
 
-== [http://mamedev.org/source/src/mame/drivers/de_1.c.html de_1] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/de_2.c.html de_2] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/de_3.c.html de_3] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/de_3b.c.html de_3b] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/dec0.c.html dec0] ==
 ''' automat, ffantasybl, secretab ''' - Bootlegs on different hardware.
 
@@ -359,9 +275,6 @@ The driver needs better video e I/O emulation, laserdisc hook-ups.
 == [http://mamedev.org/source/src/mame/drivers/deshoros.c.html deshoros] ==
 Needs graphics emulation through artwork system and printer emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/dfruit.c.html dfruit] ==
-Skeleton driver.
-
 == [http://mamedev.org/source/src/mame/drivers/dlair.c.html dlair] ==
 Laserdisc games. Work in theory, but are waiting for a good quality laserdisc dump.
 
@@ -376,9 +289,6 @@ Driver shows something, but emulation is still incomplete. I8039 based CPU with 
 
 == [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
 ''' majrjhdx, tenkai2b, tenkaid ''' - Missing dump of the internal rom of the TMP91640.
-
-== [http://mamedev.org/source/src/mame/drivers/ecoinf1.c.html ecoinf1] ==
-Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/ecoinf2.c.html ecoinf2] ==
 Skeleton driver for fruit machine games.
@@ -398,9 +308,6 @@ Skeleton driver for fruit machine games.
 == [http://mamedev.org/source/src/mame/drivers/esh.c.html esh] ==
 Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
-== [http://mamedev.org/source/src/mame/drivers/extrema.c.html extrema] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/f1gp.c.html f1gp] ==
 ''' f1gpb ''' - Bootleg on different hardware.
 
@@ -410,11 +317,8 @@ Skeleton driver for fruit machine games.
 == [http://mamedev.org/source/src/mame/drivers/firebeat.c.html firebeat] ==
 Driver is incomplete. Missing MIDI card emulation, video emulation problems..
 
-== [http://mamedev.org/source/src/mame/drivers/flicker.c.html flicker] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/fortecar.c.html fortecar] ==
-Missing banckswitching, inputs, ..
+''' fortecar ''' - Requires a proper EEPROM dump, doesn't start due of it.
 
 == [http://mamedev.org/source/src/mame/drivers/freekick.c.html freekick] ==
 ''' freekick, countrun ''' - Main program inside of custom CPU block.
@@ -422,9 +326,6 @@ Missing banckswitching, inputs, ..
 ''' countrb2 ''' - Possible bad dump, or encrypted.
 
 ''' gigas ''' - One of the program roms is a bad dump.
-
-== [http://mamedev.org/source/src/mame/drivers/funkball.c.html funkball] ==
-Skeleton driver. PC hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
 
@@ -443,9 +344,6 @@ Skeleton driver. PC hardware.
 ''' soccernw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly.
 
 ''' saloon ''' - This game is totally encrypted. No PIAs to drive I/O.
-
-== [http://mamedev.org/source/src/mame/drivers/g627.c.html g627] ==
-Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/gaelco2.c.html gaelco2] ==
 ''' aligator, touchgo, touchgoe, touchgon, wrally2 ''' - Unemulated protection device with internal rom and suicide capabilities (DS5002FP). There's an unprotected versions of Alligator Hunt and it might be possible to simulate the protection in the protected version, but it isn't easy, looks like MCU may provide ROM patches.
@@ -507,9 +405,6 @@ Preliminary driver. Hardware is PC-Engine based.
 == [http://mamedev.org/source/src/mame/drivers/glass.c.html glass] ==
 Unemulated protection device with internal rom and suicide capabilities (DS5002FP).
 
-== [http://mamedev.org/source/src/mame/drivers/globalfr.c.html globalfr] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/goldngam.c.html goldngam] ==
 Preliminary driver.
 
@@ -547,12 +442,6 @@ Preliminary driver.
 
 ''' unkch1, unkch2, unkch3, unkch4 ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/gp_1.c.html gp_1] ==
-Skeleton driver. Poker games.
-
-== [http://mamedev.org/source/src/mame/drivers/gp_2.c.html gp_2] ==
-Skeleton driver. Poker games.
-
 == [http://mamedev.org/source/src/mame/drivers/gpworld.c.html gpworld] ==
 Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
@@ -561,21 +450,6 @@ Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc
 
 == [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
 Driver is still in preliminary status. Most games show something and/or are somewhat playable.
-
-== [http://mamedev.org/source/src/mame/drivers/gts1.c.html gts1] ==
-Skeleton driver. Poker games.
-
-== [http://mamedev.org/source/src/mame/drivers/gts3.c.html gts3] ==
-Skeleton driver. Poker games.
-
-== [http://mamedev.org/source/src/mame/drivers/gts80.c.html gts80] ==
-Skeleton driver. Poker games.
-
-== [http://mamedev.org/source/src/mame/drivers/gts80a.c.html gts80a] ==
-Skeleton driver. Poker games.
-
-== [http://mamedev.org/source/src/mame/drivers/gts80b.c.html gts80b] ==
-Skeleton driver. Poker games.
 
 == [http://mamedev.org/source/src/mame/drivers/guab.c.html guab] ==
 ''' crisscrs ''' - Missing disk image dump.
@@ -586,9 +460,6 @@ Skeleton driver. Poker games.
 == [http://mamedev.org/source/src/mame/drivers/gunpey.c.html gunpey] ==
 Complex video chip, supports compressed graphics formats etc. Skeleton driver, work has been done, but no good progress made.
 
-== [http://mamedev.org/source/src/mame/drivers/hankin.c.html hankin] ==
-Skeleton driver. Poker games.
-
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
 ''' harddriv1 ''' -
 
@@ -597,9 +468,6 @@ Skeleton driver. Poker games.
 ''' steeltalp ''' -
 
 ''' hdrivairp ''' -
-
-== [http://mamedev.org/source/src/mame/drivers/hazelgr.c.html hazelgr] ==
-Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/hikaru.c.html hikaru] ==
 Skeleton driver.
@@ -645,17 +513,8 @@ All games but sdmg2 and mgdh suffer from incomplete protection simulation.
 == [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
 Main program / boot code in (currently undumpable) MCU.
 
-== [http://mamedev.org/source/src/mame/drivers/igspc.c.html igspc] ==
-Skeleton driver (PC hardware).
-
 == [http://mamedev.org/source/src/mame/drivers/igspoker.c.html igspoker] ==
 ''' stellecu ''' - Bad dump.
-
-== [http://mamedev.org/source/src/mame/drivers/inder.c.html inder] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
-Probably missing code in epoxy block.
 
 == [http://mamedev.org/source/src/mame/drivers/ironhors.c.html ironhors] ==
 ''' farwest ''' - Bootleg running on different hardware.
@@ -663,61 +522,31 @@ Probably missing code in epoxy block.
 == [http://mamedev.org/source/src/mame/drivers/istellar.c.html istellar] ==
 Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
-== [http://mamedev.org/source/src/mame/drivers/itgambl2.c.html itgambl2] ==
-Italian Gambling games based on H8/3337 MCU. Internal ROM is currently undumpable.
-
-== [http://mamedev.org/source/src/mame/drivers/itgambl3.c.html itgambl3] ==
-Italian Gambling games based on Mitsubishi (Renesas) M16C MCU family. Internal ROM is currently undumpable.
-
-== [http://mamedev.org/source/src/mame/drivers/itgamble.c.html itgamble] ==
-Mostly Italian Gambling games mostly based on H8/3048 MCU. Internal ROM is currently undumpable.
-
 == [http://mamedev.org/source/src/mame/drivers/jackpool.c.html jackpool] ==
 Needs better understanding of the master/slave communications, better EEPROM and NVRAM hook-up.
 
 == [http://mamedev.org/source/src/mame/drivers/jangou.c.html jangou] ==
 ''' luckygrl ''' - Encrypted program roms.
 
-== [http://mamedev.org/source/src/mame/drivers/jeutel.c.html jeutel] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/jokrwild.c.html jokrwild] ==
 Missing random number generator, inputs and sound.
 
-== [http://mamedev.org/source/src/mame/drivers/jp.c.html jp] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/jpmimpct.c.html jpmimpct] ==
 The mechanical games aren't emulated yet.
-
-== [http://mamedev.org/source/src/mame/drivers/jpmmps.c.html jpmmps] ==
-Skeleton driver.
-
-== [http://mamedev.org/source/src/mame/drivers/jpms80.c.html jpms80] ==
-Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/jpmsys5.c.html jpmsys5] ==
 The mechanical games aren't emulated yet.
 
 ''' cashcade ''' - Incomplete dump? Shows a loading error.
 
-== [http://mamedev.org/source/src/mame/drivers/jpmsys7.c.html jpmsys7] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/jubilee.c.html jubilee] ==
 Preliminary driver. Needs better memory map, correct video RAM offset, CRT controller hook up.
-
-== [http://mamedev.org/source/src/mame/drivers/jvh.c.html jvh] ==
-Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/kingdrby.c.html kingdrby] ==
 ''' cowrace ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/kinst.c.html kinst] ==
 ''' kinst2k3, kinst2k4 ''' - Upgrade kits.
-
-== [http://mamedev.org/source/src/mame/drivers/kissproto.c.html kissproto] ==
-Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
 Incomplete protection simulation.
@@ -769,9 +598,6 @@ Annoying VDP-like chip controlling access to video devices.  Commands not fully 
 == [http://mamedev.org/source/src/mame/drivers/ltcasino.c.html ltcasino] ==
 ''' ltcasinn ''' - Missing inputs.
 
-== [http://mamedev.org/source/src/mame/drivers/ltd.c.html ltd] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/lucky74.c.html lucky74] ==
 ''' lucky74a ''' -  The program ROM seems incomplete or encrypted in some smart way.
 
@@ -816,12 +642,6 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/maygay1b.c.html maygay1b] ==
 Mechanical game imported from AGEMAME.
 
-== [http://mamedev.org/source/src/mame/drivers/maygayep.c.html maygayep] ==
-Skeleton driver for mechanical games.
-
-== [http://mamedev.org/source/src/mame/drivers/maygaysw.c.html maygaysw] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/maygayv1.c.html maygayv1] ==
 Skeleton driver for fruit machine games.
 
@@ -842,9 +662,6 @@ Mainly just need the inputs hooked up, which are mapped to the parallel port via
 == [http://mamedev.org/source/src/mame/drivers/megatech.c.html megatech] ==
 Incorrect behavior at time out and there are some sms based games which aren't yet fully supported.
 
-== [http://mamedev.org/source/src/mame/drivers/mephisto.c.html mephisto] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/merit.c.html merit] ==
 ''' dodge ''' - Incomplete dump.
 
@@ -856,12 +673,6 @@ Skeleton driver. Extremely complex prototype hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
 ''' puzzlet ''' - An unknown unemulated chip (probably a PIC) provides protection.
-
-== [http://mamedev.org/source/src/mame/drivers/micropin.c.html micropin] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/midqslvr.c.html midqslvr] ==
-Skeleton driver. PC hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/midvunit.c.html midvunit] ==
 ''' offroadc ''' - some calculation bug in the TMS32031 (I suspect) causes the clip plane to clip out a number of close polygons, most importantly your truck. As-is, the game is sort of playable, if you like some extra challenge.
@@ -881,9 +692,6 @@ Bad dumps, pretty much no information available other than the dump, missing col
 == [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
 Almost working. Needs better communications, among other minor improvements.
 
-== [http://mamedev.org/source/src/mame/drivers/mmm.c.html mmm] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/model1.c.html model1] ==
 ''' swa, wingwar, wingwara ''' - Guesswork incomplete on the math copro dsp functions and program impossible to dump.
 
@@ -899,9 +707,6 @@ Preliminary driver. Possibly missing a rom.
 == [http://mamedev.org/source/src/mame/drivers/moo.c.html moo] ==
 ''' moobl ''' - Bootleg on different hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/mpu2.c.html mpu2] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/mpu3.c.html mpu3] ==
 Most games fail to boot, giving the CPU a 'WAIT' instruction then sitting there; some complain about Characterizer (protection) and then do the same; a few boot to show light displays with no LED text; some display misaligned LED text; many run VERY slowly, even when the CPU is inactive (inefficient MAME timer system overhead?).
 
@@ -911,23 +716,14 @@ Mechanical games imported from AGEMAME.
 == [http://mamedev.org/source/src/mame/drivers/mpu4vid.c.html mpu4vid] ==
 Needs correct implementation of characteriser protection for each game. BwB games need more work: They have a slightly different 68k memory map. The 6850 is at e00000 and the 6840 is at e01000; they appear to hang on the handshake with the MPU4 board. Needs finding out what causes the games to hang/reset in service mode: probably down to AVDC interrupt timing, there seem to be a number of race conditions re: masks that need sorting out with proper blank handling, etc. Currently using a scanline timer to drive an approximation of the SCN2674 scanline logic, but this is perhaps better served as a proper device. Deal 'Em lockouts vary on certain cabinets (normally connected to AUX2, but not there?). Deal 'Em has bad tiles (apostrophe, logo, bottom corner), black should actually be transparent to give black on green.
 
-== [http://mamedev.org/source/src/mame/drivers/mpu5.c.html mpu5] ==
-Skeleton driver.
-
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
 A complete mystery. The existing dumps are 100% confirmed. Test mode works. All remaining code is heavily encrypted. Even the original author the game doesn't recall any encryption, but it is definitely there. It is not done in software; all unencrypted code has been accounted for.
 
-== [http://mamedev.org/source/src/mame/drivers/mrgame.c.html mrgame] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
+= [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 ''' f1superb ''' - The road is always rendered as straight. The game has a road layer and extra roms for it. There is an unknown maths DSP for protection.
 
 == [http://mamedev.org/source/src/mame/drivers/mw18w.c.html mw18w] ==
 Mechanical game. Needs artwork and lamps and sensors hook up.
-
-== [http://mamedev.org/source/src/mame/drivers/namcops2.c.html namcops2] ==
-Skeleton driver. PlayStation2 hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos10.c.html namcos10] ==
 Incomplete dumps.  Hardware has very strange protection.
@@ -1031,9 +827,6 @@ PC hardware.
 == [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
 ''' tetriskr ''' - Corrupt game graphics after some time of gameplay, caused by a wrong reading of the i/o $3c8 bit 1.
 
-== [http://mamedev.org/source/src/mame/drivers/peyper.c.html peyper] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
 ''' drgw2, drgw2j, olds, olds100, olds100a ''' - Somewhat playable, but protection simulation isn't perfect yet.
 
@@ -1047,25 +840,10 @@ Skeleton driver. Pinball games.
 ''' fenix ''' - Bootleg, to be checked closer. Dump is incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/photoply.c.html photoply] ==
-PC hardware. Possible CPU core bugs.
+FDC error, needs a DASM investigation / work-around.
 
 == [http://mamedev.org/source/src/mame/drivers/pinkiri8.c.html pinkiri8] ==
 Current blocker is the video emulation i/o ports, it looks somewhat exotic.
-
-== [http://mamedev.org/source/src/mame/drivers/play_1.c.html play_1] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/play_2.c.html play_2] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/play_3.c.html play_3] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/play_5.c.html play_5] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/pluto5.c.html pluto5] ==
-Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/plygonet.c.html plygonet] ==
 Dsp56k CPU emulation needs to be completed.  Network interface needs to be worked out.
@@ -1076,23 +854,11 @@ Skeleton-ish.
 == [http://mamedev.org/source/src/mame/drivers/poker72.c.html poker72] ==
 Preliminary driver for an unknown poker game.
 
-== [http://mamedev.org/source/src/mame/drivers/proconn.c.html proconn] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/progolf.c.html progolf] ==
 ''' progolfa ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/psattack.c.html psattack] ==
-Skeleton driver.
-
 == [http://mamedev.org/source/src/mame/drivers/psychic5.c.html psychic5] ==
 ''' bombsa ''' - Bad dump.
-
-== [http://mamedev.org/source/src/mame/drivers/quakeat.c.html quakeat] ==
-Unknown PC hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/queen.c.html queen] ==
-Unknown PC hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/quizpun2.c.html quizpun2] ==
 It uses an unknown DIP40 device for protection, that supplies the address to jump to (same as mosaic.c) and handles the EEPROM.
@@ -1106,17 +872,11 @@ It uses an unknown DIP40 device for protection, that supplies the address to jum
 == [http://mamedev.org/source/src/mame/drivers/rbmk.c.html rbmk] ==
 Possibly missing MCU dump.
 
-== [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
-Undumped program roms in epoxy block.
-
 == [http://mamedev.org/source/src/mame/drivers/redalert.c.html redalert] ==
 ''' demoneye ''' - Missing 3rd graphic layer making level 2 impossible.  Unclear what the layer should show.
 
 == [http://mamedev.org/source/src/mame/drivers/rgum.c.html rgum] ==
 Skeleton driver. There is a Big Black Box in the middle of the PCB (for encryption, or containing roms?).
-
-== [http://mamedev.org/source/src/mame/drivers/rowamet.c.html rowamet] ==
-Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 ''' cafebrk, cafedoll, jansou, mjvegas, ''' - Missing internal program rom.
@@ -1128,39 +888,6 @@ Skeleton driver. Pinball games.
 ''' mjsenka, mjsiyoub, mjyarou ''' -
 
 ''' mjtensin ''' - Random crashes, related to interrupts.
-
-== [http://mamedev.org/source/src/mame/drivers/s11.c.html s11] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/s11a.c.html s11a] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/s11b.c.html s11b] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/s11c.c.html s11c] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/s3.c.html s3] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/s4.c.html s4] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/s6.c.html s6] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/s6a.c.html s6a] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/s7.c.html s7] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/s8.c.html s8] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/s9.c.html s9] ==
-Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
 ''' pzlestar''' - MSX2 based hardware. Memory banking is wrong.
@@ -1253,20 +980,11 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/slapfght.c.html slapfght] ==
 ''' slapfigha ''' - Undumped 68705 protection MCU.
 
-== [http://mamedev.org/source/src/mame/drivers/sleic.c.html sleic] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/sms.c.html sms] ==
 ''' trvhanga ''' - Missing questions roms.
 
 == [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
 ''' endless ''' - Game isn't correctly decrypted yet.
-
-== [http://mamedev.org/source/src/mame/drivers/spectra.c.html spectra] ==
-Skeleton driver.
-
-== [http://mamedev.org/source/src/mame/drivers/spinb.c.html spinb] ==
-Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
 ''' funystrp, puckpepl''' - Protection, controls eating of dots + other things.
@@ -1282,11 +1000,8 @@ Driver imported from Agemame. Needs modernisation.
 == [http://mamedev.org/source/src/mame/drivers/ssfindo.c.html ssfindo] ==
 ''' tetfight ''' - 
 
-== [http://mamedev.org/source/src/mame/drivers/st_mp100.c.html st_mp100] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/st_mp200.c.html st_mp200] ==
-Skeleton driver. Pinball games.
+== [http://mamedev.org/source/src/mame/drivers/ssingles.c.html ssingles] ==
+''' atamanot ''' - Needs a trojan, in order to understand how the protection really works.
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' atamanot ''' - Preliminary driver.
@@ -1302,9 +1017,6 @@ Skeleton driver. Pinball games.
 ''' quaquiz2 ''' -
 
 ''' tripdraw ''' -
-
-== [http://mamedev.org/source/src/mame/drivers/stellafr.c.html stellafr] ==
-Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
 Missing hard disk dump. Hardware is similar to Tetris Plus 2.
@@ -1332,9 +1044,6 @@ Missing hard disk dump. Hardware is similar to Tetris Plus 2.
 == [http://mamedev.org/source/src/mame/drivers/summit.c.html summit] ==
 Needs inputs, prom decode, sound, artwork (lamps), probably some irq masking and the like.
 
-== [http://mamedev.org/source/src/mame/drivers/sumt8035.c.html sumt8035] ==
-Needs inputs, prom decode, sound, artwork (lamps), probably some irq masking and the like.
-
 == [http://mamedev.org/source/src/mame/drivers/suna8.c.html suna8] ==
 ''' brickzn, brickzn3, sparkman, starfigh ''' - Protection / encryption (custom CPU modules containing Z80 + encryption logic).
 
@@ -1351,9 +1060,6 @@ Laserdisc games. Works in theory, but is waiting for a good quality laserdisc du
 ''' bayrouteb1 ''' - Broken sprites (missing IRQ?).
 
 ''' bayrouteb2, beautyb, dduxb1, eswatb1, fpointb1, fpointbj, goldnaxeb1, iqpipe, passshtb, passht4b, shinob1d, tturfb1, wb3bb1 ''' - Bootlegs on different hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/taito.c.html taito] ==
-Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_f2.c.html taito_f2] ==
 '''footchmpbl ''' - Bootleg on different hardware. It has very different hardware registers.
@@ -1403,9 +1109,6 @@ Preliminary, maybe protection.
 == [http://mamedev.org/source/src/mame/drivers/tcl.c.html tcl] ==
 Skeleton, decryption incomplete.
 
-== [http://mamedev.org/source/src/mame/drivers/techno.c.html techno] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/tehkanwc.c.html tehkanwc] ==
 ''' tehkanwcc ''' - Bootleg with different inputs.
 
@@ -1435,17 +1138,14 @@ Needs laserdisc dump. Laserdisc player models used by this game are unemulated.
 == [http://mamedev.org/source/src/mame/drivers/tmspoker.c.html tmspoker] ==
 Preliminary driver.
 
-== [http://mamedev.org/source/src/mame/drivers/tokyocop.c.html tokyocop] ==
-Skeleton driver. PC hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/toratora.c.html toratora] ==
 Very strange, may be missing a rom, schematics available.
 
+== [http://mamedev.org/source/src/mame/drivers/tourvis.c.html tourvis] ==
+Lacks complete jamma interface emulation.
+
 == [http://mamedev.org/source/src/mame/drivers/trackfld.c.html trackfld] ==
 ''' trackfldnz ''' - Bootleg on different hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/triforce.c.html triforce] ==
-Skeleton driver. Needs Gamecube emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/trucocl.c.html trucocl] ==
 You can't coin-up after first game over.
@@ -1456,20 +1156,11 @@ Random hangs, probably due to incorrect question banking.
 == [http://mamedev.org/source/src/mame/drivers/ttchamp.c.html ttchamp] ==
 Skeleton-ish.  V30 based, Banking issues, PIC for protection? or sound?
 
-== [http://mamedev.org/source/src/mame/drivers/turrett.c.html turrett] ==
-Skeleton driver.
-
 == [http://mamedev.org/source/src/mame/drivers/twinkle.c.html twinkle] ==
 Preliminary driver. TODO:  Sound (IDE DMA, finish communications), DVD, Harddrive, 16seg led font.
 
-== [http://mamedev.org/source/src/mame/drivers/unkpcp.c.html unkpcp] ==
-Skeleton driver for fruit machine games.
-
 == [http://mamedev.org/source/src/mame/drivers/vcombat.c.html vcombat] ==
 Partially working driver.  Most of the memory maps for all four CPUs are complete.
-
-== [http://mamedev.org/source/src/mame/drivers/vd.c.html vd] ==
-Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/vectrex.c.html vectrex] ==
 ''' raaspec ''' - Timings and mandatory artwork missing.
@@ -1492,9 +1183,6 @@ Rom dump is probably bad.
 == [http://mamedev.org/source/src/mame/drivers/viper.c.html viper] ==
 Skeleton driver, PPC+voodoo.
 
-== [http://mamedev.org/source/src/mame/drivers/vp101.c.html vp101] ==
-Skeleton driver.
-
 == [http://mamedev.org/source/src/mame/drivers/vpoker.c.html vpoker] ==
 Needs 6840PTM hook-up, I/Os and sound emulation.
 
@@ -1507,13 +1195,7 @@ Recently demoted to not working status.
 == [http://mamedev.org/source/src/mame/drivers/wheelfir.c.html wheelfir] ==
 Extensive TODO list on top of driver.
 
-== [http://mamedev.org/source/src/mame/drivers/white_mod.c.html white_mod] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/whitestar.c.html whitestar] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/wico.c.html wico] ==
 Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/williams.c.html williams] ==
@@ -1522,44 +1204,8 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/wldarrow.c.html wldarrow] ==
 ''' mdrawpkr, mdrawpkra ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/wms.c.html wms] ==
-Skeleton driver for fruit machine games.
-
-== [http://mamedev.org/source/src/mame/drivers/wpc_95.c.html wpc_95] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/wpc_an.c.html wpc_an] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/wpc_dcs.c.html wpc_dcs] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/wpc_dot.c.html wpc_dot] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/wpc_flip1.c.html wpc_flip1] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/wpc_flip2.c.html wpc_flip2] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/wpc_s.c.html wpc_s] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
 ''' wwfsstaj ''' - Bad dump.
-
-== [http://mamedev.org/source/src/mame/drivers/xtom3d.c.html xtom3d] ==
-Skeleton driver. PC hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/zac_1.c.html zac_1] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/zac_2.c.html zac_2] ==
-Skeleton driver. Pinball games.
-
-== [http://mamedev.org/source/src/mame/drivers/zac_proto.c.html zac_proto] ==
-Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
 ''' bam2 ''' - Lacks music (which streams from a hard disk under the control of an H8/3644 MCU).
