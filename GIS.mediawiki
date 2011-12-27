@@ -11,6 +11,7 @@ Fruit machine hardware. HD6301 based.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/alvg.c.html alvg] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/astrafr.c.html astrafr] ==
 
