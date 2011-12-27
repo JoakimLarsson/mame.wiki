@@ -2,6 +2,7 @@ __NOTOC__
 This page is designed to allow for a quick look over all the drivers with a GAME_IS_SKELETON or GAME_IS_SKELETON_MECHANICAL flag.
 
 == [http://mamedev.org/source/src/mame/drivers/aces1.c.html aces1] ==
+Fruit machine hardware. Z80 based?
 
 == [http://mamedev.org/source/src/mame/drivers/acesp.c.html acesp] ==
 
