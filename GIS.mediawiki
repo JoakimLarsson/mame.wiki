@@ -8,6 +8,7 @@ Fruit machine hardware. Z80 based?
 Fruit machine hardware. HD6301 based.
 
 == [http://mamedev.org/source/src/mame/drivers/allied.c.html allied] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/alvg.c.html alvg] ==
 
