@@ -64,6 +64,7 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/ddz.c.html ddz] ==
 
 == [http://mamedev.org/source/src/mame/drivers/de_1.c.html de_1] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/de_2.c.html de_2] ==
 
