@@ -6,3 +6,4 @@ These are grouped in several categories based on the game flags in the drivers:
 * [[GUP]] - GAME_UNEMULATED_PROTECTION
 * [[GNS]] - GAME_NO_SOUND and GAME_IMPERFECT_SOUND
 * [[GIG]] - GAME_IMPERFECT_GRAPHICS. Also covers GAME_IMPERFECT_COLORS and GAME_WRONG_COLORS
+* [[GIS]] - GAME_IS_SKELETON and GAME_IS_SKELETON_MECHANICAL
