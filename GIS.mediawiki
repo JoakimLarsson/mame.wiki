@@ -55,6 +55,7 @@ Pinball hardware.
 Video / pinball combo.
 
 == [http://mamedev.org/source/src/mame/drivers/capcom.c.html capcom] ==
+Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/castle.c.html castle] ==
 
