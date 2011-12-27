@@ -1,0 +1,2 @@
+__NOTOC__
+This page is designed to allow for a quick look over all the drivers with a GAME_IS_SKELETON or GAME_IS_SKELETON_MECHANICAL flag.
