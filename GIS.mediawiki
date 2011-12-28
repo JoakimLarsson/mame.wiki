@@ -23,18 +23,25 @@ Fruit machine hardware. Possibly PC based.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/atronic.c.html atronic] ==
+Fruit machine hardware. Z80 based.
 
 == [http://mamedev.org/source/src/mame/drivers/belatra.c.html belatra] ==
+Fruit machine hardware. Possibly ARM based.
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc4.c.html bfm_sc4] ==
+Fruit machine hardware. MC68307 based.
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc5.c.html bfm_sc5] ==
+Fruit machine hardware. MCF5206E based.
 
 == [http://mamedev.org/source/src/mame/drivers/bfm_swp.c.html bfm_swp] ==
+SWP hardware. M68340 based.
 
 == [http://mamedev.org/source/src/mame/drivers/bfmsys83.c.html bfmsys83] ==
+Fruit machine hardware. M6802 based.
 
 == [http://mamedev.org/source/src/mame/drivers/bgt.c.html bgt] ==
+Fruit machine hardware. X86 based.
 
 == [http://mamedev.org/source/src/mame/drivers/bingo.c.html bingo] ==
 Bingo hardware.
@@ -58,10 +65,13 @@ Video / pinball combo.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/castle.c.html castle] ==
+Mechanical Fruit Machines with DMD display. HD6301 based.
 
 == [http://mamedev.org/source/src/mame/drivers/cupidon.c.html cupidon] ==
+Fruit machine hardware. Possibly M68340 based.
 
 == [http://mamedev.org/source/src/mame/drivers/ddz.c.html ddz] ==
+Based on the already emulated Crystal System. Roms seem encrypted.
 
 == [http://mamedev.org/source/src/mame/drivers/de_1.c.html de_1] ==
 Pinball hardware.
@@ -76,20 +86,25 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/dfruit.c.html dfruit] ==
+TC0091LVC based, a variant of the one used on Taito L HW.
 
 == [http://mamedev.org/source/src/mame/drivers/ecoinf1.c.html ecoinf1] ==
+Fruit machine hardware. Z80 based.
 
 == [http://mamedev.org/source/src/mame/drivers/extrema.c.html extrema] ==
+Fruit machine hardware. Possibly Z80 based.
 
 == [http://mamedev.org/source/src/mame/drivers/flicker.c.html flicker] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/funkball.c.html funkball] ==
+PC based hardware (Cyrix GX + 3DFX).
 
 == [http://mamedev.org/source/src/mame/drivers/g627.c.html g627] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/globalfr.c.html globalfr] ==
+Fruit machine hardware. M37702S based.
 
 == [http://mamedev.org/source/src/mame/drivers/gp_1.c.html gp_1] ==
 Pinball hardware.
@@ -116,19 +131,25 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/hazelgr.c.html hazelgr] ==
+Fruit machine hardware. Z80 based.
 
 == [http://mamedev.org/source/src/mame/drivers/igspc.c.html igspc] ==
+PC based hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/inder.c.html inder] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
+Incomplete dump (rom in an epoxy block).
 
 == [http://mamedev.org/source/src/mame/drivers/itgambl2.c.html itgambl2] ==
+Gambling games based on H8/3337 MCU + NEC D7759GC (sound). All these games use MCUs with internal ROM for their programs.
 
 == [http://mamedev.org/source/src/mame/drivers/itgambl3.c.html itgambl3] ==
+Gambling games based on Mitsubishi (Renesas) M16C MCU family. All these games use MCUs with internal ROM for their programs.
 
 == [http://mamedev.org/source/src/mame/drivers/itgamble.c.html itgamble] ==
+Gambling games mostly based on H8/3048 + OKI 6295 or similar. These all use MCUs with internal ROM for their programs.
 
 == [http://mamedev.org/source/src/mame/drivers/jeutel.c.html jeutel] ==
 Pinball hardware.
@@ -137,22 +158,28 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/jpmmps.c.html jpmmps] ==
+Fruit machine hardware. TMS9995 based.
 
 == [http://mamedev.org/source/src/mame/drivers/jpms80.c.html jpms80] ==
+Fruit machine hardware. TMS9995 based.
 
 == [http://mamedev.org/source/src/mame/drivers/jpmsys7.c.html jpmsys7] ==
+Fruit machine hardware. Possibly M68340 based.
 
 == [http://mamedev.org/source/src/mame/drivers/jvh.c.html jvh] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/lastbank.c.html lastbank] ==
+TC0091LVC based, a variant of the one used on Taito L HW. 
 
 == [http://mamedev.org/source/src/mame/drivers/ltd.c.html ltd] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/maygayep.c.html maygayep] ==
+Fruit machine hardware (H8-3002 + YMZ280B).
 
 == [http://mamedev.org/source/src/mame/drivers/maygaysw.c.html maygaysw] ==
+SWP games. MC68306 based.
 
 == [http://mamedev.org/source/src/mame/drivers/mephisto.c.html mephisto] ==
 Pinball hardware.
@@ -161,19 +188,25 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/midqslvr.c.html midqslvr] ==
+PC based hardware (Celeron + 3DFX).
 
 == [http://mamedev.org/source/src/mame/drivers/mmm.c.html mmm] ==
+Fruit machine hardware. Z80 based.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu2.c.html mpu2] ==
+Fruit machine hardware. M6800 based.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu5.c.html mpu5] ==
+Fruit machine hardware. M68340 based.
 
 == [http://mamedev.org/source/src/mame/drivers/mrgame.c.html mrgame] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/namcops2.c.html namcops2] ==
+Playstation 2 based.
 
 == [http://mamedev.org/source/src/mame/drivers/nexus3d.c.html nexus3d] ==
+ARM920T based. 2 x QS1000 for sound.
 
 == [http://mamedev.org/source/src/mame/drivers/peyper.c.html peyper] ==
 Pinball hardware.
@@ -191,16 +224,22 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/pluto5.c.html pluto5] ==
+Fruit machine hardware. Possibly M68340 based.
 
 == [http://mamedev.org/source/src/mame/drivers/proconn.c.html proconn] ==
+Fruit machine hardware. Z80 based.
 
 == [http://mamedev.org/source/src/mame/drivers/psattack.c.html psattack] ==
+Based on the already emulated Crystal System.
 
 == [http://mamedev.org/source/src/mame/drivers/quakeat.c.html quakeat] ==
+PC based hardware (Pentium II + VGA card).
 
 == [http://mamedev.org/source/src/mame/drivers/queen.c.html queen] ==
+PC based hardware (probably Celeron or Pentium III).
 
 == [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
+Program ROM is in a custom block and hasn't been dumped. CPU type unknown.
 
 == [http://mamedev.org/source/src/mame/drivers/rowamet.c.html rowamet] ==
 Pinball hardware.
@@ -254,8 +293,10 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/stellafr.c.html stellafr] ==
+Fruit machine hardware. Possibly M68000 based.
 
 == [http://mamedev.org/source/src/mame/drivers/sumt8035.c.html sumt8035] ==
+Fruit machine hardware. NEC D8035LC based.
 
 == [http://mamedev.org/source/src/mame/drivers/taito.c.html taito] ==
 Pinball hardware.
@@ -264,21 +305,28 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/tokyocop.c.html tokyocop] ==
+Pentium IV based.
 
 == [http://mamedev.org/source/src/mame/drivers/triforce.c.html triforce] ==
+Gamecube based.
 
 == [http://mamedev.org/source/src/mame/drivers/turrett.c.html turrett] ==
+MIPS based.
 
 == [http://mamedev.org/source/src/mame/drivers/unkfr.c.html unkfr] ==
+A collection of unidentified fruit machine roms which need sorting.
 
 == [http://mamedev.org/source/src/mame/drivers/unkpcp.c.html unkpcp] ==
+Fruit machine hardware. Z80 based.
 
 == [http://mamedev.org/source/src/mame/drivers/vd.c.html vd] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/vega.c.html vega] ==
+Unknown hardware. Dump may be bad.
 
 == [http://mamedev.org/source/src/mame/drivers/vp101.c.html vp101] ==
+MIPS + custom 3D hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/white_mod.c.html white_mod] ==
 Pinball hardware.
@@ -287,6 +335,7 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wms.c.html wms] ==
+Fruit machine hardware. X86 based.
 
 == [http://mamedev.org/source/src/mame/drivers/wpc_95.c.html wpc_95] ==
 Pinball hardware.
@@ -310,6 +359,7 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/xtom3d.c.html xtom3d] ==
+PC based (Celeron + 3DFX).
 
 == [http://mamedev.org/source/src/mame/drivers/zac_1.c.html zac_1] ==
 Pinball hardware.
