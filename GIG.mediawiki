@@ -442,6 +442,9 @@ Wrong sprite/tilemap priority. Scrollram not entirely understood.
 == [http://mamedev.org/source/src/mame/drivers/ltcasino.c.html ltcasino] ==
 Colors aren't correctly decoded.
 
+== [http://mamedev.org/source/src/mame/drivers/luckgrln.c.html luckgrln] ==
+''' 7smash ''' - Encrypted rom?
+
 == [http://mamedev.org/source/src/mame/drivers/m10.c.html m10] ==
 Colors are close to screenshots for IPM Invader. The other games have not been verified.
 
