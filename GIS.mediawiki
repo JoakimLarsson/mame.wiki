@@ -22,6 +22,9 @@ Fruit machine hardware. Possibly PC based.
 == [http://mamedev.org/source/src/mame/drivers/atari_s1.c.html atari_s1] ==
 Pinball hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/atari_s2.c.html atari_s2] ==
+Pinball hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/atronic.c.html atronic] ==
 Fruit machine hardware. Z80 based.
 
@@ -211,6 +214,9 @@ ARM920T based. 2 x QS1000 for sound.
 == [http://mamedev.org/source/src/mame/drivers/peyper.c.html peyper] ==
 Pinball hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/pgm2.c.html pgm2] ==
+Higly protected + encrypted. Probably ARM based.
+
 == [http://mamedev.org/source/src/mame/drivers/play_1.c.html play_1] ==
 Pinball hardware.
 
@@ -276,6 +282,9 @@ Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s9.c.html s9] ==
 Pinball hardware.
+
+== [http://mamedev.org/source/src/mame/drivers/savquest.c.html savquest] ==
+PC based hardware (Pentium II + VGA card).
 
 == [http://mamedev.org/source/src/mame/drivers/sleic.c.html sleic] ==
 Pinball hardware.
