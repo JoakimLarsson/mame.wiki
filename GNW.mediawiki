@@ -815,17 +815,12 @@ PC hardware. Gets stuck on 640K DRAM banking, beeps endlessly once it gets to me
 == [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
 PC hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
-''' tetriskr ''' - Corrupt game graphics after some time of gameplay, caused by a wrong reading of the i/o $3c8 bit 1.
-
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
 ''' drgw2, drgw2j, olds, olds100, olds100a ''' - Somewhat playable, but protection simulation isn't perfect yet.
 
 ''' drgw3 and clones ''' - DMA protection device non correctly emulated.
 
 ''' ddp2 and clones, dmnfrnt, dmnfrnta, dw2001, kov, kov115, kovj, kovplus, kovplusa, kov2p, kov2p205, kovlsjb, kovlsjba, kovlsqh2, kovshp, oldsplus, puzlstar, puzzli2, py2k2, svg, theglad, theglada ''' - Need internal rom of IGS027A.
-
-''' orleg2 ''' - Runs on pgm2 hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' fenix ''' - Bootleg, to be checked closer. Dump is incomplete.
@@ -882,9 +877,6 @@ Skeleton driver. There is a Big Black Box in the middle of the PCB (for encrypti
 
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
 ''' pzlestar''' - MSX2 based hardware. Memory banking is wrong.
-
-== [http://mamedev.org/source/src/mame/drivers/savquest.c.html savquest] ==
-Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/sbugger.c.html sbugger] ==
 ''' sbugger ''' - Bad dump, different revision to working set. 
@@ -1028,6 +1020,9 @@ Missing hard disk dump. Hardware is similar to Tetris Plus 2.
 ''' sfish2, sfish2j ''' - CD handling broken.  Needs MPEG decoder.
 
 ''' vfremix ''' - Texture upload issues in some cases, see source.
+
+== [http://mamedev.org/source/src/mame/drivers/su2000.c.html su2000] ==
+Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/subsino.c.html subsino] ==
 ''' mtrainnv ''' Subsino sold a "Settings/Clear ROM" for some released titles. These devices are *extremely* expensive (and ultra rare, only sold to big casino corporations), and should be placed in the empty socket to fix a dead board due to NVRAM corruption. A version of Magic Train running on subsino.c (unlike mtrain, which is needed to match this program ROM.
