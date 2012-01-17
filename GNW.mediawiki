@@ -800,6 +800,9 @@ Driver is still in preliminary status.
 == [http://mamedev.org/source/src/mame/drivers/overdriv.c.html overdriv] ==
 Driver has heavy graphic problems. Missing road (two unemulated K053250).
 
+== [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
+''' eyeszac ''' - Bad dump.
+
 == [http://mamedev.org/source/src/mame/drivers/pangofun.c.html pangofun] ==
 ''' pangofun ''' - PC based hardware, possibly bad / incomplete dump. 
 
