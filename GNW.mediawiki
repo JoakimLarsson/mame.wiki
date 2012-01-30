@@ -306,7 +306,7 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 ''' f1gpb ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/fcrash.c.html fcrash] ==
-''' kodb ''' - Bootleg on different hardware.
+''' cawingbl, kodb ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/firebeat.c.html firebeat] ==
 Driver is incomplete. Missing MIDI card emulation, video emulation problems..
@@ -490,6 +490,9 @@ Genesis hardware, but uses a PIC to control state based encryption.  All the cod
 
 == [http://mamedev.org/source/src/mame/drivers/icecold.c.html icecold] ==
 Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/ichiban.c.html ichiban] ==
+Code is encrypted.
 
 == [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
 ''' gp98 ''' - Bad dump.
@@ -760,6 +763,8 @@ Most games show something and some are playable, but emulation is still incomple
 ''' kog ''' - Bootleg with different protection.
 
 ''' ms5pcb ''' - Missing program ROMs dump.
+
+''' sbp ''' - Possibly protected.
 
 == [http://mamedev.org/source/src/mame/drivers/neoprint.c.html neoprint] ==
 Needs implementation of the remaining video features and sound interface.  Inputs are bare bones and need extra work. Needs simulation of the printer/camera devices, lamps. Upd4990a returns 4 years less than expected.
