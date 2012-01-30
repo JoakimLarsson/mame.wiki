@@ -456,6 +456,9 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/icecold.c.html icecold] ==
 Skeleton driver. Pinball games.
 
+== [http://mamedev.org/source/src/mame/drivers/ichiban.c.html ichiban] ==
+Code is encrypted.
+
 == [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
 ''' gp98 ''' - Sound hardware isn't correctly hooked up yet.
 
