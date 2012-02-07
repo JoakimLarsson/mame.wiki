@@ -1,0 +1,125 @@
+== Release Date ==
+MAME 0.145 was released on 05 February 2012.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[Aaron Giles]]
+* [[Angelo Salese]]
+* [[AUMAP]]
+* [[Bonky0013]]
+* [[Brian Troha]]
+* [[Byte Surfer]]
+* [[Carl]]
+* [[Charles MacDonald]]
+* [[Clawgrip]]
+* [[David Haywood]]
+* [[dopefishjustin]]
+* [[emuLOAD]]
+* [[f205v]]
+* [[gamerfan]]
+* [[Gatinho]]
+* [[Grull Osgo]]
+* [[hap]]
+* [[Kevin Eshbach]]
+* [[M. Ponweiser]]
+* [[Mariusz Wojcieszek]]
+* [[MooglyGuy]]
+* [[Pierpaolo Prazzoli]]
+* [[pongplaya]]
+* [[R. Belmont]]
+* [[R. Gatzke]]
+* [[R. Mucciarelli]]
+* [[ranger_lennier]]
+* [[Roberto Fresca]]
+* [[Smitdogg]]
+* [[SoftwareThis]]
+* [[stephh]]
+* [[Team Europe]]
+* [[The Dumping Union]]
+* [[trap15]]
+* [[XingXing]]
+* [[Yohji]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[trap15]] fixed disassembly of far jump instructions in the u'nSP core.
+
+* [[David Haywood]] corrected loading for dragngun video data, identified as standard DVI Data.
+
+* [[David Haywood]] provided a slight fix to the way captaven rasters were handled.
+
+* [[David Haywood]] added proper widescreen layout on Super Chase.
+
+* [[Stephh]] improved inputs in Tourvision driver.
+
+* [[hap]] added sprites wrap-around in Donkey Kong HW, seen in DK3 when clearing stage 1.
+
+* [[David Haywood]] updated the chd code: Fix error where FLAC was encoding 4 times too much data (samples vs. bytes).
+
+* [[David Haywood]] converted Boogie Wings to generic sprite device plus added manual mixing. Converted various bootleg implementations of the chip to use the common code as well. (tumbleb.c, esd16.c, crospang.c, nmg5.c).
+
+* [[Grull Osgo]] and [[Angelo Salese]] implemented preliminary support for Trident SVGA cards, fixes graphics in California Chase loading screen.
+
+* [[Grull Osgo]] and [[Angelo Salese]] hooked up inputs and sound in california chase, game is now more or less working without steer inputs and still needs the user to launch boot.exe first from MS-DOS prompt..
+
+* [[David Haywood]] provided various wav/flac sample changes:
+** Removed hardcoded ".wav" sample extensions from within drivers.
+** Updated samples.c to check for both .flac and .wav extensions when loading a sample.
+** Made sample loading failure a bit more verbose (various zips contained 0 byte samples, possibly to keep clrmame happy or something).
+** Fixed memory allocation with 8-bit flac samples.
+ 
+* [[David Haywood]] updated Act Fancer: fixed background tilemap size, corrects level boss bg (partial fix for MT #4585).
+
+* [[MooglyGuy]] provided RDP optimizations and memory system shunting in N64 driver; relative speedup of 1.4x to 1.5x.
+
+* [[Roberto Fresca]] did Truco Tron reverse engineering:
+** Identified and added EF6821P PIA for I/O.
+** Identified and added the CRTC as HD/UM6845.
+** Identified a Maxim MAX691 and hooked watchdog/reset functions based on the PIA line where is tied. Also hooked others minor related things.
+** Identified a Darlington Array ULN2003.
+** Added correct clocks for main crystal, CPU and CRTC through #define.
+** Improved inputs/jumpers with PCB traces.
+** Added technical notes.
+
+* [[R. Belmont]] updated Model 1: add skeleton device for Z80 version of the MPEG sound board. No playback, just running the Z80.
+
+* [[Team Europe]] dumped HDD for Photo Play 2000 v2.01.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/streetg2 Street Games II]
+* [http://maws.mameworld.info/maws/romset/boonggab Boong-Ga Boong-Ga (Spank'em!)]
+
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/sgyxz Warriors of Fate ('sgyxz' bootleg)]
+* [http://maws.mameworld.info/maws/romset/pclub2fc Print Club 2 Felix The Cat (Rev. A)]
+* [http://maws.mameworld.info/maws/romset/pclub298 Print Club 2 '98 Spring Ver]
+* [http://maws.mameworld.info/maws/romset/hyperspc Hyperspace (bootleg of Asteroids)]
+* [http://maws.mameworld.info/maws/romset/tektagtac Tekken Tag Tournament (Asia, TEG2/VER.C1, set 1)]
+* [http://maws.mameworld.info/maws/romset/xmena X-Men (4 Players ver ADA)]
+* [http://maws.mameworld.info/maws/romset/pclubor Print Club Goukakenran (J 991104 V1.000)]
+* [http://maws.mameworld.info/maws/romset/pclubol Print Club Olive (J 980717 V1.000)]
+* [http://maws.mameworld.info/maws/romset/pclb298a Print Club 2 '98 Autumn Ver (J 980827 V1.000)]
+* [http://maws.mameworld.info/maws/romset/pclub2kc Print Club Kome Kome Club (J 970203 V1.000)]
+* [http://maws.mameworld.info/maws/romset/arctthndult Ultimate Arctic Thunder]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://maws.mameworld.info/maws/romset/tvdunexp Dungeon Explorer (Tourvision PCE bootleg)]
+* [http://maws.mameworld.info/maws/romset/bmcpokr Unknown BMC Poker Game]
+* [http://maws.mameworld.info/maws/romset/gonefsh2 Gone Fishing 2]
+* [http://maws.mameworld.info/maws/romset/chessc2 Chess Challenge 2]
+* [http://maws.mameworld.info/maws/romset/eztouch EZ Touch]
+* [http://maws.mameworld.info/maws/romset/shtzone Sega Shooting Zone]
+* [http://maws.mameworld.info/maws/romset/bntyhunt Bounty Hunter]
+
+
+[[Category:Releases 2012]]
