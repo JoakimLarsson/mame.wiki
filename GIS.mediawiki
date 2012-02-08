@@ -295,6 +295,9 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/savquest.c.html savquest] ==
 PC based hardware (Pentium II + VGA card).
 
+== [http://mamedev.org/source/src/mame/drivers/shtzone.c.html shtzone] ==
+SMS with a timer system.
+
 == [http://mamedev.org/source/src/mame/drivers/sleic.c.html sleic] ==
 Pinball hardware.
 
