@@ -821,7 +821,7 @@ Jamma interface is not emulated.
 PC hardware. Gets stuck on 640K DRAM banking, beeps endlessly once it gets to memory test.
 
 == [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
-PC hardware.
+''' bonanza and clones, streetg and clones ''' - PC hardware emulation is still incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
 ''' drgw2, drgw2j, olds, olds100, olds100a ''' - Somewhat playable, but protection simulation isn't perfect yet.
