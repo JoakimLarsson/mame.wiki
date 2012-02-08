@@ -1067,9 +1067,6 @@ Sound isn't perfect yet (PC-Engine hardware).
 == [http://mamedev.org/source/src/mame/drivers/trackfld.c.html trackfld] ==
 ''' hyprolymb ''' - Bootleg with different sound hardware, which isn't correctly hooked up yet.
 
-== [http://mamedev.org/source/src/mame/drivers/truco.c.html truco] ==
-Sound is hooked up, but not perfect yet.
-
 == [http://mamedev.org/source/src/mame/drivers/trucocl.c.html trucocl] ==
 Audio is almost there, but not perfect yet.
 
