@@ -1023,7 +1023,7 @@ Missing hard disk dump. Hardware is similar to Tetris Plus 2.
 
 ''' magzun, techbowl, micrombc ''' - I/O errors.
 
-''' nclubv3, pclub2, pclub3, pclubpok, stress ''' - Unemulated printer.
+''' nclubv3, pclub2 and clones, pclub3, pclubpok, stress ''' - Unemulated printer.
 
 ''' sfish2, sfish2j ''' - CD handling broken.  Needs MPEG decoder.
 
