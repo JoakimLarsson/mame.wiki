@@ -97,6 +97,9 @@ The color PROM is dumped, but colors are slightly off.
 == [http://mamedev.org/source/src/mame/drivers/buggychl.c.html buggychl] ==
 Long list of video emulation flaws on top of driver file.
 
+== [http://mamedev.org/source/src/mame/drivers/calchase.c.html calchase] ==
+GFX glitches, possibly due to CPU bugs.
+
 == [http://mamedev.org/source/src/mame/drivers/carjmbre.c.html carjmbre] ==
 ''' carjmbre ''' - Colors look wrong, maybe address bitswap?
 
