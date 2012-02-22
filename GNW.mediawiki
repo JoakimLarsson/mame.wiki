@@ -734,8 +734,6 @@ Incomplete dumps.  Hardware has very strange protection.
 
 ''' driveyes ''' - Uses 3 screens with dedicated board for each.
 
-''' winrun, winrun91 ''' - System 21 prototype hardware. Mostly work.
-
 == [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
 ''' airco22b ''' - boots but missing sprite clear DMA?
 
