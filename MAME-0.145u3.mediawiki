@@ -1,0 +1,22 @@
+== Release Date ==
+MAME 0.145u3 was released on 26 February 2012.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[Fabio Priuli]]
+* [[R. Belmont]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[Fabio Priuli]] fixed listxml and validation.
+
+* [[R. Belmont]] updated chdman: Properly handle and warn on bin/cue output of images with subcode data.
+
+
+[[Category:Releases 2012]]
