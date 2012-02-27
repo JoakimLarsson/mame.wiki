@@ -633,6 +633,9 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/malzak.c.html malzak] ==
 ''' malzak, malzak2 ''' - Sprite collision detection doesn't fully work.
 
+== [http://mamedev.org/source/src/mame/drivers/manohman.c.html manohman] ==
+Preliminary driver.
+
 == [http://mamedev.org/source/src/mame/drivers/maygay1b.c.html maygay1b] ==
 Mechanical game imported from AGEMAME.
 
