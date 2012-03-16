@@ -247,6 +247,9 @@ Fruit machine hardware. Z80 based.
 == [http://mamedev.org/source/src/mame/drivers/psattack.c.html psattack] ==
 Based on the already emulated Crystal System.
 
+== [http://mamedev.org/source/src/mame/drivers/pyson.c.html pyson] ==
+Playstation 2 based.
+
 == [http://mamedev.org/source/src/mame/drivers/quakeat.c.html quakeat] ==
 PC based hardware (Pentium II + VGA card).
 
