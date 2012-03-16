@@ -206,6 +206,9 @@ Priorities aren't perfect.
 
 ''' nslasher, nslasherj, nslashers ''' - Marked as imperfect graphics.
 
+== [http://mamedev.org/source/src/mame/drivers/decocass.c.html decocass] ==
+''' csdtenis ''' - 
+
 == [http://mamedev.org/source/src/mame/drivers/deniam.c.html deniam] ==
 ''' logicpro ''' - Logic Pro has an unemulated graphical effect: when you insert a coin, the screen becomes very slightly darker until the next 'scene change'. This is not emulated yet.
 
