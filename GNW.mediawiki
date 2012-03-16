@@ -365,6 +365,8 @@ In need of laserdisc dump. Skeleton driver.
 == [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
 ''' dingoe ''' - Probable bad dump and encryption.
 
+''' fantastc ''' - Encryption / scramble non completely understood yet.
+
 ''' monsterz ''' - Unemulated protection.
 
 ''' scorpiona, skelagon, supergx ''' - Bad dumps.
