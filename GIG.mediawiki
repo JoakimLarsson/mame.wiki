@@ -720,9 +720,6 @@ Missing alpha blending effect: screenshot on www.system16.com show that during a
 == [http://mamedev.org/source/src/mame/drivers/sengokmj.c.html sengokmj] ==
 Some video C.R.T. registers aren't understood. Some sprites bugs at the start of a play.
 
-== [http://mamedev.org/source/src/mame/drivers/senjyo.c.html senjyo] ==
-''' baluba ''' - Wrong background colors.
-
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
 ''' blandia, blandiap ''' - There is at least a missing rowscroll effect.
 
