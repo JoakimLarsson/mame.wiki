@@ -829,7 +829,7 @@ PC hardware. Gets stuck on 640K DRAM banking, beeps endlessly once it gets to me
 
 ''' drgw3 and clones ''' - DMA protection device non correctly emulated.
 
-''' ddp2 and clones, dmnfrnt, dmnfrnta, dw2001, kov2p, kov2p205, kovlsjb, kovlsjba, kovlsqh2, kovshp, oldsplus, puzlstar, puzzli2, py2k2, svg, theglad, theglada ''' - Need internal rom of IGS027A.
+''' dmnfrntpcb, dw2001, kov2p, kov2p205, kovlsjb, kovlsjba, kovlsqh2, kovshp, oldsplus, puzlstar, puzzli2, py2k2, svg, svgpcb, theglad, theglada, thegladpcb ''' - Need internal rom of IGS027A.
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' fenix ''' - Bootleg, to be checked closer. Dump is incomplete.
