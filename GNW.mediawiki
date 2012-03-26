@@ -142,6 +142,8 @@ There is an undumped 68705 MCU.
 ''' tisland ''' - Needs to be decrypted.
 
 == [http://mamedev.org/source/src/mame/drivers/bublbobl.c.html bublbobl] ==
+''' boblbobl2 ''' - Bootleg on different hardware.
+
 ''' tokio, tokiou ''' - Protection MCUs need decapping / simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/buster.c.html buster] ==
