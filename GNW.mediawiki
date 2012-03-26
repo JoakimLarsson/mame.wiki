@@ -1054,6 +1054,8 @@ Laserdisc games. Works in theory, but is waiting for a good quality laserdisc du
 == [http://mamedev.org/source/src/mame/drivers/system1.c.html system1] ==
 ''' shtngmst ''' - Missing MCU dump.
 
+''' wboyub ''' - Bootleg on different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
 ''' bayrouteb1 ''' - Broken sprites (missing IRQ?).
 
