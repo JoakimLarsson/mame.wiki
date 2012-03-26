@@ -304,7 +304,7 @@ Needs fixing colors and accurate astrowar sprite/bg sync. Does it have a starfie
 
 ''' catacomb ''' - Color PROM might be mismatched.
 
-''' luctoday, superbon, supergx ''' - Missing color PROM dump.
+''' fantastc, kong, luctoday, superbon, supergx ''' - Missing color PROM dump.
 
 ''' streakng ''' - Marked as imperfect colors. PROM is dumped.
 
