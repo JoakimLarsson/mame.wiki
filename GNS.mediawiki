@@ -28,7 +28,7 @@ Needs discrete sound emulation.
 Sound emulation is completely lacking.
 
 == [http://mamedev.org/source/src/mame/drivers/aerofgt.c.html aerofgt] ==
-''' aerfboot, aerfboo2, pspikesc ''' - Bootlegs with slightly different sound hardware.
+''' aerfboot, aerfboo2, spikes91, spikes91a ''' - Bootlegs with slightly different sound hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/aleck64.c.html aleck64] ==
 ''' 11beat, mayjin3 ''' - The sound in these games is probably working as in the other games in the driver, but these games are not working for the time being.
