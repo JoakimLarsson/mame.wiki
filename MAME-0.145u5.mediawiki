@@ -1,0 +1,189 @@
+== Release Date ==
+MAME 0.145u5 was released on 25 March 2012.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[Andreas Naive]]
+* [[Angelo Salese]]
+* [[anonyMous donator]]
+* [[ANY]]
+* [[Augusto Garcia]]
+* [[Corrado Tomaselli]]
+* [[Curt Coder]]
+* [[Dave France]]
+* [[David Haywood]]
+* [[f205v]]
+* [[Hans Ostermeyer]]
+* [[hap]]
+* [[iq132]]
+* [[J. Wilke]]
+* [[James Wallace]]
+* [[John666]]
+* [[Joerg Hartenberger]]
+* [[Layne]]
+* [[Marcello Mancini]]
+* [[Marcus Jendroska]]
+* [[MK3Fan]]
+* [[O. Galibert]]
+* [[R. Belmont]]
+* [[Roberto Fresca]]
+* [[rtw]]
+* [[Silvio Finotti]]
+* [[Silvio Maeboto]]
+* [[Smitdogg]]
+* [[SoftwareThis]]
+* [[stephh]]
+* [[Techmotour]]
+* [[Team CPS-1]]
+* [[Team Europe]]
+* [[The Dumping Union]]
+* [[Video Klein]]
+* [[wallyweek]]
+* [[Y~K]]
+* [[Yohji]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[O. Galibert]] updated unidasm: Removed the tms57002 until modern cores are handled sanely.
+
+* [[R. Belmont]] updated the PowerPC core : further DIVW improvements.
+
+* [[R. Belmont]] updated the PowerPC core: all integer divide instructions now 100% pass PPCTorture.
+
+* [[R. Belmont]] updated the PowerPC core: Improve corner case behavior of SLW/SRW.
+
+* [[Andreas Naive]] resolved and cleaned-up Seibu COP palette brightness table.
+
+* [[James Wallace]] provide further separation, sorting, and addition of alternate revisions as clones (over 300) for the bfm_sc2.c driver.
+
+* [[Hans Ostermeyer]] updated the m68k core: allow FPU instructions on '020 (it's possible to have an external 68881/882) and fix missing break; in the FPU.
+
+* [[stephh]] fixed Dip Switches and Inputs (after verification of the M6809 code) to chanbara.
+
+* [[Y~K]] provided extensive documentation improvements and clarification of the Super Famicom Box hardware.
+
+* [[Y~K]] moved the attraction ROM to its real set, and added the real BIOS ROM to the Super Famicom Box HW.
+
+* [[stephh]] fixed Dip Switches and Inputs (after verification of the M6502 code) to progolf.c driver.
+
+* [[David Haywood]] and [[hap]] updated galdrvr.c: fixed missing sprites and bullets in fantastc.
+
+* [[stephh]] fixed Dip Switches and Inputs (after verification of the M6809 code) to sidepckt.c driver.
+
+* [[Angelo Salese]] added Vblank bit and scanline register to Othello Derby.
+
+* [[Curt Coder]] uüdated 6526cia.c: The PC output will now go low for 1 cycle following a read/write of port B (instead of being toggled immediately).
+
+* [[R. Belmont]] updated the ARM7 core: for v5 and later, Thumb POP can return to ARM mode.
+
+* [[Team CPS-1]] provided a CPS-1 update:
+** Added 1941: Counter Attack (World 900227), now new parent.
+** Fixed some labels in various sets to match real pcbs, added some documentation notes and confirmed pcb infos.
+** Reordered sf2cejx sets.
+
+* [[iq132]] updated pgm.c: Added preliminary decryption to svgpcb.
+
+* [[Hans Ostermeyer]] updated SoftFloat: fixed sin/cos/tan to return correct results.
+
+* [[Hans Ostermeyer]] updated the m68k core: sorted out the bit patterns for PFLUSHA and PFLUSHAN.
+
+* [[iq132]] updated pgm.c: Added decryption to happy6.
+
+* [[R. Belmont]] marked all GD-ROMs except Under Defeat as BAD_DUMP. These need to be re-converted to CHD from the .GDI source with current CHDMAN.
+
+* [[wallyweek]] and [[R. Belmont]] updated the SDL man pages. Chdman has formatting glitches but at least matches the binary we ship.
+
+* [[David Haywood]] provided refactoring and clean-ups of the PGM protection and splitted it across separate files.
+
+* [[iq132]] added some decryption to the titles in igs_m027.c.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/wupndowna Witch Up & Down (Export, 6T/12T ver 0.99)]
+* [http://maws.mameworld.info/maws/romset/wupndown Witch Up & Down (Export, 6T/12T ver 1.02)]
+* [http://maws.mameworld.info/maws/romset/wldwitchp Wild Witch (Export, 6T/12T ver 1.74A)]
+* [http://maws.mameworld.info/maws/romset/wstrike Witch Strike (Export, 6T/12T ver 1.01A]
+* [http://maws.mameworld.info/maws/romset/wstrikea Witch Strike (Export, 6T/12T ver 1.01B)]
+* [http://maws.mameworld.info/maws/romset/wldwitch Wild Witch (Export, 6T/12T ver 1.84A)]
+* [http://maws.mameworld.info/maws/romset/wtchjack Witch Jack (Export, 6T/12T ver 0.87-89)]
+* [http://maws.mameworld.info/maws/romset/ddp2 DoDonPachi II - Bee Storm (Japan, vers. 102,101,100)]
+* [http://maws.mameworld.info/maws/romset/luckboom Lucky Boom]
+* [http://maws.mameworld.info/maws/romset/dmnfrnt Demon Front (PGM cartridge versions)]
+* [http://maws.mameworld.info/maws/romset/galaxia Galaxia]
+* [http://maws.mameworld.info/maws/romset/astrowar Astro Wars]
+
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/mkyturboe Mortal Kombat (Turbo 3.0 08/31/92, hack)]
+* [http://maws.mameworld.info/maws/romset/sfex2ph Street Fighter EX2 Plus (Hipanic 990611)]
+* [http://maws.mameworld.info/maws/romset/intrepidb Intrepid (bootleg)]
+* [http://maws.mameworld.info/maws/romset/wboy5 Wonder Boy (set 5, bootleg)]
+* [http://maws.mameworld.info/maws/romset/cninjabl2 Caveman Ninja (bootleg, alt)]
+* [http://maws.mameworld.info/maws/romset/wldwitcha Wild Witch (Export, 6T/12T ver 1.57-SP)]
+* [http://maws.mameworld.info/maws/romset/wldwitchc Wild Witch (Export, 6T/12T ver 1.62A)]
+* [http://maws.mameworld.info/maws/romset/wldwitchd Wild Witch (Export, 6T/12T ver 1.62B)]
+* [http://maws.mameworld.info/maws/romset/wldwitchf Wild Witch (Export, 6T/12T ver 1.62A alt)]
+* [http://maws.mameworld.info/maws/romset/wldwitchg Wild Witch (Export, 6T/12T ver 1.62B alt)]
+* [http://maws.mameworld.info/maws/romset/wldwitchh Wild Witch (Export, 6T/12T ver 1.65A)]
+* [http://maws.mameworld.info/maws/romset/wldwitchi Wild Witch (Export, 6T/12T ver 1.65A-S)]
+* [http://maws.mameworld.info/maws/romset/wldwitchj Wild Witch (Export, 6T/12T ver 1.65A-S alt)]
+* [http://maws.mameworld.info/maws/romset/wldwitchk Wild Witch (Export, 6T/12T ver 1.65A-N)]
+* [http://maws.mameworld.info/maws/romset/wldwitchl Wild Witch (Export, 6T/12T ver 1.70A beta)]
+* [http://maws.mameworld.info/maws/romset/wldwitchm Wild Witch (Export, 6T/12T ver 1.70A)]
+* [http://maws.mameworld.info/maws/romset/wldwitchn Wild Witch (Export, 6T/12T ver 1.70A alt)]
+* [http://maws.mameworld.info/maws/romset/wldwitcho Wild Witch (Export, 6T/12T ver 1.74A-SP-BELG)]
+* [http://maws.mameworld.info/maws/romset/wldwitchp Wild Witch (Export, 6T/12T ver 1.74A)]
+* [http://maws.mameworld.info/maws/romset/wldwitchq Wild Witch (Export, 6T/12T ver 1.74A alt)]
+* [http://maws.mameworld.info/maws/romset/wldwitchr Wild Witch (Export, 6B/12B ver 1.75A-E)]
+* [http://maws.mameworld.info/maws/romset/wldwitchs Wild Witch (Export, 6T/12T ver 1.76A)]
+* [http://maws.mameworld.info/maws/romset/wldwitcht Wild Witch (Export, 6T/12T ver 1.77A)]
+* [http://maws.mameworld.info/maws/romset/wldwitchu Wild Witch (Export, 6T/12T ver 1.79A)]
+* [http://maws.mameworld.info/maws/romset/wldwitchv Wild Witch (Export, 6T/12T ver 1.83A)]
+* [http://maws.mameworld.info/maws/romset/bigstrkba Big Striker (bootleg w/Italian teams)]
+* [http://maws.mameworld.info/maws/romset/fsoccerba Fighting Soccer (Joystick hack bootleg, alt)]
+* [http://maws.mameworld.info/maws/romset/wtchjacka Witch Jackpot (Export, 6T/12T ver 0.25)]
+* [http://maws.mameworld.info/maws/romset/wtchjackb Witch Jack (Export, 6T/12T ver 0.40)]
+* [http://maws.mameworld.info/maws/romset/wtchjackd Witch Jack (Export, 6T/12T ver 0.62)]
+* [http://maws.mameworld.info/maws/romset/wtchjacke Witch Jack (Export, 6T/12T ver 0.64)]
+* [http://maws.mameworld.info/maws/romset/wtchjackf Witch Jack (Export, 6T/12T ver 0.65)]
+* [http://maws.mameworld.info/maws/romset/wtchjackg Witch Jack (Export, 6T/12T ver 0.70S)]
+* [http://maws.mameworld.info/maws/romset/wtchjackh Witch Jack (Export, 6T/12T ver 0.70P)]
+* [http://maws.mameworld.info/maws/romset/wtchjacki Witch Jack (Export, 6T/12T ver 0.87)]
+* [http://maws.mameworld.info/maws/romset/wtchjackj Witch Jack (Export, 6T/12T ver 0.87-88)]
+* [http://maws.mameworld.info/maws/romset/svgpcb S.V.G. - Spectral vs Generation (M68k label V100JP) (ARM label V100JP) (JAMMA PCB)]
+* [http://maws.mameworld.info/maws/romset/dmnfrntpcb Demon Front (68k label V107, ROM M107KR 11/03/03) (ARM label V107, ROM 10/16/03 S106KR) (JAMMA PCB)]
+* [http://maws.mameworld.info/maws/romset/thegladpcb The Gladiator - Road of the Sword / Shen Jian (M68k label V100) (ARM label V100, ROM 02/25/03 SHEN JIAN) (JAMMA PCB)]
+* [http://maws.mameworld.info/maws/romset/wupndownb Witch Up & Down (Export, 6T/12T ver 0.99, set 2)]
+* [http://maws.mameworld.info/maws/romset/wupndownc Witch Up & Down (Export, 6T/12T ver 0.99, set 3)]
+* [http://maws.mameworld.info/maws/romset/wupndownd Witch Up & Down (Export, 6T/12T ver 0.99T)]
+* [http://maws.mameworld.info/maws/romset/falcnwldb Falcons Wild - World Wide Poker (Video Klein, set 2)]
+* [http://maws.mameworld.info/maws/romset/bgareggabl 1945 2 - Battle Garegga Chinese hack]
+* [http://maws.mameworld.info/maws/romset/boblbobl2 Bobble Bobble (set 2)]
+* [http://maws.mameworld.info/maws/romset/driblingbr Dribbling (bootleg, Brazil)]
+* [http://maws.mameworld.info/maws/romset/galemp Galactic Empire]
+* [http://maws.mameworld.info/maws/romset/polarisbr Polaris (Brazil)]
+* [http://maws.mameworld.info/maws/romset/drgninjab Dragonninja (bootleg)]
+* [http://maws.mameworld.info/maws/romset/rastan2 Rastan (World set 2)]
+* [http://maws.mameworld.info/maws/romset/1941 1941: Counter Attack (World 900227)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://maws.mameworld.info/maws/romset/jankenmn Janken Man (Pretty Carnival)]
+* [http://maws.mameworld.info/maws/romset/wstrike Witch Strike (Export, 6T/12T ver 1.01A)]
+* [http://maws.mameworld.info/maws/romset/wstrikea Witch Strike (Export, 6T/12T ver 1.01B)]
+* [http://maws.mameworld.info/maws/romset/kong Kong (Brazil)]
+* [http://maws.mameworld.info/maws/romset/wldwitchb Wild Witch (Export, 6T/12T ver 1.57-TE)]
+* [http://maws.mameworld.info/maws/romset/wldwitchbe Wild Witch (Export, 6T/12T ver 1.62A-F)]
+* [http://maws.mameworld.info/maws/romset/wtchjackc Witch Jack (Export, 6T/12T ver 0.40T)]
+* [http://maws.mameworld.info/maws/romset/spikes91a 1991 Spikes (Italian bootleg, set 2)]
+* [http://maws.mameworld.info/maws/romset/wboyub Wonder Boy (US bootleg)]
+
+
+[[Category:Releases 2012]]
