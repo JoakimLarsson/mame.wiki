@@ -54,10 +54,9 @@ You do ''not'' need to unzip these files. MAME automatically reads and extracts 
 ==Do I need to put my CHD files into a ZIP?==
 No. In fact, it is a very bad idea. CHD files are already compressed in such a way that they can access the data quickly without the need for decompressing the whole CHD all at once. If you put a CHD file in a ZIP, MAME will try to extract the giant CHD file from the ZIP into your system's memory, and then will decompress bits and pieces of the extracted CHD out of memory. This is highly inefficient, and really defeats the purpose of the CHD files.
 
-==Why doesn't MAME support RAR/7-Zip/xxxx compression?==
-ZIP is extremely well-supported through a free, cross-platform library, and has been a standard for at least a decade. Yes, there are many new up-and-coming compression algorithms that squeeze an extra few percent out of things, but they are generally (a) strictly coded for a particular platform, like 7-Zip (though this is apparently changing), or (b) proprietary, like RAR. 
-Furthermore, what most people really fail to realize is that there is absolutely no incentive for the MAME developers to add support for another compression format. For one thing, it only makes the MAME core more complicated, dependent on more external libraries, and prone to bugs. 
+==Why doesn't MAME support RAR/xxxx compression?==
+ZIP is extremely well-supported through a free, cross-platform library, and has been a standard for at well over a decade and is still the suggested and preferred method of storage for all things MAME deals with.
 
-But even beyond that, what is the real benefit of getting those extra few percentage points of compression? While we realize there are plenty of people out there who feel that life is not worthwhile unless they have an absolutely perfect, audited collection of ROMs on their machines, we honestly don't see why MAME should bend over backwards to ensure that they can accomplish this in a few less MB. If you're really so cheap that you have to pirate all your software, you can at least cough up a few extra dollars to buy a bigger hard disk. 
+MAME does now support internally 7-zip (7z) archives for holding data (alongside ZIP) as of MAME 0.145u1.  It had matured to the point where it was thought to be a more of a potential plus to the project rather than a hinderance, in particular usage for large CD-Based titles (CHD's) used in MAME and MESS.
 
-In short, ZIP is good enough, and has a ton of benefits to it. Adding support for anything else merely says, "Hey, we're in it for the ROMz." And quite frankly, we don't think that benefits MAME in any way.
+RAR (.rar) is still a unique compression algorithm which, unfortunately, is proprietary.  Given MAME's licensing and its source available status, for this reason, you will never see RAR support in MAME.  At this moment the choices of .ZIP or .7z archives should cover everyone compression needs.
