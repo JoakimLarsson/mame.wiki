@@ -52,7 +52,7 @@ Note that the CHD name does not always directly correspond to the game now. For 
 You do ''not'' need to unzip these files. MAME automatically reads and extracts the data from zipped ROM and sample files, so you do not need to extract this data yourself. It also helps to keep all the ROM files for each game together in a single package.
 
 ==Do I need to put my CHD files into a ZIP?==
-No. In fact, it is a very bad idea. CHD files are already compressed in such a way that they can access the data quickly without the need for decompressing the whole CHD all at once. If you put a CHD file in a ZIP, MAME will try to extract the giant CHD file from the ZIP into your system's memory, and then will decompress bits and pieces of the extracted CHD out of memory. This is highly inefficient, and really defeats the purpose of the CHD files.
+No. In fact, it is a '''VERY BAD IDEA'''. CHD files are already compressed in such a way that they can access the data quickly without the need for decompressing the whole CHD all at once. If you put a CHD file in a ZIP, MAME will try to extract the giant CHD file from the ZIP into your system's memory, and then will decompress bits and pieces of the extracted CHD out of memory. This is highly inefficient, and really defeats the purpose of the CHD files.
 
 ==Why doesn't MAME support RAR/xxxx compression?==
 ZIP is extremely well-supported through a free, cross-platform library, and has been a standard for at well over a decade and is still the suggested and preferred method of storage for all things MAME deals with.
