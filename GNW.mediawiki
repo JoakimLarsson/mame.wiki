@@ -964,7 +964,7 @@ Skeleton driver.
 
 ''' fb6s1, fb6s2, fb6s3 ''' - Missing reel graphics.
 
-''' funriver, funriverv, getrich, spooky, version4 and clones''' - Incomplete dumps.
+''' getrich, spooky, version4 and clones''' - Incomplete dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/sfcbox.c.html sfcbox] ==
 Preliminary driver. SNES based.
