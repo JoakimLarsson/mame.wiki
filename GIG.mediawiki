@@ -603,7 +603,7 @@ Needs implementation of the remaining video features. Needs simulation of the pr
 ''' ngtbunny, nightgal, royalngt, royalqn ''' - Blitter isn't fully implemented yet. Charles MacDonald wrote technical notes about it.
 
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
-''' hachamf ''' - Marked as imperfect graphics. No further note.
+Mainly priorities aren't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/nycaptor.c.html nycaptor] ==
 Driver needs real bg/sprite priority system.
