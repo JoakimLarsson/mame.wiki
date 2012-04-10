@@ -861,6 +861,9 @@ Needs work on I/Os and IRQ generation. Port 0x620000 is quite a mystery, some si
 == [http://mamedev.org/source/src/mame/drivers/quizpun2.c.html quizpun2] ==
 It uses an unknown DIP40 device for protection, that supplies the address to jump to (same as mosaic.c) and handles the EEPROM.
 
+== [http://mamedev.org/source/src/mame/drivers/quizshow.c.html quizshow] ==
+Missing tape dump and GFX roms need redump.
+
 == [http://mamedev.org/source/src/mame/drivers/r2dx_v33.c.html r2dx_v33] ==
 ''' nzerotea, r2dx_v33 ''' - Complex Seibu COP3 protection + banking (probably linked to the protection) + sprites incompletely decrypted.
 
