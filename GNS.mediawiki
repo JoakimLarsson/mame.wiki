@@ -843,7 +843,7 @@ Sound system hook up isn't 100% correct yet.
 Invader effect is missing. In general, sound needs comparing with a real PCB.
 
 == [http://mamedev.org/source/src/mame/drivers/rabbit.c.html rabbit] ==
-Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
+The emulation of the Custom Imagetek I5000 chip isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/r2dx_v33.c.html r2dx_v33] ==
 Sound hardware isn't correctly hooked up yet.
