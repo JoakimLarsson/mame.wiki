@@ -1056,7 +1056,7 @@ Needs converting of the SSI-263 to a sound device and laserdisc audio.
 Missing laserdisc audio.
 
 == [http://mamedev.org/source/src/mame/drivers/tmmjprd.c.html tmmjprd] ==
-Custom Imagetek 15000 chip provides sound (some kind of ADPCM).
+The emulation of the Custom Imagetek I5000 chip isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/tmnt.c.html tmnt] ==
 ''' glfgreat, glfgreatj ''' - Sound hook up isn't 100% correct yet.
