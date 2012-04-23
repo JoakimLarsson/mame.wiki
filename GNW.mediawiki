@@ -1192,6 +1192,9 @@ Partially working driver.  Most of the memory maps for all four CPUs are complet
 == [http://mamedev.org/source/src/mame/drivers/viper.c.html viper] ==
 Skeleton driver, PPC+voodoo.
 
+== [http://mamedev.org/source/src/mame/drivers/voyager.c.html voyager] ==
+PC hardware. Preliminary driver.
+
 == [http://mamedev.org/source/src/mame/drivers/vpoker.c.html vpoker] ==
 Needs 6840PTM hook-up, I/Os and sound emulation.
 
