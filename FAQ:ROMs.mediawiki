@@ -8,15 +8,13 @@ There can be several reasons for this:
 
 * It is not unusual for the ROMs to change for a game between releases of MAME. Why would this happen? Oftentimes, better or more complete ROM dumps are made, or errors are found in the way the ROMs were previously defined. Early versions of MAME were not as meticulous about this issue, but more recent MAME builds are.  Additionally, there can be more features of a game emulated in a later release of MAME than an earlier release, requiring more ROM code to run.
 
-*You may find that some games require CHD files. A CHD file is a compressed representation of a game's hard disk, CD-ROM, or laserdisc, and is generally not included as part of a game's ROMs. However, in most cases, these files are required to run the game, and MAME will complain if they cannot be found.
+* You may find that some games require CHD files. A CHD file is a compressed representation of a game's hard disk, CD-ROM, or laserdisc, and is generally not included as part of a game's ROMs. However, in most cases, these files are required to run the game, and MAME will complain if they cannot be found.
 
 * Some games such as Neo-Geo, Playchoice-10, Convertible Video System, Deco Cassette, MegaTech, MegaPlay, ST-V Titan, and others need their BIOS ROMs in addition to the game ROMs.  The BIOS Roms often contain ROM code that is used for booting the machine, menu processor code on multi-game systems, and code common to all games on a system.  BIOS ROMS must be named correctly and left zipped inside your ROMs folder.
 
 * Older versions of MAME needed decryption tables in order for MAME to emulate Capcom Play System 2 (a.k.a. CPS2) games.  These are created by team CPS2Shock.
 
-* Some games in MAME are considered "Clones" of another game.  This is often the case when the game in question is simply an alternate version of the same game.  Common alternate versions of games include versions with text in other languages, versions with different copyright dates, later versions or updates, bootlegs, etc.   "Cloned" games often overlap some of the ROM code as the original or "parent" version of the game.  To see if you have any "clones" type "MAME -listclones".   To run a "cloned game" you simply need to place its parent ROM file in your ROMs folder (leave it zipped).  Another way to find out if a game needs a parent ROM, is to visit the MAWS database at http://www.mameworld.net/maws/ .
-
-
+* Some games in MAME are considered "Clones" of another game.  This is often the case when the game in question is simply an alternate version of the same game.  Common alternate versions of games include versions with text in other languages, versions with different copyright dates, later versions or updates, bootlegs, etc.   "Cloned" games often overlap some of the ROM code as the original or "parent" version of the game.  To see if you have any "clones" type "MAME -listclones".   To run a "cloned game" you simply need to place its parent ROM file in your ROMs folder (leave it zipped).
 
 ==How can I be sure I have the right ROMs?==
 MAME checks to be sure you have the right ROMs before emulation begins. If you see any error messages, your ROMs are not those tested to work properly with MAME. You will need to obtain a correct set of ROMs through legal methods.
