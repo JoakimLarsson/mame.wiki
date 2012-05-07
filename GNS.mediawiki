@@ -633,9 +633,6 @@ Sound hardware hook up isn't correct yet.
 == [http://mamedev.org/source/src/mame/drivers/meyc8080.c.html meyc8080] ==
 DAC hook-up isn't perfect yet.
 
-== [http://mamedev.org/source/src/mame/drivers/meyc8088.c.html meyc8088] ==
-Sound hardware isn't hooked up yet.
-
 == [http://mamedev.org/source/src/mame/drivers/mgolf.c.html mgolf] ==
 Needs discrete sound hardware emulation.
 
