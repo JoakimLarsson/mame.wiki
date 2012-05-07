@@ -186,7 +186,7 @@ Missing coins and timer due to unemulated Amtel MCU.
 ''' champbb2j ''' - Slightly different hardware?
 
 == [http://mamedev.org/source/src/mame/drivers/chance32.c.html chance32] ==
-Preliminary drivers: needs fixing tilemaps, colours, inputs; oki hook up; CRTC device.
+Preliminary driver: needs fixing tilemaps, colours, inputs; oki hook up; CRTC device.
 
 == [http://mamedev.org/source/src/mame/drivers/chihiro.c.html chihiro] ==
 Skeleton driver. Needs i386 protected-mode and Xbox hardware emulation.
