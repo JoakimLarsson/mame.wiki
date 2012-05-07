@@ -682,9 +682,6 @@ Skeleton driver. Extremely complex prototype hardware.
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
 ''' puzzlet ''' - An unknown unemulated chip (probably a PIC) provides protection.
 
-== [http://mamedev.org/source/src/mame/drivers/meyc8088.c.html meyc8088] ==
-Driver in the early stages of development, gives VBLANK error.
-
 == [http://mamedev.org/source/src/mame/drivers/midvunit.c.html midvunit] ==
 ''' offroadc ''' - some calculation bug in the TMS32031 (I suspect) causes the clip plane to clip out a number of close polygons, most importantly your truck. As-is, the game is sort of playable, if you like some extra challenge.
 
