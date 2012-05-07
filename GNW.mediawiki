@@ -44,7 +44,7 @@ Skeleton driver (SH4 based system).
 ''' goldmedb ''' - It uses a 68705 in place of the Alpha controller.
 
 == [http://mamedev.org/source/src/mame/drivers/amaticmg.c.html amaticmg] ==
-Program ROMs need to be decrypted and CPU is custom / unidentified.
+''' am_mg24, am_mg3, am_mg3a ''' - Emulation of the type 2 board is preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/arcadia.c.html arcadia] ==
 ''' ar_dart2 ''' - Bad dump.
