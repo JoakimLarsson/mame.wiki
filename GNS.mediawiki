@@ -836,6 +836,9 @@ Sound CPU (TMS5200) isn't hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/ppmast93.c.html ppmast93] ==
 Sound system hook up isn't 100% correct yet.
 
+== [http://mamedev.org/source/src/mame/drivers/puckpkmn.c.html puckpkmn] ==
+''' jzth ''' - A sound bank isn't hooked up yet.
+
 == [http://mamedev.org/source/src/mame/drivers/quasar.c.html quasar] ==
 Invader effect is missing. In general, sound needs comparing with a real PCB.
 
