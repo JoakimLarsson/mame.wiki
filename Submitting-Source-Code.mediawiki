@@ -19,9 +19,9 @@ Before sending in a submission, you should make sure that you follow these guide
 * To create a correct diff, use the following command line: 
  diff -Nru originaltree modifiedtree >patchname.diff 
 where originaltree is the 'src' directory of the original, unmodified sources; modifiedtree is the 'src' directory of your updated sources; and patchname.diff is the name of the diff you want to create. 
-* Once you have a .diff containing your changes, ZIP it up and submit it by sending email to [mailto:submit@mamedev.org submit@mamedev.org]. 
+* Once you have a .diff containing your changes, ZIP it up and submit it by sending email to [[image:Submit-email.png|frameless|122x12px|baseline]]. 
 
-Submissions are most often accepted or rejected without feedback. If you submitted something and it hasn't shown up in MAME within a few intermediate releases, feel free to ask what the status of your submission is. 
+Submissions are most often accepted or rejected without feedback. If you submitted something and it hasn't shown up in MAME within a few intermediate releases, feel free to ask what the status of your submission is.
 
 == Getting Started ==
 
