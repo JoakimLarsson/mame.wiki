@@ -40,7 +40,7 @@ The known contributors for this version are, in alphabetical order:
 * [[R. Belmont]]
 * [[Robbbert]]
 * [[Roberto Fresca]]
-* [[Sean Ridde]]
+* [[Sean Riddle]]
 * [[Smitdogg]]
 * [[Stefano Teso]]
 * [[Tafoid]]
@@ -51,7 +51,6 @@ The known contributors for this version are, in alphabetical order:
 * [[Tormod]]
 * [[Yohji]]
 * [[Y~K]]
-
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
