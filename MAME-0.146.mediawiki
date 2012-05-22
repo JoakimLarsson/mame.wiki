@@ -1,0 +1,209 @@
+== Release Date ==
+MAME 0.146 was released on 21 May 2012.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[A. Costin]]
+* [[Angelo Salese]]
+* [[anonymous]]
+* [[ANY]]
+* [[arcade-history.com]]
+* [[ArcadeDude]]
+* [[Barry Harris]]
+* [[bnathan]]
+* [[Bonky0013]]
+* [[Brian Troha]]
+* [[Carl]]
+* [[Charles MacDonald]]
+* [[Christian Groessler]]
+* [[Cornishdavey]]
+* [[Corrado Tomaselli]]
+* [[couriersud]]
+* [[David Haywood]]
+* [[Dr. Spankenstein]]
+* [[Dyq]]
+* [[E. Page-Hanify]]
+* [[El Barto]]
+* [[F. Bukor]]
+* [[f205v]]
+* [[Fabio Priuli]]
+* [[gatt9]]
+* [[Guru]]
+* [[hap]]
+* [[Hikari]]
+* [[Hurray Banana]]
+* [[J. Finney]]
+* [[James Wallace]]
+* [[Jim Skilskyj]]
+* [[jmurjr]]
+* [[Johnboy]]
+* [[Kevin Eshbach]]
+* [[L. Genier]]
+* [[Luca Elia]]
+* [[Lukasz Markowski]]
+* [[M. David]]
+* [[M. Healey]]
+* [[M. Ponweiser]]
+* [[Mamesick]]
+* [[Miodrag Milanovic]]
+* [[MisfitMAME]]
+* [[Mr. CAST]]
+* [[N. Francfort]]
+* [[Paratech]]
+* [[Pernod]]
+* [[R. Belmont]]
+* [[Rambo]]
+* [[redk9258]]
+* [[Roberto Fresca]]
+* [[ShouTime]]
+* [[smf]]
+* [[Smitdogg]]
+* [[SteveS]]
+* [[T. Bailey]]
+* [[T. Huff]]
+* [[Tafoid]]
+* [[Team CPS-1]]
+* [[Team Japump!!!]]
+* [[The Dumping Union]]
+* [[Thorsten]]
+* [[ThumB]]
+* [[Tormod]]
+* [[Xiaou2]]
+* [[Yasuhiro]]
+* [[Yohji]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[Couriersud]]made the compiler avoid optimizing tms57002 on OS X PowerPC builds.
+
+* [[Brian Troha]] updated galspnbl.c: Add in missing button to Gals Pinball & Hot Pinball along with misc documentation.
+
+* [[Brian Troha]] updated spbactn.c: Adjusted clock speeds based on OSCs actually on the PCB. Added missing button and labeled buttons. Added dipswitch locations and misc documentation.
+
+* [[Angelo Salese]] added NMI sound ACK mechanism to tecmo.c driver.
+
+* [[Johnboy]] provided misc documentation updates and typo fixes for neogeo.xml as well as updates and a cleanup of neodrvr.c.
+
+* [[Team CPS-1]] fixed ffightj2 ROMs labels and locations, added pcb infos to video\cps1.c.
+
+* [[Barry Harris]] fixed mapping for mmatrixd (cps2) to allow in-game region switch to work and renamed to a US set due to rom labels. Replaced Phoenix Set xmvsfu1d (cps2) bad dumps with others which pass in-game rom tests. 
+
+* [[hap]] updated timeplt.c: Added inputs to chkun and bikkuric, making them playable.
+
+* [[James Wallace]] corrected some off by one errors in DM01 dot matrix emulation, while making it a bit more generic. Ultimately, it will plug into Scorpion 2 and 4 hardware.
+
+* [[hap]] provided preliminary Toshiba TC8830F emulation.
+
+* [[R. Belmont]] updated the i8251 core: "reset" bit is only documented to revert to looking for a mode byte, not reset the entire chip.
+
+* [[Christian Groessler]] provided preliminary Z8001 support.
+
+* [[David Haywood]] did initial work in preparation for some modernization on the whole megadriv.c file, starting with better splitting of actual drivers (megadriv.c, megacd.c, mega32x.c, megasvp.c and megavdp.c). 
+
+* [[Christian Grössler]] did more Z8001 work, M20 now passes memory test.
+
+* [[Carl]] provided a fix for i286 preventing error 104 on ibm5170.
+
+* [[Lukasz Markowski]] added PPC405GP to PPC cpu core.
+
+* [[Miodrag Milanovic]] added custom DCR read/write handlers to PPC cpu core
+
+* [[Brian Troha]] updated gei.c: Refactored Trivia rom questions. Added misc documentation. Added DSW locations to several sets.
+
+* [[James Wallace]] did phase 2 of the DMD changes, creating a new '5 dot' element to make it more like the actual DM01 (which uses 5 by 7 blocks, but wires them up row wise to a buffer, giving an unusual '65 dot row').
+
+* [[R. Belmont]] updated the Z8001 core: Fix inb/outb @rX form. M20 PPI test now passes.
+
+* [[bonky0013]] and [[Tafoid]] provided correct labels for bcruzm12 and replaced overdumped rom from butasan based on pcb pictures and observation.
+
+* [[Fabio Priuli]] started updating MAME drivers to use modern i8255 implementation instead of the legacy one.
+
+* [[Christian Grössler]] updated the z800x core: Support for disassembly of Z8001 instructions.
+
+* [[Tormod]] and [[The Dumping Union]] updated segas16b.c: Corrected the rom labels for the Japanese Cotton set and added the Sega ID# for the rom board.
+
+* [[Mamesick]] provided a small Konami update:
+** aliens.c : reverted wrong changes applied in 0.145u8.
+** crimfght.c : reverted wrong changes applied in 0.145u8.
+** vendetta.c : small cosmetic changes plus PCB components verified.
+
+* [[R. Belmont]] and [[Christian Grössler]] updated the Z8001 core: Z8001 has 16-bit wide I/O ports.
+
+* [[R. Belmont]] updated the 68681 core: Timers start immediately; unlike counters they don't wait for a start command.
+
+* [[James Wallace]] finally completed the last part of the dotmatrix changes, which is to create a dot by dot display mode. This makes the BFMDM01 emulation far more straightforward, and should mean that anyone wanting a matrix can call some combination of functions and make it work.
+
+* [[Fabio Priuli]] updated info.c: added screen tags to xml output, so that it is possible to easily identify which screens depend on optional devices (mostly of use in MESS, for its slot options, but eventually handy for PC-based arcades too).
+
+* [[Couriersud]] improved sound emulation in for pokey chip. Changed audio emulation to emulate borrow 3 clock delay and proper channel reset. New frequency only becomes effective after the counter hits 0. Emulation also treats counters as 8 bit counters which are linked now instead of monolytic 16 bit counters.
+
+* [[Carl]] updated the i386 core: IRET/Virtual 8086 mode fixes.
+
+* [[smf]] added the alternative bios found on Gachaga Champ, it appears to just be recompiled. 
+
+* [[smf]] added the 700B01 bios, only the CRC is known.
+
+* [[smf]] stopped the elephant stage on Handle Champ from crashing, though other graphics issues remain.
+
+* [[El Barto]] added a new Mega-Tech BIOS.
+
+* [[Couriersud]] fixed a regression on POKEY device. Fixed high pass filters for POKEY. Added POKEYN device based on modern device. Migrated bzone, ccastles and missile to use this device.
+
+* [[Couriersud]] fixed random lfsr generation in pokey.c. This fixes MT00501 while tempest is still starting up.
+
+* [[Couriersud]] converted all remaining drivers to use the modern pokey device.
+
+* [[Luca Elia]] emulated the protection(s) in lhzb2a, making it playable.
+
+* [[R. Belmont]] updated the mc68681 core: Fixed generation of spurious interrupts and provided ASSERT/CLEAR states to the IRQ callback.
+
+* [[Carl]] updated the i386 core: another small vm86 fix.
+
+* [[Tormod]], [[Smitdogg]] and [[The Dumping Union]] added I/O board ROM dump for Ninja Assault.
+
+* [[Roberto Fresca]] provided Chance 32 driver improvements:
+** Inputs from the scratch.
+** Completely demuxed the output lines.
+** Added lamps support.
+** Added a nice button-lamps layout.
+** Found and added the FEVER! lamp.
+** Fixed the Oki6295 and CRTC 6845 clocks.
+** Corrected the refresh rate to 52.786 Hz (similar to Major Poker).
+** Hooked the vblank input line.
+** Figured out the following DIP switches: Auto Max Bet, Flip Screen, Maximum Bet, Auto Hold, Double-Up Type, Remote Credits, Bet Limit, and Coinage Multiplier.
+
+
+== Game Support ==
+'''New games added or promoted from NOT_WORKING status'''
+* [http://maws.mameworld.info/maws/romset/chance32 Chance Thirty Two]
+* [http://maws.mameworld.info/maws/romset/chkun Chance Kun]
+* [http://maws.mameworld.info/maws/romset/bikkuric Bikkuri Card]
+* [http://maws.mameworld.info/maws/romset/cdsteljn DS Telejan (DECO Cassette)]
+* [http://maws.mameworld.info/maws/romset/hyperbbc Hyper Bishi Bashi Champ (GQ876 VER. EAA)]
+* [http://maws.mameworld.info/maws/romset/hyperbbca Hyper Bishi Bashi Champ (GQ876 VER. AAA)]
+* [http://maws.mameworld.info/maws/romset/hndlchmp Handle Champ (GQ710 VER. JAA)]
+* [http://maws.mameworld.info/maws/romset/lhzb2a Mahjong Long Hu Zheng Ba 2 (VS221M)]
+
+
+'''New clones added'''
+* [http://maws.mameworld.info/maws/romset/chamburger Hamburger (DECO Cassette, Japan)]
+* [http://maws.mameworld.info/maws/romset/cprogolfj Pro Golf (DECO Cassette) (set 2)]
+* [http://maws.mameworld.info/maws/romset/suprpokrb Super Poker (Version 10.10)]
+* [http://maws.mameworld.info/maws/romset/mspacii Ms. Pac-Man II (bootleg)]
+* [http://maws.mameworld.info/maws/romset/mspacii2 Ms. Pac-Man II (Orca bootleg set 2)]
+* [http://maws.mameworld.info/maws/romset/tbowlp Tecmo Bowl (World, prototype?)]
+* [http://maws.mameworld.info/maws/romset/zerotm2k Zero Team 2000]
+* [http://maws.mameworld.info/maws/romset/orunnersj OutRunners (Japan)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://maws.mameworld.info/maws/romset/touryuu Touryuumon]
+
+
+[[Category:Releases 2012]]
