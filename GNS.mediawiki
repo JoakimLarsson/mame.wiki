@@ -1078,6 +1078,9 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/toki.c.html toki] ==
 ''' jujub ''' - In this bootleg sound hardware seems to have been slightly modified, the coins are handled ok, but there is no music and bad sfx.
 
+== [http://mamedev.org/source/src/mame/drivers/topspeed.c.html topspeed] ==
+Understand how the MSM5202's are hooked up exactly, and also implement volume adjusts ($dxxx). The 2nd chip is disabled for now.
+
 == [http://mamedev.org/source/src/mame/drivers/toratora.c.html toratora] ==
 Sound is hooked up according to schematics, but it sounds horrible. It's supposed that real hardware differs from schematics.
 
