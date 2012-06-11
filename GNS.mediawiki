@@ -19,7 +19,7 @@ Unknown writes and reads.
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' indianbt ''' - Only part of the discrete sound emulation is completed.
 
-''' astropal, ballbomb, cosmo, darthvdr, desterth, galactic, grescue, intruder, invadpt2, invrvnge, invrvngea, lrescue, lupin3, lupin3a, moonbase, moonbasea, rollingc, schasercv, sflush, shuttlei, sicv, sisv, sisv2, skylove, spacmiss, spcewars, spacewr3, steelwkr, vortex, yosakdon, yosakdona ''' - Need discrete sound emulation.
+''' astropal, ballbomb, cosmo, darthvdr, desterth, galactic, grescue, intruder, invadpt2, invrvnge, invrvngea, lrescue, lupin3, lupin3a, moonbase, moonbasea, rollingc, schasercv, sflush, shuttlei, sicv, sisv, sisv2, skylove, spacmiss, spcewars, spacewr3, spacerng, steelwkr, vortex, yosakdon, yosakdona ''' - Need discrete sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/ace.c.html ace] ==
 Needs discrete sound emulation.
