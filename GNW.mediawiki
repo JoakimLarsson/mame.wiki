@@ -860,6 +860,9 @@ Skeleton-ish.
 == [http://mamedev.org/source/src/mame/drivers/poker72.c.html poker72] ==
 Preliminary driver for an unknown poker game.
 
+== [http://mamedev.org/source/src/mame/drivers/pong.c.html pong] ==
+WIP driver. Might have some minor bugs due to the order of expression evaluation.
+
 == [http://mamedev.org/source/src/mame/drivers/popobear.c.html popobear] ==
 Needs work on I/Os and IRQ generation. Port 0x620000 is quite a mystery, some silly protection?
 
