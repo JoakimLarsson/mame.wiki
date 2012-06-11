@@ -304,6 +304,9 @@ Skeleton driver for fruit machine games.
 == [http://mamedev.org/source/src/mame/drivers/ecoinfr.c.html ecoinfr] ==
 Skeleton driver for fruit machine games.
 
+== [http://mamedev.org/source/src/mame/drivers/eolith.c.html eolith] ==
+''' linkypip ''' - Hangs randomly.
+
 == [http://mamedev.org/source/src/mame/drivers/epos.c.html epos] ==
 ''' catapult, revenger ''' - Bad dumps.
 
