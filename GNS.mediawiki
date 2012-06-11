@@ -827,6 +827,9 @@ Sound banking needs to be fixed.
 == [http://mamedev.org/source/src/mame/drivers/polepos.c.html polepos] ==
 ''' polepos2bi ''' - Bootleg on different hardware. Sound hardware (Z80 + TMS5220) aren't properly hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/pong.c.html pong] ==
+WIP driver. Might have some minor bugs due to the order of expression evaluation.
+
 == [http://mamedev.org/source/src/mame/drivers/popobear.c.html popobear] ==
 BGM seems quite off, YM2413 core bug?
 
