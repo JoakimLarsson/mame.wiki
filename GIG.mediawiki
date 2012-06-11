@@ -17,7 +17,7 @@ GFX decode and fix color decode routines need to be fixed.
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' ballbomb ''' - Missing clouds due to incomplete dump.
 
-''' galxwars and clones ''' - Missing color PROMs dumps, using the wrong ones for the time being.
+''' galxwars and clones, spacerng ''' - Missing color PROMs dumps, using the wrong ones for the time being.
 
 ''' schaser, schasercv ''' - Color PROM was hooked-up, but colors are still marked as imperfect.
 
