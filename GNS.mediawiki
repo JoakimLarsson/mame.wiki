@@ -894,6 +894,8 @@ Needs discrete sound hardware emulation.
 ''' hustlerb2 ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/scramble.c.html scramble] ==
+''' 800fath ''' -
+
 ''' ad2083 ''' - Bad dump of the tms5110 roms.
 
 ''' mariner ''' - Discrete sound in addition to the 8910.
