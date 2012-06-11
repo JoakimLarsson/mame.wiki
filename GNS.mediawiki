@@ -246,7 +246,7 @@ Sound hook up isn't 100% correct (Z80 + 2 x AY-3-8910).
 ''' logicpr2 ''' - OKIM6295 ROM has four banks, but the game seems to only use 0 and 1.
 
 == [http://mamedev.org/source/src/mame/drivers/deshoros.c.html deshoros] ==
-Driver doesn't work. Sound hook up can't be verified.
+Preliminary buzzer sound is hooked up. Needs a more exact implementation.
 
 == [http://mamedev.org/source/src/mame/drivers/destroyr.c.html destroyr] ==
 Needs discrete sound hardware emulation.
