@@ -188,7 +188,7 @@ Priorities aren't perfect.
 
 ''' nettoqc ''' - Marked as imperfect colors.
 
-''' quiz365, quiz365t ''' - Marked as imperfect graphics.
+''' quiz365, quiz365t, seljan2 ''' - Marked as imperfect graphics.
 
 ''' quizchq, quizchql ''' - Some palette issues.
 
