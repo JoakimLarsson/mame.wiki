@@ -380,7 +380,7 @@ Sound hardware (DAC) isn't 100% correctly hooked up yet.
 Preliminary driver. Hardware is PC-Engine based. 
 
 == [http://mamedev.org/source/src/mame/drivers/ghosteo.c.html ghosteo] ==
-Needs QDSP QS1000 sound chip emulation.
+QDSP QS1000 sound chip isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/goal92.c.html goal92] ==
 Sound hardware isn't 100% correctly hooked up yet.
@@ -458,9 +458,6 @@ Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/ichiban.c.html ichiban] ==
 Code is encrypted.
-
-== [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
-''' gp98 ''' - Sound hardware isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/igs011.c.html igs011] ==
 ''' vbowl, vbowlj ''' - Sound is slow and low volume.
@@ -553,7 +550,7 @@ Sound hardware (Z80 + 3 AY-3-8910) isn't hooked up yet.
 ''' prosport, prosporta ''' - Sound hook up isn't 100% correct.
 
 == [http://mamedev.org/source/src/mame/drivers/limenko.c.html limenko] ==
-''' dynabomb, legendoh, sb2003, sb2003a ''' - Need QDSP QS1000 sound chip emulation.
+''' dynabomb, legendoh, sb2003, sb2003a ''' - QDSP QS1000 sound chip emulation isn't complete yet (missing envelopes and volume balance at least).
 
 ''' spotty ''' - Different sound hardware isn't correctly hooked up yet.
 
@@ -1123,10 +1120,10 @@ Sound cpu irqs generation is unknown and very prone to get broken (i.e. if 4G an
 Amiga sound emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/vamphalf.c.html vamphalf] ==
-''' misncrft, wyvernwg ''' - Audio CPU isn't emulated yet (QDSP).
+''' misncrft, wyvernwg ''' - QDSP QS1000 sound chip emulation isn't complete yet (missing envelopes and volume balance at least).
 
 == [http://mamedev.org/source/src/mame/drivers/vegaeo.c.html vegaeo] ==
-Audio CPU isn't emulated yet (QDSP).
+QDSP QS1000 sound chip emulation isn't complete yet (missing envelopes and volume balance at least).
 
 == [http://mamedev.org/source/src/mame/drivers/vegas.c.html vegas] ==
 ''' gauntleg12 ''' - Sound doesn't work in this clone.
@@ -1167,6 +1164,9 @@ Sound is completely unimplemented.
 
 == [http://mamedev.org/source/src/mame/drivers/whitestar.c.html whitestar] ==
 Skeleton driver. Pinball games.
+
+== [http://mamedev.org/source/src/mame/drivers/wildpkr.c.html wildpkr] ==
+Preliminary driver. Needs memory map improvements, ACRTC support, GFX decode and sound support.
 
 == [http://mamedev.org/source/src/mame/drivers/wink.c.html wink] ==
 Sound emulation isn't fully accurate.
