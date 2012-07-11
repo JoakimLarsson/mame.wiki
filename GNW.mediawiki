@@ -516,11 +516,8 @@ Code is encrypted.
 
 ''' jingbell ''' - Protection simulation is incomplete.
 
-== [http://mamedev.org/source/src/mame/drivers/igs011.c.html igs011] ==
-''' nkishusp ''' - 
-
 == [http://mamedev.org/source/src/mame/drivers/igs017.c.html igs017] ==
-All games but sdmg2 and mgdh suffer from incomplete protection simulation. 
+All games but sdmg2, mgdh and lhzb2a suffer from incomplete protection simulation.
 
 ''' tarzan, tarzana, starzan ''' - Incomplete dumps.
 
@@ -690,9 +687,6 @@ Skeleton driver. Extremely complex prototype hardware.
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
 ''' puzzlet ''' - An unknown unemulated chip (probably a PIC) provides protection.
 
-== [http://mamedev.org/source/src/mame/drivers/midvunit.c.html midvunit] ==
-''' offroadc ''' - some calculation bug in the TMS32031 (I suspect) causes the clip plane to clip out a number of close polygons, most importantly your truck. As-is, the game is sort of playable, if you like some extra challenge.
-
 == [http://mamedev.org/source/src/mame/drivers/midzeus.c.html midzeus] ==
 ''' crusnexo, thegrid and clones ''' - These Zeus II-based games use a proprietary 3D graphics chip that has no available documentation.
 
@@ -702,8 +696,10 @@ Bad dumps, pretty much no information available other than the dump, missing col
 == [http://mamedev.org/source/src/mame/drivers/missile.c.html missile] ==
 ''' mcombat, mcombata, mcombats ''' - Bootlegs on different hardware.
 
+''' missilem''' - This kit combines Missile Command and Super Missile Attack on ddaughterboard plugged into the main pcb cpu slot. 
+
 == [http://mamedev.org/source/src/mame/drivers/mitchell.c.html mitchell] ==
-''' pkladiesbl ''' - Needs CPU "decrytpion" / ordering.
+''' pkladiesbl ''' - Needs CPU "decryption" / ordering.
 
 == [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
 Almost working. Needs better communications, among other minor improvements.
@@ -1221,7 +1217,10 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/williams.c.html williams] ==
 ''' defndjeu, tornado2 ''' - Bad dumps.
 
-== [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
+== [http://mamedev.org/source/src/mame/drivers/wildpkr.c.html wildpkr] ==
+Preliminary driver. Needs memory map improvements, ACRTC support, GFX decode and sound support.
+
+= [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
 ''' wwfsstaj ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
