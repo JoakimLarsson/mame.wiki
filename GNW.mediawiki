@@ -95,6 +95,9 @@ All of these games suffer from some advanced protection that affects them in dif
 
 ''' rrreveng ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/atlantis.c.html atlantis] ==
+Preliminary driver. VR4310 CPU.
+
 == [http://mamedev.org/source/src/mame/drivers/atvtrack.c.html atvtrack] ==
 Skeleton driver.
 
@@ -173,6 +176,9 @@ Imperfect hopper emulation.
 == [http://mamedev.org/source/src/mame/drivers/cdi.c.html cdi] ==
 General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC MCUs.  Decapping would help.
 ''' quizard, quizrr40, quizrr41, quizrr42 '' - The protection hasn't been completely beaten yet.
+
+== [http://mamedev.org/source/src/mame/drivers/centiped.c.html centiped] ==
+''' multiped ''' - Program bankswitch and alternate memory map layout for centiped.
 
 == [http://mamedev.org/source/src/mame/drivers/cesclass.c.html cesclass] ==
 Needs custom layout for dual LCDs, artwork and lamps position needed to make progresses, U43 and U44 bad in Trap Shoot Classic, games are incredibly sluggish, irq sources are unknown, Trap Shoot Classic runs on a single LCD, needs mod.
@@ -303,9 +309,6 @@ Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/ecoinfr.c.html ecoinfr] ==
 Skeleton driver for fruit machine games.
-
-== [http://mamedev.org/source/src/mame/drivers/eolith.c.html eolith] ==
-''' linkypip ''' - Hangs randomly.
 
 == [http://mamedev.org/source/src/mame/drivers/epos.c.html epos] ==
 ''' catapult, revenger ''' - Bad dumps.
