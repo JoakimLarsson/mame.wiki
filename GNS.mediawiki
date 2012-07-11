@@ -67,6 +67,9 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/atari_s3.c.html atari_s3] ==
 Pinball games. Skeleton driver.
 
+== [http://mamedev.org/source/src/mame/drivers/atlantis.c.html atlantis] ==
+Preliminary driver. ADSP-2181 based DCS2 audio.
+
 == [http://mamedev.org/source/src/mame/drivers/atvtrack.c.html atvtrack] ==
 Skeleton driver.
 
@@ -286,7 +289,7 @@ Skeleton driver for fruit machine games.
 Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/eolith.c.html eolith] ==
-Needs QDSP QS1000 sound chip emulation.
+QDSP QS1000 sound chip emulation isn't complete yet (missing envelopes and volume balance at least).
 
 == [http://mamedev.org/source/src/mame/drivers/equites.c.html equites] ==
 Analog drums/cymbals are missing. The bassline is imperfect. This is just the square wave output of the 5232 at the moment. It should go through analog stages. Needs proper emulation of the 8155 on the sound board. Missing implementation of the low-pass filters on the DAC output. The purpose of the sound PROM is unclear. From the schematics, it seems it should influence the MSM5232 clock. However, even removing it from the board doesn't seem to affect the sound.
