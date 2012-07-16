@@ -164,9 +164,6 @@ Various graphics problems. There's an exhaustive TODO on top of the driver.
 == [http://mamedev.org/source/src/mame/drivers/dai3wksi.c.html dai3wksi] ==
 The BG colour calculation is not understood.
 
-== [http://mamedev.org/source/src/mame/drivers/darkhors.c.html darkhors] ==
-''' darkhors ''' - Needs fixing of the disalignment between sprites and tilemap (gap in the fence) during play, without breaking the other screens, which are fine.
-
 == [http://mamedev.org/source/src/mame/drivers/darkmist.c.html darkmist] ==
 Needs fixing of sprite/background and sprite/sprite priorities (name entry screen, player on raft). There's one unknown sprite attrib bit.
 
@@ -391,6 +388,9 @@ Back layer pens look ugly in some circumstances (i.e. suchipi when you win, mjzo
 
 == [http://mamedev.org/source/src/mame/drivers/jchan.c.html jchan] ==
 There are some priority issues.
+
+== [http://mamedev.org/source/src/mame/drivers/jclub2.c.html jclub2] ==
+''' darkhors ''' - Needs fixing of the disalignment between sprites and tilemap (gap in the fence) during play, without breaking the other screens, which are fine.
 
 == [http://mamedev.org/source/src/mame/drivers/jongkyo.c.html jongkyo] ==
 Colors are wrong, possibly due to wrong video ram banking.
