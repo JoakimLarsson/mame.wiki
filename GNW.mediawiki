@@ -44,7 +44,7 @@ Skeleton driver (SH4 based system).
 ''' goldmedb ''' - It uses a 68705 in place of the Alpha controller.
 
 == [http://mamedev.org/source/src/mame/drivers/amaticmg.c.html amaticmg] ==
-''' am_mg24, am_mg3, am_mg3a ''' - Emulation of the type 2 board is preliminary.
+Emulation of the type 2 and 3 boards is preliminary, thus only suprstar (board type 1) works.
 
 == [http://mamedev.org/source/src/mame/drivers/arcadia.c.html arcadia] ==
 ''' ar_dart2 ''' - Bad dump.
