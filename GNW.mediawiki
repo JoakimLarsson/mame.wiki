@@ -335,7 +335,7 @@ Driver is incomplete. Missing MIDI card emulation, video emulation problems..
 ''' fortecar ''' - Requires a proper EEPROM dump, doesn't start due of it.
 
 == [http://mamedev.org/source/src/mame/drivers/freekick.c.html freekick] ==
-''' freekick, countrun ''' - Main program inside of custom CPU block.
+''' countrun ''' - Main program inside of custom CPU block.
 
 ''' countrb2 ''' - Possible bad dump, or encrypted.
 
