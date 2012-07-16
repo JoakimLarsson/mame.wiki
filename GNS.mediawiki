@@ -229,11 +229,6 @@ Sound board most probably has discrete circuits. The 393Hz tone used for shots (
 == [http://mamedev.org/source/src/mame/drivers/dai3wksi.c.html dai3wksi] ==
 Needs discrete sound hardware emulation (some preliminary work has been done).
 
-== [http://mamedev.org/source/src/mame/drivers/darkhors.c.html darkhors] ==
-''' jclub2 ''' - Sound hardware isn't hooked up yet.
-
-''' jclub2o ''' - Sound hardware (ST016) is hooked up, but game doesn't work so it can't be verified.
-
 == [http://mamedev.org/source/src/mame/drivers/dblewing.c.html dblewing] ==
 Boss BGM might be wrong / variable.
 
@@ -476,6 +471,11 @@ Missing laserdisc sound.
 
 == [http://mamedev.org/source/src/mame/drivers/jalmah.c.html jalmah] ==
 ''' daireika, mjzoomin, urashima ''' - Sound banking needs fixing. It's protection-related for the first version of the MCU (should be somewhere on the work ram/shared ram).
+
+== [http://mamedev.org/source/src/mame/drivers/jclub2.c.html jclub2] ==
+''' jclub2 ''' - Sound hardware isn't hooked up yet.
+
+''' jclub2o ''' - Sound hardware (ST016) is hooked up, but game doesn't work so it can't be verified.
 
 == [http://mamedev.org/source/src/mame/drivers/jokrwild.c.html jokrwild] ==
 Sound hardware isn't hooked up yet.
