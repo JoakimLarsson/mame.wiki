@@ -1,0 +1,142 @@
+== Release Date ==
+MAME 0.146u3 was released on 15 July 2012.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[Andrew Welburn]]
+* [[Angelo Salese]]
+* [[Ariane Fugmann]]
+* [[Arzeno Fabrice]]
+* [[Brian Troha]]
+* [[Charles MacDonald]]
+* [[Cornishdavey]]
+* [[Fabrice Bellet]]
+* [[Guru]]
+* [[hap]]
+* [[incog]]
+* [[J. Wilke]]
+* [[Michael Zapf]]
+* [[Miodrag Milanovic]]
+* [[Mr. CAST]]
+* [[Phil Bennett]]
+* [[Porchy]]
+* [[R. Belmont]]
+* [[Roberto Fresca]]
+* [[Roman Grantovskiy]]
+* [[Samuele Zannoli]]
+* [[Smitdogg]]
+* [[Tafoid]]
+* [[The Dumping Union]]
+* [[Tormod]]
+* [[Ville Linde]]
+* [[Yasuhiro Ogawa]]
+* [[Yohji]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[Porchy]] and [[The Dumping Union]] updated dec8.c: Corrected the roms names for Breywood and added PCB locations where known. Added the priority PROM to Shackled & Breywood.
+
+* [[Porchy]] updated dec8.c: Add PCB location to the sprite roms for Shackled & Breywood.
+
+* [[Yohji]], [[Mr. CAST]], [[Cornishdavey]], [[Charles MacDonald]], [[Smitdogg]], [[The Dumping Union]] and [[Tafoid]] replaced newly discovered bad sprite chip in DakkoChan House. Updated and confirmed all model numbers and labels.locations for the game based on PCB. Added PLD.
+
+* [[Ariane Fugmann]] updated model1.c: hooked up the LEDs.
+
+* [[Brian Troha]] updated seta.c: Correct rom names for DownTown & Arbalester. Added PCB locations to the DownTown rom sets.
+
+* [[Samuele Zannoli]] provided various changes to i386 CPU core and Chihiro emulation, allowing it to show a basic logo and text.
+
+* [[Mr. CAST]], [[Smitdogg]], [[The Dumping Union]] and [[Charles MacDonald]] dumped epoxy block in Exciting Black Jack.
+
+* [[Angelo Salese]] updated z80dma: support for search & transfer mode.
+
+* [[Brian Troha]] updated zn.c: Corrected the rom names for the Psychic Force sets.
+
+* [[Michael Zapf]] updated the tms9928a/v9938 core: Now using own address space for attached video memory, appears in memory selection list in debugger. Also cleaned up v9938.
+
+* [[Brian Troha]] updated dbz.c: Added dipswitch locations to Dragon Ball Z & Dragon Ball Z 2.
+
+* [[Brian Troha]] and [[The Dumping Union]] updated stv.c: Correct the name of one of the STV BIOS roms to EPR-17740A..
+
+* [[The Dumping Union]] updated seta.c: Correct the rom name and redumped the sound CPU at the correct size for Arbalester.
+
+* [[Ville Linde]] updated the i386 core: Added CPU types for Pentium MMX, Pentium Pro, Pentium II, Pentium III and Pentium 4.
+
+* [[Brian Troha]] and [[The Dumping Union]] updated naomi.c: Added the EPR-21576C (Japan) and EPR-21577A (USA) BIOS' to the Naomi driver.
+
+* [[Ville Linde]] updated hornet.c: Fixed Silent Scope 2 ROM banking.
+
+* [[Arzeno Fabrice]] updated deco_mlc.c: Provided a correct rom dump of Hoops.
+
+* [[Ville Linde]] updated voodoo.c: Fixed video dimensions register on Voodoo 2.
+
+* [[Smitdogg]] and [[The Dumping Union]] updated snk.c: Verified the Touchdown Fever (US) set and corrected the rom labels.
+
+* [[Guru]] updated namcops2.c: Added dongle for Super Dragon Ball Z, adjusted version to match dongle.
+
+* [[Ville Linde]] updated hornet.c: Hooked up gun controls in Silent Scope.
+
+* [[Smitdogg]] and [[The Dumping Union]] updated namcops2.c: added DVD for Capcom Fighting Jam.
+
+* [[Michael Zapf]] updated the tms99xx core: Introduced symbolic constants for interrupt lines. Added a special RESET line handled by the CPU, not by the emulator core. tms9928a/v9938: Introduced dedicated RESET line.
+
+* [[Smitdogg]], [[Brian Troha]] and [[The Dumping Union]] updated legionna.c: Correct rom name and add PCB locations. Add the COP-D1 rom and document the undumped PROM.
+
+* [[Fabrice Bellet]] updated the SDL port: Greatly improve drawing speed of GTK+ debugger windows.
+
+* [[Smitdogg]] and [[The Dumping Union]] updated exprraid.c: Correct the rom names for Express Raider (US set 1) set and correct the PCB locations for the program roms in each set.
+
+
+== Game Support ==
+
+
+'''New clones added'''
+* [http://www.progettoemma.net/index.php?gioco=landgeara Landing Gear (Ver 3.1 O)]
+* [http://www.progettoemma.net/index.php?gioco=tankbattb Tank Battalion (bootleg)]
+* [http://www.progettoemma.net/index.php?gioco=daioha Daioh (alternate)]
+* [http://www.progettoemma.net/index.php?gioco=freekicka Free Kick (NS6201-A 1987.9)]
+* [http://www.progettoemma.net/index.php?gioco=mwskinso Skins Game (1.04)]
+* [http://www.progettoemma.net/index.php?gioco=landgearj Landing Gear Ver 4.2 J]
+* [http://www.progettoemma.net/index.php?gioco=landgearja Landing Gear Ver 3.0 J]
+* [http://www.progettoemma.net/index.php?gioco=crusnwld Cruis'n World v2.5]
+* [http://www.progettoemma.net/index.php?gioco=crusnwld19 Cruis'n World v1.9]
+* [http://www.progettoemma.net/index.php?gioco=dbz Dragonball Z (rev B)]
+* [http://www.progettoemma.net/index.php?gioco=deerhunte Deer Hunting USA V1]
+* [http://www.progettoemma.net/index.php?gioco=scudplusa Scud Race Plus]
+* [http://www.progettoemma.net/index.php?gioco=raystormo Ray Storm (Ver 2.05O)]
+* [http://www.progettoemma.net/index.php?gioco=raystormu Ray Storm (Ver 2.05A)]
+* [http://www.progettoemma.net/index.php?gioco=ftimpactu Fighters' Impact (Ver 2.02A)]
+* [http://www.progettoemma.net/index.php?gioco=sfchampu Super Football Champ (Ver 2.4A)]
+* [http://www.progettoemma.net/index.php?gioco=timecrs3e Time Crisis 3 (TST2 Ver. A)]
+* [http://www.progettoemma.net/index.php?gioco=megat2mn Pit Boss Megatouch II (9255-10-02 ROG, Minnesota version)]
+* [http://www.progettoemma.net/index.php?gioco=megat2mn Super Megatouch IV (9255-41-02 ROC, Minnesota version)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.progettoemma.net/index.php?gioco=am_mg35i Multi Game III (S.Ita)]
+* [http://www.progettoemma.net/index.php?gioco=mkartagp Mario Kart Arcade GP]
+* [http://www.progettoemma.net/index.php?gioco=superdbz Super Dragon Ball Z]
+* [http://www.progettoemma.net/index.php?gioco=wanganmd Wangan Midnight (WMN1 Ver. A)]
+* [http://www.progettoemma.net/index.php?gioco=bldyr3b Bloody Roar 3 (bootleg)]
+* [http://www.progettoemma.net/index.php?gioco=fateulc Fate: Unlimited Codes (bootleg)]
+* [http://www.progettoemma.net/index.php?gioco=gdvsgd Gundam vs. Gundam]
+* [http://www.progettoemma.net/index.php?gioco=soulcl2w Soul Calibur II (SC2? world version)]
+* [http://www.progettoemma.net/index.php?gioco=yuyuhaku The Battle of Yu Yu Hakusho: Shitou! Ankoku Bujutsukai!]
+* [http://www.progettoemma.net/index.php?gioco=bhead2k Beach Head 2000 Install - 05/27/03]
+* [http://www.progettoemma.net/index.php?gioco=bhead2ka Beach Head 2000 Install - 09/16/01]
+* [http://www.progettoemma.net/index.php?gioco=bhead2k2 Beach Head 2002 Install - 05/27/03]
+* [http://www.progettoemma.net/index.php?gioco=bhead2k3 Beach Head 2003 Desert War Install - 05/27/03]
+* [http://www.progettoemma.net/index.php?gioco=gvrxpsys Global VR XP OS Install - 09/30/01]
+* [http://www.progettoemma.net/index.php?gioco=gvrxpsup Global VR XP OS Update/Install - 06/11/02]
+* [http://www.progettoemma.net/index.php?gioco=hyperv2a Hyper V2 (Global VR) Install - 09/30/0l]
+* [http://www.progettoemma.net/index.php?gioco=hyperv2 Hyper V2 (Global VR) Install - 06/12/02]
+* [http://www.progettoemma.net/index.php?gioco=nfsug Need For Speed: Underground Install (2 Discs) (v1.1)]
+
+
+[[Category:Releases 2012]]
