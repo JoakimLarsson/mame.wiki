@@ -115,6 +115,9 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/globalfr.c.html globalfr] ==
 Fruit machine hardware. M37702S based.
 
+== [http://mamedev.org/source/src/mame/drivers/globalvr.c.html globalvr] ==
+Skeleton hardware. Pentium based.
+
 == [http://mamedev.org/source/src/mame/drivers/gp_1.c.html gp_1] ==
 Pinball hardware.
 
