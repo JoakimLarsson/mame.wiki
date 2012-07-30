@@ -658,9 +658,6 @@ Current blocker is the video emulation i/o ports, it looks somewhat exotic. Colo
 == [http://mamedev.org/source/src/mame/drivers/playch10.c.html playch10] ==
 ''' pc_1942, pc_bstar, pc_gntlt, pc_miket, pc_pinbt ''' - GFX glitches due to mapper or PPU problems.
 
-== [http://mamedev.org/source/src/mame/drivers/pokechmp.c.html pokechmp] ==
-''' pokechmp ''' - Palette system isn't understood.
-
 == [http://mamedev.org/source/src/mame/drivers/polepos.c.html polepos] ==
 ''' polepos2bi ''' - Bootleg on different hardware. Colors aren't correctly decoded yet.
 
