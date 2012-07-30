@@ -425,9 +425,6 @@ Skeleton driver. Sound hardware isn't hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/hitme.c.html hitme] ==
 ''' barricad, brickyrd ''' - They currently use hitme discrete sound hardware implementation. Needs to be checked on schematics / PCBs.
 
-== [http://mamedev.org/source/src/mame/drivers/hitpoker.c.html hitpoker] ==
-Sound isn't correctly hooked up yet.
-
 == [http://mamedev.org/source/src/mame/drivers/hng64.c.html hng64] ==
 Sound hardware isn't hooked up yet.
 
