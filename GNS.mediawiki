@@ -518,9 +518,6 @@ Sound hardware isn't hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/konendev.c.html konendev] ==
 Skeleton driver for fruit machine games.
 
-== [http://mamedev.org/source/src/mame/drivers/kongambl.c.html kongambl] ==
-Skeleton driver for mostly unknown hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/kopunch.c.html kopunch] ==
 Sound hardware isn't hooked up yet.
 
@@ -1041,6 +1038,9 @@ Needs discrete sound emulation instead of samples.
 
 == [http://mamedev.org/source/src/mame/drivers/tapatune.c.html tapatune] ==
 Preliminary driver.
+
+== [http://mamedev.org/source/src/mame/drivers/tasman.c.html tasman] ==
+Konami GX based PCB for gambling games.
 
 == [http://mamedev.org/source/src/mame/drivers/tattack.c.html tattack] ==
 Sound isn't hooked up (probably discrete).
