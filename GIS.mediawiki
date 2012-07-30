@@ -94,9 +94,6 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/de_3b.c.html de_3b] ==
 Pinball hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/dfruit.c.html dfruit] ==
-TC0091LVC based, a variant of the one used on Taito L HW.
-
 == [http://mamedev.org/source/src/mame/drivers/ecoinf1.c.html ecoinf1] ==
 Fruit machine hardware. Z80 based.
 
