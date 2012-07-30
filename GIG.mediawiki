@@ -206,6 +206,9 @@ Priorities aren't perfect.
 == [http://mamedev.org/source/src/mame/drivers/deniam.c.html deniam] ==
 ''' logicpro ''' - Logic Pro has an unemulated graphical effect: when you insert a coin, the screen becomes very slightly darker until the next 'scene change'. This is not emulated yet.
 
+== [http://mamedev.org/source/src/mame/drivers/dfruit.c.html dfruit] ==
+TC0091LVC emulation lacks some features, resulting in gfx glitches.
+
 == [http://mamedev.org/source/src/mame/drivers/dkong.c.html dkong] ==
 ''' pestplce ''' - Colors and origin unknown.
 
