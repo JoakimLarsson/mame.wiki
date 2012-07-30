@@ -661,9 +661,6 @@ Current blocker is the video emulation i/o ports, it looks somewhat exotic. Colo
 == [http://mamedev.org/source/src/mame/drivers/polepos.c.html polepos] ==
 ''' polepos2bi ''' - Bootleg on different hardware. Colors aren't correctly decoded yet.
 
-== [http://mamedev.org/source/src/mame/drivers/pong.c.html pong] ==
-WIP driver. Might have some minor bugs due to the order of expression evaluation.
-
 == [http://mamedev.org/source/src/mame/drivers/popobear.c.html popobear] ==
 Auto-animation speed is erratic (way too fast). Needs work on sprites and tilemap effects (scrolling, colscroll, linescroll).
 
