@@ -1,0 +1,204 @@
+== Release Date ==
+MAME 0.146u4 was released on 30 July 2012.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[Andrew Welburn]]
+* [[Angelo Salese]]
+* [[Antonio Gonzalez Jr.]]
+* [[Arzeno Fabrice]]
+* [[Brian Troha]]
+* [[C J Wren]]
+* [[C. Bristow]]
+* [[Captain Haddock]]
+* [[Corrado Tomaselli]]
+* [[couriersud]]
+* [[David Haywood]]
+* [[ebo0763]]
+* [[gatt9]]
+* [[Gnoppi]]
+* [[Guitar]]
+* [[Hammy]]
+* [[Heihachi_73]]
+* [[James Wallace]]
+* [[Marcello Mancini]]
+* [[Markus Rathgeb]]
+* [[Miodrag Milanovic]]
+* [[MPU Mecca]]
+* [[Oliver Stoeneberg]]
+* [[P. Vining]]
+* [[Phil Bennett]]
+* [[R. Belmont]]
+* [[Roman Scherzer]]
+* [[Sara S.]]
+* [[Sean Riddle]]
+* [[ShinobiZ]]
+* [[Smitdogg]]
+* [[The Dumping Union]]
+* [[Tormod]]
+* [[Ville Linde]]
+* [[Yohji]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[Brian Troha]] updated vsnes.c: Corrected dipswitch settings for Vs. Wrecking Crew and Vs. Balloon Fight.
+
+* [[Brian Troha]] updated pacman.c: Give Birdiy it's own and correct dipswitch settings.
+
+* [[Brian Troha]] updated decocass.c: Add correct dipswitch setting for Fishing (DECO Cassette).
+
+* [[Brian Troha]] updated gcpinbal.c: Added dipswitch locations to Grand Cross Pinball.
+
+* [[Brian Troha]] updated gunpey.c: Added dipswitch locations to Gunpey.
+
+* [[Brian Troha]] updated seta.c: Added dipswitch locations to Masked Riders Club Battle Race.
+
+* [[Brian Troha]] updated metro.c: Corrected and explained the dipswitches in Dharma Doujou.
+
+* [[Marcello Mancini]] updated galdrvr.c: fixed fantastc colors with a redumped prom.
+
+* [[Heihachi_73]] updated aristmk6.c: Cleaned up ROM names and corrected spelling of Crystal Springs. 50 Lions parent/clone swapped (Australian set is now parent).
+
+* [[Angelo Salese]] improved Last Bank driver, added bare-bones graphics and inputs.
+
+* [[Yohji]], [[Smitdogg]] and [[The Dumping Union]] updated Makyosen with corrected rom names which are now documented in driver.
+
+* [[Smitdogg]] and [[The Dumping Union]] dumped missing u11 gfx rom in Last Bank.
+
+* [[Angelo Salese]] provided a basic device-ization of the TC0091LVC.
+
+* [[Corrado Tomaselli]] added PALs for Vigilante, but not hooked up yet. The old PAL(4m) has been determined to be bad.
+
+* [[Phil Bennett]] provided dsp32c changes:
+** Set the PCR to 1 on reset.
+** Update the PDF/PIF output pin states only when reading/writing the PDR/PIR registers.
+** Implemented the goto_pde, goto_pdf, goto_pif and goto_pdf instructions.
+
+* [[Phil Bennett]] provided harddriv updates:
+** Implemented diagnostic jumper and DIP switches for all games.
+** Added a workaround to prevent racedrivb1 and racedrivg1 from crashing on boot.
+** Use the common 68681 DUART implementation.
+** Use XTAL values for CPU clocks.
+
+* [[Smitdogg]] and [[The Dumping Union]] updated legionna.c: Added priority BPROM to the Heated Barrel sets. Corrected rom names and added PCB locations.
+
+* [[Couriersud]] made PORT_ADJUSTER accept PORT_MINMAX as well.
+
+* [[Couriersud]] implemented a generic implementation to model discrete net lists:
+** Based on timeslot modelling, the implementation models gate delays in logic chips.
+** Design ready to be split into a generic and a MAME implementation part.
+** Design prepared to merge in discrete components from discrete.*.
+** Supports code based as well as external net list parsing. Ultimately, net lists and discrete emulation should share one code base. The class design was set up to accomplish this. There is no point in having multiple 555, 7474 implementations around. Most of the code will be moved to lib/netlist going forward to allow usage in other projects.
+
+* [[Couriersud]] made Pong use netlist.h. This implementation reproduces all gate timing and 555 related effects as described by Dr. H. Holden in his 2012 publication "ATARI PONG E CIRCUIT ANALYSIS & LAWN TENNIS".
+
+* [[Brian Troha]] updated cshooter.c: Added dipswitch locations to the Air Raid & Cross Shooter sets.
+
+* [[Ville Linde]] updated the tlcs900 core: Added support for TMP95C063.
+
+* [[Ville Linde]] updated taitotz.c: Major driver update.
+** Modernized address maps.
+** Improved 2D rendering.
+** Hooked up IO CPU comms.
+** Hooked up IDE controller.
+** Basic 3D graphics emulation.
+
+* [[Brian Troha]] updated metro.c: Corrected OKI6295 Pin 7 assignment for the Last Fort & Sky Alert sets as listed in the driver. Also verified the Pin 7 assignment where listed in the driver.
+
+* [[Angelo Salese]] hooked up TC0091LVC device to Fruit Dream.
+
+* [[Brian Troha]] updated midwunit.c: Corrected the rom labels for Open Ice and added notes about the specific "L" revision of the roms.
+
+* [[Markus Rathgeb]] enabled support building the bundled 7z library with a C++ compiler. 
+
+* [[David Haywood]] did a first-pass clone creation/set split for the acesp.c driver. As a result, another 500 or so sets have been added to the gamelist. 
+
+* [[Ville Linde]] converted Taito JC 3D renderer to use polynew.h.
+
+* [[Markus Rathgeb]], based on a patch by SpritesMods.com updated the SDL port: Use XInput to allow multiple lightguns on Linux/*BSD targets.
+
+* [[Brian Troha]] updated sfbonus.c: Corrected dipswitches for the driver and added dipswitch locations.
+
+* [[David Haywood]] updated pokechmp.c:
+** Finally figured out the 8bpp BG tile plane order, a bit odd, guess there are swapped lines.
+** Hooked up OKI sound banking.
+** Fixed sprite attributes.
+** Simplified CPU banking.
+** Use generic palette functions.
+
+* [[Angelo Salese]] added sound ROM bankswitch in Combat School bootleg.
+
+* [[Guitar]] added some new ROMs Twister Sound.
+
+* [[Angelo Salese]] removed a sound kludge to Combat School.
+
+* [[Angelo Salese]] fixed gameplay inputs in Cyber Tank.
+
+* [[Angelo Salese]] cleaned up I/Os in Cyber Tank.
+
+* [[David Haywood]] updated cybertnk.c:
+** Hooked up tilemaps as tilemaps, with scrolling.
+** Hooked up palette select on road drawing (road now appears to 'move').
+** Did some priority related bits, which may or may not be correct.
+
+* [[Oliver Stöneberg]] updated expat to 2.1.0.
+
+* [[Oliver Stöneberg]] updated zlib to 1.2.7 / renamed zconf.in.h to zconf.h.in.
+
+* [[David Haywood]] updated esd16.c: Move Jumping Pop from tumbleb.c to esd16.c and clean up said driver.
+
+* [[Sean Riddle]] fixed AMD/ASD opcodes in the F8 CPU core. Status flags are set before the decimal correction factor is added, so only the carry flag is significant after a decimal addition opcode.
+
+* [[Ville Linde]] updated cobra.c: Converted the 3D renderer to use polynew.h.
+
+
+== Game Support ==
+
+
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.progettoemma.net/index.php?gioco=lastbank Last Bank]
+* [http://www.progettoemma.net/index.php?gioco=harddriv1 Hard Drivin' (cockpit, rev 1)]
+* [http://www.progettoemma.net/index.php?gioco=racedriv1 Race Drivin' (cockpit, rev 1)]
+* [http://www.progettoemma.net/index.php?gioco=racedriv2 Race Drivin' (cockpit, rev 2)]
+* [http://www.progettoemma.net/index.php?gioco=racedriv3 Race Drivin' (cockpit, rev 3)]
+* [http://www.progettoemma.net/index.php?gioco=racedrivb1 Race Drivin' (cockpit, British, rev 1)]
+* [http://www.progettoemma.net/index.php?gioco=racedrivg1 Race Drivin' (cockpit, German, rev 2)]
+* [http://www.progettoemma.net/index.php?gioco=m3biggam The Big Game (Barcrest) (MPU 3)]
+* [http://www.progettoemma.net/index.php?gioco=j2bankrd Bank Raid (Jpm) (MPS)]
+* [http://www.progettoemma.net/index.php?gioco=j2luckar Lucky Arrows (Jpm) (MPS)]
+* [http://www.progettoemma.net/index.php?gioco=j2sldgld Solid Gold (Jpm) (MPS)]
+* [http://www.progettoemma.net/index.php?gioco=dfruit Fruit Dream]
+* [http://www.progettoemma.net/index.php?gioco=getrich Get Rich]
+
+
+'''New clones added'''
+* [http://www.progettoemma.net/index.php?gioco=dynduke Dynamite Duke (Europe set 1)]
+* [http://www.progettoemma.net/index.php?gioco=nbbatman Ninja Baseball Bat Man (World)]
+* [http://www.progettoemma.net/index.php?gioco=sc1cops Cops 'n' Robbers (Bellfruit) (set 1) (Scorpion 1)]
+* [http://www.progettoemma.net/index.php?gioco=sc1copsa Cops 'n' Robbers (Bellfruit) (set 2) (Scorpion 1)]
+* [http://www.progettoemma.net/index.php?gioco=lastfortea Last Fortress - Toride (Erotic, Rev A)]
+* [http://www.progettoemma.net/index.php?gioco=j2notexca Note Exchange (Set 2) (Jpm) (MPS)]
+* [http://www.progettoemma.net/index.php?gioco=j2notexcb Note Exchange (Set 3) (Jpm) (MPS)]
+* [http://www.progettoemma.net/index.php?gioco=j2nudbnza Nudge Bonanza Deluxe (Set 2) (Jpm) (MPS)]
+* [http://www.progettoemma.net/index.php?gioco=pr_trktr Trick or Treat (Proconn)]
+* [http://www.progettoemma.net/index.php?gioco=m4actbnka Action Bank (set 2) (Barcrest)]
+* [http://www.progettoemma.net/index.php?gioco=mv1sfx2 Special Effects V2 (Maygay V1)]
+* [http://www.progettoemma.net/index.php?gioco=jumppope Jumping Pop (set 2)]
+* [http://www.progettoemma.net/index.php?gioco=mk2r20 Mortal Kombat II (rev L2.0)]
+* [http://www.progettoemma.net/index.php?gioco=driftout Drift Out (Europe)]
+* [http://www.progettoemma.net/index.php?gioco=pipibibsp Pipi & Bibis / Whoopee!! (Prototype)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.progettoemma.net/index.php?gioco=rascot Royal Ascot 2]
+* [http://www.progettoemma.net/index.php?gioco=skydest Sky Destroyer]
+* [http://www.progettoemma.net/index.php?gioco=popshot Pop Shot (prototype)]
+
+
+[[Category:Releases 2012]]
