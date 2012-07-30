@@ -914,6 +914,9 @@ Needs laserdisc sound and discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/segas16b.c.html segas16b] ==
 ''' tturf ''' - One of the sound roms isn't dumped.
 
+== [http://mamedev.org/source/src/mame/drivers/segaxbd.c.html segaxbd] ==
+''' rascot ''' - Only the terminal is dumped.
+
 == [http://mamedev.org/source/src/mame/drivers/segajw.c.html segajw] ==
 Skeleton driver.
 
