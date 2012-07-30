@@ -572,9 +572,6 @@ Preliminary driver, needs overall better emulation of the M2 system.
 == [http://mamedev.org/source/src/mame/drivers/konendev.c.html konendev] ==
 Skeleton driver for fruit machine games.
 
-== [http://mamedev.org/source/src/mame/drivers/kongambl.c.html kongambl] ==
-Skeleton driver for mostly unknown hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/kopunch.c.html kopunch] ==
 
 == [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
@@ -1113,6 +1110,9 @@ Preliminary, PC+voodoo.
 
 == [http://mamedev.org/source/src/mame/drivers/tapatune.c.html tapatune] ==
 Preliminary driver.
+
+== [http://mamedev.org/source/src/mame/drivers/tasman.c.html tasman] ==
+Konami GX based PCB for gambling games.
 
 == [http://mamedev.org/source/src/mame/drivers/tattack.c.html tattack] ==
 Preliminary, maybe protection.
