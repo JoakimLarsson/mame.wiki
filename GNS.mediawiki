@@ -534,6 +534,9 @@ Sound hardware isn't hooked up yet.
 Sound hardware isn't correctly hooked up yet. Would greatly benefit from
 schematics.
 
+== [http://mamedev.org/source/src/mame/drivers/lastbank.c.html lastbank] ==
+Sound hardware hook-up is commented out. 
+
 == [http://mamedev.org/source/src/mame/drivers/lastfght.c.html lastfght] ==
 ''' lastfght ''' - Sound chip is unknown.
 
