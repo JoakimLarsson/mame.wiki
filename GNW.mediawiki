@@ -1121,7 +1121,7 @@ Skeleton, decryption incomplete.
 ''' tehkanwcc ''' - Bootleg with different inputs.
 
 == [http://mamedev.org/source/src/mame/drivers/tetrisp2.c.html tetrisp2] ==
-''' nndmseal ''' - Missing camera and printer emulation.
+''' nndmseal and clones ''' - Missing camera and printer emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/thayers.c.html thayers] ==
 Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
