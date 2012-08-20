@@ -148,9 +148,6 @@ PC based hardware.
 == [http://mamedev.org/source/src/mame/drivers/inder.c.html inder] ==
 Pinball hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
-Incomplete dump (rom in an epoxy block).
-
 == [http://mamedev.org/source/src/mame/drivers/itgambl2.c.html itgambl2] ==
 Gambling games based on H8/3337 MCU + NEC D7759GC (sound). All these games use MCUs with internal ROM for their programs.
 
@@ -342,9 +339,6 @@ Fruit machine hardware. Z80 based.
 
 == [http://mamedev.org/source/src/mame/drivers/vd.c.html vd] ==
 Pinball hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/vega.c.html vega] ==
-Unknown hardware. Dump may be bad.
 
 == [http://mamedev.org/source/src/mame/drivers/vp101.c.html vp101] ==
 MIPS + custom 3D hardware.
