@@ -158,6 +158,9 @@ Various graphics problems. There's an exhaustive TODO on top of the driver.
 == [http://mamedev.org/source/src/mame/drivers/crospang.c.html crospang] ==
 ''' bestri ''' - Some GFX glitches (tile banking / enable wrong).
 
+== [http://mamedev.org/source/src/mame/drivers/cybertnk.c.html cybertnk] ==
+Sprite zooming and sprite shadows need improving.
+
 == [http://mamedev.org/source/src/mame/drivers/dacholer.c.html dacholer] ==
 ''' dacholer ''' - Missing color PROMs dump.
 
