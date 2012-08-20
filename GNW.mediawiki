@@ -516,6 +516,9 @@ Main program / boot code in (currently undumpable) MCU.
 == [http://mamedev.org/source/src/mame/drivers/igspoker.c.html igspoker] ==
 ''' stellecu ''' - Bad dump.
 
+== [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
+Undumped program ROM in an epoxy block.
+
 == [http://mamedev.org/source/src/mame/drivers/ironhors.c.html ironhors] ==
 ''' farwest ''' - Bootleg running on different hardware.
 
