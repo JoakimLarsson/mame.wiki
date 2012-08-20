@@ -503,9 +503,6 @@ Missing PIC dumps. The kickgoal sound rom is also bad.
 == [http://mamedev.org/source/src/mame/drivers/kingdrby.c.html kingdrby] ==
 Possibly missing discrete sound hardware emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/kingpin.c.html kingpin] ==
-Sound chip (AY-3-8912) isn't hooked up yet.
-
 == [http://mamedev.org/source/src/mame/drivers/kissproto.c.html kissproto] ==
 Skeleton driver. Pinball games.
 
