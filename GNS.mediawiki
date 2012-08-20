@@ -243,6 +243,9 @@ Sound hook up isn't 100% correct (Z80 + 2 x AY-3-8910).
 
 ''' quizchq, quizchq1 ''' - Some samples are played at the wrong pitch.
 
+== [http://mamedev.org/source/src/mame/drivers/deco32.c.html deco32] ==
+''' lockload and clones ''' - Sound hook-up is preliminary.
+
 == [http://mamedev.org/source/src/mame/drivers/deniam.c.html deniam] ==
 ''' logicpr2 ''' - OKIM6295 ROM has four banks, but the game seems to only use 0 and 1.
 
