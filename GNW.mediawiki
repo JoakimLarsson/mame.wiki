@@ -247,9 +247,6 @@ GFX roms in black 'blobs' (Dox working on it)
 == [http://mamedev.org/source/src/mame/drivers/cybertnk.c.html cybertnk] ==
 Needs improved sprite emulation, road emulation, tilemap scrolling, color banking, inputs dont't seem to work in game.
 
-== [http://mamedev.org/source/src/mame/drivers/cyclemb.c.html cyclemb] ==
-Both games need decap or simulation of the 2 MCUs (8741).
-
 == [http://mamedev.org/source/src/mame/drivers/dblewing.c.html dblewing] ==
 Protection simulation is pretty advanced, but still incomplete.
 
