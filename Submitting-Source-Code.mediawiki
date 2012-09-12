@@ -14,8 +14,8 @@ When working on modifications to MAME, keep the following guidelines in mind:
 
 Before sending in a submission, you should make sure that you follow these guidelines: 
 
-* All submissions must be compiled in both debug (make DEBUG=1) and non-debug builds using the official build tools (download them from here), and all warnings or errors fixed. 
-* All submissions should be in diff format, taken against the [http://mamedev.org/release.html most recent intermediate update]. (If you are using Windows, you can get a set of diff/patch tools [http://mamedev.org/tools/diffpatch-mingw.exe here].) 
+* All submissions must be compiled in both debug (make DEBUG=1) and non-debug builds using the official build tools ([http://mamedev.org/tools download them from here]), and all warnings or errors fixed. 
+* All submissions should be in diff format, taken against the [http://mamedev.org/updates.html most recent intermediate update]. (If you are using Windows, you can get a set of diff/patch tools [http://mamedev.org/tools/diffpatch-mingw.exe here].) 
 * To create a correct diff, use the following command line: 
  diff -Nru originaltree modifiedtree >patchname.diff 
 where originaltree is the 'src' directory of the original, unmodified sources; modifiedtree is the 'src' directory of your updated sources; and patchname.diff is the name of the diff you want to create. 
