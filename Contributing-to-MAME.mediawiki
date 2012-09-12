@@ -15,3 +15,5 @@ If you are the owner of one or more games or game PCBs and are interested in hel
 If you're handy with C and want to help out, there are several ways you can do so. Source code submissions from outside developers are welcome. In fact, many of the more unexpected improvements to MAME come from folks who are not "official" MAME devs. 
 
 There is a whole page dedicated to how to submit source code changes to MAME. [[Submitting Source Code|Check it out.]]
+
+Back to [[How MAME Works]]
