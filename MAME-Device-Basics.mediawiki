@@ -4,7 +4,7 @@ In MAME, a device is a mechanism for encapsulating behavior. While it is common 
 
 Devices are important because they provide clean hooks into the MAME system. They are notified when key things in the system change, they encode their own configuration information, keep their own state, and can be instantiated multiple times within a given machine. They are easily located via a simple string tag, and are first-class citizens in memory maps, so they are easily read from and written to.
 
-As of MAME 0.139, devices are implemented using a collection of C++ classes. In order to provide the flexibility necessary to describe the sorts of devices in MAME, the device model relies heavily on the ''multiple inheritance'' feature of C++ to extend devices with one or more ''device interfaces''.
+Devices are implemented using a collection of C++ classes. In order to provide the flexibility necessary to describe the sorts of devices in MAME, the device model relies heavily on the ''multiple inheritance'' feature of C++ to extend devices with one or more ''device interfaces''.
 
 =Core Concepts=
 
