@@ -6,8 +6,7 @@ Here's how to make it work:
 
 # You must already have an environment that can build MAME using the MinGW tools. Although you won't be using gcc to compile, you will be using several of the other tools included in the standard MAME [http://mamedev.org/tools/ MinGW Development Environment]
 # From the command prompt, you need to run the batch file that was installed with Visual Studio which configures the executable, include, and library paths.
-#* For example, on Visual Studio 2005, the command is: <code>"\Program Files\Microsoft Visual Studio 8\VC\vcvarsall.bat" x86</code>
-#** (To build a 64-bit version, change the <code>x86</code> to <code>amd64</code>)
+#* For example, on Visual Studio 2005, the command is: <code>"\Program Files\Microsoft Visual Studio 8\VC\vcvarsall.bat" x86</code> (To build a 64-bit version, change the <code>x86</code> to <code>amd64</code>)
 # Switch to the directory where the root MAME makefile lives.
 # Once you've done that, simply run: <code>make MSVC_BUILD=1 DEBUG=1 SYMBOLS=1</code> and wait for it to complete (I suggest building with DEBUG=1 as that also disables optimizations and makes debugging much easier).
 
