@@ -23,7 +23,7 @@ One more thing. Keep in mind that coding conventions are like religion: they are
 * member variables within a class should have a standard prefix, as follows:
 ** normal variables should have an m_ prefix (e.g., <code>m_device</code>, <code>m_config</code>, etc)
 ** static members should have an s_ prefix (e.g., <code>s_device_table</code>)
-** static constant members should have a k_ prefix (e.g., <code>k_maximum_items</code>)
+** static constant members should be treated as constants and should be in ALL_CAPS_UNDER_FORMAT (e.g., <code>MAXIMUM_ITEMS</code>)
 * macros, enum items, and #defined constants should be named using the <code>ALL_CAPS_UNDER_CONVENTION</code>
 * constants which are part of a group should have a common prefix; example: <code>enum { ADDRESS_SPACE_PROGRAM, ADDRESS_SPACE_DATA, ADDRESS_SPACE_IO };</code>
 * prefer descriptive variable names (<code>sampnum</code>, <code>memoffset</code>) over single-letter names (<code>i</code>, <code>j</code>)
