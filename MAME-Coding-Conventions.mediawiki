@@ -100,3 +100,5 @@ to the end. Note that <code>#pragma once</code> is provided because it is genera
 ** inline functions
 ** externally referenced functions
 ** internal functions (in same order as prototyped)
+
+Back to [[How MAME Works]]
