@@ -2,9 +2,8 @@ Nothing listed here is a guarantee or promise of action.  I have many more inter
 
 ==Near-term==
 * Finish emulating DEC Rainbow's keyboard, try to boot MS-DOG
-* Line-level ADB handling so Egret/Cuda equipped Macs have at least a mouse working (and IIgs when ADB MCU is properly emulated)
-* C++ 6502 cycle-by-cycle core (and adapt the rest of the family to be based on this framework)
-* M50740-series core (6502 derivative) for IIgs ADB MCU / PMU on PowerBook 1xx
+* Line-level ADB handling so Egret/Cuda equipped Macs have mouse and keyboard working (and IIgs and early PowerBooks when the ADB MCU is properly emulated) (UPDATE: working for Egret, timing isn't quite what Cuda's looking for yet).
+* M50740-series core (6502 derivative) for IIgs ADB MCU / PMU on PowerBook 1xx when OG finished the new "perfect" 6502 family core
 * nscsi-based NCR5380 and 5394/96 adaptations
 * Help Andrew with ''Polygonet Commanders'' where possible (I AM NOT A DSP56K COWBOY)
 * Continue to work with the SpriteMind guys on YM2612 improvements (if any)
