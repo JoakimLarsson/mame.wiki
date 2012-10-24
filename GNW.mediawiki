@@ -408,13 +408,15 @@ Unemulated protection device with internal rom and suicide capabilities (DS5002F
 Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/goldnpkr.c.html goldnpkr] ==
-''' falcnwldb ''' - Has a second encrypted CPU.
+''' falcnwldc ''' - Has a second encrypted CPU.
 
 ''' pokerdub ''' - Missing one program ROM.
 
 ''' pokerduc ''' - Encrypted.
 
-''' royale, royale ''' -
+''' royale, royalea ''' - Needs code analysis, inputs & lamps.
+
+''' wldwitchb, wldwitche, wtchjackc ''' - 
 
 ''' witchcdk ''' - A rom is corrupt.
 
