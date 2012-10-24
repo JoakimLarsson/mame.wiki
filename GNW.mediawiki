@@ -628,7 +628,7 @@ Laserdisc game.  Has a small list of TODO items that could be looked at prior to
 Lots to do: proper handling of the 68070 (68k with 32 address lines instead of 24) & handle the extra features properly (UART,DMA,Timers etc.), proper emulation of the 66470 Video Chip (still many unhandled features), inputs, unknown sound chip (it's an ADPCM with eight channels), ,any unknown memory maps, proper memory map and machine driver for magicardj & magicle (different sound chip, extra undumped rom and PIC controller).
 
 == [http://mamedev.org/source/src/mame/drivers/magictg.c.html magictg] ==
-Skeleton driver. Bad dump?
+Preliminary driver, almost works.
 
 == [http://mamedev.org/source/src/mame/drivers/magtouch.c.html magtouch] ==
 Preliminary driver.
