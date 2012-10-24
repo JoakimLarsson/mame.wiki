@@ -622,7 +622,7 @@ Laserdisc game.  Has a small list of TODO items that could be looked at prior to
 ''' cultname ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/magic10.c.html magic10] ==
-''' hotslot, magic102, mcolors suprpool ''' - Missing  dump of the internal rom of the HD6473308cp10.
+''' hotslot, magic102, mcolors, suprpool ''' - Missing  dump of the internal rom of the HD6473308cp10.
 
 == [http://mamedev.org/source/src/mame/drivers/magicard.c.html magicard] ==
 Missing emulation of the Philips CD-i system.
