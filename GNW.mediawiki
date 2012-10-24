@@ -15,7 +15,7 @@ Driver moved from MESS to MAME, since there were arcade games based on the 3DO. 
 ''' 4roses, 4rosesa ''' - Skeleton driver. The program rom is encrypted and it has an undumped MCU which needs decapping or simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
-''' modelr ''' - Some issues with inputs and the shifter emulation.
+''' invasionrz and clone ''' - Bootleg on slightly different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/acefruit.c.html acefruit] ==
 ''' acefruit ''' - Inputs aren't fully understood. The real title of the game is unknown.
