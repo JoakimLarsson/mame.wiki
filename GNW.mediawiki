@@ -584,9 +584,6 @@ Complex Seibu 'COP' protection device. Work has been done and some games are nea
 == [http://mamedev.org/source/src/mame/drivers/lgp.c.html lgp] ==
 Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
-== [http://mamedev.org/source/src/mame/drivers/littlerb.c.html littlerb] ==
-Annoying VDP-like chip controlling access to video devices.  Commands not fully understood, correct readback of data just as important as writes as addresses etc. are stored and it affects future writes.  Runs through attract mode with bad graphics, but no guarantees are made that the sprite-list it's currently processing is in the right format, or the right place as everything is written through the 'VDP' device.
-
 == [http://mamedev.org/source/src/mame/drivers/ltcasino.c.html ltcasino] ==
 ''' ltcasinn ''' - Missing inputs.
 
