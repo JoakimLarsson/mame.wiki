@@ -692,7 +692,7 @@ Bad dumps, pretty much no information available other than the dump, missing col
 Almost working. Needs better communications, among other minor improvements.
 
 == [http://mamedev.org/source/src/mame/drivers/model1.c.html model1] ==
-''' swa, wingwar, wingwara ''' - Guesswork incomplete on the math copro dsp functions and program impossible to dump.
+''' swa, wingwar and clones ''' - Guesswork incomplete on the math copro dsp functions and program impossible to dump.
 
 == [http://mamedev.org/source/src/mame/drivers/model2.c.html model2] ==
 Implementation of the 3D systems is either guesswork (Model 2, 2A) or incomplete (Model 2B, 2C).
