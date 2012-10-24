@@ -706,20 +706,62 @@ Preliminary driver. Possibly missing a rom.
 == [http://mamedev.org/source/src/mame/drivers/moo.c.html moo] ==
 ''' moomesabl ''' - Bootleg on different hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/mpu12wbk.c.html mpu12wbk] ==
+Almost skeleton driver.
+
 == [http://mamedev.org/source/src/mame/drivers/mpu3.c.html mpu3] ==
 Most games fail to boot, giving the CPU a 'WAIT' instruction then sitting there; some complain about Characterizer (protection) and then do the same; a few boot to show light displays with no LED text; some display misaligned LED text; many run VERY slowly, even when the CPU is inactive (inefficient MAME timer system overhead?).
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
-Mechanical games imported from AGEMAME.
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4avan.c mpu4avan] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4bwb.c mpu4bwb] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4concept.c mpu4concept] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4crystal.c mpu4crystal] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4empire.c mpu4empire] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4mdm.c mpu4mdm] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4misc.c mpu4misc] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4mod2sw.c mpu4mod2sw] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4mod4yam.c mpu4mod4yam] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4plasma.c mpu4plasma] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4sw.c mpu4sw] ==
+Fruit machine hardware. Not working yet. Needs artwork.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4union.c mpu4union] ==
+Fruit machine hardware. Not working yet. Needs artwork.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4vid.c.html mpu4vid] ==
 Needs correct implementation of characteriser protection for each game. BwB games need more work: They have a slightly different 68k memory map. The 6850 is at e00000 and the 6840 is at e01000; they appear to hang on the handshake with the MPU4 board. Needs finding out what causes the games to hang/reset in service mode: probably down to AVDC interrupt timing, there seem to be a number of race conditions re: masks that need sorting out with proper blank handling, etc. Currently using a scanline timer to drive an approximation of the SCN2674 scanline logic, but this is perhaps better served as a proper device. Deal 'Em lockouts vary on certain cabinets (normally connected to AUX2, but not there?). Deal 'Em has bad tiles (apostrophe, logo, bottom corner), black should actually be transparent to give black on green.
 
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
-A complete mystery. The existing dumps are 100% confirmed. Test mode works. All remaining code is heavily encrypted. Even the original author the game doesn't recall any encryption, but it is definitely there. It is not done in software; all unencrypted code has been accounted for.
+A complete mystery. The existing dumps are 100% confirmed. Test mode works. All remaining code is heavily encrypted. Even the original author of the game doesn't recall any encryption, but it is definitely there. It is not done in software; all unencrypted code has been accounted for.
 
 == [http://mamedev.org/source/src/mame/drivers/ms32.c.html ms32] ==
 ''' f1superb ''' - The road is always rendered as straight. The game has a road layer and extra roms for it. There is an unknown maths DSP for protection.
+
+== [http://mamedev.org/source/src/mame/drivers/multfish.c.html multfish] ==
+''' igromult, igromula ''' - GFX ROMs aren't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/mw18w.c.html mw18w] ==
 Mechanical game. Needs artwork and lamps and sensors hook up.
@@ -730,7 +772,9 @@ Incomplete dumps.  Hardware has very strange protection.
 == [http://mamedev.org/source/src/mame/drivers/namcos12.c.html namcos12] ==
 ''' libgrandeja, mdhorse, sws2000, sws2001 ''' - DMA problems.
 
-''' tektagtb, tektagtc ''' - Incomplete dump.
+''' kaiunqz ''' - 
+
+''' tektagtjb, tektagtja ''' - Incomplete dump.
 
 ''' truckk ''' - I/O board is not understood. Detailed notes on top of driver.
 
@@ -742,7 +786,11 @@ Incomplete dumps.  Hardware has very strange protection.
 == [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
 ''' airco22b ''' - boots but missing sprite clear DMA?
 
-''' tokyowar ''' - missing sprite clear DMA? Or protection?
+''' alpinesa ''' - There are major GFX problems.
+
+''' ridgeracf ''' - Incomplete dump. Very different version.
+
+''' tokyowar ''' - Near invincible tanks.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos23.c.html namcos23] ==
 Many aspects of the hardware are not completely understood.
@@ -759,6 +807,9 @@ Most games show something and some are playable, but emulation is still incomple
 == [http://mamedev.org/source/src/mame/drivers/nbmj8991.c.html nbmj8991] ==
 ''' av2mj1bb, av2mj2rg ''' - Missing VHS dump.
 
+== [http://mamedev.org/source/src/mame/drivers/nbmj9195.c.html nbmj9195] ==
+''' shabdama ''' - Misses laserdisc dump.
+
 == [http://mamedev.org/source/src/mame/drivers/neodrvr.c.html neodrvr] ==
 ''' kog ''' - Bootleg with different protection.
 
@@ -774,7 +825,7 @@ Skeleton driver. Missing GFX ROMs dump.
 ''' ngalsumr, sexygal, sweetgal ''' - Missing protection simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
-''' dphl, dphla, dphljp, drhl, gtipoker, kimbldhl, newhilop, smshilo ''' - Missing interrupts for I8080 CPU.
+''' dphl, dphla, dphljp, drhl, drhla, gtipoker, kimbldhl, newhilop, smshilo, ssjkrpkr ''' - Missing interrupts for I8080 CPU.
 
 ''' bjpoker, kimblz80, noraut3a, noraut3b, norautu, norautua, norautub, pma ''' - 
 
@@ -792,7 +843,7 @@ Preliminary driver.
 Menu system is only partially understood.
 
 == [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
-Driver is still in preliminary status.
+Complex Konami 3D hardware. Only thrilld and thrilldb are considered in playable state.
 
 == [http://mamedev.org/source/src/mame/drivers/nycaptor.c.html nycaptor] ==
 ''' cyclshtg ''' - Missing (protection?) MCU dump.
@@ -816,17 +867,20 @@ Capable of reading back the background layout ROMs for collision, readback metho
 Jamma interface is not emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/pcat_dyn.c.html pcat_dyn] ==
-PC hardware. Gets stuck on 640K DRAM banking, beeps endlessly once it gets to memory test.
+Returns CMOS checksum error, can't enter into BIOS setup screens to set that up. Keyboard device problem.
 
 == [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
 ''' bonanza and clones, streetg and clones ''' - PC hardware emulation is still incomplete.
 
+== [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
+''' tetriskr ''' - Corrupt game graphics after some time of gameplay, caused by a wrong reading of the i/o $3c8 bit 1.
+
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
-''' drgw2, drgw2j, olds, olds100, olds100a ''' - Somewhat playable, but protection simulation isn't perfect yet.
+''' drgw2, drgw2j, dw2v100x, olds, olds100, olds100a ''' - Somewhat playable, but protection simulation isn't perfect yet.
 
 ''' drgw3 and clones ''' - DMA protection device non correctly emulated.
 
-''' dmnfrntpcb, kov2p, kov2p205, kovlsjb, kovlsjba, kovlsqh2, kovshp, oldsplus, puzlstar, puzzli2, py2k2, svg, svgpcb, theglad, theglada, thegladpcb ''' - Need internal rom of IGS027A.
+''' dmnfrntpcb, happy6, killbldp, kov2p, kov2p205, kovlsjb, kovlsjba, kovlsqh, kovlsqh2, kovshp, kovshxas, oldsplus, puzlstar, puzzli2, puzzli2s, py2k2, svg, svgpcb, theglad, theglada, thegladpcb ''' - Need internal rom of IGS027A.
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' fenix ''' - Bootleg, to be checked closer. Dump is incomplete.
@@ -862,10 +916,10 @@ It uses an unknown DIP40 device for protection, that supplies the address to jum
 Missing tape dump and GFX roms need redump.
 
 == [http://mamedev.org/source/src/mame/drivers/r2dx_v33.c.html r2dx_v33] ==
-''' nzerotea, r2dx_v33 ''' - Complex Seibu COP3 protection + banking (probably linked to the protection) + sprites incompletely decrypted.
+''' nzerotea, r2dx_v33, zerotm2k ''' - Complex Seibu COP3 protection + banking (probably linked to the protection).
 
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
-''' raiden2, raidndx, zeroteam, xsedae and clones ''' - Complex Seibu COP2 protection + banking (probably linked to the protection) + sprites incompletely decrypted.
+''' raiden2, raidndx, zeroteam, xsedae and clones ''' - Complex Seibu COP2 protection + banking (probably linked to the protection).
 
 == [http://mamedev.org/source/src/mame/drivers/rbmk.c.html rbmk] ==
 Possibly missing MCU dump.
@@ -887,6 +941,15 @@ Skeleton driver. There is a Big Black Box in the middle of the PCB (for encrypti
 
 ''' mjtensin ''' - Random crashes, related to interrupts.
 
+== [http://mamedev.org/source/src/mame/drivers/rpunch.c.html rpunch] ==
+''' spikes91a ''' - Bootleg on different hardware (video registers are changed).
+
+== [http://mamedev.org/source/src/mame/drivers/rungun.c.html rungun] ==
+''' rungunu, rungunua ''' - They run at double speed and have broken inputs.
+
+== [http://mamedev.org/source/src/mame/drivers/s3.c.html s3] ==
+''' wldcp_l1 ''' - 
+
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
 ''' pzlestar''' - MSX2 based hardware. Memory banking is wrong.
 
@@ -905,7 +968,7 @@ Skeleton driver. There is a Big Black Box in the middle of the PCB (for encrypti
 ''' croupier and clone ''' - Protection MCU handles win rates etc.  Correct win behavior is critical to this gambling game functioning as expected, so simulation probably doesn't make sense.
 
 == [http://mamedev.org/source/src/mame/drivers/seattle.c.html seattle] ==
-''' sfrushrk ''' - Won't go in-game. Don't know why. Hangs after selecting your car.
+''' sfrushrk ''' - Won't go in-game. Hangs after selecting your car.
 
 == [http://mamedev.org/source/src/mame/drivers/segac2.c.html segac2] ==
 ''' pclubj, pclubjv2, pclubjv4, pclubjv5 ''' - Need camera and printer handling.
@@ -919,10 +982,11 @@ Skeleton driver. There is a Big Black Box in the middle of the PCB (for encrypti
 == [http://mamedev.org/source/src/mame/drivers/segald.c.html segald] ==
 Laserdisc hardware.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
+== [http://mamedev.org/source/src/mame/drivers/segajw.c.html segajw] ==
+Skeleton driver. M68k based.
+
 == [http://mamedev.org/source/src/mame/drivers/segaorun.c.html segaorun] ==
 ''' shangon1 ''' - Bad dump.
-
-''' toutrun2 ''' - Missing decryption key.
 
 == [http://mamedev.org/source/src/mame/drivers/segas16a.c.html segas16a] ==
 ''' wb35, wbr35a ''' - Decryption key is bad.
@@ -941,13 +1005,8 @@ Laserdisc hardware.  Has a small list of TODO items that could be looked at prio
 == [http://mamedev.org/source/src/mame/drivers/segas32.c.html segas32] ==
 ''' kokoroj2 ''' - Unemulated CD board.
 
-''' f1lap ''' - Protection + Needs a minimum of 2 boards. 
-
 == [http://mamedev.org/source/src/mame/drivers/segaxbd.c.html segaxbd] ==
 ''' rascot ''' - Only the terminal is dumped.
-
-== [http://mamedev.org/source/src/mame/drivers/segajw.c.html segajw] ==
-Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
 ''' inttoote ''' - Unemulated protection.
@@ -964,12 +1023,13 @@ Skeleton driver.
 == [http://mamedev.org/source/src/mame/drivers/sfbonus.c.html sfbonus] ==
 ''' amclink ''' - "Game" function unknown.
 
-''' fb6s1, fb6s2, fb6s3 ''' - Missing reel graphics.
-
 ''' spooky, version4 and clones''' - Incomplete dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/sfcbox.c.html sfcbox] ==
 Preliminary driver. SNES based.
+
+== [http://mamedev.org/source/src/mame/drivers/sigmab52.c.html sigmab52] ==
+Very preliminary: needs GFX decode, improved memory map, color decode, sound support and inputs.
 
 == [http://mamedev.org/source/src/mame/drivers/skeetsht.c.html skeetsht] ==
 Preliminary driver.
@@ -979,6 +1039,9 @@ Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/slapfght.c.html slapfght] ==
 ''' slapfigha ''' - Undumped 68705 protection MCU.
+
+== [http://mamedev.org/source/src/mame/drivers/slotcarn.c.html slotcarn] ==
+Missing proper colors and reel support.
 
 == [http://mamedev.org/source/src/mame/drivers/sms.c.html sms] ==
 ''' trvhanga ''' - Missing questions roms.
@@ -1000,15 +1063,15 @@ Driver imported from Agemame. Needs modernisation.
 == [http://mamedev.org/source/src/mame/drivers/ssfindo.c.html ssfindo] ==
 ''' tetfight ''' - 
 
+== [http://mamedev.org/source/src/mame/drivers/sshangha.c.html sshangha] ==
+''' sshangha ''' - Protection isn't fully understood.
+
 == [http://mamedev.org/source/src/mame/drivers/ssingles.c.html ssingles] ==
 ''' atamanot ''' - Needs a trojan, in order to understand how the protection really works.
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
-''' atamanot ''' - Preliminary driver.
-
 ''' dcrown, dcrowna ''' - Slightly different hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' mayjinsn ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/statriv2.c.html statriv2] ==
@@ -1018,12 +1081,7 @@ Driver imported from Agemame. Needs modernisation.
 
 ''' tripdraw ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/stepstag.c.html stepstag] ==
-Missing hard disk dump. Hardware is similar to Tetris Plus 2.
-
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
-''' decathlt ''' - Funky DMA/decompression protection (reads gfx data via protection chip, descramble / decompress? scrambled registers).
-
 ''' decathlt, decathlto, elandore, ffreveng, twcup98 ''' - Protection. astrass suffers from it too, but it's kludged to work. 
 
 ''' findlove ''' - Controls broken.
@@ -1047,9 +1105,6 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/summit.c.html summit] ==
 Needs inputs, prom decode, sound, artwork (lamps), probably some irq masking and the like.
 
-== [http://mamedev.org/source/src/mame/drivers/suna8.c.html suna8] ==
-''' brickzn, brickzn3, sparkman, starfigh ''' - Protection / encryption (custom CPU modules containing Z80 + encryption logic).
-
 == [http://mamedev.org/source/src/mame/drivers/superdq.c.html superdq] ==
 Laserdisc games. Works in theory, but is waiting for a good quality laserdisc dump.
 
@@ -1064,7 +1119,7 @@ Laserdisc games. Works in theory, but is waiting for a good quality laserdisc du
 == [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
 ''' bayrouteb1 ''' - Broken sprites (missing IRQ?).
 
-''' bayrouteb2, beautyb, dduxb1, eswatb1, fpointb1, fpointbj, goldnaxeb1, iqpipe, passshtb, passht4b, shinob1d, tturfb1, wb3bb1 ''' - Bootlegs on different hardware.
+''' bayrouteb2, beautyb, dduxb1, eswatb1, fpointb1, fpointbj, goldnaxeb1, goldenaxeb2, iqpipe, passshtb, passht4b, shinob1d, tturfb1, wb3bb1 ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_f2.c.html taito_f2] ==
 '''footchmpbl ''' - Bootleg on different hardware. It has very different hardware registers.
@@ -1073,7 +1128,7 @@ Laserdisc games. Works in theory, but is waiting for a good quality laserdisc du
 ''' bubsymphb ''' - Bootleg on different hardware. Backgrounds don't show up.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_o.c.html taito_o] ==
-Driver still in preliminary stages. TODO: inputs (coins), NVRAM, sprite priorities, dips, interrupts (sources).ö
+Driver still in preliminary stages. TODO: inputs (coins), NVRAM, sprite priorities, dips, interrupts (sources).
 
 == [http://mamedev.org/source/src/mame/drivers/taitoair.c.html taitoair] ==
 Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c25 code is hard to read, probably interesting.
@@ -1091,13 +1146,13 @@ Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c2
 ''' dangcurv ''' - DSP bug causes missing 3D.
 
 == [http://mamedev.org/source/src/mame/drivers/taitopjc.c.html taitopjc] ==
-Skeleton driver. Requires TLCS-900 CPU core to make progress.
+Preliminary driver
 
 == [http://mamedev.org/source/src/mame/drivers/taitotz.c.html taitotz] ==
-Skeleton driver. Requires TLCS-900 CPU core to make progress.
+Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/taitowlf.c.html taitowlf] ==
-Preliminary, PC+voodoo.
+Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/tank8.c.html tank8] ==
 ''' tank8a, tank8b, tank8c, tank8d ''' - Bad / incomplete dumps.
@@ -1120,6 +1175,8 @@ Skeleton, decryption incomplete.
 == [http://mamedev.org/source/src/mame/drivers/tetrisp2.c.html tetrisp2] ==
 ''' nndmseal and clones ''' - Missing camera and printer emulation.
 
+''' stepstag, step3 ''' - Missing HD dumps.
+
 == [http://mamedev.org/source/src/mame/drivers/thayers.c.html thayers] ==
 Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
@@ -1128,9 +1185,6 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 
 == [http://mamedev.org/source/src/mame/drivers/thoop2.c.html thoop2] ==
 Unemulated protection device with internal rom and suicide capabilities (DS5002FP).
-
-== [http://mamedev.org/source/src/mame/drivers/timeplt.c.html timeplt] ==
-''' bikkuric, chkun ''' - Run on slightly different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/timetrv.c.html timetrv] ==
 Needs laserdisc dump. Laserdisc player models used by this game are unemulated.
@@ -1185,8 +1239,11 @@ Partially working driver.  Most of the memory maps for all four CPUs are complet
 == [http://mamedev.org/source/src/mame/drivers/vicdual.c.html vicdual] ==
 ''' headonsa, headon2s ''' - Won't coin up.
 
+== [http://mamedev.org/source/src/mame/drivers/videopkr.c.html videopkr] ==
+''' bpoker ''' - 
+
 == [http://mamedev.org/source/src/mame/drivers/viper.c.html viper] ==
-Skeleton driver, PPC+voodoo.
+Preliminary driver, PPC+voodoo.
 
 == [http://mamedev.org/source/src/mame/drivers/voyager.c.html voyager] ==
 PC hardware. Preliminary driver.
@@ -1206,13 +1263,13 @@ Extensive TODO list on top of driver.
 == [http://mamedev.org/source/src/mame/drivers/whitestar.c.html whitestar] ==
 Skeleton driver. Pinball games.
 
-== [http://mamedev.org/source/src/mame/drivers/williams.c.html williams] ==
-''' defndjeu, tornado2 ''' - Bad dumps.
-
 == [http://mamedev.org/source/src/mame/drivers/wildpkr.c.html wildpkr] ==
 Preliminary driver. Needs memory map improvements, ACRTC support, GFX decode and sound support.
 
-= [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
+== [http://mamedev.org/source/src/mame/drivers/williams.c.html williams] ==
+''' defndjeu, tornado2 ''' - Bad dumps.
+
+== [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
 ''' wwfsstaj ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
