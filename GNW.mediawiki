@@ -76,9 +76,6 @@ Skeleton driver. System is SH4 based.
 == [http://mamedev.org/source/src/mame/drivers/astrocorp.c.html astrocorp] ==
 ''' westvent, winbingo, winbingoa, zoo ''' - These games need decryption.
 
-== [http://mamedev.org/source/src/mame/drivers/atari_s3.c.html atari_s3] ==
-Pinball games. Skeleton driver.
-
 == [http://mamedev.org/source/src/mame/drivers/atarigx2.c.html atarigx2] ==
 All of these games suffer from some advanced protection that affects them in different ways. Through some magic accesses in memory, data can be decrypted using some special key sequences that are not entirely understood. It might be possible to find all possible data sources, run them through the decryption process on the real PCB, and then encode that information in the driver, but it is tedious work at best. Below is the status of each game:
 
