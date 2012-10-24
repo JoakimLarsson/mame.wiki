@@ -6,7 +6,7 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 Missing working simulation of the sensors.
 
 == [http://mamedev.org/source/src/mame/drivers/39in1.c.html 39in1] ==
-''' 48in1, 48in1a ''' - Games other than 39in1 on this hardware have substantially harder protection and are double-encrypted in a way that would be very difficult to emulate.
+''' All games but 39in1 ''' - Games other than 39in1 on this hardware have substantially harder protection and are double-encrypted in a way that would be very difficult to emulate.
 
 == [http://mamedev.org/source/src/mame/drivers/3do.c.html 3do] ==
 Driver moved from MESS to MAME, since there were arcade games based on the 3DO. Emulation is stil preliminary.
