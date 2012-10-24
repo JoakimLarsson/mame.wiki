@@ -663,7 +663,7 @@ Mainly just need the inputs hooked up, which are mapped to the parallel port via
 Incorrect behavior at time out and there are some sms based games which aren't yet fully supported.
 
 == [http://mamedev.org/source/src/mame/drivers/merit.c.html merit] ==
-''' dodge ''' - Incomplete dump.
+''' dodgectya, dodgectyb, dodgectyc ''' - Incomplete dump. One GFX rom is in an epoxy block.
 
 == [http://mamedev.org/source/src/mame/drivers/meritm.c.html meritm] ==
 ''' megat5a ''' - Bad dump.
