@@ -500,8 +500,6 @@ Code is encrypted.
 == [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
 ''' gp98 ''' - Bad dump.
 
-''' jingbell ''' - Protection simulation is incomplete.
-
 == [http://mamedev.org/source/src/mame/drivers/igs017.c.html igs017] ==
 All games but sdmg2, mgdh and lhzb2a suffer from incomplete protection simulation.
 
