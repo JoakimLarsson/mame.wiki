@@ -704,7 +704,7 @@ Driver is still preliminary. Most games boot and show something.
 Preliminary driver. Possibly missing a rom.
 
 == [http://mamedev.org/source/src/mame/drivers/moo.c.html moo] ==
-''' moobl ''' - Bootleg on different hardware.
+''' moomesabl ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu3.c.html mpu3] ==
 Most games fail to boot, giving the CPU a 'WAIT' instruction then sitting there; some complain about Characterizer (protection) and then do the same; a few boot to show light displays with no LED text; some display misaligned LED text; many run VERY slowly, even when the CPU is inactive (inefficient MAME timer system overhead?).
