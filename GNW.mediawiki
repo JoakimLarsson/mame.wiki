@@ -68,7 +68,7 @@ Skeleton driver. System is SH4 based.
 ''' bigfghtr, skyrobo ''' - MCU needs decapping / simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/artmagic.c.html artmagic] ==
-''' nova ''' - Runs on different hardware.
+''' shtstar ''' - Runs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
 ''' tenpindx ''' - This game used a physical hockey puck which the player slid down the bowling alley. Sensors on the other end picked up the location and velocity of the puck and simulated the pin behavior. Requires simulation of this input interface in order to be considered working.
