@@ -28,9 +28,6 @@ Driver moved from MESS to MAME, since there were arcade games based on the 3DO. 
 == [http://mamedev.org/source/src/mame/drivers/adp.c.html adp] ==
 Skeleton driver.  Todo: "Almost everything."
 
-== [http://mamedev.org/source/src/mame/drivers/aerofgt.c.html aerofgt] ==
-Bootleg on different hardware, similar-looking to spikes91, includes roms from spikes91 and svolley. Possibly an svolley bootleg on spikes91 h/w?
-
 == [http://mamedev.org/source/src/mame/drivers/aleck64.c.html aleck64] ==
 ''' 11beat, doncdoon, hipai, kurufev, mayjin3, mtetrisc, srmvs, twrshaft ''' - Incomplete N64 hardware emulation.
 
