@@ -57,7 +57,7 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/astrocde.c.html astrocde] ==
 ''' demndrgn ''' - Audio board isn't emulated yet.
 
-''' gorf, gorfpgm1, gorfpgm2, wow ''' - Need Votrax SC-01 speech synthesizer emulation.
+''' gorf, gorfpgm1, gorfpgm2, wow, wowg ''' - Need Votrax SC-01 speech synthesizer emulation.
 
 ''' seawolf2 ''' - Needs discrete sound hardware emulation.
 
