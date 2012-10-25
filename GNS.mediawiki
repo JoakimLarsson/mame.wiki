@@ -64,14 +64,17 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/astrof.c.html astrof] ==
 Needs discrete sound hardware emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/atari_s3.c.html atari_s3] ==
-Pinball games. Skeleton driver.
+== [http://mamedev.org/source/src/mame/drivers/atari_s1.c.html atari_s1] ==
+Sound isn't hooked up yet.
+
+== [http://mamedev.org/source/src/mame/drivers/atari_s2.c.html atari_s2] ==
+Sound isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/atlantis.c.html atlantis] ==
 Preliminary driver. ADSP-2181 based DCS2 audio.
 
 == [http://mamedev.org/source/src/mame/drivers/atvtrack.c.html atvtrack] ==
-Skeleton driver.
+Skeleton driver. 
 
 == [http://mamedev.org/source/src/mame/drivers/avalnche.c.html avalnche] ==
 ''' catchp ''' - Needs discrete sound hardware emulation.
@@ -88,11 +91,11 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/beezer.c.html beezer] ==
 Sound isn't correctly hooked up (DAC/Custom + 6840 Timer).
 
+== [http://mamedev.org/source/src/mame/drivers/bfm_sc1.c.html bfm_sc1] ==
+Mostly mechanical fruit machines.
+
 == [http://mamedev.org/source/src/mame/drivers/bfm_sc2.c.html bfm_sc2] ==
 ''' quintond, quintono, quintoon ''' - Sound ROM needs redumping, the one currently used is suspiciously similar to qos.
-
-== [http://mamedev.org/source/src/mame/drivers/bgt.c.html bgt] ==
-Skeleton driver for fruit machine games.
 
 == [http://mamedev.org/source/src/mame/drivers/bigstrkb.c.html bigstrkb] ==
 Sound hardware isn't correctly hooked up yet.
@@ -120,6 +123,9 @@ Background music is missing.
 
 == [http://mamedev.org/source/src/mame/drivers/bnstars.c.html bnstars] ==
 Sound hardware isn't correctly hooked up yet.
+
+== [http://mamedev.org/source/src/mame/drivers/bntyhunt.c.html bntyhunt] ==
+Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/boxer.c.html boxer] ==
 Needs discrete sound hardware emulation.
@@ -193,17 +199,14 @@ Sound hardware isn't correctly hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/coinmvga.c.html coinmvga] ==
 Sound hardware isn't correctly hooked up yet.
 
-== [http://mamedev.org/source/src/mame/drivers/combatsc.c.html combastsc] ==
-''' combatscb ''' - Bootleg on different hardware. Sound isn't perfectly hooked up yet.
-
-== [http://mamedev.org/source/src/mame/drivers/comebaby.c.html comebaby] ==
-Skeleton driver for PC hardware. Sound hardware isn't hooked up yet.
-
 == [http://mamedev.org/source/src/mame/drivers/coolridr.c.html coolridr] ==
 Skeleton driver. Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cop01.c.html cop01] ==
 Missing emulation of the 1412M2 protection chip, used by the sound CPU. This is probably an extra CPU (program rom is the ic2 one), presumably with data / address line scrambling.
+
+== [http://mamedev.org/source/src/mame/drivers/cops.c.html cops] ==
+Driver is still preliminary. Sound isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/copsnrob.c.html copsnrob] ==
 Discrete sound hardware is partially emulated.
@@ -218,10 +221,13 @@ Need proper sound hardware emulation instead of samples.
 ''' sf2mdt ''' - Runs on heavily modified (sound) hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/cps2.c.html cps2] ==
-''' gigamn2 ''' - A bootleg with a different sound system.
+''' gigaman2 ''' - A bootleg with a different sound system.
 
 == [http://mamedev.org/source/src/mame/drivers/crbaloon.c.html crbaloon] ==
 Discrete sound hardware emulation isn't 100% correct yet.
+
+== [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
+''' cshooter ''' - Sound system isn't hooked up yet. YM2151 and ym3931 seibu custom cpu.
 
 == [http://mamedev.org/source/src/mame/drivers/cvs.c.html cvs] ==
 Sound board most probably has discrete circuits. The 393Hz tone used for shots (superbike) and collisions (8ball) is just a guess. Some sounds seem to be missing.
@@ -302,7 +308,7 @@ Sound is currently ugly in both games, recognizable but still nowhere near perfe
 Missing laserdisc sound.
 
 == [http://mamedev.org/source/src/mame/drivers/exidy.c.html exidy] ==
-''' panzer, phantom, phantoma, rallys, sidetrac, spectar, spectar1, targ, targc ''' - Need proper sound hardware emulation instead of samples.
+''' panzer, phantom, phantoma, rallys, rallysa, sidetrac, spectar, spectar1, targ, targc ''' - Need proper sound hardware emulation instead of samples.
 
 == [http://mamedev.org/source/src/mame/drivers/famibox.c.html famibox] ==
 Coin insertion sound is not emulated. Coin beep (before time out) is not emulated.
@@ -331,9 +337,6 @@ TA7630 emulation needs filter support (bass sounds from MSM5232 should be about 
 == [http://mamedev.org/source/src/mame/drivers/flyball.c.html flyball] ==
 Needs discrete sound hardware emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/funkball.c.html funkball] ==
-Skeleton driver. PC hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
 ''' magicrd2 ''' - Sound hook up isn't 100% correct yet.
 
@@ -351,8 +354,6 @@ Skeleton driver. Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
 ''' 4in1, dkongjrm ''' - Sound hardware isn't 100% correctly hooked up yet and / or needs verifying with real PCBs. 
-
-''' harem ''' - Game doesn't work, sound can't be tested.
 
 == [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
 ''' monsterz ''' - Possibily missing one sound ROM.
@@ -390,9 +391,9 @@ Sound hardware isn't 100% correctly hooked up yet.
 Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/goldstar.c.html goldstar] ==
-''' ''' magoddsc, magoddsd ''' - Custom encrypted CPU block.
+''' magoddsc, magoddsd ''' - Custom encrypted CPU block.
 
-''' mtonic, unkch1, unkch2, unkch3, unkch4 ''' - Sound hardware isn't hooked up yet.
+''' unkch1, unkch2, unkch3, unkch4 ''' - Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/gottlieb.c.html gottlieb] ==
 ''' kngtmare ''' - Sound rom isn't dumped.
@@ -412,9 +413,6 @@ Missing engine noise.
 
 == [http://mamedev.org/source/src/mame/drivers/gridlee.c.html gridlee] ==
 Needs discrete sound hardware emulation.
-
-== [http://mamedev.org/source/src/mame/drivers/gstream.c.html gstream] ==
-Sound banking isn't 100% correct.
 
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
 ''' josvolly ''' - DAC sound needs to be implemented.
@@ -457,14 +455,14 @@ Skeleton driver. Pinball games.
 == [http://mamedev.org/source/src/mame/drivers/ichiban.c.html ichiban] ==
 Code is encrypted.
 
+== [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
+Sound hardware isn't hooked up yet.
+
 == [http://mamedev.org/source/src/mame/drivers/igs011.c.html igs011] ==
 ''' vbowl, vbowlj ''' - Sound is slow and low volume.
 
 == [http://mamedev.org/source/src/mame/drivers/igs017.c.html igs017] ==
 ''' mgcs ''' - Sound banking goes through protection, which isn't perfectly simulated.
-
-== [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
-Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/intrscti.c.html intrscti] ==
 Sound hardware hasn't been hooked up yet.
@@ -506,9 +504,6 @@ Missing PIC dumps. The kickgoal sound rom is also bad.
 == [http://mamedev.org/source/src/mame/drivers/kingdrby.c.html kingdrby] ==
 Possibly missing discrete sound hardware emulation.
 
-== [http://mamedev.org/source/src/mame/drivers/kissproto.c.html kissproto] ==
-Skeleton driver. Pinball games.
-
 == [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
 Sound hardware isn't correctly hooked up yet.
 
@@ -516,7 +511,7 @@ Sound hardware isn't correctly hooked up yet.
 PSX SPU emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigx.c.html konamigx] ==
-''' vsnetscr and clones ''' - Sound rom is badly dumped.
+''' vsnetscr and clones ''' - 
 
 == [http://mamedev.org/source/src/mame/drivers/konamim2.c.html konamim2] ==
 Sound hardware isn't hooked up yet.
@@ -528,7 +523,7 @@ Skeleton driver for fruit machine games.
 Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
-PSX SPU emulation isn't perfect yet.
+PSX SPU emulation isn't perfect and some games are missing emulation of the external digital sound and I/O board.
 
 == [http://mamedev.org/source/src/mame/drivers/laserbas.c.html laserbas] ==
 Sound hardware isn't hooked up yet.
@@ -897,6 +892,8 @@ Needs discrete sound hardware emulation.
 ''' 800fath ''' -
 
 ''' ad2083 ''' - Bad dump of the tms5110 roms.
+
+''' harem ''' - Game doesn't work, sound can't be tested.
 
 ''' mariner ''' - Discrete sound in addition to the 8910.
 
