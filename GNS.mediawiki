@@ -676,8 +676,26 @@ Preliminary driver. Uses an AY-3-8910.
 == [http://mamedev.org/source/src/mame/drivers/mpu3.c.html mpu3] ==
 Sound hardware isn't hooked up yet.
 
-== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
-Sound hardware isn't hooked up yet.
+== [http://mamedev.org/source/src/mame/drivers/mpu4crystal.c mpu4crystal] ==
+Fruit machine hardware. Not working yet.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4empire.c mpu4empire] ==
+Fruit machine hardware. Not working yet.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4mdm.c mpu4mdm] ==
+Fruit machine hardware. Not working yet.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4misc.c mpu4misc] ==
+Fruit machine hardware. Not working yet.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4plasma.c mpu4plasma] ==
+Fruit machine hardware. Not working yet.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4sw.c mpu4sw] ==
+Fruit machine hardware. Not working yet.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu4union.c mpu4union] ==
+Fruit machine hardware. Not working yet.
 
 == [http://mamedev.org/source/src/mame/drivers/mquake.c.html mquake] ==
 Sound system isn't correctly hooked up yet (Amiga custom + Ensoniq ES5503).
