@@ -254,7 +254,7 @@ Protection simulation is pretty advanced, but still incomplete.
 ''' ddragon6809, ddragon6809a ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/dec0.c.html dec0] ==
-''' automat, ffantasybl, secretab ''' - Bootlegs on different hardware.
+''' automat, secretab ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/deco32.c.html deco32] ==
 ''' gunhard, lockload, lockloadu  ''' -
