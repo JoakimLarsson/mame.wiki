@@ -196,6 +196,9 @@ Priorities aren't perfect.
 
 ''' sryudens ''' - Transparency problems (Test->Option->Gal, Bonus Game during Demo mode).
 
+== [http://mamedev.org/source/src/mame/drivers/deco0.c.html deco0] ==
+''' ffantasybl ''' - Bootleg on different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/deco32.c.html deco32] ==
 ''' dragngun, tattass, tattassa ''' - Tattoo Assassins & Dragongun use an unemulated chip (Ace/Jack) for special blending effects. It's exact effect is unclear.
 
