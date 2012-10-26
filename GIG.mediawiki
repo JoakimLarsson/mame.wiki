@@ -170,6 +170,9 @@ The BG colour calculation is not understood.
 == [http://mamedev.org/source/src/mame/drivers/darkmist.c.html darkmist] ==
 Needs fixing of sprite/background and sprite/sprite priorities (name entry screen, player on raft). There's one unknown sprite attrib bit.
 
+== [http://mamedev.org/source/src/mame/drivers/dblcrown.c.html dblcrown] ==
+There's a bogus "Hole" in main screen display; is the background pen really black?; video / irq timings need work.
+
 == [http://mamedev.org/source/src/mame/drivers/dbz.c.html dbz] ==
 The Banpresto logo in DBZ has bad colors after 1 run of the attract mode because
 it's associated to the wrong logical tilemap and the same happens in DBZ2
@@ -222,7 +225,7 @@ TC0091LVC emulation lacks some features, resulting in gfx glitches.
 There are some remaining graphics issues and colors are imperfect.
 
 == [http://mamedev.org/source/src/mame/drivers/dooyong.c.html dooyong] ==
-''' pollux and clones ''' -  Palette problems (see top of the driver for detailed description).
+''' flytiger, pollux and clones ''' -  Palette problems (see top of the driver for detailed description).
 
 == [http://mamedev.org/source/src/mame/drivers/dotrikun.c.html dotrikun] ==
 Some graphics attributes aren't understood.
@@ -233,7 +236,7 @@ Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't complet
 ''' quarterh and clones ''' - Laserdisc isn't dumped yet.
 
 == [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
-''' 7jigen, majxtal7, neruton ''' - Priority problems (more details in the deriver).
+''' 7jigen, majxtal7, neruton and clone ''' - Priority problems (more details in the deriver).
 
 ''' shpeng ''' - Color PROMs dumps are bad.
 
@@ -255,7 +258,7 @@ Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't complet
 ''' strvmstr ''' - Color PROMs dumps are bad.
 
 == [http://mamedev.org/source/src/mame/drivers/expro02.c.html expro02] ==
-''' fantasia ''' - GFX glitches.
+''' fantasia, fantasiaa ''' - GFX glitches.
 
 == [http://mamedev.org/source/src/mame/drivers/famibox.c.html famibox] ==
 Screen modulation (before time out) is not emulated.
@@ -314,7 +317,7 @@ Needs fixing colors and accurate astrowar sprite/bg sync. Does it have a starfie
 
 ''' kong, luctoday, superbon, supergx ''' - Missing color PROM dump.
 
-''' streakng ''' - Marked as imperfect colors. PROM is dumped.
+''' streakng and clone ''' - Marked as imperfect colors. PROM is dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/galpani3.c.html galpani3] ==
 Video hardware isn't completely understood: the priority mixing is non-obvious and there are probably some blending effects as found on suprnova.
@@ -331,7 +334,7 @@ All games in the driver have wrong colors.
 == [http://mamedev.org/source/src/mame/drivers/goldnpkr.c.html goldnpkr] ==
 ''' ngoldb ''' - Some GFX ROMs are badly dumped.
 
-''' caspoker, witchjol, wldwitch ''' - PROMs are badly dumped.
+''' caspoker, wtchjacka, wtchjackb, wtchjackd, wtchjacke, wtchjackf, wtchjackg, wtchjackh ''' - PROMs are badly dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/goldstar.c.html goldstar] ==
 ''' carb2002, carb2003 ''' - Color PROMs dumps are bad.
@@ -340,7 +343,7 @@ All games in the driver have wrong colors.
 
 ''' magodds and clones ''' - Colors aren't perfect.
 
-''' nfb96a, nfb96b ''' - Color PROMS might be mismatched.
+''' nfb96sea, nfb96seb ''' - Color PROMS might be mismatched.
 
 == [http://mamedev.org/source/src/mame/drivers/goodejan.c.html goodejan] ==
 Some sprites flicker on attract mode.
@@ -357,11 +360,11 @@ All games in the driver need tilemap scrolling/rotation/zooming or whatever effe
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
 ''' josvolly ''' - Video hardware isn't completely understood.
 
+== [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
+Not all features of the Konami 3D hardware have been implemented.
+
 == [http://mamedev.org/source/src/mame/drivers/halleys.c.html halleys] ==
 All games suffer from the many missing features of the blitter emulation.
-
-== [http://mamedev.org/source/src/mame/drivers/n8080.c.html n8080] ==
-''' helifire, helifirea ''' - 
 
 == [http://mamedev.org/source/src/mame/drivers/holeland.c.html holeland] ==
 ''' crzrally and clones ''' - Missing high bit of sprite X coordinate? (see round 2 and 3 of attract mode).
@@ -381,16 +384,17 @@ Needs better emulation of gfx bank switching.
 == [http://mamedev.org/source/src/mame/drivers/igs009.c.html igs009] ==
 ''' gp98 ''' - One GFX rom is bad.
 
-''' jingbell ''' - Marked as imperfect graphics. No other note in the driver.
-
 == [http://mamedev.org/source/src/mame/drivers/igspoker.c.html igspoker] ==
 ''' igs_ncs2 ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/imolagp.c.html imolagp] ==
 Current color implementation is incorrect.
 
+== [http://mamedev.org/source/src/mame/drivers/inufuku.c.html inufuku] ==
+''' 3on3dunk ''' - Tilemap priority is wrong in places (basketball before explosion in attract, highscores).
+
 == [http://mamedev.org/source/src/mame/drivers/itech32.c.html itech32] ==
-''' drivedge ''' - Uses modified wideo hardware. It's emulation is quite complete, but still not 100%.
+''' drivedge ''' - Uses modified video hardware. It's emulation is quite complete, but still not 100%.
 
 == [http://mamedev.org/source/src/mame/drivers/jalmah.c.html jalmah] ==
 Back layer pens look ugly in some circumstances (i.e. suchipi when you win, mjzoomin when coined up).
@@ -568,6 +572,9 @@ The palette system needs to be understood.
 All games are marked as imperfect graphics. No further note in the driver.
 
 ''' metamrph and clones ''' - Intro needs alpha blended sprites.
+
+== [http://mamedev.org/source/src/mame/drivers/n8080.c.html n8080] ==
+''' helifire, helifirea ''' 
 
 == [http://mamedev.org/source/src/mame/drivers/namcofl.c.html namcofl] ==
 ''' speedrcr ''' - Some GFX glitches.
