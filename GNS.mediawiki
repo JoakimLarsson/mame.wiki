@@ -664,8 +664,14 @@ Sound is nowhere near perfect, mode 5 causes "sound cpu error" for whatever reas
 == [http://mamedev.org/source/src/mame/drivers/model3.c.html model3] ==
 Sound comms are working but emulation isn't perfect yet.
 
+== [http://mamedev.org/source/src/mame/drivers/monzagp.c.html monzagp] ==
+Preliminary driver. Sound hardware isn't hooked up yet.
+
 == [http://mamedev.org/source/src/mame/drivers/mpoker.c.html mpoker] ==
 Need discrete sound hardware emulation.
+
+== [http://mamedev.org/source/src/mame/drivers/mpu12wbk.c.html mpu12wbk] ==
+Preliminary driver. Uses an AY-3-8910.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu3.c.html mpu3] ==
 Sound hardware isn't hooked up yet.
