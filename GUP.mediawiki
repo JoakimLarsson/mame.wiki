@@ -52,7 +52,7 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 ''' winspike, winspikej ''' - Incomplete simulation of the protection provided by a Xilinx FPGA.
 
 == [http://mamedev.org/source/src/mame/drivers/lordgun.c.html lordgun] ==
-''' lordgun ''' - Protection emulation instead of patching the roms.
+''' aliencha and clone ''' - Protection emulation instead of patching the roms.
 
 == [http://mamedev.org/source/src/mame/drivers/merit.c.html merit] ==
 ''' couple, couplei, couplep ''' -
