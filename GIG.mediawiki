@@ -640,6 +640,9 @@ Needs implementation of the remaining video features. Needs simulation of the pr
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 Mainly priorities aren't understood.
 
+== [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
+Complex Konami 3D hardware. Some features aren't correctly implemented yet.
+
 == [http://mamedev.org/source/src/mame/drivers/nycaptor.c.html nycaptor] ==
 Driver needs real bg/sprite priority system.
 
@@ -670,6 +673,8 @@ EGA/CGA/VGA emulation uses the bare minimum for these games,there are still many
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' capitol, pleiadbl, pleiadce, pleiads ''' - Palette banking.  Controlled by 3 custom chips marked T-X, T-Y and T-Z. These chips are responsible for the protection as well.
+
+''' survival ''' - Background visibile area needs to be checked.  When the background scrolls up, it currently shows below the top and bottom of the border of the play area.
 
 == [http://mamedev.org/source/src/mame/drivers/pingpong.c.html pingpong] ==
 ''' cashquiz ''' - Incomplete dump.
@@ -705,7 +710,7 @@ Palette decoding isn't perfect.
 Marked as imperfect graphics with no further note.
 
 == [http://mamedev.org/source/src/mame/drivers/rabbit.c.html rabbit] ==
-Missing raster effects (see left side of one of the levels). Needs clean up of the zoom code and a more accurate zoom effect. The status bar is the wrong colour (Timing of blitter / interrupts?).
+Missing raster effects (see left side of one of the levels). Needs clean up of the zoom code and a more accurate zoom effect.
 
 == [http://mamedev.org/source/src/mame/drivers/realbrk.c.html realbrk] ==
 Need priority handling (e.g during the intro, there are two black bands in the background that should obscure sprites). Sometimes sprites are shrinked to end up overlapping the background image in the tilemaps, but they are a few pixels off.
@@ -733,6 +738,9 @@ Missing dual monitor support. Sprite palettes are not entirely right. ROZ update
 
 == [http://mamedev.org/source/src/mame/drivers/scregg.c.html scregg] ==
 ''' rockduck ''' - Color PROMs are mismatched.
+
+== [http://mamedev.org/source/src/mame/drivers/segajw.c.html segajw] ==
+Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/segas24.c.html segas24] ==
 Missing linescroll in special modes (qgh title, mahmajn2/qrouka attract mode) and screen flipping (mix register 13 & 2).
@@ -777,6 +785,8 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 ''' turkhunt ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/shanghai.c.html shanghai] ==
+''' blocken ''' - Incomplete zoom support, and missing rotation support. Setting the game in Game Mode B shows a decent test case for it by starting a play.
+
 ''' kothello ''' - Small GFX glitches.
 
 ''' shanghai ''' - The end of round animation in Shanghai is wrong.
@@ -791,7 +801,7 @@ The player often disappears (when she's too slow?). Is this normal ?
 Color decoding isn't fully understood.
 
 == [http://mamedev.org/source/src/mame/drivers/sliver.c.html sliver] ==
-There's a chip which does hardware jpeg decompression which isn't currently emulated. Some transparency problems in some stages.
+Some transparency problems in some stages.
 
 == [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
 Snes video emulation isn't perfect yet.
@@ -852,9 +862,6 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 Video emulation is lacking some features / the video system isn't completely understood. Detailed list of problems in the driver.
-
-== [http://mamedev.org/source/src/mame/drivers/subsino.c.html subsino] ==
-''' tisub ''' - Missing color PROMs dump.
 
 == [http://mamedev.org/source/src/mame/drivers/summit.c.html summit] ==
 ''' pushover ''' -
