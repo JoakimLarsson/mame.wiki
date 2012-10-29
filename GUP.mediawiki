@@ -60,13 +60,8 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 == [http://mamedev.org/source/src/mame/drivers/msisaac.c.html msisaac] ==
 ''' msisaac ''' - Missing M68705 MCU dump.
 
-== [http://mamedev.org/source/src/mame/drivers/mpu4.c.html mpu4] ==
-Protection PAL "characteriser" isn't emulated properly.
-
 == [http://mamedev.org/source/src/mame/drivers/namcond1.c.html namcond1] ==
-''' ncv2, ncv2j ''' -
-
-== [http://mamedev.org/source/src/mame/drivers/namcos23.c.html namcos23] ==
+''' ncv2, ncv2j ''' - MCU emulation is imperfect.
 
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 ''' hachamf ''' - MCU simulation *might* be wrong/incorrect.
@@ -78,10 +73,10 @@ Protection PAL "characteriser" isn't emulated properly.
 ''' kov, kov115, kov100, kovplus, kovplusa, kovsgqyz, kovsgqyza, kovsgqyzb ''' - Arm is simulated, rom can be extracted and emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/segas16a.c.html segas16a] ==
-''' dumpmtmt, quartet, quarteta ''' - i8751 MCU dumps needed: the MCUs clearly do more than what we are simulating.
+''' dumpmtmt, quartet, quarteta ''' - i8751 MCU dumps needed: the MCUs clearly do more than what's simulated.
 
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
-''' crazyfgt ''' -
+''' crazyfgt ''' - A protection check at boot is patched out instead of emulated.
 
 == [http://mamedev.org/source/src/mame/drivers/strnskil.c.html strnskil] ==
 ''' banbam, pettanp ''' - Protection MCU.. seems to be a data (or code?) ROM for it tho.
