@@ -950,6 +950,9 @@ Skeleton driver. There is a Big Black Box in the middle of the PCB (for encrypti
 == [http://mamedev.org/source/src/mame/drivers/s3.c.html s3] ==
 ''' wldcp_l1 ''' - 
 
+== [http://mamedev.org/source/src/mame/drivers/s8.c.html s8] ==
+''' stillcra ''' - Doesn't register coin-in.
+
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
 ''' pzlestar''' - MSX2 based hardware. Memory banking is wrong.
 
