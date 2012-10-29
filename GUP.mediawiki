@@ -16,7 +16,8 @@ This page is designed to allow for a quick look over all the drivers with a GAME
 
 == [http://mamedev.org/source/src/mame/drivers/cdi.c.html cdi] ==
 General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC MCUs.  Decapping would help.
-''' quizrd12, quizrd17, quizrd22 '' - The protection has been beaten, but a decap of the MCU would permit real protection emulation.
+
+''' quizrd12, quizrd17, quizrd22 ''' - The protection has been beaten, but a decap of the MCU would permit real protection emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/coinmstr.c.html coinmstr] ==
 ''' quizmstr ''' -
