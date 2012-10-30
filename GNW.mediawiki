@@ -338,9 +338,7 @@ Driver is incomplete. Missing MIDI card emulation, video emulation problems..
 
 ''' jolycdab ''' - Program is testing/writing RAM in offset $8800-$BFFF (ROM).
 
-''' magicd2a ''' - CPU issues. This game use a slightly modified instructions set.
-
-''' magicd2b ''' - CPU issues. This game use a slightly modified instructions set.
+''' magicd2b, magicd2c ''' - CPU issues. This game use a slightly modified instructions set.
 
 ''' mongolnw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly.
 
