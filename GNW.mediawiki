@@ -1106,6 +1106,9 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/summit.c.html summit] ==
 Needs inputs, prom decode, sound, artwork (lamps), probably some irq masking and the like.
 
+== [http://mamedev.org/source/src/mame/drivers/supercrd.c.html supercrd] ==
+Preliminary driver. Encrypted custom Fun World CPU based on Z80 family, plus 2x 8255 PPI, and YM3812 / Y3014 for sound.
+
 == [http://mamedev.org/source/src/mame/drivers/superdq.c.html superdq] ==
 Laserdisc games. Works in theory, but is waiting for a good quality laserdisc dump.
 
