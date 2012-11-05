@@ -1286,4 +1286,4 @@ Preliminary driver. Needs memory map improvements, ACRTC support, GFX decode and
 ''' primrag2 ''' - Locks up when starting a game.
 
 == [http://mamedev.org/source/src/mame/drivers/zr107.c.html zr107] ==
-''' waveshrk ''' - Uses the lower board from GTI Club (GN678), and a ZR107(PWB(A)300769A top board.
+''' waveshrk, jetwave ''' - Use the lower board from GTI Club (GN678), and a ZR107(PWB(A)300769A top board.
