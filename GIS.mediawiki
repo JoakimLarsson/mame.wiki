@@ -235,9 +235,6 @@ Fruit machine hardware. M68340 based.
 == [http://mamedev.org/source/src/mame/drivers/potgoldu.c.html potgoldu] ==
 TMS34010 based. Possibly a bad dump.
 
-== [http://mamedev.org/source/src/mame/drivers/pprobe.c.html pprobe] ==
-2 x Z80 + AY. Some ROMs are bad. Similar hardware to Kyugo games.
-
 == [http://mamedev.org/source/src/mame/drivers/proconn.c.html proconn] ==
 Fruit machine hardware. Z80 based.
 
