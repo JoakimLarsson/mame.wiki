@@ -449,9 +449,7 @@ Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc
 == [http://mamedev.org/source/src/mame/drivers/gstriker.c.html gstriker] ==
 ''' twcup94, twcup94a, vgoalsoc, vgoalsoca '''Tecmo MCU providing jump addresses etc.  Has direct access to entire CPU bus, prevents code modification (MCU writes 'ROM ERROR' if you change ROM).  ROZ pitch difficult to understand.
 
-== [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
-''' hangpltu ''' - Lock / unlock errors.
-
+<math>Insert formula here</math>== [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
 ''' thunderh and clone ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/guab.c.html guab] ==
