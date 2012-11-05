@@ -433,6 +433,8 @@ Preliminary driver.
 
 ''' magoddsc, magoddsd ''' - Custom encrypted CPU block.
 
+''' megaline ''' -
+
 ''' pkrmast, prkmasta ''' - Incomplete dumps and probably encrypted.
 
 ''' nfm ''' - Some roms don't seem to belong to the dumped set.
