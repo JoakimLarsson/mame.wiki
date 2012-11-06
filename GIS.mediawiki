@@ -97,9 +97,6 @@ Fruit machine hardware. Z80 based.
 == [http://mamedev.org/source/src/mame/drivers/extrema.c.html extrema] ==
 Fruit machine hardware. Possibly Z80 based.
 
-== [http://mamedev.org/source/src/mame/drivers/funkball.c.html funkball] ==
-PC based hardware (Cyrix GX + 3DFX).
-
 == [http://mamedev.org/source/src/mame/drivers/gammagic.c.html gammagic] ==
 PC based gambiling machine.
 
