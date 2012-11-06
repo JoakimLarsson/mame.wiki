@@ -966,9 +966,6 @@ GPU/GTE aren't completely emulated.
 == [http://mamedev.org/source/src/mame/drivers/undrfire.c.html undrfire] ==
 Sprites on some rounds had sprite/tile priority issues. Solved by upping sprite priority while TC0480SCP row zoom is enabled - kludge.
 
-== [http://mamedev.org/source/src/mame/drivers/vastar.c.html vastar] ==
-''' pprobe ''' - Some priority glitches.
-
 == [http://mamedev.org/source/src/mame/drivers/vicdual.c.html vicdual] ==
 ''' alphaho ''' - Missing color PROM.
 
