@@ -347,6 +347,8 @@ Preliminary driver. PC based hardware (Cyrix GX + 3DFX).
 
 ''' multiwin ''' - Encrypted with unidentified CPU.
 
+''' pool10e ''' - Encrypted GFX.
+
 ''' powrcard ''' - Needs proper decryption.
 
 ''' soccernw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly.
