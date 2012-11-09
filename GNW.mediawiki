@@ -347,8 +347,6 @@ Preliminary driver. PC based hardware (Cyrix GX + 3DFX).
 
 ''' multiwin ''' - Encrypted with unidentified CPU.
 
-''' pool10e ''' - Encrypted GFX.
-
 ''' powrcard ''' - Needs proper decryption.
 
 ''' soccernw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly.
@@ -507,9 +505,6 @@ Code is encrypted.
 ''' iqblocka, iqblockf, mgcs, lhzb2, slqz2 ''' - Incomplete protection simulation.
 
 ''' tarzan, tarzana, starzan ''' - Incomplete dumps.
-
-== [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
-Main program / boot code in (currently undumpable) MCU.
 
 == [http://mamedev.org/source/src/mame/drivers/igspoker.c.html igspoker] ==
 ''' stellecu ''' - Bad dump.
