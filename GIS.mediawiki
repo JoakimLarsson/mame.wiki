@@ -151,6 +151,9 @@ Gambling games mostly based on H8/3048 + OKI 6295 or similar. These all use MCUs
 == [http://mamedev.org/source/src/mame/drivers/jeutel.c.html jeutel] ==
 Pinball hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/igs_m027.c.html igs_m027] ==
+Main program / boot code in (currently undumpable) MCU.
+
 == [http://mamedev.org/source/src/mame/drivers/jp.c.html jp] ==
 Pinball hardware.
 
