@@ -961,8 +961,6 @@ Skeleton driver. There is a Big Black Box in the middle of the PCB (for encrypti
 == [http://mamedev.org/source/src/mame/drivers/scramble.c.html scramble] ==
 ''' conquer ''' - Bad dump.
 
-''' harem ''' - One of the program roms is badly dumped.
-
 == [http://mamedev.org/source/src/mame/drivers/sderby.c.html sderby] ==
 ''' croupier and clone ''' - Protection MCU handles win rates etc.  Correct win behavior is critical to this gambling game functioning as expected, so simulation probably doesn't make sense.
 
