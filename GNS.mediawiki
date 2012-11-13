@@ -917,7 +917,7 @@ Needs discrete sound hardware emulation.
 
 ''' ad2083 ''' - Bad dump of the tms5110 roms.
 
-''' harem ''' - Game doesn't work, sound can't be tested.
+''' harem ''' - Missing speech emulation.
 
 ''' mariner ''' - Discrete sound in addition to the 8910.
 
