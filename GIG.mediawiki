@@ -308,7 +308,7 @@ Needs fixing colors and accurate astrowar sprite/bg sync. Does it have a starfie
 
 ''' dkongjrm ''' - Probably mismatched color PROM.
 
-''' porter ''' - Lacks proper GFX bank switch. Missing color PROM dump.
+''' porter ''' - Missing color PROM dump.
 
 == [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
 ''' aracnis ''' - Marked as imperfect graphics.
