@@ -238,6 +238,8 @@ Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't complet
 == [http://mamedev.org/source/src/mame/drivers/dynax.c.html dynax] ==
 ''' 7jigen, majxtal7, neruton and clone ''' - Priority problems (more details in the deriver).
 
+''' janyuki ''' - Missing color PROMs dump.
+
 ''' shpeng ''' - Color PROMs dumps are bad.
 
 == [http://mamedev.org/source/src/mame/drivers/eolith.c.html eolith] ==
