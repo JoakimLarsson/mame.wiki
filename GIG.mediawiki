@@ -189,7 +189,7 @@ Priorities aren't perfect.
 
 ''' momotaro ''' - Protection + different blitter commands shuffling.
 
-''' mjflove ''' - Transparency problems in title screen, staff roll and gal display (the background is not visible.
+''' mjflove ''' - Transparency problems in title screen, staff roll and gal display (the background is not visible).
 
 ''' nettoqc, ultrchmp ''' - Marked as imperfect colors.
 
