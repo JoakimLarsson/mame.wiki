@@ -189,6 +189,8 @@ Priorities aren't perfect.
 
 ''' momotaro ''' - Protection + different blitter commands shuffling.
 
+''' mjflove ''' - Transparency problems in title screen, staff roll and gal display (the background is not visible.
+
 ''' nettoqc, ultrchmp ''' - Marked as imperfect colors.
 
 ''' quiz365, quiz365t, seljan2 ''' - Marked as imperfect graphics.
