@@ -1020,7 +1020,7 @@ Needs discrete sound hardware emulation.
 Needs discrete sound hardware emulation instead of samples.
 
 == [http://mamedev.org/source/src/mame/drivers/starfire.c.html starfire] ==
-Needs discrete sound hardware emulation.
+Needs discrete sound hardware emulation. Samples are now hooked up, though.
 
 == [http://mamedev.org/source/src/mame/drivers/starshp1.c.html starshp1] ==
 Discrete sound hardware is emulated, but still needs proper emulation of the MC3340.
