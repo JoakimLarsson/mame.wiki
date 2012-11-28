@@ -117,6 +117,9 @@ The fruit machine games don't work either.
 
 ''' quintond ''' - Missing emulation of RS232 data link device (see BACTA Datapak specs for more info).
 
+== [http://mamedev.org/source/src/mame/drivers/bfm_sc4.c.html bfm_sc4] ==
+Fruit machine hardware. Most games pass the startup tests.
+
 == [http://mamedev.org/source/src/mame/drivers/bingoc.c.html bingoc] ==
 Missing terminal roms. Sound banking could be wrong. 
 
