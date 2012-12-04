@@ -509,7 +509,7 @@ The games use a custom video controller which isn't fully understood. (See notes
 ''' hayaosi1 ''' - Game marked as imperfect graphics. No further note.
 
 == [http://mamedev.org/source/src/mame/drivers/merit.c.html merit] ==
-''' couple and clones, pitboss and clones ''' - Games marked as imperfect graphics. No further note.
+''' couple and clones, pitboss and clones, riviera and clone ''' - Games marked as imperfect graphics. No further note.
 
 ''' dodge ''' - Incomplete dump.
 
