@@ -909,7 +909,7 @@ Video hardware is extremely complex. Detailed list of problems on top of driver.
 Palette system isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/taxidrvr.c.html taxidriv] ==
-Palette system isn't understood. Possibly missing color PROMs.
+Palette system isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/tetrisp2.c.html tetrisp2] ==
 ''' rocknms ''' -
