@@ -217,9 +217,6 @@ Discrete sound hardware is partially emulated.
 == [http://mamedev.org/source/src/mame/drivers/cosmic.c.html cosmic] ==
 Need proper sound hardware emulation instead of samples.
 
-== [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
-''' sf2mdt ''' - Runs on heavily modified (sound) hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/cps2.c.html cps2] ==
 ''' gigaman2 ''' - A bootleg with a different sound system.
 
@@ -317,7 +314,7 @@ Coin insertion sound is not emulated. Coin beep (before time out) is not emulate
 ''' galaxygn ''' - Sound hardware hook up isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/fcrash.c.html fcrash] ==
-''' sgyxz ''' - Bootleg with different sound hardware, which isn't hooked up yet.
+''' sf2mdta, sgyxz ''' - Bootlegs with different sound hardware, which isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/fgoal.c.html fgoal] ==
 Needs discrete sound hardware emulation.
