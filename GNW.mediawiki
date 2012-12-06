@@ -230,7 +230,7 @@ Lots to be done: decode compressed GFX ROMs for "sprite" blitter (6,141,122 is t
 Preliminary driver. Laserdisc game.
 
 == [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
-''' captcommb, dinohunt, dinopic, dinopic2, knightsb, punipic, punipic2, punipic3, sf2m1, sf2m3, sf2m8, sf2mdt, sf2mdta ''' - Bootlegs which run on different hardware, which needs to be correctly implemented.
+''' captcommb, dinohunt, dinopic, dinopic2, knightsb, punipic, punipic2, punipic3, sf2m1, sf2m3, sf2m8 ''' - Bootlegs which run on different hardware, which needs to be correctly implemented.
 
 ''' sf2amf,  sf2rk, sf2stt ''' - Missing program ROMs dump.
 
