@@ -317,7 +317,7 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 ''' f1gpb ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/fcrash.c.html fcrash] ==
-''' sgyxz ''' - Bootleg on different hardware.
+''' sf2mdt, sf2mdta, sgyxz ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/firebeat.c.html firebeat] ==
 Driver is incomplete. Missing MIDI card emulation, video emulation problems..
