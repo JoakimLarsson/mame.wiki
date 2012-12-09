@@ -274,6 +274,8 @@ Needs fixing of the colors (sprites, background).
 == [http://mamedev.org/source/src/mame/drivers/fcrash.c.html fcrash] ==
 ''' kodb ''' - This bootleg has various graphical issues, mainly with old info not being cleared away. Also, when you are hit, you should flash, but you go invisible instead.
 
+''' sf2mdt, sf2mdta ''' -
+
 == [http://mamedev.org/source/src/mame/drivers/fitfight.c.html fitfight] ==
 Scrolling and sprite color problems.
 
