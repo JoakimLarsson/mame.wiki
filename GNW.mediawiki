@@ -523,6 +523,9 @@ Undumped program ROM in an epoxy block.
 == [http://mamedev.org/source/src/mame/drivers/istellar.c.html istellar] ==
 Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
+== [http://mamedev.org/source/src/mame/drivers/itech32.c.html itech32] ==
+''' wcbowl13j ''' - The japanese version runs on different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/jackpool.c.html jackpool] ==
 Needs better understanding of the master/slave communications, better EEPROM and NVRAM hook-up.
 
