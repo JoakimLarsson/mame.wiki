@@ -522,6 +522,9 @@ Sound hardware isn't hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/ksys573.c.html ksys573] ==
 PSX SPU emulation isn't perfect and some games are missing emulation of the external digital sound and I/O board.
 
+== [http://mamedev.org/source/src/mame/drivers/kurukuru.c.html kurukuru] ==
+Lacking: audio CPU interrupts and connections/latches, M5205 ADPCM system, hook up of AY8910 output ports.
+
 == [http://mamedev.org/source/src/mame/drivers/laserbas.c.html laserbas] ==
 Sound hardware isn't hooked up yet.
 
