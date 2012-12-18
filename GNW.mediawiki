@@ -793,7 +793,7 @@ Incomplete dumps.  Hardware has very strange protection.
 ''' driveyes ''' - Uses 3 screens with dedicated board for each.
 
 == [http://mamedev.org/source/src/mame/drivers/namcos22.c.html namcos22] ==
-''' adillor ''' - Needs trackball hookup, dies with "bad packet length".
+''' adillor ''' - Needs trackball hookup.
 
 ''' airco22b ''' - boots but missing sprite clear DMA?
 
