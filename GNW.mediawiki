@@ -797,6 +797,8 @@ Incomplete dumps.  Hardware has very strange protection.
 
 ''' alpinesa ''' - There are major GFX problems.
 
+''' adillor ''' - Needs trackball hookup, dies with "bad packet length".
+
 ''' ridgeracf ''' - Incomplete dump. Very different version.
 
 ''' tokyowar ''' - Near invincible tanks.
