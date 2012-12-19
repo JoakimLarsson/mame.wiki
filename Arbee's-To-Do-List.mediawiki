@@ -1,4 +1,4 @@
-Nothing listed here is a guarantee or promise of action.  I have many more interests than I have hours in a day.  This lists only things directly related to MAME.  Also, order listed here may not reflect actual implementation order.
+Nothing listed here is a guarantee or promise of action.  I have many more interests than I have hours in a day.  This lists only things directly related to MAME and MESS.  Also, order listed here may not reflect actual implementation order.
 
 ==Near-term==
 * Finish emulating original Mac and Mac Plus keyboards, eliminate that cruft from the driver
