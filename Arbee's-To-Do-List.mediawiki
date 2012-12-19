@@ -1,11 +1,16 @@
 Nothing listed here is a guarantee or promise of action.  I have many more interests than I have hours in a day.  This lists only things directly related to MAME.  Also, order listed here may not reflect actual implementation order.
 
 ==Near-term==
+* Finish emulating original Mac and Mac Plus keyboards, eliminate that cruft from the driver
+* Add -romsimm option to Mac driver for relevant machines
+* Integrate PortMidi and PortAudio
+* Figure out Ensoniq 16-bit crash (EPS OS, VFX SD/SD-1 sequencer)
+* Emulate 3rd-generation Ensoniqs (ASR-10, MR-Rack, KT-76)
 * Finish emulating DEC Rainbow's keyboard, try to boot MS-DOG
 * Line-level ADB handling so Egret/Cuda equipped Macs have mouse and keyboard working (and IIgs and early PowerBooks when the ADB MCU is properly emulated) (UPDATE: working for Egret, timing isn't quite what Cuda's looking for yet).
-* M50740-series core (6502 derivative) for IIgs ADB MCU / PMU on PowerBook 1xx when OG finished the new "perfect" 6502 family core
+* M50740-series core (6502 derivative) for IIgs ADB MCU / PMU on PowerBook 1xx
 * nscsi-based NCR5380 and 5394/96 adaptations
-* Help Andrew with ''Polygonet Commanders'' where possible (I AM NOT A DSP56K COWBOY)
+* Help Andrew with ''Polygonet Commanders/Poly-Net Warriors'' where possible (I AM NOT A DSP56K COWBOY)
 * Continue to work with the SpriteMind guys on YM2612 improvements (if any)
 * SH-4 DRC for Naomi/Atomiswave (and Dreamcast in MESS)
 
