@@ -22,7 +22,6 @@ Nothing listed here is a guarantee or promise of action.  I have many more inter
 ** Add Nintendo varient that runs in terms of SNES master cycles for better accuracy
 * Rewrite Konami video chain and trojan unclear details
 * Further reverse-engineering on (Super) System 23
-* Investigate 680x0 instruction restart
 * ARM DRC
 
 ==SDLMAME/MESS==
