@@ -932,6 +932,9 @@ Missing tape dump and GFX roms need redump.
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
 ''' raiden2, raidndx, zeroteam, xsedae and clones ''' - Complex Seibu COP2 protection + banking (probably linked to the protection).
 
+== [http://mamedev.org/source/src/mame/drivers/rastersp.c.html rastersp] ==
+''' fbcrazy ''' - Missing hard disk dump at least.
+
 == [http://mamedev.org/source/src/mame/drivers/rbmk.c.html rbmk] ==
 Possibly missing MCU dump.
 
