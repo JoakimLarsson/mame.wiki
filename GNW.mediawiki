@@ -269,8 +269,6 @@ Protection simulation is pretty advanced, but still incomplete.
 
 ''' cexplore ''' - Mssing rom dump from overlay PCB.
 
-''' cgraplop2 ''' - Wrong dongle?
-
 == [http://mamedev.org/source/src/mame/drivers/deco_ld.c.html deco_ld] ==
 The driver needs better video e I/O emulation, laserdisc hook-ups.
 
