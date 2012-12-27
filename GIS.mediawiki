@@ -49,6 +49,9 @@ H8 based.
 == [http://mamedev.org/source/src/mame/drivers/bmcpokr.c.html bmcpokr] ==
 Unknown poker game. M68000 based.
 
+== [http://mamedev.org/source/src/mame/drivers/bowltry.c.html bowltry] ==
+H8-3008 based. TT5565 for sound.
+
 == [http://mamedev.org/source/src/mame/drivers/by17.c.html by17] ==
 Pinball hardware.
 
