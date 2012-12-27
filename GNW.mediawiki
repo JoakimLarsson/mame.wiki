@@ -669,8 +669,6 @@ Incorrect behavior at time out and there are some sms based games which aren't y
 == [http://mamedev.org/source/src/mame/drivers/merit.c.html merit] ==
 ''' dodgectya, dodgectyb, dodgectyc ''' - Incomplete dump. One GFX rom is in an epoxy block.
 
-''' riviera ''' - The parent set hangs.
-
 == [http://mamedev.org/source/src/mame/drivers/meritm.c.html meritm] ==
 ''' megat5a ''' - Bad dump.
 
