@@ -633,6 +633,8 @@ Very complex prototype hardware. Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/metro.c.html metro] ==
 ''' puzzlet ''' - The game does not write to the OKI sound chip (probably the timers don't work properly).
 
+''' vmetal and clone ''' - ES8712 sound may not be quite right. Samples are currently looped, but whether they should and how, is unknown. Where does the M6585 hook up to?
+
 == [http://mamedev.org/source/src/mame/drivers/meyc8080.c.html meyc8080] ==
 DAC hook-up isn't perfect yet.
 
