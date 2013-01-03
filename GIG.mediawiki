@@ -978,9 +978,6 @@ Sprites on some rounds had sprite/tile priority issues. Solved by upping sprite 
 
 ''' nsub ''' -
 
-== [http://mamedev.org/source/src/mame/drivers/vmetal.c.html vmetal] ==
-Some graphics glitches which could probaby be fixed by fully merging video with metro.c: it uses the same imagetek chip (although with 16x16 tiles).
-
 == [http://mamedev.org/source/src/mame/drivers/vroulet.c.html vroulet] ==
 Wrong colors (4bpp tiles and 3bpp palette?). Some problems with the ball sprite (maybe it's something else in real machine , not sprite).
 
