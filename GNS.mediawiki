@@ -349,6 +349,8 @@ Skeleton driver. Sound hardware isn't hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/galaga.c.html galaga] ==
 ''' battles, gallag, gatsbee ''' - All these bootlegs use unemulated circuitry instead of Namco custom chip 54XX.
 
+''' xevios ''' - Uses a 4th Z80 instead of Namco Custom MCU.
+
 == [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
 ''' 4in1, dkongjrm ''' - Sound hardware isn't 100% correctly hooked up yet and / or needs verifying with real PCBs. 
 
