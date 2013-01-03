@@ -418,7 +418,7 @@ Needs discrete sound hardware emulation.
 Sound hardware isn't 100% correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
-''' hdrivair, hdrivairp, strtdriv ''' - These prototypes use different sound hardware which needs to be hooked up.
+''' hdrivair, hdrivairp ''' Serial communications between the two DS III/IV sound ADSPs need fixing (The auxillary DSP is used to process the output of the sound DSP).
 
 == [http://mamedev.org/source/src/mame/drivers/headonb.c.html headonb] ==
 Needs discrete sound hardware emulation.
