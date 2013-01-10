@@ -137,9 +137,6 @@ There is an undumped 68705 MCU.
 
 ''' The other games ''' - Undumpable MCUs.
 
-== [http://mamedev.org/source/src/mame/drivers/blueprnt.c.html blueprnt] ==
-''' grasspin ''' - It always gives infinite lives.
-
 == [http://mamedev.org/source/src/mame/drivers/bntyhunt.c.html bntyhunt] ==
 Preliminary driver. PC hardware. Bios is undumped.
 
