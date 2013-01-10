@@ -82,6 +82,9 @@ K056832 chip emulation lacks per-tile priority.
 == [http://mamedev.org/source/src/mame/drivers/blitz68k.c.html blitz68k] ==
 Blitter emulation is missing some features.
 
+== [http://mamedev.org/source/src/mame/drivers/blueprnt.c.html blueprnt] ==
+''' grasspin ''' - Some minor GFX glitches.
+
 == [http://mamedev.org/source/src/mame/drivers/bmcbowl.c.html bmcbowl] ==
 Scroll isn't implemented and some gfx elements don't appear on screen.
 
