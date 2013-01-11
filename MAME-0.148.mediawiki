@@ -12,7 +12,7 @@ The known contributors for this version are, in alphabetical order:
 * [[Antro]]
 * [[Any]]
 * [[Artemio Urbina]]
-* [[Arzeno Fabrice]*
+* [[Arzeno Fabrice]]
 * [[Barry Harris]]
 * [[Barry Rodewald]]
 * [[Brian Troha]]
@@ -68,7 +68,6 @@ The known contributors for this version are, in alphabetical order:
 * [[Vernimark]]
 * [[Yohji]]
 * [[Zabanitu]]
-
 
 == Specific Contributions ==
 The known contributions for this version are, in the order specified in the whatsnew:
