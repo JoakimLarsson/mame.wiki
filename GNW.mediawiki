@@ -597,7 +597,7 @@ Laserdisc game.  Has a small list of TODO items that could be looked at prior to
 == [http://mamedev.org/source/src/mame/drivers/lucky74.c.html lucky74] ==
 ''' excitbj ''' - The program ROM for the terminal isn't dumped.
 
-''' lucky74a ''' -  The program ROM seems incomplete or encrypted in some smart way.
+''' lucky74b ''' -  The program ROM seems incomplete or encrypted in some smart way.
 
 == [http://mamedev.org/source/src/mame/drivers/m10.c.html m10] ==
 ''' andromed, greenber, ipminvad1 ''' - Incomplete dumps.
@@ -1280,9 +1280,6 @@ Preliminary driver. Needs memory map improvements, ACRTC support, GFX decode and
 
 == [http://mamedev.org/source/src/mame/drivers/williams.c.html williams] ==
 ''' defndjeu, tornado2 ''' - Bad dumps.
-
-== [http://mamedev.org/source/src/mame/drivers/wwfsstar.c.html wwfsstar] ==
-''' wwfsstaj ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
 ''' bam2 ''' - Lacks music (which streams from a hard disk under the control of an H8/3644 MCU).
