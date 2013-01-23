@@ -12,7 +12,7 @@ Missing working simulation of the sensors.
 Driver moved from MESS to MAME, since there were arcade games based on the 3DO. Emulation is stil preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/4roses.c.html 4roses] ==
-Skeleton driver. The games' program rom is encrypted and it has an undumped MCU which needs decapping or simulation.
+Skeleton driver. The games' program rom is encrypted and they have an undumped MCU which needs decapping or simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' invasionrz and clone ''' - Bootlegs on slightly different hardware.
