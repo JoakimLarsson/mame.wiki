@@ -965,7 +965,7 @@ Skeleton driver. There is a Big Black Box in the middle of the PCB (for encrypti
 ''' pzlestar''' - MSX2 based hardware. Memory banking is wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/sanremo.c.html sanremo] ==
-Preliminary driver. TODO: Fix video RAM, interrupts, hook inputs, hook AY-8910.
+GFX banking is wrong, intensity layer isn't hooked up, some output ports aren't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/sbugger.c.html sbugger] ==
 ''' sbugger ''' - Bad dump, different revision to working set. 
