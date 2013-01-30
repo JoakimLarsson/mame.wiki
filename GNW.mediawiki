@@ -882,7 +882,7 @@ Returns CMOS checksum error, can't enter into BIOS setup screens to set that up.
 
 ''' drgw3 and clones ''' - DMA protection device non correctly emulated.
 
-''' dmnfrntpcb, happy6, killbldp, kov2p, kov2p205, kovlsjb, kovlsjba, kovlsqh, kovlsqh2, kovshp, kovshxas, oldsplus, pgm3in1, puzlstar, puzzli2, puzzli2s, py2k2, svg, svgpcb, theglad, theglada, thegladpcb ''' - Need internal rom of IGS027A.
+''' dmnfrntpcb, happy6, killbldp, kov2p, kov2p205, kovlsjb, kovlsjba, kovlsqh, kovlsqh2, kovshp, kovshxas, kovytzy, oldsplus, pgm3in1, puzlstar, puzzli2, puzzli2s, py2k2, svg, svgpcb, theglad, theglada, thegladpcb ''' - Need internal rom of IGS027A.
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' fenix ''' - Bootleg, to be checked closer. Dump is incomplete.
