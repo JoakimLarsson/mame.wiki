@@ -330,6 +330,9 @@ Driver is incomplete. Missing MIDI card emulation, video emulation problems..
 
 ''' gigas ''' - One of the program roms is a bad dump.
 
+== [http://mamedev.org/source/src/mame/drivers/fresh.c.html fresh] ==
+Preliminary driver. M68000 based.
+
 == [http://mamedev.org/source/src/mame/drivers/funkball.c.html funkball] ==
 Preliminary driver. PC based hardware (Cyrix GX + 3DFX).
 
