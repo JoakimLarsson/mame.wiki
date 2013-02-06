@@ -334,6 +334,9 @@ TA7630 emulation needs filter support (bass sounds from MSM5232 should be about 
 == [http://mamedev.org/source/src/mame/drivers/flyball.c.html flyball] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/fresh.c.html fresh] ==
+Sound hardware is unknown.
+
 == [http://mamedev.org/source/src/mame/drivers/funkball.c.html funkball] ==
 Preliminary driver. PC based hardware (Cyrix GX + 3DFX).
 
