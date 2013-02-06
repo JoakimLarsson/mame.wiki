@@ -428,7 +428,7 @@ Preliminary driver.
 
 ''' chryangl ''' -
 
-''' cmast92 ''' - Graphics ROMs aren't dumped yet.
+''' cmast92, fb2010 ''' - Graphics ROMs aren't dumped yet.
 
 ''' cmasterbv, cmv4a ''' - Missing switch between normal and "stealth" game.
 
