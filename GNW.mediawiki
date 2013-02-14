@@ -1096,8 +1096,6 @@ Driver imported from Agemame. Needs modernisation.
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 ''' decathlt, decathlto, elandore, ffreveng, twcup98 ''' - Protection. astrass suffers from it too, but it's kludged to work. 
 
-''' findlove ''' - Controls broken.
-
 ''' finlarch, smleague ''' - Randomly hang / crash. They work with a ridiculous MDRV_INTERLEAVE number, might need strict SH-2 synching.
 
 ''' magzun, techbowl, micrombc ''' - I/O errors.
