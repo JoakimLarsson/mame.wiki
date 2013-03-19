@@ -78,6 +78,9 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 == [http://mamedev.org/source/src/mame/drivers/strnskil.c.html strnskil] ==
 ''' banbam, pettanp ''' - Protection MCU.. seems to be a data (or code?) ROM for it tho.
 
+== [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
+''' twcup98 ''' - Protection is mostly worked around and game is quite playable, but there are still some remaining problems.
+
 == [http://mamedev.org/source/src/mame/drivers/targeth.c.html targeth] ==
 ''' targeth, targetha ''' - Needs DS5002FP MCU with external battery ram (32k).
 
