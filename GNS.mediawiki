@@ -310,9 +310,6 @@ Coin insertion sound is not emulated. Coin beep (before time out) is not emulate
 == [http://mamedev.org/source/src/mame/drivers/fantland.c.html fantland] ==
 ''' galaxygn ''' - Sound hardware hook up isn't 100% correct yet.
 
-== [http://mamedev.org/source/src/mame/drivers/fcrash.c.html fcrash] ==
-''' sgyxz ''' - Bootleg with different sound hardware, which isn't hooked up yet.
-
 == [http://mamedev.org/source/src/mame/drivers/fgoal.c.html fgoal] ==
 Needs discrete sound hardware emulation.
 
