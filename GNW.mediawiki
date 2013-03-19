@@ -220,9 +220,6 @@ Interrupt generation is unknown and touch screen needs to be hooked up.
 == [http://mamedev.org/source/src/mame/drivers/comebaby.c.html comebaby] ==
 Skeleton driver. Game runs on a Pentium (I/II/III?) class machine running Windows 98!
 
-== [http://mamedev.org/source/src/mame/drivers/coolridr.c.html coolridr] ==
-Lots to be done: decode compressed GFX ROMs for "sprite" blitter (6,141,122 is the patent number); DMA is still a bit of a mystery; video emulation is practically non-existant; SCSP; many SH-1 ports needs investigations; IRQ generation; understand & remove the hacks at the bottom; IC1/IC10 are currently unused, might contain sprite data / music data for the SCSP / chars for the text tilemap/blitter.
-
 == [http://mamedev.org/source/src/mame/drivers/cops.c.html cops] ==
 Preliminary driver. Laserdisc game.
 
