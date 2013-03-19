@@ -217,6 +217,9 @@ Priorities aren't perfect.
 
 ''' nslasher, nslasherj, nslashers ''' - Marked as imperfect graphics.
 
+== [http://mamedev.org/source/src/mame/drivers/deco_mlc.c.html deco_mlc] ==
+''' stadhr96, stadhr96a ''' - There are bugs caused by the clipping windows and zoom precision isn't 100% (see logo zooming).
+
 == [http://mamedev.org/source/src/mame/drivers/decocass.c.html decocass] ==
 ''' csdtenis ''' - 
 
