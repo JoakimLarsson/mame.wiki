@@ -387,6 +387,9 @@ In need of laserdisc dump. Skeleton driver.
 == [http://mamedev.org/source/src/mame/drivers/galpani2.c.html galpani2] ==
 Kaneko protection MCU with internal rom, managing CPU comms.  Decap should possible, should be the same for all games / sets.
 
+== [http://mamedev.org/source/src/mame/drivers/gambl186.c.html gambl186] ==
+186 based gambling hardware. ROMs might be bad or could be mapped wrong. Missing At89c52 dump.
+
 == [http://mamedev.org/source/src/mame/drivers/gamecstl.c.html gamecstl] ==
 'Modern' PC Hardware running a MAME bootleg.
 
