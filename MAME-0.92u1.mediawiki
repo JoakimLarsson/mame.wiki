@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.92u1 was released on 15 February 2005.
-
+MAME 0.92u1 was released on 15 February 2005. It was also known as MAME 0.92u2000.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
