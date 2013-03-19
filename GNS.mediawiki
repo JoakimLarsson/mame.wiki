@@ -359,6 +359,9 @@ Skeleton driver. Sound hardware isn't hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/galpanic.c.html galpanic] ==
 ''' zipzap ''' - Sound hardware isn't 100% correctly hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/gambl186.c.html gambl186] ==
+Preliminary driver. Sound isn't hooked up yet.
+
 == [http://mamedev.org/source/src/mame/drivers/gamecstl.c.html gamecstl] ==
 PC hardware. Needs SiS 7018 emulation.
 
