@@ -373,7 +373,7 @@ In need of laserdisc dump. Skeleton driver.
 
 ''' monsterz ''' - Unemulated protection.
 
-''' scorpiona, skelagon, supergx ''' - Bad dumps.
+''' skelagon, supergx ''' - Bad dumps.
 
 ''' tenspot ''' - Menu isn't working yet.
 
