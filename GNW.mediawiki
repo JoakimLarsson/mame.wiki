@@ -266,9 +266,6 @@ Protection simulation is pretty advanced, but still incomplete.
 == [http://mamedev.org/source/src/mame/drivers/deco_ld.c.html deco_ld] ==
 The driver needs better video e I/O emulation, laserdisc hook-ups.
 
-== [http://mamedev.org/source/src/mame/drivers/deco_mlc.c.html deco_mlc] ==
-''' stadhr96, stadhr96a ''' - Protection isn't fully simulated and they seem to require raster IRQ video update support.
-
 == [http://mamedev.org/source/src/mame/drivers/deshoros.c.html deshoros] ==
 Needs graphics emulation through artwork system and printer emulation.
 
