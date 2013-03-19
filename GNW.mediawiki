@@ -462,7 +462,7 @@ Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc
 ''' mspuzzlen ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/gunpey.c.html gunpey] ==
-Complex video chip, supports compressed graphics formats etc. Skeleton driver, work has been done, but no good progress made.
+GFX compression format not figured out yet. Game otherwise playable.
 
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
 ''' racedrivpan, steeltalp, hdrivairp ''' - Prototypes, possibly running on slightly different hardware.
