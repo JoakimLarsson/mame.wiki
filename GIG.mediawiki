@@ -152,9 +152,6 @@ Driver is still in preliminary status.
 == [http://mamedev.org/source/src/mame/drivers/corona.c.html corona] ==
 ''' re800v3 ''' - Color PROM needs redump.
 
-== [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
-''' sf2m3, sf2m8 ''' - Bootlegs on different hardware. Some GFX glitches.
-
 == [http://mamedev.org/source/src/mame/drivers/cps2.c.html cps2] ==
 ''' gigaman2 ''' - A bootleg with a different layer offset.
 
