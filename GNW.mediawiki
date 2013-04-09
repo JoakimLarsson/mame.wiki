@@ -49,8 +49,6 @@ Emulation of the type 2 and 3 boards is preliminary, thus only suprstar (board t
 == [http://mamedev.org/source/src/mame/drivers/aristmk4.c.html aristmk4] ==
 ''' 86lions ''' - Runs on earlier, slightly different hardware.
 
-''' cgold2, fhunter, fhuntera ''' - These US-based games require note acceptor and printer support.
-
 ''' clkwise ''' - Needs redump of the program ROMs.
 
 == [http://mamedev.org/source/src/mame/drivers/aristmk5.c.html aristmk5] ==
