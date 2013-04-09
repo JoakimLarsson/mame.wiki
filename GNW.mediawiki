@@ -222,7 +222,7 @@ Skeleton driver. Game runs on a Pentium (I/II/III?) class machine running Window
 Preliminary driver. Laserdisc game.
 
 == [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
-''' captcommb, dinohunt, dinopic, dinopic2, knightsb, punipic, punipic2, punipic3, sf2m1 ''' - Bootlegs that run on different hardware, which needs to be correctly implemented.
+''' captcommb, dinohunt,knightsb ''' - Bootlegs that run on different hardware, which needs to be correctly implemented.
 
 ''' sf2amf,  sf2rk, sf2stt ''' - Missing program ROMs dump.
 
