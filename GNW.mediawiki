@@ -1166,6 +1166,9 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/tasman.c.html tasman] ==
 Konami GX based PCB for gambling games.
 
+== [http://mamedev.org/source/src/mame/drivers/tatsumi.c.html tatsumi] ==
+''' cyclwarr ''' - Newer set, hangs during boot.
+
 == [http://mamedev.org/source/src/mame/drivers/tattack.c.html tattack] ==
 Preliminary, maybe protection.
 
