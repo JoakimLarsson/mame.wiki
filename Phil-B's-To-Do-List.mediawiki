@@ -1,7 +1,7 @@
-(Not ordered by priority!)
+WIP updates at: http://philwip.mameworld.info
 
 == Doing ==
-*Late-era Tatsumi hardware improvements
+*Big Fight/Cycle Warriors improvements
 
 == To do ==
 *Star Rider
