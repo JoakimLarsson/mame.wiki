@@ -4,25 +4,18 @@
 ?
 
 == To do ==
-(Let me know if you want to tackle any of these)
-
+*Star Rider
 *Konami M2 hardware
 *Magic the Gathering: Armageddon
-*Acclaim ADSP sound board (Batman Forever, NBA Jam Extreme)
+*Acclaim RAX sound board (Batman Forever, NBA Jam Extreme)
 *Hyper Neo Geo 64 sound emulation
-*Funky Ball
 *Great Guns/Mazer Blazer
 *Metal Maniax
 *Freedom Fighter
-*Turret Tower
-*QS1000 wavetable chip (Eolith games)
-*Imagetek 15000 sound chip (Rabbit)
-*Maygay MV1 hardware (needs upd7759/MC68681 fixes)
+*QS1000 wavetable chip
+*Maygay MV1 hardware
 *Maygay M2 hardware
-*Apache 3 (road layer + sprite rotation)
-*Taito Power-JC (Operation Tiger)
-*Taito Type Zero (Landing High Japan)
-*Taito Air
+*Apache 3
 *Virtuality SU1000
 *Virtuality SU2000
 *Virtuality SU3000
