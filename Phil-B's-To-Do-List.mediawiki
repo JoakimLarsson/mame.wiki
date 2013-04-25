@@ -21,15 +21,17 @@
 *Virtuality SU3000
 
 == Done ==
+*Turret Tower (pending submission)
+*BellFruit Rasterspeed hardware (Rise of the Robots)
 *Atari System IV hardware
-*Microprose 3D Hardware
+*Microprose 3D hardware
 *Buggy Boy
-*JPM System 5 + Video II Hardware
+*JPM System 5 + Video II hardware
 *Turbo Sub
 *TX-1
 *Cube Quest
 *JPM 'Give us a Break' hardware
 *Lock-On
 *Buggy Boy Junior
-*JPM Impact Hardware
-*BFM Cobra Hardware
+*JPM Impact hardware
+*BFM Cobra hardware
