@@ -1,7 +1,7 @@
 (Not ordered by priority!)
 
 == Doing ==
-?
+*Late-era Tatsumi hardware improvements
 
 == To do ==
 *Star Rider
