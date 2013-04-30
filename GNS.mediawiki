@@ -472,6 +472,9 @@ Sound hardware hasn't been hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/istellar.c.html istellar] ==
 Missing laserdisc sound.
 
+== [http://mamedev.org/source/src/mame/drivers/iteagle.c.html iteagle] ==
+Preliminary driver. Sound hardware isn't hooked up yet (Creative/Ensoniq AudioPCI ES1373).
+
 == [http://mamedev.org/source/src/mame/drivers/jack.c.html jack] ==
 ''' striv ''' - Sound hook up isn't 100% correct yet.
 
