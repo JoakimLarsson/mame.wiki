@@ -838,6 +838,9 @@ Sound system hook up isn't 100% correct yet (Z80 + ICS WaveFront ICS2115V Waveta
 == [http://mamedev.org/source/src/mame/drivers/photoply.c.html photoply] ==
 PC hardware. Unemulated sound card.
 
+== [http://mamedev.org/source/src/mame/drivers/pinball2k.c.html pinball2k] ==
+Preliminary driver. Pinball - video hybrid. DCS2 Stereo Sound system isn't hooked up yet.
+
 == [http://mamedev.org/source/src/mame/drivers/pinkiri8.c.html pinkiri8] ==
 Sound hardware isn't 100% hooked up yet.
 
