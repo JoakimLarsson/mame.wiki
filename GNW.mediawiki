@@ -1036,7 +1036,7 @@ Skeleton driver. M68k based.
 == [http://mamedev.org/source/src/mame/drivers/sfbonus.c.html sfbonus] ==
 ''' amclink ''' - "Game" function unknown.
 
-''' spooky, version4 and clones''' - Incomplete dumps.
+''' version4 and clones''' - Incomplete dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/sfcbox.c.html sfcbox] ==
 Preliminary driver. SNES based.
