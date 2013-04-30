@@ -517,6 +517,9 @@ Undumped program ROM in an epoxy block.
 == [http://mamedev.org/source/src/mame/drivers/istellar.c.html istellar] ==
 Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
 
+== [http://mamedev.org/source/src/mame/drivers/iteagle.c.html iteagle] ==
+Preliminary driver. NEC VR4310 CPU + 3DFX Voodoo Banshee. Needs proper PCI subsystem, among other things.
+
 == [http://mamedev.org/source/src/mame/drivers/itech32.c.html itech32] ==
 ''' wcbowl13j ''' - The japanese version runs on different hardware.
 
