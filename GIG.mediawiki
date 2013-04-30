@@ -291,6 +291,9 @@ Various gfx/color problems remaining.
 == [http://mamedev.org/source/src/mame/drivers/fromance.c.html fromance] ==
 ''' nekkyoku ''' - Marked as imperfect graphics. No further note in the driver.
 
+== [http://mamedev.org/source/src/mame/drivers/fruitpc.c.html fruitpc] ==
+Preliminary driver. Pc based hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
 ''' bigdeal, bigdealb, bonuscrd, bonuscrda ''' - Each game needs its own bipolar PROM dump.
 
