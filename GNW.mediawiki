@@ -892,6 +892,9 @@ Returns CMOS checksum error, can't enter into BIOS setup screens to set that up.
 == [http://mamedev.org/source/src/mame/drivers/photoply.c.html photoply] ==
 FDC error, needs a DASM investigation / work-around.
 
+== [http://mamedev.org/source/src/mame/drivers/pinball2k.c.html pinball2k] ==
+Preliminary driver. Pinball - video hybrid based on Cyrix MediaGX hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/pinkiri8.c.html pinkiri8] ==
 Current blocker is the video emulation i/o ports, it looks somewhat exotic.
 
