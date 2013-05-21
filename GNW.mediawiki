@@ -1139,7 +1139,7 @@ Laserdisc games. Works in theory, but is waiting for a good quality laserdisc du
 == [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
 ''' bayrouteb1 ''' - Broken sprites (missing IRQ?).
 
-''' bayrouteb2, beautyb, dduxb1, eswatb1, fpointb1, fpointbj, goldnaxeb1, goldenaxeb2, iqpipe, passshtb, passht4b, shinob1d, tturfb1, wb3bb1 ''' - Bootlegs on different hardware.
+''' altbeastbl, bayrouteb2, beautyb, dduxb1, eswatb1, fpointb1, fpointbj, goldnaxeb1, goldenaxeb2, iqpipe, passshtb, passht4b, shinob1d, tturfb1, wb3bb1 ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_f2.c.html taito_f2] ==
 '''footchmpbl ''' - Bootleg on different hardware. It has very different hardware registers.
