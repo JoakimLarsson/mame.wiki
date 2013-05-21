@@ -1044,6 +1044,9 @@ Discrete sound hardware is emulated, but still needs proper emulation of the MC3
 == [http://mamedev.org/source/src/mame/drivers/starwars.c.html starwars] ==
 ''' tomcatsw ''' - Sound roms aren't dumped.
 
+== [http://mamedev.org/source/src/mame/drivers/stuntair.c.html stuntair] ==
+Needs interrupt frequencies at least. Possibly some discrete parts.
+
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 Sound is marked as imperfect in most games and there is no sound in some others due to incomplete SCSP emulation / hook up.
 
