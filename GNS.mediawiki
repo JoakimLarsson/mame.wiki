@@ -337,6 +337,9 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/fresh.c.html fresh] ==
 Sound hardware is unknown.
 
+== [http://mamedev.org/source/src/mame/drivers/fruitpc.c.html fruitpc] ==
+Sound hardware isn't hooked up yet. 
+
 == [http://mamedev.org/source/src/mame/drivers/funkball.c.html funkball] ==
 Preliminary driver. PC based hardware (Cyrix GX + 3DFX).
 
