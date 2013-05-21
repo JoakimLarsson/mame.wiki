@@ -328,9 +328,6 @@ Driver is incomplete. Missing MIDI card emulation, video emulation problems..
 == [http://mamedev.org/source/src/mame/drivers/fresh.c.html fresh] ==
 Preliminary driver. M68000 based.
 
-== [http://mamedev.org/source/src/mame/drivers/fruitpc.c.html fruitpc] ==
-Preliminary driver. Pc based hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/funkball.c.html funkball] ==
 Preliminary driver. PC based hardware (Cyrix GX + 3DFX).
 
