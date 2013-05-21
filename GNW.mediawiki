@@ -981,6 +981,9 @@ GFX banking is wrong, intensity layer isn't hooked up, some output ports aren't 
 == [http://mamedev.org/source/src/mame/drivers/sderby.c.html sderby] ==
 ''' croupier and clone ''' - Protection MCU handles win rates etc.  Correct win behavior is critical to this gambling game functioning as expected, so simulation probably doesn't make sense.
 
+== [http://mamedev.org/source/src/mame/drivers/seabattl.c.html seabattl] ==
+Preliminary driver. S2650 based.
+
 == [http://mamedev.org/source/src/mame/drivers/seattle.c.html seattle] ==
 ''' sfrushrk ''' - Won't go in-game. Hangs after selecting your car.
 
