@@ -343,9 +343,6 @@ Sound hardware isn't hooked up yet.
 == [http://mamedev.org/source/src/mame/drivers/funkball.c.html funkball] ==
 Preliminary driver. PC based hardware (Cyrix GX + 3DFX).
 
-== [http://mamedev.org/source/src/mame/drivers/fuukifg2.c.html fuukifg2] ==
-''' gogomile, gogomilej ''' - M6295 banking is incorrect (the story sequence should have speech).
-
 == [http://mamedev.org/source/src/mame/drivers/fuukifg3.c.html fuukifg3] ==
 YMF278B and YMF262 are hooked up in an awkward way (real chip has YMF262 integrated). PCM channels of music in asurabus is sometimes off-tune, check Chen-Mao's stage for example (note: srom.u7 (z80 prg) is a good dump).
 
