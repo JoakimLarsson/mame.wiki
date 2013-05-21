@@ -952,7 +952,7 @@ Skeleton driver. There is a Big Black Box in the middle of the PCB (for encrypti
 ''' mjtensin ''' - Random crashes, related to interrupts.
 
 == [http://mamedev.org/source/src/mame/drivers/rpunch.c.html rpunch] ==
-''' spikes91a ''' - Bootleg on different hardware (video registers are changed).
+''' svolleybl ''' - Bootleg on different hardware (video registers are changed).
 
 == [http://mamedev.org/source/src/mame/drivers/rungun.c.html rungun] ==
 ''' rungunu, rungunua ''' - They run at double speed and have broken inputs.
