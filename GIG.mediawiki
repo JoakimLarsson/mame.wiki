@@ -881,6 +881,9 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' koikois, mayjinsn ''' - Marked as imperfect graphics, no further note.
 
+== [http://mamedev.org/source/src/mame/drivers/stuntair.c.html stuntair] ==
+Needs correct colour PROM decoding (resistor values?), correct FG colour handling (currently use a hardcoded white) and fixing remaining GFX / sprite issues (flicker sometimes, might need better vblank timing?).
+
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 Video emulation is lacking some features / the video system isn't completely understood. Detailed list of problems in the driver.
 
