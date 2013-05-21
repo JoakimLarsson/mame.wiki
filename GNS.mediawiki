@@ -914,7 +914,7 @@ Needs discrete sound hardware emulation.
 ''' jansou ''' - Game doesn't work due to missing program rom, thus sound emulaton can't be tested.
 
 == [http://mamedev.org/source/src/mame/drivers/rpunch.c.html rpunch] ==
-''' spikes91a ''' - Bootleg on different hardware.
+''' svolleybl ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/rungun.c.html rungun] ==
 All games are marked as imperfect sound. Incorrect hook up of the Konami 054539 PCM sound chip?
