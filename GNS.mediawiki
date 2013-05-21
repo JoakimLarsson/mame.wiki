@@ -936,6 +936,9 @@ Needs discrete sound hardware emulation.
 
 ''' turpins ''' - Sound CPU to be added.
 
+== [http://mamedev.org/source/src/mame/drivers/seabattl.c.html seabattl] ==
+Preliminary driver. Probably discrete sound hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/segag80r.c.html segag80r] ==
 ''' 005 ''' - Sound PROM for melody generator is missing. Need discrete sound hardware emulation.
 
