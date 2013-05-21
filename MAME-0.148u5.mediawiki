@@ -1,0 +1,243 @@
+== Release Date ==
+MAME 0.148u5 was released on 20 May 2013.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[Andrew Gardner]]
+* [[Andy Welburn]]
+* [[Any]]
+* [[AUMAP]]
+* [[Ben Geeves]]
+* [[Brian Troha]]
+* [[Carl]]
+* [[David Haywood]]
+* [[Enricnes]]
+* [[F.J.Jimenez]]
+* [[f205v]]
+* [[Fabio Priuli]]
+* [[hap]]
+* [[iq132]]
+* [[italiandoh]]
+* [[John Gilbert]]
+* [[Marcello Mancini]]
+* [[M.A.S.H.]]
+* [[mathijs]]
+* [[Miodrag Milanovic]]
+* [[MooglyGuy]]
+* [[MPU Mecca]]
+* [[Peter Ferrie]]
+* [[Phil Bennett]]
+* [[R. Belmont]]
+* [[Ricky2001]]
+* [[Roberto Fresca]]
+* [[Roselson]]
+* [[smf]]
+* [[Smitdogg]]
+* [[Sonikos]]
+* [[Tafoid]]
+* [[The Dumping Union]]
+* [[Tirino73]]
+* [[Tom Braider]]
+* [[Tormod]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[Andrew Gardner]] added the QSound internal DSP ROM to the device.
+
+* [[Andrew Welburn]] removed garbage in unused bits of 4 bit mathbox proms.
+
+* [[smf]] updated the GTE to not set E flag if the result rounds up to 2, just limit the result.
+
+* [[Fabio Priuli]] updated clifront.c: allow -romident to properly handle zipfiles inside a directory.
+
+* [[f205v]] provided metadata updates for Naomi and Triforce.
+
+* [[smf]] updated PSX emulation: PSX bios rom memory map is now handled by the CPU core as the size is controlled by an internal register. Simplified System 12 protection hack so that it doesn't involve remapping the bios rom area, which also allows the default value for ram to be removed.
+
+* [[Smitdogg]] redumped Chocovader 0.8e rom.
+
+* [[Smitdogg]] replaced bad dumps of gfx roms for nbbatman2bl.
+
+* [[Brian Troha]], [[Smitdogg]] and [[The Dumping Union]] updated silkroad: replaced bad rom, removed init hack.
+
+* [[Ben Geeves]] and [[Miodrag Milanovic]] added autoboot command support.
+
+* [[any]] and [[Tafoid]] added proper sized maincpu rom for World Tennis from recent dump and updated labels.
+
+* [[Tafoid]] added and verified DIP locations for all sets in travrusa.c.
+
+* [[Peter Ferrie]] updated 8042kbdc: fix uninitialized variable.
+
+* [[smf]] finished modernizing timekeeper.
+
+* [[Miodrag Milanovic]] added LUA 5.2.2 to libraries, did basic hookup of LUA VM into running machine, added -script (or -autoboot_script) command to execute LUA script after driver startup.
+
+* [[smf]] modernised adc083x, ds2401, upd4701.
+
+* [[Andrew Gardner]] added memory tracking to debugger. This includes two new commands: trackmem and pcatmem(p|d|i).
+
+* [[Andrew Gardner]] fixed left-click selection bug in the memory window.
+
+* [[smf]] finished modernizing at28c16.
+
+* [[Tafoid]] added and verified DIP locations for all sets in rallyx.c.
+
+* [[smf]] modernised YMZ280B, YMF271, YM2610, YM2608, YM2203, AY8910, YM2612/YM3438.
+
+* [[Brian Troha]] updated flstory.c: Corrected a couple of dipswitch names for Rumba Lumber and change clocks to be XTAL based.
+ 
+* [[smf]] modernised the YM3526, which also required adding write lines to the 6502, 6809 and z80.
+
+* [[smf]] modernised Y8950, YMF262, YM3812, YM2413, YMF278B.
+
+* [[f205v]] redumped Sport Fishing 2 (JPN) & Sport Fishing 2 (EXP).
+
+* [[Roberto Fresca]] provided Crystals Colours improvements:
+** Decrypted the tile matrix / video RAM.
+** Wrote proper memory map and inputs from the scratch.
+** Bypassed the program data channels protection.
+** Decrypted the colors / color RAM.
+** Added button-lamps support.
+** Created a default NVRAM.
+** Promoted to working state.
+** Added technical and encryption notes.
+
+* [[Roberto Fresca]] provided Snooker 10 improvements:
+** Fixed NVRAM size.
+** Added default NVRAM.
+
+* [[Roberto Fresca]] provided Apple 10 improvements:
+** Fixed NVRAM size.
+** Added default NVRAM.
+
+* [[Roberto Fresca]] provided Ten Balls improvements:
+** Fixed NVRAM size.
+** Added default NVRAM.
+
+* [[smf]] modernised CDDA & discard buffered samples when starting to play to avoid audio glitches and timing issues.
+
+* [[Andrew Gardner]] added statesave (ss) & stateload (sl) commands to the debugger.
+
+* [[smf]] modernised TMS5220.
+
+* [[Smitdogg]] updated nexus3d.c: replaced dumps with 'better' ones.
+
+* [[Andrew Gardner]] eliminated some of MAME's anonymous timers.
+
+* [[AUMAP]] updated bagman.c: The game was made by Itisa, there is an undumped Spanish original
+
+* [[smf]] started to modernise TMS5110.
+
+* [[Carl]] updated pcxt.c: Fix Filetto.
+
+* [[Phil Bennett]] updated fuukifg2.c: Increased Z80 clock to 6MHz. Fixes gogomile intro music and speech.
+
+* [[Carl, R.Belmont]] updated fruitpc.c: Added inputs.
+
+* [[R. Belmont]] provided various CD-ROM / CHDMAN improvements:
+** Correct import/export of bin/cue images in which the pregap sectors are present.
+** Normalized TOC handling; the start of a track is always the first pregap sector.
+** Finally allows reading and CDDA playing pregap sectors.  Works even if the pregap sectors are not present in the file.
+
+* [[MASH]] changed "Gear Shift" to LOW by default for contcirc, chasehq, sci and topspeed.
+
+* [[MASH]] updated sspeedr.c: added generic Gear Shift artwork.
+
+* [[Roberto Fresca]] provided improvements to Golden Poker driver:
+** Proper inputs for Videotron Poker selector.
+** Figured out the Royale multiplexer system.
+** Removed the unused Royale driver init.
+** Both Royale sets promoted to working.
+** Added technical notes.
+
+* [[MooglyGuy]] provided various improvements to the D3D renderer:
+** Enabled vector bloom and associated .ini controls.
+** Added raster bloom and associated .ini controls, each bloom "level" is the linear weight of successively half-sized render targets.
+** Removed D3D8 mode.
+** Mass renaming in D3D renderer to use namespaces, initial planning step to HAL-based renderer implementation on Windows (i.e., GL on Windows).
+** Converted d3d_info, d3d_poly_info, and d3d_texture_info into classes.
+** Added batching of vectors for possible speed increase.
+** Minor cleanup of shader state setting.
+
+* [[John Gilbert]] updated capcom.c: added missing SHA1s to some pinball sets.
+
+* [[John Gilbert]] updated libflac: improve portability for older versions of Xcode.
+
+* [[Sonikos]] fixed input/DIP bugs in several drivers.
+
+* [[iq132]] provided PGM improvements:
+** Implemented the bitswap  protection for Killing Blade allowing all regions to work.
+** Implemented additional protection required by Dragon World 3, the game is not any further along, but it is much cleaner code.
+** Implemented bitswap protection and several DMA modes for olds. The ram_dump hack is no longer required. The protection simulation is still somewhat incomplete.
+
+
+== Game Support ==
+
+
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.progettoemma.net/index.php?game=pokermon&lang=en Mundial/Mondial (Italian/French)]
+* [http://www.progettoemma.net/index.php?game=lacrazyc&lang=en Let's Attack Crazy Cross (GV027 Asia 1.10)]
+* [http://www.progettoemma.net/index.php?game=crystalc&lang=en Crystals Colours (Ver 1.01)]
+* [http://www.progettoemma.net/index.php?game=stuntair&lang=en Stunt Air]
+* [http://www.progettoemma.net/index.php?game=royale&lang=en Royale (set 1)]
+* [http://www.progettoemma.net/index.php?game=royalea&lang=en Royale (set 2)]
+* [http://www.progettoemma.net/index.php?game=videtron&lang=en Videotron Poker (cards selector)]
+* [http://www.progettoemma.net/index.php?game=videtrona&lang=en Videotron Poker (normal controls)]
+* [http://www.progettoemma.net/index.php?game=fruitpc&lang=en Fruit Land]
+
+
+'''New clones added'''
+* [http://www.progettoemma.net/index.php?game=crushbl3&lang=en Crush Roller (bootleg set 3)]
+* [http://www.progettoemma.net/index.php?game=altbeastbl&lang=en Altered Beast (Datsu bootleg)]
+* [http://www.progettoemma.net/index.php?game=tnextspc2&lang=en The Next Space (set 2)]
+* [http://www.progettoemma.net/index.php?game=travrusab&lang=en Traverse USA (I.P. - American Top Bootleg)]
+* [http://www.progettoemma.net/index.php?game=vastar4&lang=en Vastar (set 4)]
+* [http://www.progettoemma.net/index.php?game=ccbootmr&lang=en Crazy Climber (Model Racing bootleg)]
+* [http://www.progettoemma.net/index.php?game=rallyxmr&lang=en Rally X (Model Racing bootleg)]
+* [http://www.progettoemma.net/index.php?game=lrescuem2&lang=en Lunar Rescue (Model Racing bootleg) (set 2)]
+* [http://www.progettoemma.net/index.php?game=pspikesu&lang=en Power Spikes (US)]
+* [http://www.progettoemma.net/index.php?game=galpani2e&lang=en Gals Panic II (English)]
+* [http://www.progettoemma.net/index.php?game=pangb2&lang=en Pang (bootleg, set 4)]
+* [http://www.progettoemma.net/index.php?game=ffightbl&lang=en Final Fight (bootleg)]
+* [http://www.progettoemma.net/index.php?game=magic10c&lang=en Magic's 10 (ver. 16.54)]
+* [http://www.progettoemma.net/index.php?game=lucky8c&lang=en New Lucky 8 Lines (set 4, W-4)]
+* [http://www.progettoemma.net/index.php?game=lucky8d&lang=en New Lucky 8 Lines (set 5, W-4, main 40%, d-up 60%)]
+* [http://www.progettoemma.net/index.php?game=lucky8e&lang=en New Lucky 8 Lines (set 6, W-4, main 40%, d-up 60%)]
+* [http://www.progettoemma.net/index.php?game=potnpkrf&lang=en Jack Potten's Poker (set 7, Royale GFX)]
+* [http://www.progettoemma.net/index.php?game=atombjt&lang=en Atom (bootleg of Bombjack Twin)]
+* [http://www.progettoemma.net/index.php?game=dlair2_317e&lang=en Dragon's Lair 2: Time Warp (Euro v3.17)]
+* [http://www.progettoemma.net/index.php?game=j6indyge2&lang=en Indiana Jones (JPM) (IMPACT, German set 2)]
+* [http://www.progettoemma.net/index.php?game=indianbtbr&lang=en Indian Battle (Brazil)]
+* [http://www.progettoemma.net/index.php?game=rdfts&lang=en Raiden Fighters (Single Board)]
+* [http://www.progettoemma.net/index.php?game=grdnstrmv&lang=en Guardian Storm (vertical)]
+* [http://www.progettoemma.net/index.php?game=redfoxwp2a&lang=en Red Fox War Planes II (China, set 2)]
+* [http://www.progettoemma.net/index.php?game=mototour&lang=en MotoTour / Zippy Race (Tecfri license)]
+* [http://www.progettoemma.net/index.php?game=pacmansp&lang=en Puck Man (Spanish, 'Made in Greece' bootleg)]
+* [http://www.progettoemma.net/index.php?game=mspacmanbg&lang=en Ms. Pac-Man ('Made in Greece' bootleg)]
+* [http://www.progettoemma.net/index.php?game=pacuman&lang=en Pacuman (Spanish bootleg of Puck Man)]
+* [http://www.progettoemma.net/index.php?game=mooncreg&lang=en Moon Cresta (Electrogame S.A. Spanish bootleg)]
+* [http://www.progettoemma.net/index.php?game=mooncptc&lang=en Moon Cresta (Petaco S.A. Spanish bootleg)]
+* [http://www.progettoemma.net/index.php?game=galaxrf&lang=en Galaxian (Recreativos Franco S.A. Spanish bootleg)]
+* [http://www.progettoemma.net/index.php?game=phoenixs&lang=en Phoenix (Spanish bootleg)]
+* [http://www.progettoemma.net/index.php?game=asideral&lang=en Ataque Sideral (Spanish bootleg of UniWar S)]
+* [http://www.progettoemma.net/index.php?game=bombjackt&lang=en Bomb Jack (Tecfri, Spain)]
+* [http://www.progettoemma.net/index.php?game=bagnardi&lang=en Le Bagnard (Itisa, Spain)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.progettoemma.net/gioco.php?game=bchancep&lang=en Bonne Chance! (Golden Poker prequel hardware)]
+* [http://www.progettoemma.net/index.php?game=timefgtr&lang=en Time Fighter (Time Pilot conversion on Galaxian hardware)]
+* [http://www.progettoemma.net/gioco.php?game=seabattl&lang=en Sea Battle]
+* [http://www.progettoemma.net/index.php?game=24cdjuke&lang=en Midcoin Juke Box 24CD]
+* [http://www.progettoemma.net/index.php?game=thedrink&lang=en The Drink]
+* [http://www.progettoemma.net/gioco.php?game=unkh8gam&lang=en Unknown H8 Italian Gambling game]
+* [http://www.progettoemma.net/index.php?game=konotako&lang=en Kono Tako]
+
+
+[[Category:Releases 2013]]
