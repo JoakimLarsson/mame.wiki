@@ -828,6 +828,9 @@ Skeleton driver. Missing GFX ROMs dump.
 == [http://mamedev.org/source/src/mame/drivers/nightgal.c.html nightgal] ==
 ''' ngalsumr, sexygal, sweetgal ''' - Missing protection simulation.
 
+== [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
+''' atombjt ''' - Bootleg with different GFX and sound hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
 ''' dphl, dphla, dphljp, drhl, drhla, gtipoker, kimbldhl, newhilop, smshilo, ssjkrpkr ''' - Missing interrupts for I8080 CPU.
 
