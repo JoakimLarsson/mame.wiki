@@ -1070,6 +1070,9 @@ Missing proper colors and reel support.
 == [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
 ''' endless ''' - Game isn't correctly decrypted yet.
 
+== [http://mamedev.org/source/src/mame/drivers/speedbal.c.html speedbal] ==
+''' musicbal ''' - Game is encrypted.
+
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
 ''' funystrp, puckpepl''' - Protection, controls eating of dots + other things.
 
