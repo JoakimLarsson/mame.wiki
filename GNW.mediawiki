@@ -363,6 +363,8 @@ Preliminary driver. PC based hardware (Cyrix GX + 3DFX).
 In need of laserdisc dump. Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
+''' guttanggt ''' - Bootleg on different hardware.
+
 ''' trvchlng ''' - Questions roms aren't dumped.
 
 ''' vstars ''' - Encrypted?
