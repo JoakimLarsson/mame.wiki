@@ -1079,6 +1079,9 @@ Zoom sound DSP is currently unemulated.
 == [http://mamedev.org/source/src/mame/drivers/taitopjc.c.html taitopjc] ==
 Zoom sound DSP is currently unemulated.
 
+== [http://mamedev.org/source/src/mame/drivers/taitotz.c.html taitotx] ==
+Preliminary driver.
+
 == [http://mamedev.org/source/src/mame/drivers/taitotz.c.html taitotz] ==
 Zoom sound DSP is currently unemulated.
 
