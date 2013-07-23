@@ -940,6 +940,8 @@ Palette system isn't understood.
 ''' rocknms ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/thepit.c.html thepit] ==
+''' desertdn''' - Color PROM isn't dumped yet.
+
 ''' rtriv ''' - One ROM is badly dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/tiamc1.c.html tiamc1] ==
