@@ -175,6 +175,9 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/kissproto.c.html kissproto] ==
 Pinball hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/lindbergh.c.html lindbergh] ==
+PC based hardware. See hardware notes on top of driver.
+
 == [http://mamedev.org/source/src/mame/drivers/ltd.c.html ltd] ==
 Pinball hardware.
 
