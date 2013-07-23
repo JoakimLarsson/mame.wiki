@@ -1093,6 +1093,9 @@ Driver imported from Agemame. Needs modernisation.
 
 ''' tripdraw ''' -
 
+== [http://mamedev.org/source/src/mame/drivers/stfight.c.html stfight] ==
+''' cshooter ''' - GFX ROMs are contained in black "blobs" and thus undumped.
+
 == [http://mamedev.org/source/src/mame/drivers/stv.c.html stv] ==
 ''' decathlt, decathlto, elandore, ffreveng ''' - Protection. astrass suffers from it too, but it's kludged to work. 
 
