@@ -1078,9 +1078,6 @@ Driver imported from Agemame. Needs modernisation.
 == [http://mamedev.org/source/src/mame/drivers/ssfindo.c.html ssfindo] ==
 ''' tetfight ''' - 
 
-== [http://mamedev.org/source/src/mame/drivers/sshangha.c.html sshangha] ==
-''' sshangha ''' - Protection isn't fully understood.
-
 == [http://mamedev.org/source/src/mame/drivers/ssingles.c.html ssingles] ==
 ''' atamanot ''' - Needs a trojan, in order to understand how the protection really works.
 
