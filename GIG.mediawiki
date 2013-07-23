@@ -763,6 +763,9 @@ Missing dual monitor support. Sprite palettes are not entirely right. ROZ update
 == [http://mamedev.org/source/src/mame/drivers/scregg.c.html scregg] ==
 ''' rockduck ''' - Color PROMs are mismatched.
 
+== [http://mamedev.org/source/src/mame/drivers/seabattl.c.html seabattl] ==
+Colors aren't correct(note: the flyer screenshots look faked; not a good reference). It's unknown if it should have a horizon/sky. Video timing and video offsets aren't correctly implemented.
+
 == [http://mamedev.org/source/src/mame/drivers/segajw.c.html segajw] ==
 Preliminary driver.
 
