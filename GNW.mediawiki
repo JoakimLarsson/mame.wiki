@@ -235,7 +235,7 @@ Preliminary driver. Laserdisc game.
 ''' officeye, topbladv ''' - Protection PICs have been dumped but there isn't a pic16c727 core yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
-GFX roms in black 'blobs' (Dox working on it).
+GFX roms in black 'blobs'.
 
 == [http://mamedev.org/source/src/mame/drivers/csplayh5.c.html csplayh5] ==
 Needs rewrite of the v9938/v9958 video chip; fixes for h8 CPU core bugs (it trips various unhandled opcodes); implementation of DVD routing and YUV decoding; game timings seem busted, could be due of missing DVD hook-up.
