@@ -522,9 +522,6 @@ Laserdisc game.  Has a small list of TODO items that could be looked at prior to
 == [http://mamedev.org/source/src/mame/drivers/iteagle.c.html iteagle] ==
 Preliminary driver. NEC VR4310 CPU + 3DFX Voodoo Banshee. Needs proper PCI subsystem, among other things.
 
-== [http://mamedev.org/source/src/mame/drivers/itech32.c.html itech32] ==
-''' wcbowl13j ''' - The japanese version runs on different hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/jackpool.c.html jackpool] ==
 Needs better understanding of the master/slave communications, better EEPROM and NVRAM hook-up.
 
