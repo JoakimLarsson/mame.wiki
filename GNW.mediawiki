@@ -1160,6 +1160,9 @@ Possible 320c25 bugs.  Possible m68k-c25 communication issues.  Not easy, the c2
 == [http://mamedev.org/source/src/mame/drivers/taitopjc.c.html taitopjc] ==
 Preliminary driver
 
+== [http://mamedev.org/source/src/mame/drivers/taitotz.c.html taitotx] ==
+Preliminary driver. PC based.
+
 == [http://mamedev.org/source/src/mame/drivers/taitotz.c.html taitotz] ==
 Preliminary driver.
 
