@@ -569,9 +569,6 @@ Color PROM isn't dumped.
 == [http://mamedev.org/source/src/mame/drivers/mjkjidai.c.html mjkjidai] ==
 ''' mjkjidai ''' - Several imperfections with sprites rendering:some sprites are misplaced by 1pixel vertically and during the tile distribution at the beginning of a match, there's something wrong with the stacks moved around, they are misaligned and something is missing.
 
-== [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
-Palette banking isn't fully understood.
-
 == [http://mamedev.org/source/src/mame/drivers/model1.c.html model1] ==
 ''' vf, vformula, vr ''' - TGP coprocessor emulation is incomplete.
 
@@ -691,6 +688,9 @@ Lots of problems: Missing road (two K053250). Visible area and relative placemen
 ''' cannonbp ''' - Color PROMs should be correct but give wrong ugly colors.
 
 ''' eggor ''' - Color PROMs might be mismatched.
+
+== [http://mamedev.org/source/src/mame/drivers/panicr.c.html panicr] ==
+Sprite - sprite priorities are possibly wrong. Needs video reference.
 
 == [http://mamedev.org/source/src/mame/drivers/paradise.c.html paradise] ==
 ''' paradlx, para2dx ''' - Marked as imperfect graphics with no further note. Perhaps the flag wasn't removed after adding correctr gfx3 roms?
@@ -894,6 +894,9 @@ All games are missing CRT controller emulation (resolution+visible area+flip scr
 
 == [http://mamedev.org/source/src/mame/drivers/st0016.c.html st0016] ==
 ''' koikois, mayjinsn ''' - Marked as imperfect graphics, no further note.
+
+== [http://mamedev.org/source/src/mame/drivers/stfight.c.html stfight] ==
+''' stfight and clones, empcity and clones ''' - YM2203s should be clocked at 1.5MHz but this results in the sound and music being 1/3 of the pitch they should be. The game never writes the YM2203s' divider registers yet other games (e.g. Lock-On) suggest the default values are correct.
 
 == [http://mamedev.org/source/src/mame/drivers/stuntair.c.html stuntair] ==
 Needs correct colour PROM decoding (resistor values?), correct FG colour handling (currently use a hardcoded white) and fixing remaining GFX / sprite issues (flicker sometimes, might need better vblank timing?).
