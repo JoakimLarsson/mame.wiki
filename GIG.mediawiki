@@ -114,6 +114,9 @@ GFX glitches, possibly due to CPU bugs.
 == [http://mamedev.org/source/src/mame/drivers/caswin.c.html caswin] ==
 Cherry-type subgames appear to have wrong graphics alignment.
 
+== [http://mamedev.org/source/src/mame/drivers/cave.c.html cave] ==
+''' ppsatan ''' - Background scrolling of the right monitor is a bit off (2nd stage, single player only).
+
 == [http://mamedev.org/source/src/mame/drivers/cball.c.html cball] ==
 One of the graphics ROMs isn't dumped.
 
