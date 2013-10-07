@@ -22,6 +22,8 @@ GFX and color decode routines need to be fixed.
 
 ''' galxwars and clones, laser, spacerng, spclaser, spcwarl ''' - Missing color PROMs dumps, using the wrong ones for the time being.
 
+''' rollingc ''' - Colors don't match available references.
+
 ''' schaser, schasercv ''' - Color PROM was hooked-up, but colors are still marked as imperfect.
 
 ''' sflush ''' - Maybe missing a color PROM dump.
