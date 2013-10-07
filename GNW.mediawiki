@@ -228,7 +228,7 @@ Skeleton driver. Game runs on a Pentium (I/II/III?) class machine running Window
 Preliminary driver. Laserdisc game.
 
 == [http://mamedev.org/source/src/mame/drivers/cps1.c.html cps1] ==
-''' 3wondersb, captcommb, dinohunt ''' - Bootlegs that run on different hardware, which needs to be correctly implemented.
+''' 3wondersb, dinohunt ''' - Bootlegs that run on different hardware, which needs to be correctly implemented.
 
 ''' sf2amf,  sf2rk, sf2stt ''' - Missing program ROMs dump.
 
@@ -244,9 +244,6 @@ GFX roms in black 'blobs'.
 Needs rewrite of the v9938/v9958 video chip; fixes for h8 CPU core bugs (it trips various unhandled opcodes); implementation of DVD routing and YUV decoding; game timings seem busted, could be due of missing DVD hook-up.
 
 ''' csplayh1 ''' - Inputs doesn't work at all, slower than the others too.
-
-== [http://mamedev.org/source/src/mame/drivers/dblewing.c.html dblewing] ==
-Protection simulation is pretty advanced, but still incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/ddenlovr.c.html ddenlovr] ==
 ''' momotaro ''' - Protection + some roms are badly dumped.
@@ -366,11 +363,9 @@ Preliminary driver. PC based hardware (Cyrix GX + 3DFX).
 In need of laserdisc dump. Skeleton driver.
 
 == [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
-''' guttanggt ''' - Bootleg on different hardware.
+''' ckongcv, ckongis, guttanggt ''' - Bootleg on different hardware.
 
 ''' trvchlng ''' - Questions roms aren't dumped.
-
-''' vstars ''' - Encrypted?
 
 == [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
 ''' dingoe ''' - Probable bad dump and encryption.
@@ -454,9 +449,11 @@ Preliminary driver.
 Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
 
 == [http://mamedev.org/source/src/mame/drivers/gstriker.c.html gstriker] ==
+''' gstriker and clones ''' - Several GFX features aren't emulated yet, making the game almost unplayable.
+
 ''' twcup94, twcup94a, vgoalsoc, vgoalsoca '''Tecmo MCU providing jump addresses etc.  Has direct access to entire CPU bus, prevents code modification (MCU writes 'ROM ERROR' if you change ROM).  ROZ pitch difficult to understand.
 
-<math>Insert formula here</math>== [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
+== [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
 ''' thunderh and clone ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/guab.c.html guab] ==
@@ -691,9 +688,6 @@ Bad dumps, pretty much no information available other than the dump, missing col
 == [http://mamedev.org/source/src/mame/drivers/mitchell.c.html mitchell] ==
 ''' pkladiesbl ''' - Needs CPU "decryption" / ordering.
 
-== [http://mamedev.org/source/src/mame/drivers/mlanding.c.html mlanding] ==
-Almost working. Needs better communications, among other minor improvements.
-
 == [http://mamedev.org/source/src/mame/drivers/model1.c.html model1] ==
 ''' swa, wingwar and clones ''' - Guesswork incomplete on the math copro dsp functions and program impossible to dump.
 
@@ -869,9 +863,6 @@ Driver has heavy graphic problems. Missing road (two unemulated K053250).
 == [http://mamedev.org/source/src/mame/drivers/pangofun.c.html pangofun] ==
 ''' pangofun ''' - PC based hardware, possibly bad / incomplete dump. 
 
-== [http://mamedev.org/source/src/mame/drivers/panicr.c.html panicr] ==
-Capable of reading back the background layout ROMs for collision, readback method isn't properly understood, so the game doesn't play correctly.
-
 == [http://mamedev.org/source/src/mame/drivers/paranoia.c.html paranoia] ==
 Jamma interface is not emulated.
 
@@ -879,17 +870,15 @@ Jamma interface is not emulated.
 Returns CMOS checksum error, can't enter into BIOS setup screens to set that up. Keyboard device problem.
 
 == [http://mamedev.org/source/src/mame/drivers/pcat_nit.c.html pcat_nit] ==
-''' bonanza and clones, streetg and clones ''' - PC hardware emulation is still incomplete.
+''' streetg and clones ''' - PC hardware emulation is still incomplete.
 
 == [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
 ''' tetriskr ''' - Corrupt game graphics after some time of gameplay, caused by a wrong reading of the i/o $3c8 bit 1.
 
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
-''' olds, olds100, olds100a ''' - Somewhat playable, but protection simulation isn't perfect yet.
-
 ''' drgw3 and clones ''' - DMA protection device non correctly emulated.
 
-''' dmnfrntpcb, happy6, killbldp, kov2p, kov2p205, kovlsjb, kovlsjba, kovlsqh, kovlsqh2, kovshp, kovshxas, kovytzy, oldsplus, pgm3in1, puzlstar, puzzli2, puzzli2s, py2k2, svg, svgpcb, theglad, theglada, thegladpcb ''' - Need internal rom of IGS027A.
+''' dmnfrntpcb, happy6, killbldp, kovlsjb, kovlsjba, kovlsqh, kovlsqh2, kovshp, kovshxas, kovytzy, oldsplus, pgm3in1, puzlstar, py2k2, svg, svgpcb, theglad, theglada, thegladpcb ''' - Need internal rom of IGS027A.
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' fenix ''' - Bootleg, to be checked closer. Dump is incomplete.
@@ -1174,9 +1163,6 @@ Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/tank8.c.html tank8] ==
 ''' tank8a, tank8b, tank8c, tank8d ''' - Bad / incomplete dumps.
-
-== [http://mamedev.org/source/src/mame/drivers/tapatune.c.html tapatune] ==
-Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/tasman.c.html tasman] ==
 Konami GX based PCB for gambling games.
