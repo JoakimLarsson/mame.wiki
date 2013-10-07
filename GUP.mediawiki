@@ -66,6 +66,8 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
 ''' kov, kov115, kov100, kovplus, kovplusa, kovsgqyz, kovsgqyza, kovsgqyzb ''' - Arm is simulated, rom can be extracted and emulated.
 
+''' olds, olds100, olds100a ''' - Somewhat playable, but protection simulation isn't perfect yet.
+
 == [http://mamedev.org/source/src/mame/drivers/segas16a.c.html segas16a] ==
 ''' dumpmtmt, quartet, quarteta ''' - i8751 MCU dumps needed: the MCUs clearly do more than what's simulated.
 
