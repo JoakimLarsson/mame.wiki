@@ -22,7 +22,7 @@ Unknown writes and reads.
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' indianbt and clone ''' - Only part of the discrete sound emulation is completed.
 
-''' astropal, attackfc, ballbomb, claybust, cosmo, darthvdr, desterth, galactic, grescue, gunchamp, intruder, invadpt2 and clone, invmulti and clones, invrvnge and clones, lrescue, lrescuem, lupin3, lupin3a, moonbase, moonbasea, rollingc, schaserc, schasercv, sflush, shuttlei, sicv, sisv, sisv2, skylove, spacecom, spacmiss, spcewars, spacewr3, spacerng, steelwkr, vortex, yosakdon, yosakdona ''' - Need discrete sound emulation.
+''' astropal, attackfc, ballbomb, claybust, cosmo, darthvdr, desterth, galactic, grescue, gunchamp, intruder, invadpt2 and clone, invmulti and clones, invrvnge and clones, lrescue, lrescuem, lupin3, lupin3a, moonbase, moonbasea, rollingc, schaserc, schasercv, sflush, shuttlei, sicv, sisv, sisv1, sisv2, sisv3, skylove, spacecom, spacmiss, spcewars, spacewr3, spacerng, steelwkr, vortex, yosakdon, yosakdona ''' - Need discrete sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/ace.c.html ace] ==
 Needs discrete sound emulation.
@@ -427,6 +427,9 @@ Sound hardware isn't 100% correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/headonb.c.html headonb] ==
 Needs discrete sound hardware emulation.
+
+== [http://mamedev.org/source/src/mame/drivers/hideseek.c.html hideseek] ==
+Skeleton driver. Sound hardware isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/hikaru.c.html hikaru] ==
 Skeleton driver. Sound hardware isn't hooked up yet.
@@ -899,6 +902,9 @@ Needs discrete sound hardware emulation.
 == [http://mamedev.org/source/src/mame/drivers/rgum.c.html rgum] ==
 Skeleton driver. Sound hardware isn't hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/rohga.c.html rohga] ==
+''' darkseal2 ''' - One sound ROM is incorrect for this set.
+
 == [http://mamedev.org/source/src/mame/drivers/rollrace.c.html rollrace] ==
 Needs discrete sound hardware emulation for sound effects.
 
@@ -1209,6 +1215,9 @@ Sound isn't correctly hookep up.
 
 == [http://mamedev.org/source/src/mame/drivers/wc90b.c.html wc90b] ==
 MSM5205 sound isn't perfect yet.
+
+== [http://mamedev.org/source/src/mame/drivers/wallc.c.html wallc] ==
+Encrypted.
 
 == [http://mamedev.org/source/src/mame/drivers/wheelfir.c.html wheelfir] ==
 Sound is completely unimplemented.
