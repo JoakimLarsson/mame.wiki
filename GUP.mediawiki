@@ -64,6 +64,8 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 ''' alibaba, alibabab ''' - Mistery items in Ali Baba don't work correctly because of protection.
 
 == [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
+''' drgw3 and clones ''' - DMA protection device non completely emulated (DMA mode transfering 68k code to RAM is not emulated).
+
 ''' kov, kov115, kov100, kovplus, kovplusa, kovsgqyz, kovsgqyza, kovsgqyzb ''' - Arm is simulated, rom can be extracted and emulated.
 
 ''' olds, olds100, olds100a ''' - Somewhat playable, but protection simulation isn't perfect yet.
