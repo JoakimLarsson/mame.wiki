@@ -23,6 +23,8 @@ Skeleton driver. The games' program rom is encrypted and they have an undumped M
 == [http://mamedev.org/source/src/mame/drivers/8080bw.c.html 8080bw] ==
 ''' invasionrz and clone ''' - Bootlegs on slightly different hardware.
 
+''' sisv1 ''' - Some ROMs aren't dumped.
+
 == [http://mamedev.org/source/src/mame/drivers/acefruit.c.html acefruit] ==
 ''' acefruit ''' - Inputs aren't fully understood. The real title of the game is unknown.
 
@@ -468,6 +470,9 @@ GFX compression format not figured out yet. Game otherwise playable.
 == [http://mamedev.org/source/src/mame/drivers/harddriv.c.html harddriv] ==
 ''' racedrivpan, steeltalp, hdrivairp ''' - Prototypes, possibly running on slightly different hardware.
 
+== [http://mamedev.org/source/src/mame/drivers/hideseek.c.html hideseek] ==
+Missing the internal ROM dump of the HD64F7045F28 main CPU.
+
 == [http://mamedev.org/source/src/mame/drivers/hikaru.c.html hikaru] ==
 Skeleton driver.
 
@@ -582,6 +587,9 @@ Complex Seibu 'COP' protection device. Work has been done and some games are nea
 
 == [http://mamedev.org/source/src/mame/drivers/leland.c.html leland] ==
 ''' aafbb ''' - One of the program roms is a bad dump.
+
+== [http://mamedev.org/source/src/mame/drivers/lethalj.c.html lethalj] ==
+''' franticf ''' - Directional inputs don't work yet.
 
 == [http://mamedev.org/source/src/mame/drivers/lgp.c.html lgp] ==
 Laserdisc game.  Has a small list of TODO items that could be looked at prior to a disc dump.
@@ -875,10 +883,11 @@ Returns CMOS checksum error, can't enter into BIOS setup screens to set that up.
 == [http://mamedev.org/source/src/mame/drivers/pcxt.c.html pcxt] ==
 ''' tetriskr ''' - Corrupt game graphics after some time of gameplay, caused by a wrong reading of the i/o $3c8 bit 1.
 
-== [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
-''' drgw3 and clones ''' - DMA protection device non correctly emulated.
+== [http://mamedev.org/source/src/mame/drivers/peplus.c.html peplus] ==
+''' peps0047, peps0092 ''' - Need MxO-CG1004.Uxx graphics roms redumped.
 
-''' dmnfrntpcb, happy6, killbldp, kovlsjb, kovlsjba, kovlsqh, kovlsqh2, kovshp, kovshxas, kovytzy, oldsplus, pgm3in1, puzlstar, py2k2, svg, svgpcb, theglad, theglada, thegladpcb ''' - Need internal rom of IGS027A.
+== [http://mamedev.org/source/src/mame/drivers/pgm.c.html pgm] ==
+''' dmnfrntpcb, happy6, kovlsjb, kovlsjba, kovlsqh, kovlsqh2, kovshp, kovshxas, kovytzy, oldsplus, pgm3in1, puzlstar, py2k2, svg, svgpcb, theglad, theglada, thegladpcb ''' - Need internal rom of IGS027A.
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' fenix ''' - Bootleg, to be checked closer. Dump is incomplete.
@@ -1221,6 +1230,9 @@ Random hangs, probably due to incorrect question banking.
 
 == [http://mamedev.org/source/src/mame/drivers/ttchamp.c.html ttchamp] ==
 Skeleton-ish.  V30 based, Banking issues, PIC for protection? or sound?
+
+== [http://mamedev.org/source/src/mame/drivers/tumbleb.c.html tumbleb] ==
+''' carket ''' - Protection data hasn't been extracted.
 
 == [http://mamedev.org/source/src/mame/drivers/twinkle.c.html twinkle] ==
 Preliminary driver. TODO:  Sound (IDE DMA, finish communications), DVD, Harddrive, 16seg led font.
