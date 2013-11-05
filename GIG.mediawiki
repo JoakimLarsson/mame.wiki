@@ -390,6 +390,9 @@ All games in the driver need tilemap scrolling/rotation/zooming or whatever effe
 == [http://mamedev.org/source/src/mame/drivers/gticlub.c.html gticlub] ==
 Not all features of the Konami 3D hardware have been implemented.
 
+== [http://mamedev.org/source/src/mame/drivers/gunpey.c.html gunpey] ==
+Compression scheme used by the Axell video chip isn't fully understood. Game is playable but several gfxs are still broken.
+
 == [http://mamedev.org/source/src/mame/drivers/halleys.c.html halleys] ==
 All games suffer from the many missing features of the blitter emulation.
 
@@ -700,6 +703,9 @@ EGA/CGA/VGA emulation uses the bare minimum for these games,there are still many
 
 ''' tetriskr ''' - Corrupt game graphics after some time of gameplay, caused by a wrong reading of the i/o $3c8 bit 1.
 
+== [http://mamedev.org/source/src/mame/drivers/peplus.c.html peplus] ==
+''' pepp0775, pex2172p ''' - Wrong CG graphics & CAP.
+
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
 ''' capitol, pleiadbl, pleiadce, pleiads ''' - Palette banking.  Controlled by 3 custom chips marked T-X, T-Y and T-Z. These chips are responsible for the protection as well.
 
@@ -951,8 +957,6 @@ Palette system isn't understood.
 ''' rocknms ''' -
 
 == [http://mamedev.org/source/src/mame/drivers/thepit.c.html thepit] ==
-''' desertdn''' - Color PROM isn't dumped yet.
-
 ''' rtriv ''' - One ROM is badly dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/tiamc1.c.html tiamc1] ==
