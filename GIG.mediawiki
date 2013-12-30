@@ -477,6 +477,9 @@ Colors are wrong (tile_index in tilemap needs to be adjusted).
 == [http://mamedev.org/source/src/mame/drivers/lastduel.c.html lastduel] ==
 ''' ledstorm2 ''' - GFX ROMs are marked as bad.
 
+== [http://mamedev.org/source/src/mame/drivers/lbeach.c.html lbeach] ==
+Colors aren't probably 100% correct yet. No reference available.
+
 == [http://mamedev.org/source/src/mame/drivers/legionna.c.html legionna] ==
 ''' denjinmk ''' - It has minor gfx glitches (wrong backplane color in later levels) and uses an unemulated DMA brightness mode (no fade in/out effects for this at the moment).
 
@@ -766,7 +769,7 @@ Palette and blitter command 0x00 need verifying.
 Missing dual monitor support. Sprite palettes are not entirely right. ROZ update causes music to stutter.
 
 == [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
-''' sexyboom ''' - 
+''' pzlestar ''' - Title screen uses sprites with screen 12, has wrong colors due of it.
 
 == [http://mamedev.org/source/src/mame/drivers/sbugger.c.html sbugger] ==
 ''' sbugger, sbuggera ''' - Wrong colors: it looks like there's direct color mapping. Bits from attribute ram connected to r/g/b outputs without use of color prom or color table.
