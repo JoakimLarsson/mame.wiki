@@ -384,7 +384,7 @@ Sound hardware (DAC) isn't 100% correctly hooked up yet.
 Preliminary driver. Hardware is PC-Engine based. 
 
 == [http://mamedev.org/source/src/mame/drivers/ghosteo.c.html ghosteo] ==
-QDSP QS1000 sound chip isn't hooked up yet.
+QDSP QS1000 sound chip emulation isn't complete yet (missing envelopes and volume balance at least).
 
 == [http://mamedev.org/source/src/mame/drivers/goal92.c.html goal92] ==
 Sound hardware isn't 100% correctly hooked up yet.
@@ -548,6 +548,9 @@ Sound hardware hook-up is commented out.
 
 == [http://mamedev.org/source/src/mame/drivers/lazercmd.c.html lazercmd] ==
 ''' medlanes ''' - Needs discrete sound hardware emulation.
+
+== [http://mamedev.org/source/src/mame/drivers/lbeach.c.html lbeach] ==
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/lgp.c.html lgp] ==
 Sound hardware (Z80 + 3 AY-3-8910) isn't hooked up yet.
@@ -726,6 +729,9 @@ Mechanical game. Needs discrete sound emulation.
 ''' checkmat ''' - Needs breadboarding to get noise/filter frequencies.
 
 ''' gmissile, gunfight, gunfighto, m4, phantom2, seawolf, seawolfo ''' - Need discrete sound hardware emulation instead of samples.
+
+== [http://mamedev.org/source/src/mame/drivers/mwsub.c.html mwsub] ==
+Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/n8080.c.html n8080] ==
 ''' helifire, helifirea ''' - 
@@ -922,6 +928,9 @@ All games are marked as imperfect sound. Incorrect hook up of the Konami 054539 
 
 == [http://mamedev.org/source/src/mame/drivers/safarir.c.html safarir] ==
 Needs discrete sound hardware emulation instead of samples.
+
+== [http://mamedev.org/source/src/mame/drivers/sangho.c.html sangho] ==
+''' pzlestar ''' - 
 
 == [http://mamedev.org/source/src/mame/drivers/sbowling.c.html sbowling] ==
 Needs discrete sound hardware emulation.
@@ -1167,9 +1176,6 @@ Sound isn't fully hookep up yet (IDE DMA, finish comms).
 == [http://mamedev.org/source/src/mame/drivers/uapce.c.html uapce] ==
 The tone played by the jamma if board is not emulated.
 
-== [http://mamedev.org/source/src/mame/drivers/ultrsprt.c.html ultrsprt] ==
-Sound cpu irqs generation is unknown and very prone to get broken (i.e. if 4G and 2G returns as bad in POST screen). Sound is lagged, reason is probably the same.
-
 == [http://mamedev.org/source/src/mame/drivers/upscope.c.html upscope] ==
 Amiga sound emulation isn't perfect yet.
 
@@ -1243,6 +1249,9 @@ Sound emulation isn't fully accurate.
 == [http://mamedev.org/source/src/mame/drivers/zac_1.c.html zac_1] ==
 Sound hardware isn't hooked up yet.
 
+== [http://mamedev.org/source/src/mame/drivers/zac2650.c.html zac2650] ==
+Missing discrete sound emulation.
+
 == [http://mamedev.org/source/src/mame/drivers/zaccaria.c.html zaccaria] ==
 Lacks analog circuitry emulation (see driver notes). Needs implementation of discrete filters for analog signals 1 to 5 and attenuation control for signal 5 (74LS156).
 
@@ -1251,6 +1260,3 @@ Missing discrete sound emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/zn.c.html zn] ==
 SPU emulation isn't perfect yet.
-
-== [http://mamedev.org/source/src/mame/drivers/zr107.c.html zr107] ==
-It uses a Konami K058141 sound chip which is currently unemulated. The driver uses the K054539 sound core.
