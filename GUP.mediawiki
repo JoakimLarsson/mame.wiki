@@ -31,6 +31,9 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 == [http://mamedev.org/source/src/mame/drivers/flstory.c.html flstory] ==
 ''' onna34ra, onna34ro, rumba ''' - Better simulation / dump of the M68705 MCU.
 
+== [http://mamedev.org/source/src/mame/drivers/funworld.c.html funworld] ==
+''' mongolnw, soccernw ''' - Need to hook the missing microcontroller (TSC87C52-16CB) to emulate this game properly.
+
 == [http://mamedev.org/source/src/mame/drivers/galivan.c.html galivan] ==
 ''' ninjemak and clones ''' - Likely missing MCU emulation/simulation for displaying text layer for Ninja Emaki. There is no text displayed when you enter Service Mode when there should be.
 
@@ -50,6 +53,9 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 
 == [http://mamedev.org/source/src/mame/drivers/merit.c.html merit] ==
 ''' couple, couplei, couplep ''' -
+
+== [http://mamedev.org/source/src/mame/drivers/mil4000.c.html mil4000] ==
+''' chewheel ''' - MCU is only partially simulated.
 
 == [http://mamedev.org/source/src/mame/drivers/msisaac.c.html msisaac] ==
 ''' msisaac ''' - Missing M68705 MCU dump.
