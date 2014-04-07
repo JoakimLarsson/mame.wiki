@@ -1,11 +1,17 @@
 __NOTOC__
 This page is designed to allow for a quick look over all the drivers with a GAME_IS_SKELETON or GAME_IS_SKELETON_MECHANICAL flag.
 
+== [http://mamedev.org/source/src/mame/drivers/a1supply.c.html a1supply] ==
+Discrete hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/aces1.c.html aces1] ==
 Fruit machine hardware. Z80 based?
 
 == [http://mamedev.org/source/src/mame/drivers/acesp.c.html acesp] ==
 Fruit machine hardware. HD6301 based.
+
+== [http://mamedev.org/source/src/mame/drivers/aleisttl.c.html aleisttl] ==
+Discrete hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/allied.c.html allied] ==
 Pinball hardware.
@@ -22,8 +28,14 @@ Fruit machine hardware. Possibly PC based.
 == [http://mamedev.org/source/src/mame/drivers/atari_s1.c.html atari_s1] ==
 ''' midearth ''' - Pinball hardware. The other games in the driver more or less work.
 
+== [http://mamedev.org/source/src/mame/drivers/atarittl.c.html atarittl] ==
+Discrete hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/atronic.c.html atronic] ==
 Fruit machine hardware. Z80 based.
+
+== [http://mamedev.org/source/src/mame/drivers/bailey.c.html bailey] ==
+Discrete hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/belatra.c.html belatra] ==
 Fruit machine hardware. Possibly ARM based.
@@ -73,6 +85,12 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/castle.c.html castle] ==
 Mechanical Fruit Machines with DMD display. HD6301 based.
 
+== [http://mamedev.org/source/src/mame/drivers/cavepc.c.html cavepc] ==
+PC hardware.
+
+== [http://mamedev.org/source/src/mame/drivers/chicago.c.html chicago] ==
+Discrete hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/cupidon.c.html cupidon] ==
 Fruit machine hardware. Possibly M68340 based.
 
@@ -94,8 +112,17 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/ecoinf1.c.html ecoinf1] ==
 Fruit machine hardware. Z80 based.
 
+== [http://mamedev.org/source/src/mame/drivers/electra.c.html electra] ==
+Discrete hardware.
+
+== [http://mamedev.org/source/src/mame/drivers/exidyttl.c.html exidyttl] ==
+Discrete hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/extrema.c.html extrema] ==
 Fruit machine hardware. Possibly Z80 based.
+
+== [http://mamedev.org/source/src/mame/drivers/fungames.c.html fungames] ==
+Discrete hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/gammagic.c.html gammagic] ==
 PC based gambiling machine.
@@ -187,6 +214,9 @@ Fruit machine hardware (H8-3002 + YMZ280B).
 == [http://mamedev.org/source/src/mame/drivers/maygaysw.c.html maygaysw] ==
 SWP games. MC68306 based.
 
+== [http://mamedev.org/source/src/mame/drivers/meadwttl.c.html meadwttl] ==
+Discrete hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/mephisto.c.html mephisto] ==
 Pinball hardware.
 
@@ -198,6 +228,9 @@ PC based hardware (Celeron + 3DFX).
 
 == [http://mamedev.org/source/src/mame/drivers/mmm.c.html mmm] ==
 Fruit machine hardware. Z80 based.
+
+== [http://mamedev.org/source/src/mame/drivers/monacogp.c.html monacogp] ==
+Discrete hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu2.c.html mpu2] ==
 Fruit machine hardware. M6800 based.
@@ -252,6 +285,9 @@ PC based hardware (Pentium II + VGA card).
 
 == [http://mamedev.org/source/src/mame/drivers/queen.c.html queen] ==
 PC based hardware (probably Celeron or Pentium III).
+
+== [http://mamedev.org/source/src/mame/drivers/ramtek.c.html ramtek] ==
+Discrete hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
 Program ROM is in a custom block and hasn't been dumped. CPU type unknown.
@@ -312,6 +348,9 @@ Fruit machine hardware. NEC D8035LC based.
 
 == [http://mamedev.org/source/src/mame/drivers/taito.c.html taito] ==
 Pinball hardware.
+
+== [http://mamedev.org/source/src/mame/drivers/taitottl.c.html taitottl] ==
+Discrete hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/tokyocop.c.html tokyocop] ==
 Pentium IV based.
