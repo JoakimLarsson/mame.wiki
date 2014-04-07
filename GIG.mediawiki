@@ -53,6 +53,9 @@ Graphics are decoded but only 2 bitplanes are hooked up. Colour decoding routine
 == [http://mamedev.org/source/src/mame/drivers/argus.c.html argus] ==
 Driver has accurate description of the video emulation's inaccuracies.
 
+== [http://mamedev.org/source/src/mame/drivers/aristmk4.c.html aristmk4] ==
+''' gunnrose ''' - The color PROM needs to be dumped.
+
 == [http://mamedev.org/source/src/mame/drivers/asterix.c.html asterix] ==
 Problems with the Konami logo: in the original the outline is drawn, then there's a slight delay of 1 or 2 seconds, then it fills from the top to the bottom with the colour, including the word "Konami".
 
@@ -172,6 +175,9 @@ Various graphics problems. There's an exhaustive TODO on top of the driver.
 == [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
 GFX roms in black 'blobs'.
 
+== [http://mamedev.org/source/src/mame/drivers/cswat.c.html cswat] ==
+Gfx/colors aren't correctly emulated (ROMs redump needed).
+
 == [http://mamedev.org/source/src/mame/drivers/cybertnk.c.html cybertnk] ==
 Sprite zooming and sprite shadows need improving.
 
@@ -244,7 +250,7 @@ TC0091LVC emulation lacks some features, resulting in gfx glitches.
 There are some remaining graphics issues and colors are imperfect.
 
 == [http://mamedev.org/source/src/mame/drivers/dooyong.c.html dooyong] ==
-''' flytiger, pollux and clones ''' -  Palette problems (see top of the driver for detailed description).
+''' flytiger and clones, pollux and clones ''' -  Palette problems (see top of the driver for detailed description).
 
 == [http://mamedev.org/source/src/mame/drivers/dotrikun.c.html dotrikun] ==
 Some graphics attributes aren't understood.
@@ -277,7 +283,7 @@ Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't complet
 ''' strvmstr ''' - Color PROMs dumps are bad.
 
 == [http://mamedev.org/source/src/mame/drivers/expro02.c.html expro02] ==
-''' fantasia, fantasiaa ''' - GFX glitches.
+''' fantasia and clones ''' - GFX glitches.
 
 == [http://mamedev.org/source/src/mame/drivers/famibox.c.html famibox] ==
 Screen modulation (before time out) is not emulated.
@@ -291,7 +297,7 @@ Needs fixing of the colors (sprites, background).
 == [http://mamedev.org/source/src/mame/drivers/fcrash.c.html fcrash] ==
 ''' kodb ''' - This bootleg has various graphical issues, mainly with old info not being cleared away. Also, when you are hit, you should flash, but you go invisible instead.
 
-''' punipic3, sf2m1, sf2mdt, sf2mdta, slampic, sgyxz ''' - Bootleg on different hardware suffer from GFX glitches.
+''' punipic3, sf2m1, sf2mdt and clones, slampic, sgyxz ''' - Bootleg on different hardware suffer from GFX glitches.
 
 == [http://mamedev.org/source/src/mame/drivers/fitfight.c.html fitfight] ==
 Scrolling and sprite color problems.
@@ -326,7 +332,7 @@ Graphics rendering isn't perfect yet.
 FLIPX support in taitoic.c is not quite correct.
 
 == [http://mamedev.org/source/src/mame/drivers/galaxia.c.html galaxia] ==
-Needs fixing colors and accurate astrowar sprite/bg sync. Does it have a starfield hardware?
+Colors aren't right(there's no color prom?!). Stars background should be multi color. Bullets need to be improved and astrowar needs accurate sprite/bg sync.
 
 == [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
 ''' bagmanmc, bagmanm2 ''' - Missing color PROM dump.
@@ -350,6 +356,8 @@ Needs fixing colors and accurate astrowar sprite/bg sync. Does it have a starfie
 Video hardware isn't completely understood: the priority mixing is non-obvious and there are probably some blending effects as found on suprnova.
 
 == [http://mamedev.org/source/src/mame/drivers/galpanic.c.html galpanic] ==
+''' pgalvip ''' - Select screen seems wrong, though it might just be an unfinished version of the game.
+
 ''' zipzap ''' - Bad dump.
 
 == [http://mamedev.org/source/src/mame/drivers/gaplus.c.html gaplus] ==
@@ -380,6 +388,9 @@ Some sprites flicker on attract mode.
 
 == [http://mamedev.org/source/src/mame/drivers/grchamp.c.html grchamp] ==
 "Radar" is probably wrong.
+
+== [http://mamedev.org/source/src/mame/drivers/gstream.c.html gstream] ==
+''' x2222o ''' - The available GFX ROMs aren't correct for the older prototype program ROMs.
 
 == [http://mamedev.org/source/src/mame/drivers/gstriker.c.html gstriker] ==
 All games in the driver need tilemap scrolling/rotation/zooming or whatever effect it uses. Priorities are wrong. Missing mixer registers (mainly layer enable/disable).
@@ -538,6 +549,9 @@ The games use a custom video controller which isn't fully understood. (See notes
 
 == [http://mamedev.org/source/src/mame/drivers/meadows.c.html meadows] ==
 ''' gypsyjug ''' - Incomplete dump.
+
+== [http://mamedev.org/source/src/mame/drivers/megaphx.c.html megaphx] ==
+TMS34010 isn't correctly hooked up and / or has some bugs.
 
 == [http://mamedev.org/source/src/mame/drivers/megasys1.c.html megasys1] ==
 ''' hayaosi1 ''' - Game marked as imperfect graphics. No further note.
@@ -786,6 +800,9 @@ Colors aren't correct(note: the flyer screenshots look faked; not a good referen
 == [http://mamedev.org/source/src/mame/drivers/segajw.c.html segajw] ==
 Preliminary driver.
 
+== [http://mamedev.org/source/src/mame/drivers/segas16a.c.html segas16a] ==
+''' fantzonepr ''' - Bad / missing GFX ROMs.
+
 == [http://mamedev.org/source/src/mame/drivers/segas24.c.html segas24] ==
 Missing linescroll in special modes (qgh title, mahmajn2/qrouka attract mode) and screen flipping (mix register 13 & 2).
 
@@ -837,6 +854,9 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 
 == [http://mamedev.org/source/src/mame/drivers/sidearms.c.html sidearms] ==
 ''' sidearms, sidearmsj, sidearmsr ''' - Starfield emulation is preliminary.
+
+== [http://mamedev.org/source/src/mame/drivers/skylncr.c.html skylncr] ==
+''' sstar97 ''' - GFX ROMs are bad dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/skimaxx.c.html skimaxx] ==
 The player often disappears (when she's too slow?). Is this normal ?
@@ -961,9 +981,6 @@ Palette system isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/thepit.c.html thepit] ==
 ''' rtriv ''' - One ROM is badly dumped.
-
-== [http://mamedev.org/source/src/mame/drivers/tiamc1.c.html tiamc1] ==
-Sprites priorities and background scrolling need checking on the real hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/timelimt.c.html timelimt] ==
 ''' timelimt ''' - One color PROM is bad and one is probably missing.
