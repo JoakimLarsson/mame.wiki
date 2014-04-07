@@ -121,11 +121,8 @@ Needs noise generator emulation, along with proper mixing and volume control.
 == [http://mamedev.org/source/src/mame/drivers/bloodbro.c.html bloodbro] ==
 ''' weststry ''' - Bootleg with different sound hardware, which needs correct hook up.
 
-== [http://mamedev.org/source/src/mame/drivers/bmcbowl.c.html bmcbowl] ==
-Background music is missing.
-
 == [http://mamedev.org/source/src/mame/drivers/bnstars.c.html bnstars] ==
-Sound hardware isn't correctly hooked up yet.
+Z80 - YMF271 comms aren't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/bntyhunt.c.html bntyhunt] ==
 Preliminary driver.
@@ -228,6 +225,9 @@ Discrete sound hardware emulation isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cshooter.c.html cshooter] ==
 ''' cshooter ''' - Sound system isn't hooked up yet. YM2151 and ym3931 seibu custom cpu.
+
+== [http://mamedev.org/source/src/mame/drivers/cswat.c.html cswat] ==
+Namco 52xx isn't hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/cvs.c.html cvs] ==
 Sound board most probably has discrete circuits. The 393Hz tone used for shots (superbike) and collisions (8ball) is just a guess. Some sounds seem to be missing.
@@ -351,6 +351,9 @@ Skeleton driver. Sound hardware isn't hooked up yet.
 
 ''' xevios ''' - Uses a 4th Z80 instead of Namco Custom MCU.
 
+== [http://mamedev.org/source/src/mame/drivers/galaxia.c.html galaxia] ==
+Is sound partly discrete?
+
 == [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
 ''' 4in1, dkongjrm ''' - Sound hardware isn't 100% correctly hooked up yet and / or needs verifying with real PCBs. 
 
@@ -416,6 +419,9 @@ Missing engine noise.
 == [http://mamedev.org/source/src/mame/drivers/gridlee.c.html gridlee] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/gstream.c.html gstream] ==
+''' x2222 and clone ''' - Sound ROMs aren't available. It's possible they don't exist anymore, given the game is an unreleased prototype.
+
 == [http://mamedev.org/source/src/mame/drivers/gsword.c.html gsword] ==
 ''' josvolly ''' - DAC sound needs to be implemented.
 
@@ -456,9 +462,6 @@ Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/hyperspt.c.html hyperspt] ==
 ''' hypersptb ''' - Bootleg with different hardware. Has ADPCM via MSM5205 instead of VLM.
-
-== [http://mamedev.org/source/src/mame/drivers/icecold.c.html icecold] ==
-Skeleton driver. Pinball games.
 
 == [http://mamedev.org/source/src/mame/drivers/ichiban.c.html ichiban] ==
 Code is encrypted.
@@ -511,9 +514,6 @@ Missing PIC dumps. The kickgoal sound rom is also bad.
 
 == [http://mamedev.org/source/src/mame/drivers/kingdrby.c.html kingdrby] ==
 Possibly missing discrete sound hardware emulation.
-
-== [http://mamedev.org/source/src/mame/drivers/koftball.c.html koftball] ==
-Sound hardware isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/konamigv.c.html konamigv] ==
 PSX SPU emulation isn't perfect yet.
@@ -632,6 +632,9 @@ Sound hardware hook up isn't correct yet.
 ''' bowl3d ''' - Missing sound ROMs dump.
 
 ''' minferno ''' - Sound hardware isn't hooked up yet.
+
+== [http://mamedev.org/source/src/mame/drivers/megaphx.c.html megaphx] ==
+Sound banking isn't understood.
 
 == [http://mamedev.org/source/src/mame/drivers/megasys1.c.html megasys1] ==
 ''' edfbl ''' - Bootleg on different hardware.
@@ -979,13 +982,15 @@ All SPI games suffer from incomplete Yamaha YMF271-F sound chip emulation.
 ''' ejsakura, ejsakura12 ''' - Suffer from incorrect Yamaha YMZ280B sound chip hook up.
 
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
+''' blockcarb ''' - Bootleg with different sound hardware.
+
 ''' crazyfgt ''' - Level 2 interrupt should probably be triggered by the 3812 but sound tends to die that way.
 
 ''' jjsquawk, jjsquawkb, jjsquawkb2 ''' - Player's shot sound is missing (not requested to X1-010?). Many sounds are wrong since MAME 0.62.
 
 ''' sokonuke ''' - Sound is imperfect.
 
-''' thunderlbl ''' - Bootleg with different sound hardware.
+''' thunderlbl ''' - Bootleg with different sound hardware. Sound is hooked up but it restarts after a few seconds at the title screen.
 
 == [http://mamedev.org/source/src/mame/drivers/sigmab52.c.html sigmab52] ==
 Preliminary driver. Uses a YM3812.
@@ -1086,10 +1091,10 @@ Most games in the driver lack / have incomplete sound. Needs support for custom 
 ''' evilston ''' - Repeated SFXs. Audio NMI source is unknown.
 
 == [http://mamedev.org/source/src/mame/drivers/taitogn.c.html taitogn] ==
-Zoom sound DSP is currently unemulated.
+Zoom sound DSP emulation isn't complete.
 
 == [http://mamedev.org/source/src/mame/drivers/taitopjc.c.html taitopjc] ==
-Zoom sound DSP is currently unemulated.
+Zoom sound DSP emulation isn't complete.
 
 == [http://mamedev.org/source/src/mame/drivers/taitotz.c.html taitotx] ==
 Preliminary driver.
