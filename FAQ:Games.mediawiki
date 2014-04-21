@@ -892,7 +892,10 @@ The first time you run the game, the EEPROM 13B or 16B shows as BAD in the RAM/R
 The first time you run the game, you will likely get the message: '''VERSION ERROR'''. Hold down the Test switch '''F2''' and then also hit '''F3''' to reset the machine, creating the EEPROM for you.
 
 ==Zombie Raid==
-Use '''F2''' (Service Mode) and then reset '''F3''' or restart MAME.  Use '''CTRL''' or '''ALT''' and highlight "7. Gun Adjust Mode".  Hit '''1''' (P1 Start) two times to begin gun adjustments.  Just follow the directions, aiming at the targets for both guns.  When done, use '''F2''' to shut off Service Mode and reset '''F3''' or restart MAME.
+You need to calibrate the game each time it is played.  The calibration settings are not saved at the moment (lack of nvram support) but the settings are kept in memory using F3 after setting, so once set you can play with the calibrated settings.
+
+TO SET:
+Use '''F2''' (Service Mode) and then reset '''F3''' or restart MAME.  Use '''CTRL''' or '''ALT''' and highlight "7. Gun Adjust Mode".  Hit '''1''' (P1 Start) two times to begin gun adjustments.  Just follow the directions, aiming at the targets for both guns.  When done, use '''F2''' to shut off Service Mode and reset '''F3'''.  It is important not to hard reset or restart MAME, doing such would lose the gun settings and you'll need to re-calibrate.
 
 ==Zoo Keeper==
 You can use '''F1''' to proceed through all the configuration screens, stopping when you see the title screen.  Setup is complete.
