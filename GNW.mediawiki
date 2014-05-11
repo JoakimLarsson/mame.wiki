@@ -1031,7 +1031,6 @@ Skeleton driver. M68k based.
 ''' aceattac, altbeastj1 ''' - Missing decryption key.
 
 == [http://mamedev.org/source/src/mame/drivers/segas18.c.html segas18] ==
-''' ddcrewj ''' - Missing the FD1094 dump.
 
 ''' pontoon ''' - Only the terminal is dumped.
 
