@@ -10,5 +10,6 @@ Comparisons between CPS-2 and Naomi M2 - checking possibility of they consist of
 
 == Game Specific ==
 
-kram3 
-magicbal
+kram3 (qix.c)
+
+musicbal (speedbal.c)
