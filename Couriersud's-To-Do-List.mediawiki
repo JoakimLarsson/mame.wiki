@@ -1,4 +1,20 @@
-These may be taken up in no particular order
+I am currently working predominantly on netlist code. 
+
+* finish LTE dynamic timestepping
+
+* implement 7402
+* implement 74192
+* implement 74193
+* implement 9612
+* implement 9610
+* implement 9616
+* implement 74279
+* implement 74175
+* implement 82S16
+
+* migrate breakout from DICE
+
+The following list is pretty old and is maintained only to avoid me forgetting about these things.
 
 * IPM Invader discrete sound
 * Fix some long standing mametesters bugs
