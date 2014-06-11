@@ -1,8 +1,6 @@
 == Encryption Points of Interest ==
 == Driver(s) ==
 
-Key creation for FD1094 to fix/replace anything missing
-
 Namco System 10
 
 Comparisons between CPS-2 and Naomi M2 - checking possibility of they consist of similar S-Boxes.
