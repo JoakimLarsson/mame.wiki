@@ -1,6 +1,5 @@
 == Release Date ==
-MAME 0.143 was released on 28 Juny 2011.
-
+MAME 0.143 was released on 28 June 2011.
 
 == Contributors ==
 The known contributors for this version are, in alphabetical order:
