@@ -136,6 +136,9 @@ Support for the 7630's controlling the sound chip outputs (bass/treble, volume) 
 == [http://mamedev.org/source/src/mame/drivers/buster.c.html buster] ==
 Sound hardware isn't hooked up yet (AY8910).
 
+== [http://mamedev.org/source/src/mame/drivers/byvid.c.html byvid] ==
+Sound hardware isn't hooked up yet (DACs for babypac, Cheep Squeek sound board for granny).
+
 == [http://mamedev.org/source/src/mame/drivers/cabal.c.html cabal] ==
 ''' cabalbl ''' - Bootleg with different sound hardware, which isn't correctly hooked up yet.
 
@@ -1237,6 +1240,9 @@ Skeleton driver. Pinball games.
 Preliminary driver. Needs memory map improvements, ACRTC support, GFX decode and sound support.
 
 == [http://mamedev.org/source/src/mame/drivers/wink.c.html wink] ==
+Sound emulation isn't fully accurate.
+
+== [http://mamedev.org/source/src/mame/drivers/wivernf0.c.html wivernf0] ==
 Sound emulation isn't fully accurate.
 
 == [http://mamedev.org/source/src/mame/drivers/wiz.c.html wiz] ==
