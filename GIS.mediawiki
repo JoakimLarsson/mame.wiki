@@ -76,9 +76,6 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/by68701.c.html by68701] ==
 Pinball hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/byvid.c.html byvid] ==
-Video / pinball combo.
-
 == [http://mamedev.org/source/src/mame/drivers/capcom.c.html capcom] ==
 Pinball hardware.
 
@@ -373,13 +370,7 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/wms.c.html wms] ==
 Fruit machine hardware. X86 based.
 
-== [http://mamedev.org/source/src/mame/drivers/wpc_95.c.html wpc_95] ==
-Pinball hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/wpc_an.c.html wpc_an] ==
-Pinball hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/wpc_dcs.c.html wpc_dcs] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wpc_dot.c.html wpc_dot] ==
@@ -389,9 +380,6 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/wpc_flip2.c.html wpc_flip2] ==
-Pinball hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/wpc_s.c.html wpc_s] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/xtom3d.c.html xtom3d] ==
