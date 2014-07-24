@@ -360,8 +360,6 @@ Preliminary driver. PC based hardware (Cyrix GX + 3DFX).
 
 ''' jolycdab ''' - Program is testing/writing RAM in offset $8800-$BFFF (ROM).
 
-''' rcdino4 ''' - 
-
 ''' multiwin ''' - Encrypted with unidentified CPU.
 
 ''' powrcard ''' - Needs proper decryption.
@@ -442,6 +440,8 @@ Preliminary driver.
 ''' witchcdk ''' - A rom is corrupt.
 
 == [http://mamedev.org/source/src/mame/drivers/goldstar.c.html goldstar] ==
+''' bonusch, cmtetrsb, jkrmast, luckylad ''' - Encrypted.
+
 ''' cb3c ''' - Bad dump.
 
 ''' cb3d, cmast97 ''' - PROM decode needs fixing.
@@ -452,7 +452,9 @@ Preliminary driver.
 
 ''' cmasterbv, cmv4a ''' - Missing switch between normal and "stealth" game.
 
-''' jkrmast, luckylad ''' - Encrytped.
+''' cmtetrsa ''' - Banking not understood.
+
+''' crazybon, wcherry ''' - Only preliminary work has been done.
 
 ''' magoddsc, magoddsd ''' - Custom encrypted CPU block.
 
@@ -467,8 +469,6 @@ Preliminary driver.
 ''' unkch1, unkch2, unkch3, unkch4 ''' -
 
 ''' wcat3 ''' -
-
-''' wcherry ''' - Only preliminary work has been done.
 
 == [http://mamedev.org/source/src/mame/drivers/gpworld.c.html gpworld] ==
 Laserdisc hardware. Works in theory, but is waiting for a good quality laserdisc dump.  Does have a small list of TODO items that could be looked at prior to a disc dump.
@@ -861,7 +861,7 @@ Skeleton driver. Missing GFX ROMs dump.
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 ''' atombjt ''' - Bootleg with different GFX and sound hardware.
 
-''' spec2kv ''' - Incomplete dump.
+''' firehawkb ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
 ''' dphl, dphla, dphljp, drhl, drhla, gtipoker, kimbldhl, newhilop, smshilo, ssjkrpkr ''' - Missing interrupts for I8080 CPU.
@@ -1027,9 +1027,6 @@ Skeleton driver. M68k based.
 == [http://mamedev.org/source/src/mame/drivers/segaorun.c.html segaorun] ==
 ''' shangon1 ''' - Bad dump.
 
-== [http://mamedev.org/source/src/mame/drivers/segas16b.c.html segas16b] ==
-''' aceattac, altbeastj1 ''' - Missing decryption key.
-
 == [http://mamedev.org/source/src/mame/drivers/segas18.c.html segas18] ==
 
 ''' pontoon ''' - Only the terminal is dumped.
@@ -1072,7 +1069,7 @@ Very preliminary: needs GFX decode, improved memory map, color decode, sound sup
 Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/skylncr.c.html skylncr] ==
-''' leader ''' - Bootleg on different hardware.
+''' mbutrfly ''' - Encrypted.
 
 == [http://mamedev.org/source/src/mame/drivers/slapfght.c.html slapfght] ==
 ''' slapfigha ''' - Undumped 68705 protection MCU.
@@ -1229,6 +1226,9 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 == [http://mamedev.org/source/src/mame/drivers/thoop2.c.html thoop2] ==
 Unemulated protection device with internal rom and suicide capabilities (DS5002FP).
 
+== [http://mamedev.org/source/src/mame/drivers/tigeroad.c.html tigeroad] ==
+''' f1dream ''' - Collisions are wrong due to unemulated protection.
+
 == [http://mamedev.org/source/src/mame/drivers/timetrv.c.html timetrv] ==
 Needs laserdisc dump. Laserdisc player models used by this game are unemulated.
 
@@ -1266,6 +1266,9 @@ Partially working driver.  Most of the memory maps for all four CPUs are complet
 
 == [http://mamedev.org/source/src/mame/drivers/vectrex.c.html vectrex] ==
 ''' raaspec ''' - Timings and mandatory artwork missing.
+
+== [http://mamedev.org/source/src/mame/drivers/vega.c.html vega] ==
+Controls aren't correctly hooked up and objects aren't properly positioned.
 
 == [http://mamedev.org/source/src/mame/drivers/vegas.c.html vegas] ==
 ''' warfa ''' - Something is wrong with the on-board ethernet chip emulation. If the chip is hacked out, the game boots, but that's not accurate. There were many rendering issues last time I checked.
