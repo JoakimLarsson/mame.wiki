@@ -255,6 +255,9 @@ There are some remaining graphics issues and colors are imperfect.
 == [http://mamedev.org/source/src/mame/drivers/dotrikun.c.html dotrikun] ==
 Some graphics attributes aren't understood.
 
+== [http://mamedev.org/source/src/mame/drivers/dreamwld.c.html dreamwld] ==
+''' rolcrush ''' - Wrong linescroll.
+
 == [http://mamedev.org/source/src/mame/drivers/dwarfd.c.html dwarfd] ==
 Suffers from incomplete 8275 CRT emulation and color PROM decoding isn't completely understood.
 
@@ -376,7 +379,7 @@ All games in the driver have wrong colors.
 
 ''' kkojnoli ''' - Colors aren't perfect. There are some unused PROMs.
 
-''' magodds and clones ''' - Colors aren't perfect.
+''' magodds and clones, star100 ''' - Colors aren't perfect.
 
 ''' nfb96sea, nfb96seb ''' - Color PROMS might be mismatched.
 
@@ -572,9 +575,6 @@ V9938 emulation is incomplete.
 
 ''' gstrik2, gstrik2e ''' - Priorities between rounds are wrong.
 
-== [http://mamedev.org/source/src/mame/drivers/midas.c.html midas] ==
-Marked as imperfect graphics. No further note in the driver.
-
 == [http://mamedev.org/source/src/mame/drivers/midzeus.c.html midzeus] ==
 ''' invasnab, invasnv4, mk4, mk4a, mk4b ''' - Zeus chip emulation is incomplete.
 
@@ -684,7 +684,9 @@ Needs implementation of the remaining video features. Needs simulation of the pr
 ''' ngtbunny, nightgal, royalngt, royalqn ''' - Blitter isn't fully implemented yet. Charles MacDonald wrote technical notes about it.
 
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
-Mainly priorities aren't understood.
+Mainly priorities aren't fully understood.
+
+''' spec2k ''' - The ships sometimes scroll off the screen if you insert a coin during the attract demo.
 
 == [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
 Complex Konami 3D hardware. Some features aren't correctly implemented yet.
@@ -721,10 +723,10 @@ EGA/CGA/VGA emulation uses the bare minimum for these games,there are still many
 ''' tetriskr ''' - Corrupt game graphics after some time of gameplay, caused by a wrong reading of the i/o $3c8 bit 1.
 
 == [http://mamedev.org/source/src/mame/drivers/peplus.c.html peplus] ==
-''' pepp0775, pex2172p ''' - Wrong CG graphics & CAP.
+''' pepp0775, pepp0816, pex2172p, pexm009p ''' - Wrong CG graphics & CAP.
 
 == [http://mamedev.org/source/src/mame/drivers/phoenix.c.html phoenix] ==
-''' capitol, pleiadbl, pleiadce, pleiads ''' - Palette banking.  Controlled by 3 custom chips marked T-X, T-Y and T-Z. These chips are responsible for the protection as well.
+''' capitol, pleiadbl, pleiadce, pleiads, pleiadsi ''' - Palette banking.  Controlled by 3 custom chips marked T-X, T-Y and T-Z. These chips are responsible for the protection as well.
 
 ''' survival ''' - Background visibile area needs to be checked.  When the background scrolls up, it currently shows below the top and bottom of the border of the play area.
 
@@ -739,6 +741,9 @@ Current blocker is the video emulation i/o ports, it looks somewhat exotic. Colo
 
 == [http://mamedev.org/source/src/mame/drivers/playch10.c.html playch10] ==
 ''' pc_1942, pc_bstar, pc_gntlt, pc_miket, pc_pinbt ''' - GFX glitches due to mapper or PPU problems.
+
+== [http://mamedev.org/source/src/mame/drivers/playmark.c.html playmark] ==
+''' luckboomh ''' - Lucky Boom has some minor colour issue with the background - see the title screen. The game selects the wrong colour for some tiles. The tiles should be colour 0x01 not 0x02. Affects the backgrounds in game however it's barely noticable.
 
 == [http://mamedev.org/source/src/mame/drivers/polepos.c.html polepos] ==
 ''' polepos2bi ''' - Bootleg on different hardware. Colors aren't correctly decoded yet.
@@ -854,9 +859,6 @@ Some video C.R.T. registers aren't understood. Some sprites bugs at the start of
 
 == [http://mamedev.org/source/src/mame/drivers/sidearms.c.html sidearms] ==
 ''' sidearms, sidearmsj, sidearmsr ''' - Starfield emulation is preliminary.
-
-== [http://mamedev.org/source/src/mame/drivers/skylncr.c.html skylncr] ==
-''' sstar97 ''' - GFX ROMs are bad dumps.
 
 == [http://mamedev.org/source/src/mame/drivers/skimaxx.c.html skimaxx] ==
 The player often disappears (when she's too slow?). Is this normal ?
@@ -1033,6 +1035,9 @@ GPU/GTE aren't completely emulated.
 == [http://mamedev.org/source/src/mame/drivers/undrfire.c.html undrfire] ==
 Sprites on some rounds had sprite/tile priority issues. Solved by upping sprite priority while TC0480SCP row zoom is enabled - kludge.
 
+== [http://mamedev.org/source/src/mame/drivers/vega.c.html vega] ==
+Needs implementation of the color mixer and scanline based rendering.
+
 == [http://mamedev.org/source/src/mame/drivers/vicdual.c.html vicdual] ==
 ''' alphaho ''' - Missing color PROM.
 
@@ -1049,6 +1054,9 @@ Circles colors are probably not correct. Starfield is wrong. It is done with til
 
 == [http://mamedev.org/source/src/mame/drivers/wgp.c.html wgp] ==
 Video hardware emulation needs lot of work (see top of driver for detailed notes).
+
+== [http://mamedev.org/source/src/mame/drivers/wivernf0.c.html wivernf0] ==
+Colors for some sprites are wrong.
 
 == [http://mamedev.org/source/src/mame/drivers/wiz.c.html wiz] ==
 ''' scion, scionc ''' - Needs verifying of the sprite colors.
