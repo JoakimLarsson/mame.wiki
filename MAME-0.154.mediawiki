@@ -1,0 +1,707 @@
+== Release Date ==
+MAME 0.154 was released on 23 July 2014.
+
+
+== Contributors ==
+The known contributors for this version are, in alphabetical order:
+
+
+* [[Aaron Stover]]
+* [[Alan Meades]]
+* [[Alex Jackson]]
+* [[Andreas Naive]]
+* [[Andrew Welburn]]
+* [[Angelo Salese]]
+* [[Anna Wu]]
+* [[Anonymous]]
+* [[ANY]]
+* [[arcademodbios]]
+* [[Artemio Urbina]]
+* [[Arzeno Fabrice]]
+* [[Barry Rodewald]]
+* [[Basilio García]]
+* [[Bavarese]]
+* [[bobaruni]]
+* [[Bonky0013]]
+* [[Brian Troha]]
+* [[caius]]
+* [[Carl]]
+* [[Charles MacDonald]]
+* [[Chris Hardy]]
+* [[Clay Cowgill]]
+* [[couriersud]]
+* [[Curt Coder]]
+* [[Dale Luck]]
+* [[Datamat (from AUMAP)]]
+* [[David Haywood]]
+* [[DICE Team]]
+* [[Dirk Best]]
+* [[Enik Land]]
+* [[Enricnes (from AUMAP)]]
+* [[Erik De Maeyer]]
+* [[f205v]]
+* [[Fabio Priuli]]
+* [[Felipe Sanches]]
+* [[Fernando Lemos]]
+* [[Gamez Fan]]
+* [[Guru]]
+* [[hap]]
+* [[Happy]]
+* [[J. Wallace]]
+* [[jets from emufrance]]
+* [[Joe Magiera]]
+* [[Joerg Hartenberger]]
+* [[John Mpampoylas]]
+* [[Justin]]
+* [[Justin Kerk]]
+* [[kamilz]]
+* [[Karen]]
+* [[Katelyn Gadd]]
+* [[KO Myung-Hun]]
+* [[Layer from neo-arcadia]]
+* [[Luca Elia]]
+* [[m4st4]]
+* [[Malice]]
+* [[Mamesick]]
+* [[Martin Ponweiser]]
+* [[MetalliC]]
+* [[Miodrag Milanovic]]
+* [[MooglyGuy]]
+* [[muddymusic]]
+* [[Oliver Galibert]]
+* [[Oliver Stöneberg]]
+* [[Osso]]
+* [[Paturlas (from AUMAP)]]
+* [[Peter Ferrie]]
+* [[Phil Bennett]]
+* [[PinMAME]]
+* [[Porchy]]
+* [[Punkyas (from AUMAP)]]
+* [[QMC2]]
+* [[Quench]]
+* [[R. Belmont]]
+* [[Ricky2001 (from AUMAP)]]
+* [[Ripper006]]
+* [[Robbbert]]
+* [[Roberto Fresca]]
+* [[Roselson (from AUMAP)]]
+* [[rtw]]
+* [[S. Smith]]
+* [[Samuele Zannoli]]
+* [[Sandro Ronco]]
+* [[Santeri Saarimaa]]
+* [[ShouTime]]
+* [[Siftware]]
+* [[smf]]
+* [[system11]]
+* [[Tafoid]]
+* [[Team CPS-1]]
+* [[The Dumping Union]]
+* [[trap15]]
+* [[Vas Crabb]]
+* [[Ville Linde]]
+* [[Wilbert Pol]]
+* [[wolf767]]
+
+
+== Specific Contributions ==
+The known contributions for this version are, in the order specified in the whatsnew:
+
+
+* [[smf]] fixed startup order issue introduced in r28777.
+
+* [[Oliver Stöneberg]] made MNG be written when -mngwrite is used together with –aviwrite.
+
+* [[Oliver Stöneberg]] added makefile define SSE2 to enable specially optimized code.
+
+* [[Siftware]], [[Quench]] and [[Guru]] redumped all the Super Star '97 graphics ROMs as TC531000 mask ROMs.
+
+* [[Alex Jackson]] provided device_gfx_interface and memory system improvements:
+** Added macros to facilitate declaring gfxdecode info arrays as members of a device class.
+** AM_SHAREs in a device's internal address map or its default address  map are now tagmapped as children of that device rather than siblings (analogous to how handlers in internal/default address maps are scoped).
+
+* [[MooglyGuy]] fixed bloom misalignment with HLSL.
+
+* [[J.Wallace]] converted Maygay M1 and MV1 to standard i8279 drivers.
+
+* [[O. Galibert]] hooked up tms57002 DSP to the konamigx driver.
+
+* [[Alex Jackson]] provided namcona1.c improvements:
+** rewrite tilemap drawing code.
+** use set_palette_offset.
+** use GFXDECODE_RAM.
+** ROM loading and miscellaneous cleanups.
+
+* [[Samuele Zannoli]] provided Chihiro improvements:
+** i386 cpu x87 opcodes FPREM and FPREM1 must clear status bit C2 not C0.
+** Add basic management of some Nvidia APU sound registers.
+** Store modelview/projection matrices and translate/scale vectors sent to NV2A.
+** Store vertex program (vertex shader) sent to NV2A 3d accelerator.
+** Added debug command "chihiro grab_texture,<type>,<filename>", it saves to <filename> the next used texture of type <type>.
+** Fixed DXT3 and adds DXt5 texture decompression.
+** Add 3d accelerator method 0x1800 for indexed mode vertex sending.
+
+* [[Enricnes (from AUMAP)]] added PIC dump to Mega Phoenix.
+
+* [[Alex Jackson]] updated bladestl.c: simplify rom loading, reduce tagmap lookups.
+
+* [[J. Wallace]] gave BFM BD1 and ROC10937 proper device line accessors for the clock (sclk), reset (por) and data (data). All affected drivers have been updated to use these.
+
+* [[O. Galibert]] updated corefile.c: Don't crash on 0-length files.
+
+* [[Angelo Salese]] added vblank bit in Model 2 Old Revision, fixes Virtua Cop booting.
+
+* [[Angelo Salese]] hooked up lightgun inputs in Virtua Cop.
+
+* [[Vas Crabb]] provided fixes for PowerPC AltiVec compile.
+
+* [[KO Myung-Hun]] fixed tools build on OS/2.
+
+* [[Wilbert Pol]] updated sh2.c: Modernised cpu core.
+
+* [[Fabio Priuli]] updated cvs.c: updated the driver to use modern speech rom reading.
+
+* [[Fabio Priuli]] updated tms5110.c: removed legacy handlers, now that no drivers use them anymore.
+
+* [[O. Galibert]] updated machine.c: Moved disallowing of save states later on.
+
+* [[O. Galibert]] updated nscsi to save some state.
+
+* [[R. Belmont]] updated the m68k core: Update used and modified bits in the page tables and greatly improved PTEST results on 68040.
+
+* [[Brian Troha]] updated tatsumi.c: Filled in missing dipswitches and added dipswitch locations to Round Up 5 - Super Delta Force.
+
+* [[R. Belmont]], based on a patch by [[Fernando Lemos]] updated the SDL framework: fix OS X compile with non-official SDL.
+ 
+* [[Couriersud]] uptated the netlist implementation: All analysis is now based on an immutable list of terminals. The dynamic list now is only used in the "hot" core. This is the base for possible further optimizations using multiple lists; e.g. a high-low transition list and a low-high transition list.
+
+* [[Couriersud]] fixed transparency in SDL2.0 code.
+
+* [[Team CPS-1]]: provided a CPS-1 update:
+** Added full documentation to nemoa.
+** nemoa -> nemor1 to follow the new cps1 standard.
+** Minor reorder and cleanup.
+
+* [[R. Belmont]] updated the MC68681 device: support timer-driven serial channels. Fixes SC4 fruit machine games.
+
+* [[smf]] updated SCSI Port using WRITELINE and DEVCB2. The slot number and SCSI ID are separate so you can for example have -harddisk1 as ID 6 and -harddisk 2 as ID 5. The HLE'd CD & HD have configuration switches to set the ID, real emulated hardware will specify the ID using it's own method.
+
+* [[Alex Jackson]] updated gp9001.c (toaplan2.c): convert to device_gfx_interface, cleanups.
+
+* [[Alex Jackson]] fixed brightness sliders in drivers that use black_pen() and/or white_pen().
+
+* [[smf]] updated the MOS 6551 device: Fixed uninitialised variable that could prevent transmit irq from being generated after reset.
+
+* [[smf]] added serial printer, renamed centronics printer to match. Standardised the configuration of rs232 devices. All serial devices are now connected using an rs232 port.
+
+* [[smf]] made use of the correct call to free memory in windows osd_close.
+
+* [[Couriersud]] simplified netlist code. It now always provides a stable solution instead of rescheduling the solver.
+
+* [[f205v]] updated the Naomi driver: documentation update.
+
+* [[O. Galibert]] updated the memory system: Stop the watchpoints from messing with the opcode decryption.
+
+* [[Alex Jackson]] updated emupal.c: add support for RAM-based palettes with indirect lookups. Update various drivers to use it.
+
+* [[MetalliC]] provided chd updates:
+** Bugfixed byte order for GD-ROM audio tracks so FLAC compression is effective.
+** Fixed uninitialized struct on MSVC (and possibly other) builds.
+
+* [[f205v]] updated the Naomi driver: small correction to World Kicks game code.
+
+* [[MetalliC]] updated the cdrom code: fix uninitialized flags.
+
+* [[Enik Land]] updated the ym2612 core: Sync timer fixes from GenPlus-GX, fixes MT #5049.
+
+* [[Alex Jackson]] updated namcoic.c: remove legacy read/write handlers.
+
+* [[O. Galibert]] updated the mccs1850 device: Fix multi-write.
+
+* [[MetalliC]] provided Naomi updates:
+** 5 more BAD_DUMP GD-ROMs redumped from source.
+** All SHA1s updated to latest. 'chdman copy' on existing valid CHDs will update your files to the new SHA1s.
+
+* [[Alex Jackson]] provided ioport_array_finder:  ioport_array_finder is a new device finder template for finding, unsurprisingly, an array of ioports. It is mainly intended to help handle multiplexed ioports without runtime tagmap lookups in a more elegant way than was previously possible.
+
+* [[Phil Bennett]] updated the TMS34010 core: Use the CONVSP/CONVDP registers to adjust source and destination addresses when window clipping or y-reverse is applied.
+
+* [[Phil Bennett]] updated inder_vid.c - Mirrored TMS34010 RAM at 0x7fc00000 and 0xffc00000. With the previous TMS34010 change, this fixes the window clipping issues at y=0.
+
+* [[O. Galibert]] updated the mb8795 device: Fix packet sizes.
+
+* [[Alex Jackson]] updated cyberbal.c: Use separate palette for each screen.
+
+* [[Curt Coder]] and [[Anna Wu]] updated the mc6847 device: Added internal character generator ROM and M5C6847P-1 variant.
+
+* [[Curt Coder]] updated the mc6847 device: Added character generator ROM for S68047.
+
+* [[O. Galibert]] updated the h8 core: Fix missing debugger hook calls.
+
+* [[Miodrag Milanovic]] made osd_interface base class for OSD and moved initialization for each subsystem in it as virtual calls.
+** Moved midi handling in base class.
+** Cleaned running_machine of information of next machine.
+** All is cleaned after exiting of running_machine so debugger window is removed as well till next machine is started.
+**Made osdmini to compile.
+
+* [[O. Galibert]] updated the h8_sci peripheral: Implement sync-start.
+
+* [[O. Galibert]] updated the h8 core: Fix problem in the sleep instruction.
+
+* [[O. Galibert]] updated the at45dbxx device: Fix communications.
+
+* [[Malice]] and [[Barry Rodewald]] updated svga_s3.c: added Diamond Stealth 3D 2000 Pro card.
+
+* [[Phil Bennett]] updated the voodoo device: Fixed alpha test to run on the alpha combiner output and not on a_other. Do the test before the color combiner steps to potentially save some effort.
+
+* [[Luca Elia]] provided improvements to "The Berlin Wall":
+** Scrambling of sprite offset registers (fixes MT bug 493).
+** Background: added scroll register (screen shaking effect), fixed flipping.
+** Fixed flipped tilemap offset.
+
+* [[Peter Ferrie]] updated funworld.c: Proper decryption of rcdino4 code pages.
+
+* [[Ville Linde]] merged video/gticlub functionality to K001005/1006 devices. Converted K001005 to use the new poly manager.
+
+* [[MetalliC]] provided CHD cleanups:
+** Double quote filenames with spaces when writing .gdi files.
+** Give audio files .raw extension when writing .gdi files.
+** cdrom_read_subcode() now returns false if the image doesn't contain subcodes.
+
+* [[Carl]] rewrote the i8257 device emulation: new 8257 based on am9517a.
+
+* [[Wilbert Pol]] updated i8244.c: Prevent out of bound accesses of local collision_map variable. Fixed MT#005551.
+
+* [[Enik Land]] updated 315_5124.c: Improved CRAM writes. Fixes wrong colors on sega logo for robocop3 on gamegear.
+
+* [[Curt Coder]] updated the i8275x device: Fixed DMA burst length. It is specified in received characters, not character clocks.
+
+* [[Curt Coder]] updated the i8275 core: Added character attributes and special character codes.
+
+* [[kamilz]] and [[Tafoid]] updated surpratk.c: Added "Bonus Quiz" Dip.
+
+* [[kamilz]] and [[Tafoid]] updated goodejan.c; Researched and added missing DIP information/locations as well as some useful notes of observations.
+
+* [[Fabio Priuli]] updated image.c: Added support for loading a default battery, instead of a fixed fill value, when no battery is found. This allows for loading factory formatted sram/nvram from softlist.
+
+* [[Alex Jackson]] updated williams.c: use bankdevs instead of dynamic address map modification. Reorganize code and driver state class.
+
+* [[Phil Bennett]] updated i960.c: Save some additional state.
+
+* [[Alex Jackson]] updated emupal.c: Support palette RAM less than the full width of the data bus it's on, without the need for per-driver trampolines. Started removing said trampolines.
+
+* [[Oliver Stöneberg]] enabled rgbsse.h for Visual Studio 64-bit builds as well and use rgbgen.h for all DEBUG builds since this is the fastest combination.
+
+* [[Alex Jackson]] updated 88games.c: modernized banking.
+
+* [[Peter Ferrie]] and [[Roberto Fresca]] provided rcdino4 improvements:
+** [[Peter Ferrie]]improved decryption, game boots now.
+** [[Roberto Fresca]] created a dedicated machine driver.
+** [[Roberto Fresca]] adjusted the tilemap size accordingly.
+** [[Roberto Fresca]] added the proper color banking.
+** [[Roberto Fresca]] hooked DIP switches and proper inputs.
+
+* [[Andreas Naive]] refactored fd1094's decryption code in order to make the function more amenable to inversion.
+
+* [[Miodrag Milanovic]] reorganized OSD, handling more sound output systems and debuggers, defaults left same as before.
+
+* [[Miodrag Milanovic]] created osd_options as base option class for non-system specific options.
+
+* [[Barry Rodewald]] created WD7600 chipset device.
+
+* [[Barry Rodewald]] updated the megapc driver: Made into a separate driver class, hooked up WD7600.
+
+* [[ANY]] updated eepromser.c: added support for X24C44.
+
+* [[R. Belmont]], based on a patch by [[Bavarese]] updated the i86 core: Add 0x6x instruction shadows, used by DEC Rainbow MS-DOS 2.01.
+ 
+* [[Alex Jackson]] updated  digfx.c, drawgfx.c: don't do unneeded processing or allocate unneeded memory for RAW gfx layouts; add -valid check that extxoffs/extyoffs info are present when the layout size demands them.
+
+* [[R. Belmont]] updated the arm7 core: Added Thumb version of BLX.
+
+* [[Roberto Fresca]] updated Coco Loco: Added ASCII PCB layout.
+
+* [[Alex Jackson]] updated drawgfx.c: make it possible to reset the total elements of a gfx_element.
+
+* [[Alex Jackson]] and [[Couriersud]] updated nemesis.c: use resnet for palette.
+
+* [[Quench]] updated HotMind: Restored missing text layer, added Ticket/Token dispensers and replaced the sound PIC with a hand modified version for correct background music playback.
+
+* [[Quench]] updated LuckBoomH: Corrected the text layer and inputs, added Ticket/Token dispensers and replaced the sound PIC with a hand modified version for correct sample and music playback.
+
+* [[O. Galibert]] updated the wpc_95 driver: Make it testable.
+
+* [[caius]] and [[Barry Rodewald]] updated the fmtowns driver: added clone FM Towns II FreshTV.
+
+* [[Sandro Ronco]] provided sigmab52 updates:
+** improved inputs.
+** added preliminary sound.
+** fixed DIPLOCATION.
+** added nvram.
+** various cleanups.
+
+* [[Alex Jackson]] updated the m37710 core: support direct read.
+
+* [[Chris Hardy]] and [[Andreas Naive]] reconstructed the SEGA FD1094 key for altbeastj1 (317-0065).
+ 
+* [[Roberto Fresca]] added proper bipolar proms to Bonus Chance.
+
+* [[Happy]] updated debugqt: Fix 'source' capability.
+
+* [[Carl]] updated debugqt: Un-revert and add fix for focus seizure.
+
+* [[Alex Jackson]] updated screen.c: Ensure the vblank timer and the partial-update-reset timer always fire in the correct order when vblank starts on scanline 0.
+
+* [[Chris Hardy]] and [[Andreas Naive]] worked on the Sega System16b version of Ace Attacker:
+** Reconstructed SEGA FD1094 key (317-0059). Some errors could remain.
+** Found the differences, in some sprite ROMs, with the System16a version to be due to a BAD_DUMP with stuck bits. Both sets use the same sprite ROMs now.
+
+* [[f205v]] updated the naomi/chihiro/triforce drivers: Updated set documentation.
+
+* [[Alex Jackson]] updated the m68000 core: Smear byte writes the same as a real 68000. Fix the debugger so watchpoints continue to work as expected.
+
+* [[Alex Jackson]] updated bladestl.c: add RC filters to YM2203 SSG channels (based on schematic, identical to ddribble).
+
+* [[Joe Magiera]] updated williams.c - Added two video board PROMs to joust2 and made ROM names more descriptive.
+
+* [[Artemio Urbina]] updated cbuster.c: Add PCB locations to the Crude Buster / Two Crude sets.
+
+* [[Artemio Urbina]] updated cbuster.c: Correct Crude Buster / Two Crude to use actual measured clock speeds 
+
+* [[Sandro Ronco]] provided adp.c updates:
+** Added NVRAM support.
+** Hooked up RTC.
+** Added inputs to fstation.
+** Removed unused code.
+
+* [[Miodrag Milanovic]] created machine_manager as singleton class that contains (for now) one running machine:
+** Updated LUA engine to run in machine_manager instead of being initialized per machine.
+** Added "-console" option so emulator can be started with LUA enabled console.
+** Update LUA to version 5.2.3.
+** Enabled SQLite3 to be compiled and added LUA module for it.
+
+* [[O. Galibert]] updated motoxgo: Fix point rom loading.
+
+* [[Sandro Ronco]] provided segajw.c updates:
+** Hooked up ACRTC.
+** Added inputs.
+** Added NVRAM support.
+
+* [[Angelo Salese]]: hooked up RAMDAC device to following drivers:
+** adp.c
+** bmcbowl.c
+** coinmvga.c
+** highvdeo.c
+** magicard.c
+** segajw.c
+
+* [[Bavarese]] updated i86.c: four new 8086 opcode aliases: 0xc0 is 0xc2; 0xc1 = 0xc3; 0xc8 = 0xca; 0xc9 = 0xcb as documented at OS 2 Museum. 
+
+* [[Bavarese]] updated rx50_dsk.h/c: Rainbow specific; The RX50 _disk drive_ was used in different architectures. Floppy format used by Rainbow-100 and -190. Track layout (post-amble, some positions) yet unverified. Currently only raw 400 K disk dumps are supported (*.img).
+
+* [[Chris Hardy, Andreas Naive]] worked on System24's remaining sgmast set:
+** Reconstructed SEGA FD1094 key (317-0058-05d).
+** Tossed the previous alternate reads away as confirmed duplicate disks of sgmastj & sgmast (with differences in the highscores' track).
+
+* [[MetalliC]] updated naomi.c: redumped tetkiwam and ngdup23c to current standards.
+
+* [[Olivier Galibert]] and [[Miodrag Milanovic]] provided a Lua overhaul.
+
+* [[Carl]]  updated the upd765 device: implement scan data and read track fail command when drive not ready and check ready before command (verified on real hardware) stop polling when first byte of command sent (verified).
+
+* [[R. Belmont]] updated the SDL framework: fix 0.153 regression where user GLSL shaders didn't work.
+
+* [[R. Belmont]] updated the SDL framework: Fix shaders for games that output indexed16 (e.g. pacman).
+
+* [[Alex Jackson]] updated namcos1.c: Completely rewrote the emulation of the CUS117 MMU. The MMU is no longer emulated by modifying address maps at runtime, an operation which has become excessively slow as the core memory system has accumulated features and complexity over the years. Instead, the MMU is now a device which works on similar principles to the address_map_bank_device. The recent multisession regression is fixed, all games in the driver should now run substantially faster, and most importantly the driver code is now much cleaner and easier to understand.
+
+* [[f205v]] updated chihiro.c:
+** Added exact release dates, GDX info and descriptions for all known existing games/releases not yet secured or dumped.
+** Added v5 CHDs redumps for: GDX-0002B, GDX-0003A, GDX-0006G, GDX-0024A.
+
+* [[f205v]] updated triforce.c:
+** Added exact release dates, GDT info and descriptions for all known existing games/releases not yet secured or dumped.
+** Added v5 CHDs redumps for: GDT-0002, GDT-0013E, GDT-0015.
+
+* [[R. Belmont]] updated the SDL framework: fix -prescale 0.153 regression.
+
+* [[Oliver Stöneberg]] fixed -j compilation with VS2013.
+
+* [[Curt Coder]] updated atahle: Added CS1 active status register.
+
+* [[R. Belmont]] updated the SDL framework: Always supply screen size uniforms to GLSL shaders, and fix bug with X multihead.
+
+* [[trap15]] updated seta.c: Verify clocks and fix refresh rate for daioh.
+
+* [[O. Galibert]] updated the m68040 core: fbcc dasm fixes.
+
+* [[f205v]] recreated yet again the CHDs from r30949 (no new sets) which all had different SHA1 hashes due to bugfixes with CHDMAN since 0.153 release.
+
+* [[O. Galibert]] updated nscsi_cd: no disk in the drive gets recognized.
+
+* [[Guru]] updated m72.c with a Guru-readme for Ninja Spirit. Changed labels where appropriate to match information and added PALs/PROMs.
+
+* [[S. Smith]] and [[David Haywood]] did NeoGeo (multi)slot work:
+** converted all protection types to be MAME devices.
+** created cartridge (slot) device types for each type of cartridge containing the above protection devices.
+** made the 'neogeo' set emulate a 6-slot MVS system allowing for multiple cartridges to be mounted, for example "mame64 neogeo -cart1 mslug -cart2 mslugx -cart3 mslug3" is the command-line syntax to launch an MVS unit with 3 Metal Slug games installed.
+** many of the hacks / bootlegs won't work in multi-slot setups, this is true to hardware.
+** some carts (kof95, kof2002 for example) can block recognition of carts in higher slots if the NVRAM isn't already initialized. this appears to be true to original hardware because the kof95h set fixes this issue, powering off/on the system fixes it.
+** sound banking isn't 100% correctly handled so the odd game may fail with the slot system (trally) but regular loading still works.
+** the slot / multislot support makes use of the Software Lists rather than the internal sets, please ensure the correct softlist XML file is present in your hash folder.
+
+* [[Bavarese]] updated i86.c: 0x60 shadow omitted in previous patch. Needed for DOS 2.
+
+* [[Alex Jackson]] added width and endianness attributes to data areas in software lists. Update neogeo.xml and megadriv.xml to take advantage of them.
+
+* [[Alex Jackson]] updated the 6502 core: remove expensive and unused attotime precalculation at start of each timeslice.
+
+* [[Peter Ferrie]] updated funworld.c: Inserted some more switches, Saloon now boots, and service mode is mostly working.  Added default nvram to jolycrdb, game seems to work now.
+
+* [[R. Belmont]] updated the sh2 core: fix and enable memory system bypass for SH-1 & SH-2 DRC.
+
+* [[Alex Jackson]] updated schedule.c: make yield() actually yield again, rather than be a synonym for spin().
+
+* [[Alex Jackson]] updated schedule.c: rebuild_execute_list() after loading a savestate to ensure the order of execution remains consistent. Fixes 0.153 savestate regressions in various drivers.
+
+* [[Alex Jackson]] updated the nec v25 core: Implement programmable clock divider via execute_clocks_to_cycles() instead of set_clock_scale(). Properly restore the clock divider on state load.
+
+* [[Gamez Fan]] updated Cool Pool: added 2nd button and button labels.
+
+* [[Couriersud]] documented recent measurements done on the AY8910.
+
+* [[Alex Jackson]] updated the m6809 core: add missing members to save registration, fix typo in device_post_load() and add HD6309-specific pre_save() and post_load(). Fixes savestate regressions in many drivers using this CPU family.
+
+* [[Brian Troha]] added a complete dump of the FD1089B 317-0027 key!
+
+* [[Charles MacDonald]] updated fd1089.c: Document the newly redumped FD1089A 317-0027 along with it's unencrypted data range.
+
+* [[Team CPS-1]] provided a CPS-1 update:
+** Added missing documentation to kenseim.
+** Minor cleanups and fixes.
+
+* [[Couriersud]] updated the ay8910 core: information about measurements and model derived from those.
+
+* [[Samuele Zannoli]] provided a Chihiro WIP:
+** Add NV2A vertex program disassembler.
+** Added two new debugger commands, grab_vprog <filename> to save the currently uploaded vertex program, and vprogdis <address, length> [<,type>] to disassemble a vertex program.
+** Implemented alpha-test, blending, and logical per-fragment operations. Improves many 2D displays in outr2.
+
+* [[Alex Jackson]] updated the nec cpu core: add missing items to save state.
+
+* [[Couriersud]] made use of 64bit intermediary results in sound_stream::generate_resampled_data. This will allow sound drivers to make use of the full width of stream_sample_t.
+
+* [[Couriersud]] included missing members in save state in driver dkong.c.
+
+* [[R. Belmont]] updated the SDL framework: rebuild all GL textures when the core changes resolutions.
+
+* [[Brian Troha]] updated dreamwld.c: Fill in some missing dips for Rolling Crush and Baryon - Future Assault.
+
+* [[Bonky0013]] and [[Brian Troha]] updated tigeroad.c: Added PCB locations to the Tiger Road sets.
+
+* [[Alex Jackson]] updated dec0.c: convert slyspy tilemap protection to use bankdev.
+
+* [[Aaron Stover]] fixed typo in voodoo device.
+
+* [[Robbbert]] made Baby Pacman work except for sound.
+
+* [[Robbbert]] made Granny and the Gators work except for sound.
+
+* [[Robbbert]] improved Dakar, Motor Show.
+
+* [[m4st4]] fixed uninitialized auto; should fix instances where a game with cheats active using multiple expressions in one action crashes at start.
+
+* [[Katelyn Gadd]] and [[Justin Kerk]] updated the JSMESS framework: Add shim for Web Audio sound module.
+
+
+== Game Support ==
+
+
+'''New games added or promoted from NOT_WORKING status'''
+* [http://www.progettoemma.net/index.php?gioco=wyvernf0&lang=en Wyvern F-0]
+* [http://www.progettoemma.net/index.php?gioco=fireball&lang=en Fireball]
+* [http://www.progettoemma.net/index.php?gioco=pongd&lang=en Pong Doubles]
+* [http://www.progettoemma.net/index.php?gioco=cocoloco&lang=en Coco Loco]
+* [http://www.progettoemma.net/index.php?gioco=leader&lang=en Leader (version Z 2E, Greece)]
+* [http://www.progettoemma.net/index.php?gioco=neraidou9&lang=en Neraidoula (Fairy Butterfly)]
+* [http://www.progettoemma.net/index.php?gioco=luckboomh&lang=en LuckBoomH - Lucky Boom (Hard Times hardware)]
+* [http://www.progettoemma.net/index.php?gioco=stepchmp9&lang=en Step Champ (GQ930 VER. JA)]
+* [http://www.progettoemma.net/index.php?gioco=gallag50&lang=en Gallag Video Game / Petalouda (Butterfly, x50)]
+* [http://www.progettoemma.net/index.php?gioco=altbeastj1&lang=en Juuouki (set 1, Japan, FD1094 317-0065)]
+* [http://www.progettoemma.net/index.php?gioco=star100&lang=en Ming Xing 100 (Star 100)]
+* [http://www.progettoemma.net/index.php?gioco=kenseim&lang=en Ken Sei Mogura - Street Fighter II (1994.04.18, Ver 1.00)]
+* [http://www.progettoemma.net/index.php?gioco=sgmast&lang=en Super Masters Golf (World?, Floppy Based, FD1094 317-0058-05d?)]
+* [http://www.progettoemma.net/index.php?gioco=aceattac&lang=en Ace Attacker (FD1094 317-0059)]
+* [http://www.progettoemma.net/index.php?gioco=cmpacman&lang=en Super Pacman (v1.2) + Cherry Master (Corsica, v8.31)]
+* [http://www.progettoemma.net/index.php?gioco=cmtetris&lang=en Tetris + Cherry Master (Corsica, v8.01, set 1)]
+* [http://www.progettoemma.net/index.php?gioco=rcdino4&lang=en Royal Card (Italian, Dino 4 hardware, encrypted)]
+* [http://www.progettoemma.net/index.php?gioco=rolcrush&lang=en Rolling Crush (version 1.07.E - 1999/02/11)]
+* [http://www.progettoemma.net/index.php?gioco=pex2272p&lang=en Player's Edge Plus (X002272P+XP000055) Black Jack Bonus Poker]
+* [http://www.progettoemma.net/index.php?gioco=pex2275p&lang=en Player's Edge Plus (X002275P+XP000055) Black Jack Bonus Poker]
+* [http://www.progettoemma.net/index.php?gioco=pekoc766&lang=en Player's Edge Plus (PP0766 A5W-A6F) Standard Draw Poker]
+* [http://www.progettoemma.net/index.php?gioco=pekoc801&lang=en Player's Edge Plus (PP0801 A5W-A6F) 10's or Better]
+* [http://www.progettoemma.net/index.php?gioco=pekoc802&lang=en Player's Edge Plus (PP0802 A5W-A6F) Standard Draw Poker]
+* [http://www.progettoemma.net/index.php?gioco=pekoc803&lang=en Player's Edge Plus (PP0803 A5W-A6F) Joker Poker]
+* [http://www.progettoemma.net/index.php?gioco=pekoc803a&lang=en Player's Edge Plus (PP0803 A50-A6N) Joker Poker]
+* [http://www.progettoemma.net/index.php?gioco=pekoc804&lang=en Player's Edge Plus (PP0804 A5W-A6F) Bonus Poker Deluxe]
+* [http://www.progettoemma.net/index.php?gioco=pekoc806&lang=en Player's Edge Plus (PP0806 A5W-A6F) Standard Draw Poker]
+* [http://www.progettoemma.net/index.php?gioco=pekoc818&lang=en Player's Edge Plus (PP0818 A5W-A6F) Joker Poker (Aces or Better)]
+* [http://www.progettoemma.net/index.php?gioco=pekoc819&lang=en Player's Edge Plus (PP0819 A5W-A6F) Bonus Poker Deluxe]
+* [http://www.progettoemma.net/index.php?gioco=pekoc825&lang=en Player's Edge Plus (PP0825 A59-A7C) White Hot Aces]
+* [http://www.progettoemma.net/index.php?gioco=pexm013p&lang=en Player's Edge Plus (XM00013P+XMP00025) Multi-Poker]
+* [http://www.progettoemma.net/index.php?gioco=pepp0816&lang=en Player's Edge Plus (PP0816) Treasure Chest Poker]
+
+
+'''New clones added'''
+* [http://www.progettoemma.net/index.php?gioco=blktigerb3&lang=en Black Tiger / Black Dragon (mixed bootleg?)]
+* [http://www.progettoemma.net/index.php?gioco=nemoa&lang=en Nemo (World 901109)]
+* [http://www.progettoemma.net/index.php?gioco=spec2k&lang=en Spectrum 2000 (vertical)]
+* [http://www.progettoemma.net/index.php?gioco=gunsmokeb&lang=en Gun.Smoke (bootleg)]
+* [http://www.progettoemma.net/index.php?gioco=firehawkv&lang=en Fire Hawk (vertical)]
+* [http://www.progettoemma.net/index.php?gioco=borencha&lang=en Borench (set 2)]
+* [http://www.progettoemma.net/index.php?gioco=ryouran&lang=en VS Mahjong Otome Ryouran (newer)]
+* [http://www.progettoemma.net/index.php?gioco=snakepit2&lang=en Snake Pit (9/14/84)]
+* [http://www.progettoemma.net/index.php?gioco=grdnstrmj&lang=en Sen Jing - Guardian Storm (Japan)]
+* [http://www.progettoemma.net/index.php?gioco=berlwallk&lang=en The Berlin Wall (Korea)]
+* [http://www.progettoemma.net/index.php?gioco=polluxn&lang=en Pollux (NTC license)]
+* [http://www.progettoemma.net/index.php?gioco=drgnbowla&lang=en Dragon Bowl (set 2, unencrypted program)]
+* [http://www.progettoemma.net/index.php?gioco=taotaido3&lang=en Tao Taido (2/3 button version)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0431&lang=en Player's Edge Plus (PP0431) Deuces Joker Wild Poker (International)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0242&lang=en Player's Edge Plus (PP0242) Deuces Wild Poker (International English/Spanish)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0288&lang=en Player's Edge Plus (PP0288) Standard Draw Poker (Spanish)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0449&lang=en Player's Edge Plus (PP0449) Standard Draw Poker (International English/Spanish)]
+* [http://www.progettoemma.net/index.php?gioco=pex0150p&lang=en Player's Edge Plus (X000150P+XP000038) Standard Draw Poker]
+* [http://www.progettoemma.net/index.php?gioco=pex0242p&lang=en Player's Edge Plus (X000242P+XP000053) Deuces Wild Poker]
+* [http://www.progettoemma.net/index.php?gioco=pex0516p&lang=en Player's Edge Plus (X000516P+XP000038) Double Bonus Poker]
+* [http://www.progettoemma.net/index.php?gioco=pex2038p&lang=en Player's Edge Plus (X002038P+XP000038) Nevada Bonus Poker]
+* [http://www.progettoemma.net/index.php?gioco=pex2044p&lang=en Player's Edge Plus (X002044P+XP000038) Triple Bonus Poker]
+* [http://www.progettoemma.net/index.php?gioco=pex2306p&lang=en Player's Edge Plus (X002306P+XP000112) Triple Double Bonus Poker]
+* [http://www.progettoemma.net/index.php?gioco=pex2310p&lang=en Player's Edge Plus (X002310P+XP000112) Triple Double Bonus Poker]
+* [http://www.progettoemma.net/index.php?gioco=pexmp013&lang=en Player's Edge Plus (XMP00013) 5-in-1 Wingboard (CG2346) - Spanish]
+* [http://www.progettoemma.net/index.php?gioco=pexmp026&lang=en Player's Edge Plus (XMP00026) 5-in-1 Wingboard (CG2346) - Spanish]
+* [http://www.progettoemma.net/index.php?gioco=pepp0009&lang=en Player's Edge Plus (PP0009) Standard Draw Poker]
+* [http://www.progettoemma.net/index.php?gioco=pepp0046&lang=en Player's Edge Plus (PP0046) 10's or Better (International)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0063&lang=en Player's Edge Plus (PP0063) 10's or Better]
+* [http://www.progettoemma.net/index.php?gioco=pepp0127&lang=en Player's Edge Plus (PP0127) Deuces Joker Wild Poker (International)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0171&lang=en Player's Edge Plus (PP0171) Joker Poker (International)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0190&lang=en Player's Edge Plus (PP0190) Deuces Wild Poker (International)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0197&lang=en Player's Edge Plus (PP0197) Standard Draw Poker (International)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0203&lang=en Player's Edge Plus (PP0203) 4 of a Kind Bonus Poker (International)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0516&lang=en Player's Edge Plus (PP0516) Double Bonus Poker (International)]
+* [http://www.progettoemma.net/index.php?gioco=pexm009p&lang=en Player's Edge Plus (XM00009P+XMP00002) Multi-Poker]
+* [http://www.progettoemma.net/index.php?gioco=peip0028&lang=en Player's Edge Plus (IP0028) Joker Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0029&lang=en Player's Edge Plus (IP0029) Joker Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0031&lang=en Player's Edge Plus (IP0031) Standard Draw Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0051&lang=en Player's Edge Plus (IP0051) Joker Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0058&lang=en Player's Edge Plus (IP0058) Standard Draw Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0062&lang=en Player's Edge Plus (IP0062) Joker Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0101&lang=en Player's Edge Plus (IP0101) Joker Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0103&lang=en Player's Edge Plus (IP0103) Joker Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0105&lang=en Player's Edge Plus (IP0105) Joker Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0108&lang=en Player's Edge Plus (IP0108) Standard Draw Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0111&lang=en Player's Edge Plus (IP0111) Joker Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0112&lang=en Player's Edge Plus (IP0112) Standard Draw Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0115&lang=en Player's Edge Plus (IP0115) Joker Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0116&lang=en Player's Edge Plus (IP0116) Standard Draw Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0118&lang=en Player's Edge Plus (IP0118) Standard Draw Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=peip0120&lang=en Player's Edge Plus (IP0120) Standard Draw Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=pex2419p&lang=en Player's Edge Plus (X002419P+XP000064) Deuces Wild Bonus Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=pex2421p&lang=en Player's Edge Plus (X002421P+XP000064) Deuces Wild Bonus Poker - French]
+* [http://www.progettoemma.net/index.php?gioco=pepp0043&lang=en Player's Edge Plus (PP0043) 10's or Better (International)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0046&lang=en Player's Edge Plus (PP0046) 10's or Better (set 2)]
+* [http://www.progettoemma.net/index.php?gioco=pepp0265&lang=en Player's Edge Plus (PP0265) 4 of a Kind Bonus Poker (International)]
+* [http://www.progettoemma.net/index.php?gioco=pex2276p&lang=en Player's Edge Plus (X002276P+XP000055) Black Jack Bonus Poker]
+* [http://www.progettoemma.net/index.php?gioco=pex0550p&lang=en Player's Edge Plus (X000550P+XP000055) Joker Poker (Two Pair or Better)]
+* [http://www.progettoemma.net/index.php?gioco=crzcross&lang=en Crazy Cross]
+* [http://www.progettoemma.net/index.php?gioco=bballsa&lang=en Bouncing Balls (Adult)]
+* [http://www.progettoemma.net/index.php?gioco=mayab&lang=en Maya (set 3)]
+* [http://www.progettoemma.net/index.php?gioco=pleiadsi&lang=en Pleiads (Irecsa)]
+* [http://www.progettoemma.net/index.php?gioco=gangwarsj&lang=en Gang Wars (Japan)]
+* [http://www.progettoemma.net/index.php?gioco=pleiadss&lang=en Pleiads (Spanish bootleg)]
+* [http://www.progettoemma.net/index.php?gioco=quaak&lang=en Quaak (bootleg of Frogger)]
+* [http://www.progettoemma.net/index.php?gioco=mystcasta&lang=en Mystery Castle (alternate set)]
+* [http://www.progettoemma.net/index.php?gioco=fourx4&lang=en Atari 4x4]
+* [http://www.progettoemma.net/index.php?gioco=blackblt2&lang=en Black Belt (Squawk and Talk)]
+* [http://www.progettoemma.net/index.php?gioco=prtyanimg&lang=en Party Animal (German)]
+* [http://www.progettoemma.net/index.php?gioco=strngscg&lang=en Strange Science (German)]
+* [http://www.progettoemma.net/index.php?gioco=stwr_104&lang=en Star Wars (1.04)]
+* [http://www.progettoemma.net/index.php?gioco=bay_e400&lang=en Baywatch (England)]
+* [http://www.progettoemma.net/index.php?gioco=rota_115&lang=en Rotation VIII (v. 1.15)]
+* [http://www.progettoemma.net/index.php?gioco=rota_101&lang=en Rotation VIII (v. 1.01)]
+* [http://www.progettoemma.net/index.php?gioco=pinmoonlg&lang=en Moon Light (Inder)]
+* [http://www.progettoemma.net/index.php?gioco=halleya&lang=en Halley Comet (alternate version)]
+* [http://www.progettoemma.net/index.php?gioco=f14_p5&lang=en F14 Tomcat (P-5)]
+* [http://www.progettoemma.net/index.php?gioco=pb_p4&lang=en Pin-Bot (P-4)]
+* [http://www.progettoemma.net/index.php?gioco=scrzy_l1&lang=en Still Crazy (L-1)]
+* [http://www.progettoemma.net/index.php?gioco=apollo13_10&lang=en Apollo 13 (1.00)]
+* [http://www.progettoemma.net/index.php?gioco=id4_201&lang=en Independence Day (v2.01)]
+* [http://www.progettoemma.net/index.php?gioco=playboys_302&lang=en Playboy (3.02)]
+* [http://www.progettoemma.net/index.php?gioco=cc_10&lang=en Cactus Canyon (1.0)]
+* [http://www.progettoemma.net/index.php?gioco=cc_104&lang=en Cactus Canyon (1.04 Test 0.2)]
+* [http://www.progettoemma.net/index.php?gioco=congo_11&lang=en Congo (1.1)]
+* [http://www.progettoemma.net/index.php?gioco=sc_091&lang=en Safe Cracker (0.91)]
+* [http://www.progettoemma.net/index.php?gioco=jd_l5&lang=en Judge Dredd (L-5)]
+* [http://www.progettoemma.net/index.php?gioco=jd_l4&lang=en Judge Dredd (L-4)]
+* [http://www.progettoemma.net/index.php?gioco=sttng_p8&lang=en Star Trek: The Next Generation (P-8)]
+* [http://www.progettoemma.net/index.php?gioco=sttng_p4&lang=en Star Trek: The Next Generation (P-4)]
+* [http://www.progettoemma.net/index.php?gioco=sttng_l3&lang=en Star Trek: The Next Generation (LX-3)]
+* [http://www.progettoemma.net/index.php?gioco=gw_pb&lang=en The Getaway: High Speed II (P-B)]
+* [http://www.progettoemma.net/index.php?gioco=corv_lx2&lang=en Corvette (LX2)]
+* [http://www.progettoemma.net/index.php?gioco=corv_la1&lang=en Corvette (LA1)]
+* [http://www.progettoemma.net/index.php?gioco=jm_05r&lang=en Johnny Mnemonic (0.5R)]
+* [http://www.progettoemma.net/index.php?gioco=nf_10&lang=en No Fear: Dangerous Sports (1.0)]
+* [http://www.progettoemma.net/index.php?gioco=term3_301&lang=en Terminator 3 (3.01) series]
+* [http://www.progettoemma.net/index.php?gioco=simpprty_300&lang=en Simpsons Pinball party 3.00 series]
+* [http://www.progettoemma.net/index.php?gioco=harl_u13&lang=en Harley Davidson 1.03 (UK Only)]
+* [http://www.progettoemma.net/index.php?gioco=zira&lang=en Zira]
+* [http://www.progettoemma.net/index.php?gioco=megaatona&lang=en Meg-Aaton (alternate set)]
+* [http://www.progettoemma.net/index.php?gioco=nautilus&lang=en Nautilus]
+* [http://www.progettoemma.net/index.php?gioco=theraid&lang=en The Raid]
+* [http://www.progettoemma.net/index.php?gioco=starfirpa&lang=en Star Fire (alternate set)]
+* [http://www.progettoemma.net/index.php?gioco=fldragon&lang=en Flash Dragon]
+* [http://www.progettoemma.net/index.php?gioco=sklflite&lang=en Skill Flight (Playmatic)]
+* [http://www.progettoemma.net/index.php?gioco=bonebstrf&lang=en Bone Busters Inc. (French)]
+* [http://www.progettoemma.net/index.php?gioco=pool_l5&lang=en Pool Sharks (LA-5)]
+* [http://www.progettoemma.net/index.php?gioco=flash_l2&lang=en Flash (L-2)]
+* [http://www.progettoemma.net/index.php?gioco=hypbl_l2&lang=en HyperBall (L-2)]
+* [http://www.progettoemma.net/index.php?gioco=jst_l1&lang=en Joust (L-1)]
+* [http://www.progettoemma.net/index.php?gioco=jngld_l1&lang=en Jungle Lord (L-1)]
+* [http://www.progettoemma.net/index.php?gioco=thund_p2&lang=en Thunderball (P-2)]
+* [http://www.progettoemma.net/index.php?gioco=thund_p3&lang=en Thunderball (P-3)]
+* [http://www.progettoemma.net/index.php?gioco=pop_la4&lang=en Popeye Saves The Earth (LA-4)]
+* [http://www.progettoemma.net/index.php?gioco=i500_10r&lang=en Indianapolis 500 (1.0R)]
+* [http://www.progettoemma.net/index.php?gioco=wcs_la2&lang=en World Cup Soccer (La-2)]
+* [http://www.progettoemma.net/index.php?gioco=joust2r1&lang=en Joust 2 - Survival of the Fittest (revision 1)]
+* [http://www.progettoemma.net/index.php?gioco=twocrudea&lang=en Two Crude (US, set 2)]
+* [http://www.progettoemma.net/index.php?gioco=tazzmang2&lang=en Tazz-Mania (bootleg on Galaxian hardware with Starfield)]
+* [http://www.progettoemma.net/index.php?gioco=midnruna&lang=en Midnight Run: Road Fighters 2 (Asia v1.10)]
+* [http://www.progettoemma.net/index.php?gioco=mspacmanbgd&lang=en Miss Pukman ('Made in Greece' bootleg)]
+* [http://www.progettoemma.net/index.php?gioco=zerotimed&lang=en Zero Time (Datamat)]
+* [http://www.progettoemma.net/index.php?gioco=rdftauge&lang=en Raiden Fighters (Evaluation Software For Show, Germany)]
+* [http://www.progettoemma.net/index.php?gioco=kovsh100&lang=en Knights of Valour Super Heroes / Sangoku Senki Super Heroes (ver. 100, CN)]
+* [http://www.progettoemma.net/index.php?gioco=invadersem&lang=en Space Invaders (Electromar, Spanish)]
+* [http://www.progettoemma.net/index.php?gioco=mspacmanbcc&lang=en Come-Cocos (Ms. Pac-Man) ('Made in Greece' bootleg)]
+* [http://www.progettoemma.net/index.php?gioco=galaga88a&lang=en Galaga '88 (02-03-88)]
+* [http://www.progettoemma.net/index.php?gioco=peekaboou&lang=en Peek-a-Boo! (US, ver 1.0)]
+* [http://www.progettoemma.net/index.php?gioco=1942h&lang=en 42 (hack of 1942)]
+* [http://www.progettoemma.net/index.php?gioco=sdia&lang=en SDI - Strategic Defense Initiative (Japan, old, System 16A, FD1089B 317-0027)]
+* [http://www.progettoemma.net/index.php?gioco=tigeroad&lang=en Tiger Road (US)]
+* [http://www.progettoemma.net/index.php?gioco=cencourt&lang=en Center Court (prototype, MC-8123B)]
+* [http://www.progettoemma.net/index.php?gioco=llandert&lang=en Lunar Lander (screen test)]
+
+
+'''New games marked as GAME_NOT_WORKING'''
+* [http://www.progettoemma.net/index.php?gioco=initdexp&lang=en Initial D Arcade Stage (Export) (Rev A) (GDS-0025A)]
+* [http://www.progettoemma.net/index.php?gioco=rhytngk&lang=en Rhythm Tengoku]
+* [http://www.progettoemma.net/index.php?gioco=mbutrfly&lang=en Magical Butterfly (version U350C, encrypted)]
+* [http://www.progettoemma.net/index.php?gioco=bonusch&lang=en Bonus Chance (W-8)]
+* [http://www.progettoemma.net/index.php?gioco=fzeroaxc&lang=en F-Zero AX (Rev. C) (GDT-0004C)]
+* [http://www.progettoemma.net/index.php?gioco=fzeroax&lang=en F-Zero AX (Rev. E) (GDT-0004E)]
+* [http://www.progettoemma.net/index.php?gioco=crazybon&lang=en Crazy Bonus 2000]
+* [http://www.progettoemma.net/index.php?gioco=cmtetrsa&lang=en Tetris + Cherry Master (Corsica, v8.01, set 2)]
+* [http://www.progettoemma.net/index.php?gioco=cmtetrsb&lang=en Tetris + Cherry Master (+K, Canada Version, encrypted)]
+* [http://www.progettoemma.net/index.php?gioco=mkartag2&lang=en Mario Kart Arcade GP 2 (MK21 Ver. A)]
+* [http://www.progettoemma.net/index.php?gioco=mkartag2a&lang=en Mario Kart Arcade GP 2 (MK21 Ver. A alt dump)]
+
+
+[[Category:Releases 2014]]
