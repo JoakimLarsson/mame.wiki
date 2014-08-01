@@ -10,5 +10,3 @@ Funworld
 == Game Specific ==
 
 kram3 (qix.c)
-
-musicbal (speedbal.c)
