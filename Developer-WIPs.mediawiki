@@ -40,4 +40,4 @@ And here are links to individual developers' pages that are maintained elsewhere
 * [http://smf.mameworld.info/ smf's Blog] (smf)
 * [http://doxdev.blogspot.com/ doxDev] (dox / Tomasz Slanina) 
 * [http://vlinde.mameworld.info/ Ville's Development Log] (Ville Linde)
-* [http://www.ninerpedia.org/ Ninerpedia] (Michael Zapf)
+* [http://www.ninerpedia.org/index.php/MESS MESS pages on Ninerpedia] (Michael Zapf)
