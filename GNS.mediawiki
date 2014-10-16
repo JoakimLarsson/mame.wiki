@@ -650,6 +650,9 @@ Very complex prototype hardware. Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/meyc8080.c.html meyc8080] ==
 DAC hook-up isn't perfect yet.
 
+== [http://mamedev.org/source/src/mame/drivers/mgames.c.html mgames] ==
+Needs discrete sound hardware emulation.
+
 == [http://mamedev.org/source/src/mame/drivers/mgolf.c.html mgolf] ==
 Needs discrete sound hardware emulation.
 
@@ -676,9 +679,6 @@ Sound comms are working but emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/monzagp.c.html monzagp] ==
 Preliminary driver. Sound hardware isn't hooked up yet.
-
-== [http://mamedev.org/source/src/mame/drivers/mpoker.c.html mpoker] ==
-Need discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu12wbk.c.html mpu12wbk] ==
 Preliminary driver. Uses an AY-3-8910.
@@ -782,8 +782,7 @@ Skeleton driver. Sound hook-up is preliminary.
 Discrete motor/skid sounds are not 100% correct.
 
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
-''' acrobatm, bioship, blkheart, blkheartj, gunnail, hachamf, macross, mustang, mustangs, sbsgomo, strahl, strahla, tdragon, tdragon1, vandyke, vandykejal, vandykejal2  ''' - NMK004 sound CPU is just (imperfectly) simulated for now. Might be a Toshiba TLCS-90 class CPU with internal ROM in the
-0000-1fff range.
+''' hachamf, tdragon1 ''' - Protected sets, they don't handshake with the NMK004.
 
 ''' manybloc ''' - Sound isn't 100% correctly hooked up. There are writes to 0x08001c.w and 0x08001e.w. ! Could they be related to sound and/or interrupts ?
 
@@ -914,6 +913,9 @@ Needs discrete sound hardware emulation for sound effects.
 == [http://mamedev.org/source/src/mame/drivers/rotaryf.c.html rotaryf] ==
 Needs discrete sound hardware emulation.
 
+== [http://mamedev.org/source/src/mame/drivers/rowamet.c.html rowamet] ==
+Sound ROM is badly dumped.
+
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
 ''' jansou ''' - Game doesn't work due to missing program rom, thus sound emulaton can't be tested.
 
@@ -922,6 +924,17 @@ Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/rungun.c.html rungun] ==
 All games are marked as imperfect sound. Incorrect hook up of the Konami 054539 PCM sound chip?
+
+== [http://mamedev.org/source/src/mame/drivers/s6.c.html s6] ==
+''' frpwr_l6 ''' - Sound doesn't work.
+
+== [http://mamedev.org/source/src/mame/drivers/s7.c.html s7] ==
+''' barra_l1, solar_l2 ''' - Sound doesn't work.
+
+''' thund_p1 and clones ''' - Speech is mixed up.
+
+== [http://mamedev.org/source/src/mame/drivers/s9.c.html s9] ==
+''' alcat_l7 ''' - Sound ROM isn't dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/safarir.c.html safarir] ==
 Needs discrete sound hardware emulation instead of samples.
@@ -972,8 +985,6 @@ Needs laserdisc sound and discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/seibuspi.c.html seibuspi] ==
 All SPI games suffer from incomplete Yamaha YMF271-F sound chip emulation.
-
-''' ejsakura, ejsakura12 ''' - Suffer from incorrect Yamaha YMZ280B sound chip hook up.
 
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
 ''' blockcarb ''' - Bootleg with different sound hardware.
@@ -1037,6 +1048,9 @@ Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/ssv.c.html ssv] ==
 ''' srmp7 ''' - Needs interrupts by the sound chip (not properly hooked up yet). Kludged to work.
+
+== [http://mamedev.org/source/src/mame/drivers/st_mp100.c.html st_mp100] ==
+Most games need discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/stactics.c.html stactics] ==
 Needs discrete sound hardware emulation.
@@ -1108,9 +1122,6 @@ Konami GX based PCB for gambling games.
 == [http://mamedev.org/source/src/mame/drivers/tattack.c.html tattack] ==
 Sound isn't hooked up (probably discrete).
 
-== [http://mamedev.org/source/src/mame/drivers/techno.c.html techno] ==
-Pinball game. Missing sound ROMs.
-
 == [http://mamedev.org/source/src/mame/drivers/tetrisp2.c.html tetrisp2] ==
 ''' stepstag, steps3 ''' - No music ROMs / HD dumps.
 
@@ -1179,7 +1190,7 @@ The tone played by the jamma if board is not emulated.
 Amiga sound emulation isn't perfect yet.
 
 == [http://mamedev.org/source/src/mame/drivers/vamphalf.c.html vamphalf] ==
-''' misncrft, wyvernwg and clone ''' - QDSP QS1000 sound chip emulation isn't complete yet (missing envelopes and volume balance at least).
+''' misncrft, wyvernwg and clone, yorizori ''' - QDSP QS1000 sound chip emulation isn't complete yet (missing envelopes and volume balance at least).
 
 == [http://mamedev.org/source/src/mame/drivers/vegaeo.c.html vegaeo] ==
 QDSP QS1000 sound chip emulation isn't complete yet (missing envelopes and volume balance at least).
@@ -1250,6 +1261,9 @@ Sound emulation isn't fully accurate.
 
 == [http://mamedev.org/source/src/mame/drivers/zac_1.c.html zac_1] ==
 Sound hardware isn't hooked up yet.
+
+== [http://mamedev.org/source/src/mame/drivers/zac_proto.c.html zac_proto] ==
+Sound hardware isn't hooked up yet. There's no info available about the sound board.
 
 == [http://mamedev.org/source/src/mame/drivers/zac2650.c.html zac2650] ==
 Missing discrete sound emulation.
