@@ -64,7 +64,7 @@ General CDI emulation suffers from incomplete simulation of the SLAVE and CDIC M
 ''' ncv2, ncv2j ''' - MCU emulation is imperfect.
 
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
-''' hachamf ''' - MCU simulation *might* be wrong/incorrect.
+''' hachamf, tdragon1 ''' - MCU simulation missing.
 
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
 ''' alibaba, alibabab ''' - Mistery items in Ali Baba don't work correctly because of protection.
