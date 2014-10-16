@@ -385,18 +385,16 @@ In need of laserdisc dump. Skeleton driver.
 
 ''' trvchlng ''' - Questions roms aren't dumped.
 
-== [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
+== [http://mamedev.org/source/src/mame/drivers/galaxian.c.html galaxian] ==
 ''' dingoe ''' - Probable bad dump and encryption.
 
 ''' monsterz ''' - Unemulated protection.
 
-''' skelagon, supergx ''' - Bad dumps.
+''' skelagon, spcwarp, supergx ''' - Bad dumps.
 
 ''' tenspot ''' - Menu isn't working yet.
 
-''' theendb ''' - Bootleg on slightly different hardware.
-
-''' warofbugg ''' - Bootleg on slightly different hardware.
+''' froggeram, theendb, warofbugg ''' - Bootleg on slightly different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/galivan.c.html galivan] ==
 ''' youmab, youmab2 ''' - Weird bootlegs, who knows.
@@ -673,6 +671,9 @@ Preliminary driver.
 == [http://mamedev.org/source/src/mame/drivers/manohman.c.html manohman] ==
 Preliminary driver.
 
+== [http://mamedev.org/source/src/mame/drivers/mario.c.html mario] ==
+''' dkong3abl''' - Bootleg on different hardware.
+
 == [http://mamedev.org/source/src/mame/drivers/maygay1b.c.html maygay1b] ==
 Mechanical game imported from AGEMAME.
 
@@ -862,7 +863,7 @@ Skeleton driver. Missing GFX ROMs dump.
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
 ''' atombjt ''' - Bootleg with different GFX and sound hardware.
 
-''' firehawkb ''' - Incomplete dump.
+''' firehawkv ''' - Incomplete dump.
 
 == [http://mamedev.org/source/src/mame/drivers/norautp.c.html norautp] ==
 ''' dphl, dphla, dphljp, drhl, drhla, gtipoker, kimbldhl, newhilop, smshilo, ssjkrpkr ''' - Missing interrupts for I8080 CPU.
@@ -896,6 +897,8 @@ Driver has heavy graphic problems. Missing road (two unemulated K053250).
 
 == [http://mamedev.org/source/src/mame/drivers/pacman.c.html pacman] ==
 ''' eyeszac ''' - Bad dump.
+
+''' numcrash ''' - 
 
 == [http://mamedev.org/source/src/mame/drivers/pangofun.c.html pangofun] ==
 ''' pangofun ''' - PC based hardware, possibly bad / incomplete dump. 
@@ -952,7 +955,7 @@ It uses an unknown DIP40 device for protection, that supplies the address to jum
 Missing tape dump and GFX roms need redump.
 
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
-''' raiden2, raidndx, zeroteam, xsedae and clones ''' - Complex Seibu COP2 protection + banking (probably linked to the protection).
+''' zeroteam and clones, xsedae ''' - They use some Seibu COP2 protection features which aren't fully understood yet.
 
 == [http://mamedev.org/source/src/mame/drivers/rastersp.c.html rastersp] ==
 ''' fbcrazy ''' - Missing hard disk dump at least.
@@ -985,6 +988,17 @@ Skeleton driver. There is a Big Black Box in the middle of the PCB (for encrypti
 
 == [http://mamedev.org/source/src/mame/drivers/s3.c.html s3] ==
 ''' wldcp_l1 ''' - 
+
+== [http://mamedev.org/source/src/mame/drivers/s6.c.html s6] ==
+''' frpwr_l6 ''' - Game cannot be started.
+
+== [http://mamedev.org/source/src/mame/drivers/s7.c.html s7] ==
+''' barra_l1, solar_l2 ''' - Game cannot be started.
+
+''' hypbl_l4 and clone, jst_l2 and clone ''' - Not a proper pinball.
+
+== [http://mamedev.org/source/src/mame/drivers/s9.c.html s9] ==
+''' alcat_l7, ratrc_l1, szone_l5 and clone ''' - 
 
 == [http://mamedev.org/source/src/mame/drivers/sanremo.c.html sanremo] ==
 GFX banking is wrong, intensity layer isn't hooked up, some output ports aren't understood.
@@ -1037,6 +1051,9 @@ Skeleton driver. M68k based.
 == [http://mamedev.org/source/src/mame/drivers/segaxbd.c.html segaxbd] ==
 ''' rascot ''' - Only the terminal is dumped.
 
+== [http://mamedev.org/source/src/mame/drivers/segaybd.c.html segaybd] ==
+''' pdriftl ''' - Link feature is not completely emulated.
+
 == [http://mamedev.org/source/src/mame/drivers/seta.c.html seta] ==
 ''' inttoote ''' - Unemulated protection.
 
@@ -1075,11 +1092,8 @@ Missing proper colors and reel support.
 == [http://mamedev.org/source/src/mame/drivers/sms.c.html sms] ==
 ''' trvhanga ''' - Missing questions roms.
 
-== [http://mamedev.org/source/src/mame/drivers/snesb.c.html snesb] ==
-''' endless ''' - Game isn't correctly decrypted yet.
-
-== [http://mamedev.org/source/src/mame/drivers/speedbal.c.html speedbal] ==
-''' musicbal ''' - Game is encrypted.
+== [http://mamedev.org/source/src/mame/drivers/snowbros.c.html snowbros] ==
+''' suhosong ''' - Missing MCU dump.
 
 == [http://mamedev.org/source/src/mame/drivers/splash.c.html splash] ==
 ''' funystrp, puckpepl''' - Protection, controls eating of dots + other things.
@@ -1155,7 +1169,7 @@ Laserdisc games. Works in theory, but is waiting for a good quality laserdisc du
 == [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
 ''' bayrouteb1 ''' - Broken sprites (missing IRQ?).
 
-''' altbeastbl, bayrouteb2, beautyb, dduxb1, eswatb1, fpointb1, fpointbj, goldnaxeb1, goldenaxeb2, iqpipe, passshtb, passht4b, shinob1d, tturfb1, wb3bb1 ''' - Bootlegs on different hardware.
+''' altbeastbl, bayrouteb2, beautyb, dduxb1, eswatb1, fpointb1, fpointbj, goldnaxeb1, goldenaxeb2, iqpipe, passshtb, passht4b, shdancbla, shinob1d, tturfb1, wb3bb1, wb3bble ''' - Bootlegs on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_f2.c.html taito_f2] ==
 '''footchmpbl ''' - Bootleg on different hardware. It has very different hardware registers.
@@ -1194,9 +1208,6 @@ Preliminary driver.
 
 == [http://mamedev.org/source/src/mame/drivers/tasman.c.html tasman] ==
 Konami GX based PCB for gambling games.
-
-== [http://mamedev.org/source/src/mame/drivers/tatsumi.c.html tatsumi] ==
-''' cyclwarr ''' - Newer set, hangs during boot.
 
 == [http://mamedev.org/source/src/mame/drivers/tattack.c.html tattack] ==
 Preliminary, maybe protection.
@@ -1255,6 +1266,9 @@ Skeleton-ish.  V30 based, Banking issues, PIC for protection? or sound?
 
 == [http://mamedev.org/source/src/mame/drivers/twinkle.c.html twinkle] ==
 Preliminary driver. TODO:  Sound (IDE DMA, finish communications), DVD, Harddrive, 16seg led font.
+
+== [http://mamedev.org/source/src/mame/drivers/vamphalf.c.html vamphalf] ==
+''' yorizori ''' - Missing GFX ROMs dump.
 
 == [http://mamedev.org/source/src/mame/drivers/vcombat.c.html vcombat] ==
 Partially working driver.  Most of the memory maps for all four CPUs are complete.
