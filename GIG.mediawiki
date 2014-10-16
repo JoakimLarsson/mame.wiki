@@ -337,6 +337,15 @@ FLIPX support in taitoic.c is not quite correct.
 == [http://mamedev.org/source/src/mame/drivers/galaxia.c.html galaxia] ==
 Colors aren't right(there's no color prom?!). Stars background should be multi color. Bullets need to be improved and astrowar needs accurate sprite/bg sync.
 
+== [http://mamedev.org/source/src/mame/drivers/galaxian.c.html galaxian] ==
+''' aracnis ''' - Marked as imperfect graphics.
+
+''' catacomb ''' - Color PROM might be mismatched.
+
+''' kong, luctoday, spcwarp, superbon, supergx, timefgtr ''' - Missing color PROM dump.
+
+''' streakng and clone ''' - Marked as imperfect colors. PROM is dumped.
+
 == [http://mamedev.org/source/src/mame/drivers/galaxold.c.html galaxold] ==
 ''' bagmanmc, bagmanm2 ''' - Missing color PROM dump.
 
@@ -345,15 +354,6 @@ Colors aren't right(there's no color prom?!). Stars background should be multi c
 ''' dkongjrm ''' - Probably mismatched color PROM.
 
 ''' porter ''' - Missing color PROM dump.
-
-== [http://mamedev.org/source/src/mame/drivers/galdrvr.c.html galdrvr] ==
-''' aracnis ''' - Marked as imperfect graphics.
-
-''' catacomb ''' - Color PROM might be mismatched.
-
-''' kong, luctoday, superbon, supergx, timefgtr ''' - Missing color PROM dump.
-
-''' streakng and clone ''' - Marked as imperfect colors. PROM is dumped.
 
 == [http://mamedev.org/source/src/mame/drivers/galpani3.c.html galpani3] ==
 Video hardware isn't completely understood: the priority mixing is non-obvious and there are probably some blending effects as found on suprnova.
@@ -575,6 +575,9 @@ V9938 emulation is incomplete.
 
 ''' gstrik2, gstrik2e ''' - Priorities between rounds are wrong.
 
+== [http://mamedev.org/source/src/mame/drivers/mgames.c.html mgames] ==
+Color system (no bipolar PROMs in the system), needs a reference.
+
 == [http://mamedev.org/source/src/mame/drivers/midzeus.c.html midzeus] ==
 ''' invasnab, invasnv4, mk4, mk4a, mk4b ''' - Zeus chip emulation is incomplete.
 
@@ -604,9 +607,6 @@ Video hardware emulation is lacking many features.
 ''' bucky and clones ''' - GFX glitches.
 
 ''' moomesa and clones ''' - Needs 54338 color blender support(intro gfx missing and fog blocking view). Enemies coming out of the jail cells in the last stage have wrong priority. Could be tile priority or the typical "small Z, big pri" sprite masking trick currently not supported by K053247_sprites_draw().
-
-== [http://mamedev.org/source/src/mame/drivers/mpoker.c.html mpoker] ==
-Color system isn't understood (no bipolar PROMs in the system). It needs a reference.
 
 == [http://mamedev.org/source/src/mame/drivers/mpu4dealem.c.html mpu4dealem] ==
 ''' dealem ''' - occasional black tiles seem odd compared to video (http://youtube.com/watch?v=p0bJYxaCBao).
@@ -684,8 +684,6 @@ Needs implementation of the remaining video features. Needs simulation of the pr
 ''' ngtbunny, nightgal, royalngt, royalqn ''' - Blitter isn't fully implemented yet. Charles MacDonald wrote technical notes about it.
 
 == [http://mamedev.org/source/src/mame/drivers/nmk16.c.html nmk16] ==
-Mainly priorities aren't fully understood.
-
 ''' spec2k ''' - The ships sometimes scroll off the screen if you insert a coin during the attract demo.
 
 == [http://mamedev.org/source/src/mame/drivers/nwk-tr.c.html nwk-tr] ==
@@ -955,7 +953,7 @@ Sprite offset control hasn't been found.
 ''' gardiab ''' - Some graphics glitches.
 
 == [http://mamedev.org/source/src/mame/drivers/system16.c.html system16] ==
-''' astormbl, astormb2, mwalkbl, passshtb, passht4b, shdancbl, shinobld, tturfbl ''' - Bootlegs on different hardware which need proper video hardware implementation.
+''' astormbl, astormb2, mwalkbl, passshtb, passht4b, shdancbl, shdancbla, shinobld, tturfbl ''' - Bootlegs on different hardware which need proper video hardware implementation.
 
 == [http://mamedev.org/source/src/mame/drivers/taito_b.c.html taito_b] ==
 ''' hitice, hiticej ''' - Ice trails are incorrect. The pixel bitmap is not cleared on startup nor during attract mode. There's a kludge to fix it in the first case.
