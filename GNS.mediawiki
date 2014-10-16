@@ -10,9 +10,6 @@ Preliminary sound support only.
 == [http://mamedev.org/source/src/mame/drivers/3do.c.html 3do] ==
 Driver moved from MESS to MAME, since there were arcade games based on the 3DO. Emulation is stil preliminary.
 
-== [http://mamedev.org/source/src/mame/drivers/4enraya.c.html 4enraya] ==
-''' unkpacg ''' - Sound hook-up isn't perfect yet.
-
 == [http://mamedev.org/source/src/mame/drivers/4roses.c.html 4roses] ==
 Skeleton driver.
 
@@ -68,10 +65,10 @@ Needs discrete sound hardware emulation.
 Needs discrete sound hardware emulation.
 
 == [http://mamedev.org/source/src/mame/drivers/atari_s1.c.html atari_s1] ==
-Sound isn't hooked up yet.
+Sound hook up is preliminary.
 
 == [http://mamedev.org/source/src/mame/drivers/atari_s2.c.html atari_s2] ==
-Sound isn't hooked up yet.
+Sounds to be verified against a real machine; noise generator sounds like a loud barrrr instead of noise, fortunately it doesn't seem to be used.
 
 == [http://mamedev.org/source/src/mame/drivers/atlantis.c.html atlantis] ==
 Preliminary driver. ADSP-2181 based DCS2 audio.
@@ -883,9 +880,6 @@ Sound system hook up isn't 100% correct yet.
 
 == [http://mamedev.org/source/src/mame/drivers/quasar.c.html quasar] ==
 Invader effect is missing. In general, sound needs comparing with a real PCB.
-
-== [http://mamedev.org/source/src/mame/drivers/r2dx_v33.c.html r2dx_v33] ==
-Sound hardware isn't correctly hooked up yet.
 
 == [http://mamedev.org/source/src/mame/drivers/rabbit.c.html rabbit] ==
 The emulation of the Custom Imagetek I5000 chip isn't perfect yet.
