@@ -286,9 +286,6 @@ Discrete hardware.
 == [http://mamedev.org/source/src/mame/drivers/rcorsair.c.html rcorsair] ==
 Program ROM is in a custom block and hasn't been dumped. CPU type unknown.
 
-== [http://mamedev.org/source/src/mame/drivers/rowamet.c.html rowamet] ==
-Pinball hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/s11.c.html s11] ==
 Pinball hardware.
 
@@ -301,16 +298,7 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/s11c.c.html s11c] ==
 Pinball hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/s4.c.html s4] ==
-Pinball hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/s6a.c.html s6a] ==
-Pinball hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/s7.c.html s7] ==
-Pinball hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/s9.c.html s9] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/savquest.c.html savquest] ==
@@ -328,9 +316,6 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/stellafr.c.html stellafr] ==
 Fruit machine hardware. Possibly M68000 based.
 
-== [http://mamedev.org/source/src/mame/drivers/st_mp100.c.html st_mp100] ==
-Pinball hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/st_mp200.c.html st_mp200] ==
 Pinball hardware.
 
@@ -342,6 +327,9 @@ Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/taitottl.c.html taitottl] ==
 Discrete hardware.
+
+== [http://mamedev.org/source/src/mame/drivers/techno.c.html techno] ==
+Pinball game. Missing sound ROMs.
 
 == [http://mamedev.org/source/src/mame/drivers/tokyocop.c.html tokyocop] ==
 Pentium IV based.
@@ -380,7 +368,4 @@ Pinball hardware.
 PC based (Celeron + 3DFX).
 
 == [http://mamedev.org/source/src/mame/drivers/zac_2.c.html zac_2] ==
-Pinball hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/zac_proto.c.html zac_proto] ==
 Pinball hardware.
