@@ -76,6 +76,9 @@ Hardware differences from the base Acorn Archimedes are not fully understood yet
 == [http://mamedev.org/source/src/mame/drivers/aristmk6.c.html aristmk6] ==
 Skeleton driver. System is SH4 based.
 
+== [http://mamedev.org/source/src/mame/drivers/arkanoid.c.html arkanoid] ==
+''' hexaa ''' - Protection hasn't been figured out yet.
+
 == [http://mamedev.org/source/src/mame/drivers/armedf.c.html armedf] ==
 ''' kozure ''' - Time over doesn't kill the player. BTANB?
 
@@ -158,8 +161,6 @@ Preliminary driver. PC hardware. Bios is undumped.
 ''' tisland ''' - Needs to be decrypted.
 
 == [http://mamedev.org/source/src/mame/drivers/bublbobl.c.html bublbobl] ==
-''' boblbobl2 ''' - Bootleg on different hardware.
-
 ''' tokio, tokioo, tokiou ''' - Protection MCUs need decapping / simulation.
 
 == [http://mamedev.org/source/src/mame/drivers/buster.c.html buster] ==
@@ -169,7 +170,7 @@ Skeleton driver.
 Not fully playable beacuse of some pitfalls.
 
 == [http://mamedev.org/source/src/mame/drivers/calchase.c.html calchase] ==
-Game is almost working.
+Games are almost working.
 
 == [http://mamedev.org/source/src/mame/drivers/calomega.c.html calomega] ==
 Some bad/incomplete dumps and some hardware features are not correctly emulated.
@@ -328,7 +329,7 @@ Laserdisc game. Works in theory, but is waiting for a good quality laserdisc dum
 ''' f1gpb ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/fcrash.c.html fcrash] ==
-''' dinopic2, knightsb ''' - Bootleg on different hardware.
+''' dinopic2, knightsb, sf2mdtc ''' - Bootleg on different hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/firebeat.c.html firebeat] ==
 Driver is incomplete. Missing MIDI card emulation, video emulation problems..
@@ -950,9 +951,6 @@ It uses an unknown DIP40 device for protection, that supplies the address to jum
 == [http://mamedev.org/source/src/mame/drivers/quizshow.c.html quizshow] ==
 Missing tape dump and GFX roms need redump.
 
-== [http://mamedev.org/source/src/mame/drivers/r2dx_v33.c.html r2dx_v33] ==
-''' nzerotea, r2dx_v33, zerotm2k ''' - Complex Seibu COP3 protection + banking (probably linked to the protection).
-
 == [http://mamedev.org/source/src/mame/drivers/raiden2.c.html raiden2] ==
 ''' raiden2, raidndx, zeroteam, xsedae and clones ''' - Complex Seibu COP2 protection + banking (probably linked to the protection).
 
@@ -969,7 +967,7 @@ Possibly missing MCU dump.
 Skeleton driver. There is a Big Black Box in the middle of the PCB (for encryption, or containing roms?).
 
 == [http://mamedev.org/source/src/mame/drivers/royalmah.c.html royalmah] ==
-''' cafebrk, cafedoll, jansou, mjvegas, ''' - Missing internal program rom.
+''' cafebrk, cafedoll, cafepara, jansou, mjvegas ''' - Missing internal program rom.
 
 ''' janoh ''' - Incomplete dump.
 
@@ -987,9 +985,6 @@ Skeleton driver. There is a Big Black Box in the middle of the PCB (for encrypti
 
 == [http://mamedev.org/source/src/mame/drivers/s3.c.html s3] ==
 ''' wldcp_l1 ''' - 
-
-== [http://mamedev.org/source/src/mame/drivers/s8.c.html s8] ==
-''' stillcra ''' - Doesn't register coin-in.
 
 == [http://mamedev.org/source/src/mame/drivers/sanremo.c.html sanremo] ==
 GFX banking is wrong, intensity layer isn't hooked up, some output ports aren't understood.
