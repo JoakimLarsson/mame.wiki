@@ -13,9 +13,6 @@ Fruit machine hardware. HD6301 based.
 == [http://mamedev.org/source/src/mame/drivers/aleisttl.c.html aleisttl] ==
 Discrete hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/allied.c.html allied] ==
-Pinball hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/alvg.c.html alvg] ==
 Pinball hardware.
 
@@ -26,7 +23,10 @@ Fruit machine hardware. M68000 based.
 Fruit machine hardware. Possibly PC based.
 
 == [http://mamedev.org/source/src/mame/drivers/atari_s1.c.html atari_s1] ==
-''' midearth ''' - Pinball hardware. The other games in the driver more or less work.
+''' midearth ''' - The other games in the driver more or less work.
+
+== [http://mamedev.org/source/src/mame/drivers/atari_s2.c.html atari_s2] ==
+''' fourx4 ''' - Appears to be a different cpu and hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/atarittl.c.html atarittl] ==
 Discrete hardware.
@@ -58,14 +58,11 @@ Bingo hardware.
 == [http://mamedev.org/source/src/mame/drivers/bingoman.c.html bingoman] ==
 H8 based.
 
-== [http://mamedev.org/source/src/mame/drivers/bmcpokr.c.html bmcpokr] ==
-Unknown poker game. M68000 based.
-
 == [http://mamedev.org/source/src/mame/drivers/bowltry.c.html bowltry] ==
 H8-3008 based. TT5565 for sound.
 
 == [http://mamedev.org/source/src/mame/drivers/by17.c.html by17] ==
-Pinball hardware.
+''' bowarrow ''' - Fails the PIA test and doesn't boot.
 
 == [http://mamedev.org/source/src/mame/drivers/by35.c.html by35] ==
 Pinball hardware.
@@ -78,6 +75,12 @@ Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/capcom.c.html capcom] ==
 Pinball hardware.
+
+== [http://mamedev.org/source/src/mame/drivers/capr1.c.html capr1] ==
+Coin pusher hardware.
+
+== [http://mamedev.org/source/src/mame/drivers/caprcyc.c.html caprcyc] ==
+Coin pusher hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/castle.c.html castle] ==
 Mechanical Fruit Machines with DMD display. HD6301 based.
@@ -130,9 +133,6 @@ Fruit machine hardware. M37702S based.
 == [http://mamedev.org/source/src/mame/drivers/globalvr.c.html globalvr] ==
 Skeleton hardware. Pentium based.
 
-== [http://mamedev.org/source/src/mame/drivers/gp_1.c.html gp_1] ==
-Pinball hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/gp_2.c.html gp_2] ==
 Pinball hardware.
 
@@ -151,9 +151,6 @@ Pinball hardware.
 == [http://mamedev.org/source/src/mame/drivers/gts80b.c.html gts80b] ==
 Pinball hardware.
 
-== [http://mamedev.org/source/src/mame/drivers/hankin.c.html hankin] ==
-Pinball hardware.
-
 == [http://mamedev.org/source/src/mame/drivers/hazelgr.c.html hazelgr] ==
 Fruit machine hardware. Z80 based.
 
@@ -161,7 +158,7 @@ Fruit machine hardware. Z80 based.
 PC based hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/inder.c.html inder] ==
-Pinball hardware.
+''' metalman ''' - 
 
 == [http://mamedev.org/source/src/mame/drivers/itgambl2.c.html itgambl2] ==
 Gambling games based on H8/3337 MCU + NEC D7759GC (sound). All these games use MCUs with internal ROM for their programs.
@@ -245,7 +242,7 @@ Playstation 2 based.
 ARM920T based. 2 x QS1000 for sound.
 
 == [http://mamedev.org/source/src/mame/drivers/peyper.c.html peyper] ==
-Pinball hardware.
+''' gamatros ''' - It's not possible to start a game.
 
 == [http://mamedev.org/source/src/mame/drivers/pgm2.c.html pgm2] ==
 Higly protected + encrypted. Probably ARM based.
@@ -305,9 +302,6 @@ Pinball hardware.
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s4.c.html s4] ==
-Pinball hardware.
-
-== [http://mamedev.org/source/src/mame/drivers/s6.c.html s6] ==
 Pinball hardware.
 
 == [http://mamedev.org/source/src/mame/drivers/s6a.c.html s6a] ==
