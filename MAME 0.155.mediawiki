@@ -143,7 +143,7 @@ The known contributions for this version are, in the order specified in the what
 
 * [[Phil Bennett]] updated namconb1.c - Improved interrupt handling, fixing raster-effects (used by nebulray and machbrkr) and nebulray test mode.
 
- * [[Alex Jackson]] implemented the Namco Custom 116 palette and raster IRQ controller as a device, and hooked it up to the namcos1, namconb1 and namcofl drivers.
+* [[Alex Jackson]] implemented the Namco Custom 116 palette and raster IRQ controller as a device, and hooked it up to the namcos1, namconb1 and namcofl drivers.
 
 * [[Alex Jackson]] updated digfx.c: Make some members protected instead of private to be less fascistic and more consistent with other device_interfaces.
 
@@ -180,7 +180,7 @@ The known contributions for this version are, in the order specified in the what
 * [[Brian Troha]] updated segaybd.c: Give the new Power Drift (Japan, Link Version) it's own correct dipswitch settings.
 
 * [[Alex Jackson]] updated the ymf278b device: Use the memory system to access wavetable data. This should make it possible to hook up RAM as well as ROM to the device, e.g. for computer sound cards in MESS.
- 
+
 * [[Alex Jackson]] updated the psikyo4 driver: Improve and clean up wavetable ROM banking. The mask ROM tests in hotgm4ev and hotgmcki pass now. loderndf still fails for unknown reasons. Miscellaneous cleanups as well.
 
 * [[O. Galibert]] updated mfi_dsk: Fix leaks.
