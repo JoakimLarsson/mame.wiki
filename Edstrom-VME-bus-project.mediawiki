@@ -3,7 +3,7 @@
 * [[Motorola VMEbus specification, Oct 1981|http://www.mirrorservice.org/sites/www.bitsavers.org/pdf/motorola/VME/M68KVMB_VME_bus_Specification_Manual_Rev_A_Oct81.pdf]]
 * [[VITA VMEbus specification Rev C.1, Oct 1985|http://www.mirrorservice.org/sites/www.bitsavers.org/pdf/motorola/VME/Micrology_VMEbus_Specification_Manual_RevC.1_Oct1985.pdf]]
 
-===VME interface===
+==VME interface==
 The approach is to start high and go into details depending on board driver ROM requirements. The first board to get a VME interface is the Mizar 8105 board. It accesses a SIO on another VME board and it works without interrupts. According to the specifications this simple functionality requires implementation of the following modules as **first step**:
 * MASTER
 * SLAVE 
@@ -20,9 +20,9 @@ Third step would be to prepare for multi master
 ** System test controller 
 ** Power monitor (for AC clock and AC fail driver)
 
-===Force boards===
-====Force CPU-1====
-=====Todo=====
+==Force boards==
+===Force CPU-1===
+====Todo====
 * Add LED:s
 * Add jumpers
 * Add VME bus interface
