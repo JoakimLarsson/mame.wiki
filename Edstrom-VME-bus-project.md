@@ -1,4 +1,4 @@
-VME bus basics
+Specifications
 
 * [Motorola Versabus specification, July 1981](http://www.mirrorservice.org/sites/www.bitsavers.org/pdf/motorola/versabus/M68KVBS_VERSAbus_Specification_Manual_Jul81.pdf)
 * [Motorola VMEbus specification, Oct 1981](http://www.mirrorservice.org/sites/www.bitsavers.org/pdf/motorola/VME/M68KVMB_VME_bus_Specification_Manual_Rev_A_Oct81.pdf)
